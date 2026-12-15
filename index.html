@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="theme-color" content="#0f0e0c">
+ <meta name="description" content="Walk from the redwoods to a suspended computing laboratory in an original, interactive architectural study of Devs.">
+ <link rel="icon" href="./cube.svg" type="image/svg+xml">
+ <title>DEVS · Amaya Research Facility</title>
+ <style>body{color:#f9efd9;background:#0c0c0b;margin:0;font-family:Arial,sans-serif}[hidden]{display:none!important}#loading{text-align:center;z-index:50;background:radial-gradient(at 50% 45%,#1d1913 0,#100f0d 56%,#0b0a08);place-content:center;justify-items:center;display:grid;position:fixed;inset:0}#loading b{letter-spacing:.65em;padding-left:.65em;font:400 17px monospace}#loading p{color:#d6c8b5;max-width:370px;margin:14px 18px 0;font:13px/1.6 system-ui}#loading img{filter:drop-shadow(0 0 18px #fbc27f5e);margin-bottom:24px;display:block}#loading i{background:#493d2e;width:min(214px,66vw);height:2px;margin:27px auto 0;display:block;overflow:hidden}#loading i:after{content:"";transform-origin:0;height:100%;transform:scaleX(var(--load,.03));background:#ffdda1;transition:transform .18s ease-out;display:block}#loading:has(#retry:not([hidden])) i{display:none}#loading:has(#retry:not([hidden])) p{margin-bottom:20px}@media (prefers-reduced-motion:reduce){#loading i:after{transition:none}}#retry{color:inherit;cursor:pointer;background:0 0;border:1px solid;margin:auto;padding:12px 24px}</style>
+  <script type="module" crossorigin src="./assets/index-OHC5LRFL.js"></script>
+</head>
+<body>
+ <div id="loading" role="status">
+  <img width="46" height="51" src="./cube.svg" alt="">
+  <b>DEVS</b><i aria-hidden="true"></i><p id="loadtext">Preparing the facility…</p>
+  <noscript>This experience requires JavaScript and WebGL 2.</noscript>
+  <button hidden id="retry" onclick="location.reload()">Reload</button>
+ </div>
+ <main id="experience" hidden>
+  <canvas id="viewport" aria-label="Amaya facility, interactive 3D walkthrough" tabindex="0"></canvas>
+  <section id="cover" aria-labelledby="title">
+   <header>
+    <div class="brand"><img width="30" height="33" src="./cube.svg" alt="">Amaya</div>
+    <div class="flex toolbar">
+     <button id="sound" aria-pressed="true"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span><span id="sound-label">Sound on</span></button>
+     <span class="divider"></span>
+     <button data-open="settings" title="Settings" aria-label="Settings" data-icon="settings"></button>
+    </div>
+   </header>
+   <div class="hero">
+    <h1 id="title"><span class="sr">DEVS</span><svg viewBox="0 0 512 102" fill="none" stroke="currentColor" stroke-width="6" aria-hidden="true">
+     <path d="M4 4H42C75 4 94 23 94 51S75 98 42 98H4Z"/>
+     <path d="M223 4H147V98H223M147 50H208"/>
+     <path d="M268 2L313 98H316L361 2"/>
+     <path d="M505 15C495 6 481 4 465 4C443 4 428 11 428 26C428 59 508 39 508 72C508 87 492 98 467 98C449 98 434 93 422 82"/>
+    </svg></h1>
+    <p class="sub">Quantum Research Facility</p>
+    <div class="actions">
+     <button class="light" id="enter">Enter facility<span data-icon="arrow"></span></button>
+     <button id="resume" class="minor" hidden>Resume</button>
+     <button class="minor" data-open="controls"><span data-icon="keys"></span>Controls</button>
+    </div>
+   </div>
+   <footer>
+    <div class="views flex" aria-label="Preview cameras">
+     <button id="prev" aria-label="Previous view" data-icon="left"></button>
+     <button id="next" aria-label="Next view" data-icon="right"></button>
+     <span id="ordinal">01</span><span class="rail"><i></i></span><span class="total">05</span><span id="view-name">Isolation chamber</span>
+    </div>
+    <button id="fullscreen" title="Toggle fullscreen" aria-label="Toggle fullscreen" data-icon="expand"></button>
+   </footer>
+  </section>
+  <section id="hud" hidden aria-label="Walking controls">
+   <div id="location" class="caps"></div>
+   <div class="walk-buttons"><button id="view" data-icon="view" aria-label="Switch perspective" title="Switch perspective · V"></button><button id="pause" data-icon="menu" aria-label="Open menu" title="Menu · Esc"></button></div>
+   <span id="reticle"></span>
+   <div id="guide"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move <span>·</span> Drag to look <span>·</span> <kbd>V</kbd> View</div>
+   <div id="pad" aria-label="Walk joystick"><i></i></div>
+   <div class="prompts">
+    <button id="prompt" hidden><kbd>E</kbd><span></span></button>
+    <button id="playback" hidden><kbd>P</kbd>Controls</button>
+    <button id="ride-camera" hidden title="View the crossing from the side · C"><kbd>C</kbd><span id="ride-label">Side view</span></button>
+   </div>
+  </section>
+  <section id="inspection" hidden aria-label="Camera tools">
+   <div class="camera-ui">
+    <span id="mode-name" class="caps">Photo mode</span>
+    <select aria-label="Inspection camera" id="cameras"></select>
+    <button id="camera-prev" data-icon="left" aria-label="Previous camera"></button>
+    <button id="camera-next" data-icon="right" aria-label="Next camera"></button>
+    <button id="hide-ui" data-icon="view" aria-label="Hide tools" title="Hide tools · H"></button>
+    <button id="leave-inspection" data-icon="close" aria-label="Leave camera"></button>
+   </div>
+   <aside id="notes"></aside>
+   <div id="focus-mark" aria-hidden="true"></div>
+   <div class="camera-controls">
+    <label>Lens <input id="fov" type="range" min="16" max="99" value="61"><output id="angle">61°</output></label>
+    <div id="photo-controls" hidden>
+     <label>Aperture
+      <select id="aperture" aria-label="Aperture">
+       <option value="0">Deep</option>
+       <option value="8">ƒ/8</option>
+       <option value="5.6">ƒ/5.6</option>
+       <option value="4">ƒ/4</option>
+       <option value="2.8">ƒ/2.8</option>
+       <option value="1.8">ƒ/1.8</option>
+       <option value="1.2">ƒ/1.2</option>
+      </select>
+     </label>
+     <label>Focus <input type="range" id="focus" min="0" max="1000" value="0" step="1" aria-label="Focus distance"><output id="focus-m" for="focus" aria-live="polite"></output></label>
+     <span id="focus-tip">Tap to focus · E for centre</span>
+    </div>
+    <label class="inline"><input type="checkbox" id="neutral">Neutral light</label>
+    <button id="capture" class="light" data-icon="camera">Save PNG</button>
+   </div>
+  </section>
+  <p id="toast" hidden role="status"></p>
+ </main>
+ <dialog id="menu" aria-label="Facility menu">
+  <div class="sheet-top"><span id="menu-status" class="caps">Amaya</span><button data-close data-icon="close" aria-label="Close menu" title="Close · Esc"></button></div>
+  <div id="sheet">
+   <section id="pause-page" hidden>
+    <h2>Walk paused</h2>
+    <div class="rows">
+     <button data-close>Continue <kbd>Esc</kbd></button>
+     <button data-open="plan">Floor plan <kbd>M</kbd></button>
+     <button data-open="controls">Controls &amp; route <span data-icon="right"></span></button>
+     <button data-open="settings">Settings <span data-icon="right"></span></button>
+     <button id="photo">Photo mode <kbd>F</kbd></button>
+     <button id="inspect">Reference inspector <kbd>G</kbd></button>
+     <button id="save">Save position <span data-icon="save"></span></button>
+     <button id="load">Load manual save <span data-icon="restore"></span></button>
+     <button id="reset">Return to forest <span data-icon="restore"></span></button>
+     <button id="home">Title screen <span data-icon="home"></span></button>
+    </div>
+   </section>
+   <section id="settings-page" hidden>
+    <h2>Settings</h2>
+    <div class="rows">
+     <label>Graphics <select id="quality"><option>Low</option><option>High</option><option>Cinematic</option></select></label>
+     <label>Forest at night <input type="checkbox" id="night"></label>
+     <label>Brightness <input type="range" min=".44" max="1.85" step=".01" id="exposure"><output></output></label>
+     <label>Look sensitivity <input type="range" min=".20" max="3.5" step=".05" id="sensitivity"><output></output></label>
+     <label>Invert vertical look <input type="checkbox" id="invert"></label>
+     <label>Head bob <input type="checkbox" id="bob"></label>
+     <label>Reduce motion <input type="checkbox" id="reduced"></label>
+     <label>Center dot <input type="checkbox" id="reticle-toggle"></label>
+     <label>Sound <input type="checkbox" id="sound-toggle"></label>
+     <label>Volume <input type="range" min="0" max="1" step=".01" id="volume"><output></output></label>
+    </div>
+    <p class="note">Resume uses your latest automatic checkpoint. Save position keeps a separate copy until you save again. Both stay in this browser.</p>
+   </section>
+   <section id="plan-page" hidden>
+    <h2>Floor plan</h2>
+    <svg id="lab-plan" viewBox="0 0 340 416" role="img" aria-label="Plan of the main floor and docks. The computer is central, workstations are on the left and the projection room is past the scanner on the right."></svg>
+    <p id="map-location" class="note"></p>
+    <p id="map-advice"></p>
+   </section>
+   <section id="controls-page" hidden>
+    <h2>Controls</h2>
+    <dl class="rows">
+     <div><dt>Walk</dt><dd>W A S D &nbsp; / &nbsp; I J K L</dd></div>
+     <div><dt>Look</dt><dd>Drag &nbsp; / &nbsp; arrow keys</dd></div>
+     <div><dt>Capture mouse</dt><dd>Click scene</dd></div>
+     <div><dt>Walk faster</dt><dd>Shift</dd></div>
+     <div><dt>Use, sit, stand</dt><dd>E &nbsp; / &nbsp; Enter</dd></div>
+     <div><dt>Change view</dt><dd>V</dd></div>
+     <div><dt>Orbit in third person</dt><dd>Hold Q and look</dd></div>
+     <div><dt>Side view during a crossing</dt><dd>C</dd></div>
+     <div><dt>Day or night outside</dt><dd>N</dd></div>
+     <div><dt>Playback controls</dt><dd>P</dd></div>
+     <div><dt>Floor plan</dt><dd>M</dd></div>
+     <div><dt>Photo mode</dt><dd>F</dd></div>
+     <div><dt>Focus a photo</dt><dd>Tap or E · High and Cinematic</dd></div>
+     <div><dt>Inspector</dt><dd>G</dd></div>
+     <div><dt>Release mouse, close, pause</dt><dd>Esc</dd></div>
+    </dl>
+    <h3>Walk the facility</h3>
+    <p>Follow the path between the markers. Use the reader at the recessed entrance. Step all the way into the capsule, then use it to cross.</p>
+    <p>At the laboratory, turn left for the workstations or right for the scanning table. Walk past the table through the two sliding doors to reach the projection room. You can also follow the outer aisle around the computer.</p>
+    <p>Use a seat to watch, then close the controls and stand. Return by the same capsule. Use the outer edge of a dock to send it away or call it back.</p>
+    <p class="note">On touchscreens, move with the left pad and drag the scene to look around. Tap the prompt to interact.</p>
+   </section>
+   <section id="credits-page" hidden>
+    <h2>About the study</h2>
+    <p>An independent study of the architecture in Alex Garland’s <em>Devs</em> (2020). Environment, visitor, sounds and projected sequences were authored for this walkthrough. All locations use one shared world.</p>
+    <p>Views and construction notes from the production guided the model. Credits include production designer Mark Digby, art director Adam Squires, cinematographer Rob Hardy, visual effects supervisor Andrew Whitehurst, DNEG, Artem and FX.</p>
+    <p>The visitor has an original identity and wardrobe. The machine is a visual model. Both pendulum films are scripted. Your last crossing replays movement from this visit, held in memory until reset or reload. Local media stays on this device.</p>
+    <p>Surface scans by artists at Poly Haven and ambientCG, and numeric walking and running data by Riglet and colleagues (2024), are used under CC0. The figure, pose fitting, night lighting and synthesized soundscape are original.</p>
+    <p>Side rooms, off-camera connections, exposed fittings, terminal content and movement timing include estimates. Use the reference inspector to see the evidence codes for each camera.</p>
+    <p id="credits-info" class="note"></p>
+   </section>
+   <section id="instrument-page" hidden>
+    <h2>Quantum computer</h2>
+    <p>Within the outer glass partitions, a second case continues through the floor grating. Follow the copper looms from the crown down to the lower stack.</p>
+    <dl class="rows">
+     <div><dt>Overall prop height</dt><dd>4.5 m</dd></div>
+     <div><dt>Gold-plated aluminum discs</dt><dd>11 × 15 mm</dd></div>
+     <div><dt>Connectors</dt><dd>≈ 3,000</dd></div>
+     <div><dt>Illuminated acrylic panels</dt><dd>40</dd></div>
+    </dl>
+    <p class="note">Documented by the prop fabricator, Artem. Hidden routes and distribution are estimates. Enter through either side glass door for a closer look.</p>
+    <button class="outline" id="macro">Inspect the wiring <span data-icon="arrow"></span></button>
+   </section>
+   <section id="terminal-page" hidden>
+    <h2 id="station-name">Observation</h2>
+    <p class="caps">Phase residual</p>
+    <canvas width="768" height="408" id="graph" aria-label="Simulated residuals over time"></canvas>
+    <div class="flex control-line"><label>Channel <select id="channel"><option>A</option><option>B</option><option>C</option></select></label><button id="hold" class="outline">Hold</button></div>
+    <p id="station-note" class="note"></p>
+   </section>
+   <section id="scan-page" hidden>
+    <h2>Scanning table</h2>
+    <canvas id="sweep-graph" width="768" height="304" role="img" aria-label="Sections through a twenty-sided calibration piece"></canvas>
+    <p>Trace the cross sections of a twenty-sided calibration piece on the table.</p>
+    <button class="outline" id="scan-start">Start sweep <span data-icon="arrow"></span></button>
+    <p id="scan-status" aria-live="polite">Ready</p><progress id="scan-meter" max="3" value="0"></progress>
+   </section>
+  </div>
+  <div class="sheet-bottom"><button id="back" class="minor" data-icon="left">Back</button><button class="minor" data-open="credits">About &amp; credits</button></div>
+ </dialog>
+ <dialog id="player" aria-label="Projection controls">
+  <div class="flex player-top">
+   <label class="sr" for="reel">Projection</label>
+   <select id="reel"><option value="past">Past · The pendulum</option><option value="future">Future · A different release</option><option value="crossing" disabled>Your last crossing</option><option value="local" disabled>Local media</option></select>
+   <span id="reel-info">Original scripted replay</span>
+   <button id="import" title="Open local media" aria-label="Open local media" data-icon="file"></button>
+   <input id="media" hidden type="file" accept="image/png,image/webp,image/jpeg,video/mp4,video/webm">
+   <button id="remove-file" hidden title="Remove local media" aria-label="Remove local media" data-icon="remove"></button>
+   <button data-close aria-label="Close controls" title="Close · Esc" data-icon="close"></button>
+  </div>
+  <div class="flex playback-line">
+   <button id="play" aria-label="Pause projection" data-icon="hold"></button>
+   <time id="playhead">00:00</time>
+   <input aria-label="Seek" type="range" id="seek" min="0" max="16" step=".01" value="0">
+   <time id="duration">00:16</time>
+   <label for="clarity">Clarity</label><input id="clarity" type="range" min="0" max="1" step=".01">
+   <button aria-pressed="true" title="Clear gradually" id="auto">Auto</button>
+  </div>
+  <p hidden id="media-error" role="alert"></p>
+ </dialog>
+</body>
+</html>

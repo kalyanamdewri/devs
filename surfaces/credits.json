@@ -1,0 +1,128 @@
+{
+  "accessed": "2026-12-14",
+  "license": "CC0-1.0",
+  "dedication": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "rights": "distributable",
+  "processing": "JPEG to WebP with cwebp 1.6.0\nlibsharpyuv: 0.4.2 -sharp_yuv -m 6. ARM reduced to 512 px. Only normal and roughness channels used from procedural Metal 049 A. Colours, scale and blends are design estimates.",
+  "materials": [
+    {
+      "key": "form",
+      "name": "Concrete Wall 007",
+      "id": "concrete_wall_007",
+      "provider": "Poly Haven",
+      "creators": [
+        "Charlotte Baglioni",
+        "Rico Cilliers",
+        "Dario Barresi"
+      ],
+      "metres": 2.16,
+      "url": "https://polyhaven.com/a/concrete_wall_007",
+      "terms": "https://polyhaven.com/license",
+      "files": [
+        {
+          "filename": "form-diff.webp",
+          "dimension": 2048,
+          "quality": 92,
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_007/concrete_wall_007_diff_2k.jpg",
+          "inputSha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+          "bytes": 1251574,
+          "sha256": "3e796b726e0b296d187a162b53a7c86be98329afa8a98ab33e22f93b7cb6778d"
+        },
+        {
+          "filename": "form-nor_gl.webp",
+          "dimension": 1024,
+          "quality": 95,
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_007/concrete_wall_007_nor_gl_1k.jpg",
+          "inputSha256": "cccb1841908ced8b89b65b5de97c1926f717dab63a14559264703a99639c291f",
+          "bytes": 214620,
+          "sha256": "f7be3df2da0ef01de5349432f22dced873c0b7fe0ee309b2a17556ad77f24659"
+        },
+        {
+          "filename": "form-arm.webp",
+          "dimension": 512,
+          "quality": 90,
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_007/concrete_wall_007_arm_1k.jpg",
+          "inputSha256": "b403affeb0eaac2386bd6d91d41acb99f7862e1b9101a14ab0af6da21fdf544f",
+          "bytes": 31318,
+          "sha256": "39abc88965e50d59ce216732bac75461db96a8e2f123d1eb4098779496e88603"
+        }
+      ]
+    },
+    {
+      "key": "oxide",
+      "name": "Smooth Concrete Floor",
+      "id": "smooth_concrete_floor",
+      "provider": "Poly Haven",
+      "creators": [
+        "Dimitrios Savva"
+      ],
+      "metres": 2,
+      "url": "https://polyhaven.com/a/smooth_concrete_floor",
+      "terms": "https://polyhaven.com/license",
+      "files": [
+        {
+          "filename": "oxide-diff.webp",
+          "dimension": 1024,
+          "quality": 92,
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/smooth_concrete_floor/smooth_concrete_floor_diff_1k.jpg",
+          "inputSha256": "079587ae48fb3e2bfb0d0f9209eb75dc26ee30e213403d96377a30f6f6955092",
+          "bytes": 363164,
+          "sha256": "ead0ec0be78f11a6ff98d23f3f4d15fd31e5418102ee93e69dd1660967eecaee"
+        },
+        {
+          "filename": "oxide-nor_gl.webp",
+          "dimension": 1024,
+          "quality": 95,
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/smooth_concrete_floor/smooth_concrete_floor_nor_gl_1k.jpg",
+          "inputSha256": "588bdbcc16b8dfa2869a2c154c076a419abb8ed83284691c2dffdddfcf20cc0c",
+          "bytes": 174146,
+          "sha256": "2c9a6821de70d579a0e2b63904e675c09da1519d5eab4f356afb545e90b58957"
+        },
+        {
+          "filename": "oxide-arm.webp",
+          "dimension": 512,
+          "quality": 90,
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/smooth_concrete_floor/smooth_concrete_floor_arm_1k.jpg",
+          "inputSha256": "236d1bb6b8a1fb799adad69369f3133d1e9ce564a59c934d54852a4bde80b691",
+          "bytes": 22330,
+          "sha256": "d3fada63b9cbd27f85bb532b5c57650e3c9e8611eb2cce9b06c70f3ecaf5876a"
+        }
+      ]
+    },
+    {
+      "key": "alloy",
+      "name": "Metal 049 A",
+      "id": "Metal049A",
+      "provider": "ambientCG",
+      "creators": [
+        "Lennart Demes"
+      ],
+      "metres": null,
+      "url": "https://ambientcg.com/view?id=Metal049A",
+      "terms": "https://docs.ambientcg.com/license/",
+      "archiveSha256": "4f6a79e535261ab55cc6feefed0037124885720ce7b781fc2efa3fa22792af42",
+      "files": [
+        {
+          "filename": "alloy-nor_gl.webp",
+          "dimension": 1024,
+          "quality": 95,
+          "source": "https://ambientcg.com/get?file=Metal049A_1K-JPG.zip",
+          "member": "Metal049A_1K-JPG_NormalGL.jpg",
+          "inputSha256": "ba911be8181c6df93dd19830f49dcaa09e73f09a3465125f081625ef9db45510",
+          "bytes": 17014,
+          "sha256": "5e6cdc252fa652528362e1b7ebdb7cb13d02721adfca0db6e8ee98b2b71d1c44"
+        },
+        {
+          "filename": "alloy-rough.webp",
+          "dimension": 1024,
+          "quality": 91,
+          "source": "https://ambientcg.com/get?file=Metal049A_1K-JPG.zip",
+          "member": "Metal049A_1K-JPG_Roughness.jpg",
+          "inputSha256": "2a515232677e0bb8ba1f5b376d9c7650af04210cdf16a314adbec5c47cf101d2",
+          "bytes": 11068,
+          "sha256": "9efcd305bdaf17567325f66ad471203fb857f8caa1ccf2b86790fbdfa5b14544"
+        }
+      ]
+    }
+  ]
+}
