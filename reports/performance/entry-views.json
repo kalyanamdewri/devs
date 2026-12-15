@@ -1,0 +1,770 @@
+[
+  {
+    "name": "forest",
+    "before": {
+      "view": "forest",
+      "triangles": 904645,
+      "calls": 443,
+      "hash": "157d3cab34825483db70d94a3a59013f9e992c4016ed7592d7e428ee4312a688"
+    },
+    "after": {
+      "view": "forest",
+      "triangles": 796391,
+      "calls": 312,
+      "hash": "157d3cab34825483db70d94a3a59013f9e992c4016ed7592d7e428ee4312a688"
+    },
+    "savedTriangles": 108254,
+    "savedCalls": 131,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "visitor",
+    "before": {
+      "view": "visitor",
+      "triangles": 1102001,
+      "calls": 447,
+      "hash": "9ee305fc99ac2a2e6102b2b193e33b887e18467ebc60113f9e94ddadffd316d0"
+    },
+    "after": {
+      "view": "visitor",
+      "triangles": 992907,
+      "calls": 315,
+      "hash": "9ee305fc99ac2a2e6102b2b193e33b887e18467ebc60113f9e94ddadffd316d0"
+    },
+    "savedTriangles": 109094,
+    "savedCalls": 132,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "nocturne",
+    "before": {
+      "view": "nocturne",
+      "triangles": 510604,
+      "calls": 52,
+      "hash": "f751d2e107b22a4325735058a9e65a463fb6893455fbbbaa9ecd0b788fa896e5"
+    },
+    "after": {
+      "view": "nocturne",
+      "triangles": 510604,
+      "calls": 52,
+      "hash": "f751d2e107b22a4325735058a9e65a463fb6893455fbbbaa9ecd0b788fa896e5"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "clearing",
+    "before": {
+      "view": "clearing",
+      "triangles": 703383,
+      "calls": 442,
+      "hash": "81b4ccedb48cfeff0a618504009835433c548a8d86e3fb6c753be7f27dea192c"
+    },
+    "after": {
+      "view": "clearing",
+      "triangles": 602797,
+      "calls": 345,
+      "hash": "7beb04f75978bed7ad00375b8630c2c07d6fcbdc039c150caae259d02a58a1eb"
+    },
+    "savedTriangles": 100586,
+    "savedCalls": 97,
+    "changed": 12,
+    "max": 2,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.000013020833333333334,
+    "peakX": 513,
+    "peakY": 436
+  },
+  {
+    "name": "meadow",
+    "before": {
+      "view": "meadow",
+      "triangles": 939295,
+      "calls": 165,
+      "hash": "3f29a9f6a118c15cea36c86acfdc33fa634e5ad241cb42ebc039574851481a2e"
+    },
+    "after": {
+      "view": "meadow",
+      "triangles": 939295,
+      "calls": 165,
+      "hash": "3f29a9f6a118c15cea36c86acfdc33fa634e5ad241cb42ebc039574851481a2e"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "bunker",
+    "before": {
+      "view": "bunker",
+      "triangles": 940863,
+      "calls": 166,
+      "hash": "56df3380ae4ad6a6f7ab35b0b9cb8d1473d532db92703022019031b0d5177f85"
+    },
+    "after": {
+      "view": "bunker",
+      "triangles": 940863,
+      "calls": 166,
+      "hash": "56df3380ae4ad6a6f7ab35b0b9cb8d1473d532db92703022019031b0d5177f85"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "posts",
+    "before": {
+      "view": "posts",
+      "triangles": 580017,
+      "calls": 58,
+      "hash": "9ebbcab26b9b9ec750ad7b074c99ccff334740fe5e46e54e4f80db606a1be441"
+    },
+    "after": {
+      "view": "posts",
+      "triangles": 580017,
+      "calls": 58,
+      "hash": "9ebbcab26b9b9ec750ad7b074c99ccff334740fe5e46e54e4f80db606a1be441"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "entry",
+    "before": {
+      "view": "entry",
+      "triangles": 1570557,
+      "calls": 609,
+      "hash": "745e2458df6e940d4aa9d070351db8579a691a4711d31e2e26813e45811204c6"
+    },
+    "after": {
+      "view": "entry",
+      "triangles": 1570557,
+      "calls": 609,
+      "hash": "745e2458df6e940d4aa9d070351db8579a691a4711d31e2e26813e45811204c6"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "flank",
+    "before": {
+      "view": "flank",
+      "triangles": 940863,
+      "calls": 166,
+      "hash": "0beaeada7c32ae092f168236246c106e32374ff20f282d7c4762c0f1c93fd09e"
+    },
+    "after": {
+      "view": "flank",
+      "triangles": 940863,
+      "calls": 166,
+      "hash": "0beaeada7c32ae092f168236246c106e32374ff20f282d7c4762c0f1c93fd09e"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "access",
+    "before": {
+      "view": "access",
+      "triangles": 578534,
+      "calls": 412,
+      "hash": "1fe5039a96187d0cb92d48414f6bae25fd569ee025e240a2ec90531d531187d0"
+    },
+    "after": {
+      "view": "access",
+      "triangles": 578534,
+      "calls": 412,
+      "hash": "6d374d789a87396e99d09eefc62fc9dd1d2d6d8766663f1fa3310f7c9c72ad3b"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 33,
+    "max": 2,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.00003219039351851852,
+    "peakX": 502,
+    "peakY": 410
+  },
+  {
+    "name": "threshold",
+    "before": {
+      "view": "threshold",
+      "triangles": 1204770,
+      "calls": 798,
+      "hash": "f0ddf40dbde9e5995aad197c2f01cd2e6e3d89a66fde4cf4d31431088d6380aa"
+    },
+    "after": {
+      "view": "threshold",
+      "triangles": 1204770,
+      "calls": 798,
+      "hash": "f0ddf40dbde9e5995aad197c2f01cd2e6e3d89a66fde4cf4d31431088d6380aa"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "traverse",
+    "before": {
+      "view": "traverse",
+      "triangles": 436186,
+      "calls": 276,
+      "hash": "6ede4673af05295fa69894c2ebdb7d41cc189b1320ddf0e20ef631cf91ffb099"
+    },
+    "after": {
+      "view": "traverse",
+      "triangles": 436186,
+      "calls": 276,
+      "hash": "1f9d0272d78fedfd323189a3a3a822d4e19c3efd6f9e3ebf719ae69369f5bad1"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 15,
+    "max": 5,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.000015190972222222223,
+    "peakX": 773,
+    "peakY": 420
+  },
+  {
+    "name": "capsule",
+    "before": {
+      "view": "capsule",
+      "triangles": 1483819,
+      "calls": 664,
+      "hash": "739085c89c346ef235d2e04f704e846a64d4322c1e7269a8d02bc4ff1d3d610d"
+    },
+    "after": {
+      "view": "capsule",
+      "triangles": 1483819,
+      "calls": 664,
+      "hash": "739085c89c346ef235d2e04f704e846a64d4322c1e7269a8d02bc4ff1d3d610d"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "rear",
+    "before": {
+      "view": "rear",
+      "triangles": 940863,
+      "calls": 166,
+      "hash": "11f4b1ece6e2c214c578cd2e24b7f71d236afec893ea9c2aa2554e7ec71f3128"
+    },
+    "after": {
+      "view": "rear",
+      "triangles": 940863,
+      "calls": 166,
+      "hash": "11f4b1ece6e2c214c578cd2e24b7f71d236afec893ea9c2aa2554e7ec71f3128"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "office",
+    "before": {
+      "view": "office",
+      "triangles": 1089414,
+      "calls": 685,
+      "hash": "630328d938b1838533d111f2a43841c7963cd050606148bbf6e87c2400503295"
+    },
+    "after": {
+      "view": "office",
+      "triangles": 1089414,
+      "calls": 685,
+      "hash": "630328d938b1838533d111f2a43841c7963cd050606148bbf6e87c2400503295"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "departure",
+    "before": {
+      "view": "departure",
+      "triangles": 407704,
+      "calls": 211,
+      "hash": "2ec036784c8183e3b32e9e781afb3407f015ba529a3318bab6ce51bd2ad7aa4c"
+    },
+    "after": {
+      "view": "departure",
+      "triangles": 407704,
+      "calls": 211,
+      "hash": "99bc337aba6114a8e1884e63d2286bd04c36e098cfa22fd1d22a4082f61532d9"
+    },
+    "savedTriangles": 0,
+    "savedCalls": 0,
+    "changed": 12,
+    "max": 4,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.000016276041666666666,
+    "peakX": 989,
+    "peakY": 524
+  },
+  {
+    "name": "ap16",
+    "before": {
+      "view": "ap16/0,1.6,80,0,1.5,23,64",
+      "triangles": 904645,
+      "calls": 443,
+      "hash": "9bcebd16a2dfba525293d44865314c7bbfc4b5fced8338244f11314d2b3b1d3a"
+    },
+    "after": {
+      "view": "ap16/0,1.6,80,0,1.5,23,64",
+      "triangles": 796403,
+      "calls": 313,
+      "hash": "9bcebd16a2dfba525293d44865314c7bbfc4b5fced8338244f11314d2b3b1d3a"
+    },
+    "savedTriangles": 108242,
+    "savedCalls": 130,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap17",
+    "before": {
+      "view": "ap17/-2.32,1.56,73,0,1.74,22,56",
+      "triangles": 912445,
+      "calls": 456,
+      "hash": "b5de3bcc63dd35cc13d37c91e256e61bd851d1d4812d04d37a463055daa32b80"
+    },
+    "after": {
+      "view": "ap17/-2.32,1.56,73,0,1.74,22,56",
+      "triangles": 796895,
+      "calls": 336,
+      "hash": "b5de3bcc63dd35cc13d37c91e256e61bd851d1d4812d04d37a463055daa32b80"
+    },
+    "savedTriangles": 115550,
+    "savedCalls": 120,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap18",
+    "before": {
+      "view": "ap18/2.5,2.17,61,1.4,9,55,94",
+      "triangles": 802807,
+      "calls": 282,
+      "hash": "7eb1623a2d71210dc5b86e5b0e57b767901d76450635aea6d6538b47b1ff4c11"
+    },
+    "after": {
+      "view": "ap18/2.5,2.17,61,1.4,9,55,94",
+      "triangles": 727049,
+      "calls": 225,
+      "hash": "7eb1623a2d71210dc5b86e5b0e57b767901d76450635aea6d6538b47b1ff4c11"
+    },
+    "savedTriangles": 75758,
+    "savedCalls": 57,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap19",
+    "before": {
+      "view": "ap19/4.51,1.67,52,0,1.43,18,61",
+      "triangles": 695583,
+      "calls": 429,
+      "hash": "907b97e5d3655a540d391e14869ffccd5a4f1548bad7facaa0154be4954f0fc8"
+    },
+    "after": {
+      "view": "ap19/4.51,1.67,52,0,1.43,18,61",
+      "triangles": 621117,
+      "calls": 312,
+      "hash": "907b97e5d3655a540d391e14869ffccd5a4f1548bad7facaa0154be4954f0fc8"
+    },
+    "savedTriangles": 74466,
+    "savedCalls": 117,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap20",
+    "before": {
+      "view": "ap20/2.05,1.57,32,0,1.57,16,80",
+      "triangles": 601879,
+      "calls": 418,
+      "hash": "d5974f270663eb42eb5d17fe5d62af8b49ddb4bf1f317605d99f3fddebcf681d"
+    },
+    "after": {
+      "view": "ap20/2.05,1.57,32,0,1.57,16,80",
+      "triangles": 549931,
+      "calls": 329,
+      "hash": "d5974f270663eb42eb5d17fe5d62af8b49ddb4bf1f317605d99f3fddebcf681d"
+    },
+    "savedTriangles": 51948,
+    "savedCalls": 89,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap21",
+    "before": {
+      "view": "ap21/-4.3,1.45,40,0,1.6,18,57",
+      "triangles": 613743,
+      "calls": 432,
+      "hash": "c6f67bdede1372ac706e44f1e9e58f8b6673b88d077d289039fe8021d4d15fda"
+    },
+    "after": {
+      "view": "ap21/-4.3,1.45,40,0,1.6,18,57",
+      "triangles": 535743,
+      "calls": 331,
+      "hash": "c6f67bdede1372ac706e44f1e9e58f8b6673b88d077d289039fe8021d4d15fda"
+    },
+    "savedTriangles": 78000,
+    "savedCalls": 101,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap22",
+    "before": {
+      "view": "ap22/0.45,3.1,47,0,1.7,21,51",
+      "triangles": 653511,
+      "calls": 423,
+      "hash": "37b17c1228f0d17ae8992568e761e058c35902fc71ce24cfb275402ad42aca83"
+    },
+    "after": {
+      "view": "ap22/0.45,3.1,47,0,1.7,21,51",
+      "triangles": 545977,
+      "calls": 318,
+      "hash": "aced0445e8b407ca9a26ee6f53985a740028d1abdf0f905d849841e06eb99df1"
+    },
+    "savedTriangles": 107534,
+    "savedCalls": 105,
+    "changed": 14,
+    "max": 2,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.000014105902777777779,
+    "peakX": 615,
+    "peakY": 382
+  },
+  {
+    "name": "ap23",
+    "before": {
+      "view": "ap23/-1.01,2.6,29.91,0,1.53,18,32",
+      "triangles": 601549,
+      "calls": 404,
+      "hash": "8f34ed4d55bc087af0488f6984b681ce13ea8612126d222eaae2427d6a3fb8fe"
+    },
+    "after": {
+      "view": "ap23/-1.01,2.6,29.91,0,1.53,18,32",
+      "triangles": 531367,
+      "calls": 353,
+      "hash": "abd1117cdf4736a5d30e341b1197e41aa28254797936edf35344b04ac5e32b6e"
+    },
+    "savedTriangles": 70182,
+    "savedCalls": 51,
+    "changed": 1,
+    "max": 1,
+    "n8": 0,
+    "n18": 0,
+    "mean": 7.233796296296296e-7,
+    "peakX": 667,
+    "peakY": 410
+  },
+  {
+    "name": "ap24",
+    "before": {
+      "view": "ap24/0,1.51,30,0,1.8,0,18",
+      "triangles": 601389,
+      "calls": 398,
+      "hash": "94f0d7366b5a26eea8ecaf9a66bccce18d285e1ac82bf6447a4bae3d083c403f"
+    },
+    "after": {
+      "view": "ap24/0,1.51,30,0,1.8,0,18",
+      "triangles": 548969,
+      "calls": 353,
+      "hash": "bcdb213f67ec6c3d52ae094eb5ad61371daa3cdbd98340e2a24bdb3925606e73"
+    },
+    "savedTriangles": 52420,
+    "savedCalls": 45,
+    "changed": 17,
+    "max": 1,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.0000072337962962962966,
+    "peakX": 514,
+    "peakY": 554
+  },
+  {
+    "name": "ap25",
+    "before": {
+      "view": "ap25/0,0.12,36,0,1.61,0,23",
+      "triangles": 601655,
+      "calls": 410,
+      "hash": "600edcc203879bcb800b9cca2d766b18f9552efdfed65f46bce1cefc553a2f38"
+    },
+    "after": {
+      "view": "ap25/0,0.12,36,0,1.61,0,23",
+      "triangles": 513495,
+      "calls": 340,
+      "hash": "600edcc203879bcb800b9cca2d766b18f9552efdfed65f46bce1cefc553a2f38"
+    },
+    "savedTriangles": 88160,
+    "savedCalls": 70,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap26",
+    "before": {
+      "view": "ap26/1.1,1.76,31,0,1.64,0,19",
+      "triangles": 601495,
+      "calls": 402,
+      "hash": "dfc84acfba7015cc1be144a1e2cef91469927a51367d2d1063e38b85a7099da7"
+    },
+    "after": {
+      "view": "ap26/1.1,1.76,31,0,1.64,0,19",
+      "triangles": 549355,
+      "calls": 340,
+      "hash": "dfc84acfba7015cc1be144a1e2cef91469927a51367d2d1063e38b85a7099da7"
+    },
+    "savedTriangles": 52140,
+    "savedCalls": 62,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap27",
+    "before": {
+      "view": "ap27/-1.5,1.58,31,0,1.59,0,33",
+      "triangles": 601613,
+      "calls": 408,
+      "hash": "5611e504cdb9cb365f3c9019c73e49953e03ccd7f0d69204c989b0f4128c4b13"
+    },
+    "after": {
+      "view": "ap27/-1.5,1.58,31,0,1.59,0,33",
+      "triangles": 531407,
+      "calls": 356,
+      "hash": "5611e504cdb9cb365f3c9019c73e49953e03ccd7f0d69204c989b0f4128c4b13"
+    },
+    "savedTriangles": 70206,
+    "savedCalls": 52,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap28",
+    "before": {
+      "view": "ap28/0,2.38,30,0,1.42,16,37",
+      "triangles": 601663,
+      "calls": 408,
+      "hash": "cf33a9906ffd058e7fc3f86e7480a0f9bed2a11bfec70ccb047e13ea99d32f0f"
+    },
+    "after": {
+      "view": "ap28/0,2.38,30,0,1.42,16,37",
+      "triangles": 549223,
+      "calls": 362,
+      "hash": "31d9c1bb7e663eca0f695e434dccaaf5f02b12bff19899b303c6e73f58d73193"
+    },
+    "savedTriangles": 52440,
+    "savedCalls": 46,
+    "changed": 4,
+    "max": 1,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0.0000025318287037037036,
+    "peakX": 524,
+    "peakY": 414
+  },
+  {
+    "name": "ap29",
+    "before": {
+      "view": "ap29/0,1.35,41,0,1.54,0,26",
+      "triangles": 605775,
+      "calls": 413,
+      "hash": "80c468cd76d493a436b4e7025fa9e89515e11abbaabbb04500e7410992409ede"
+    },
+    "after": {
+      "view": "ap29/0,1.35,41,0,1.54,0,26",
+      "triangles": 498763,
+      "calls": 326,
+      "hash": "80c468cd76d493a436b4e7025fa9e89515e11abbaabbb04500e7410992409ede"
+    },
+    "savedTriangles": 107012,
+    "savedCalls": 87,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap30",
+    "before": {
+      "view": "ap30/0,0.22,47,0,1.4,20,79",
+      "triangles": 653511,
+      "calls": 423,
+      "hash": "b70a2a9284e50bb0e90f6ccd34627ee33e8421a1b1c40c1f677dd1b713a67544"
+    },
+    "after": {
+      "view": "ap30/0,0.22,47,0,1.4,20,79",
+      "triangles": 546259,
+      "calls": 329,
+      "hash": "b70a2a9284e50bb0e90f6ccd34627ee33e8421a1b1c40c1f677dd1b713a67544"
+    },
+    "savedTriangles": 107252,
+    "savedCalls": 94,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  },
+  {
+    "name": "ap31",
+    "before": {
+      "view": "ap31/6,1.5,49,0,1.49,20,52",
+      "triangles": 657495,
+      "calls": 424,
+      "hash": "ec569d58da0e792b2c15af5c30a8f9304c4c102b47ff67f1ecb831d0af2b1282"
+    },
+    "after": {
+      "view": "ap31/6,1.5,49,0,1.49,20,52",
+      "triangles": 589209,
+      "calls": 304,
+      "hash": "ec569d58da0e792b2c15af5c30a8f9304c4c102b47ff67f1ecb831d0af2b1282"
+    },
+    "savedTriangles": 68286,
+    "savedCalls": 120,
+    "changed": 0,
+    "max": 0,
+    "n8": 0,
+    "n18": 0,
+    "mean": 0,
+    "peakX": 0,
+    "peakY": 0
+  }
+]

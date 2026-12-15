@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amaya · Renderer timings</title>
+<style>
+:root{color-scheme:dark;--gold:#efbc7c;--rule:#454138;--muted:#c2bdaf;--soft:#22231f}
+*{box-sizing:border-box}body{background:#121311;color:#f1ecde;margin:0 auto;max-width:1480px;padding:clamp(16px,4vw,64px);font:15px/1.5 system-ui}a{color:inherit;text-underline-offset:.22em}header,nav,.row,.links,.switch{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav,.links{font-size:14px;color:var(--muted);gap:24px}
+b,dt,.tag{font:12px/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}h1{font:normal clamp(37px,5.5vw,64px)/1 Georgia;letter-spacing:-.025em;margin:24px 0 12px}p{max-width:89ch;color:var(--muted);margin:8px 0 22px}button,select{border:1px solid var(--rule);padding:10px 18px;background:transparent;color:inherit;font:inherit;cursor:pointer}button[aria-pressed=true]{color:#1d1c16;background:var(--gold);border-color:var(--gold)}
+select{background:var(--soft);min-width:165px}.switch{gap:0}.switch button{font-variant-numeric:tabular-nums}.switch button[data-stream]{margin-left:9px}#route{font-weight:500;color:#e8cfaa;margin:18px 0 0;max-width:90ch;font-size:14px}
+@media(max-width:620px){.switch{gap:5px}.switch button[data-stream]{margin:0}}dl{display:grid;grid-template-columns:repeat(6,1fr);margin:20px 0 0;border-block:1px solid var(--rule);padding:19px 0;gap:13px}
+dd{font-size:clamp(19px,2vw,28px);margin:3px 0 0;line-height:1.3;font-weight:400;letter-spacing:-.02em;font-variant-numeric:tabular-nums}dt{color:#bcb6a9;letter-spacing:.07em}
+#platform{color:var(--muted);font:13px/1.7 ui-monospace,monospace;overflow-wrap:anywhere;margin:16px 0}figure{margin:10px 0 0}canvas{display:block;width:100%;height:305px;cursor:crosshair;touch-action:pan-y}input{accent-color:var(--gold);display:block;width:calc(100% - 84px);height:18px;margin:0 18px 0 66px}
+#reading{margin-top:12px;background:var(--soft);display:block;padding:12px 16px;font:14px/1.5 ui-monospace,monospace;color:#fcddb3}
+.scroller{overflow-x:auto;margin:12px 0 20px}.scroller:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.tip{display:none}
+@media(max-width:940px){.scroller tr>:first-child{position:sticky;left:0;z-index:1;background:#121311;box-shadow:1px 0 var(--rule)}.scroller tr.active>:first-child,.scroller tr:hover>:first-child{background:#343126}.tip{display:block;color:var(--muted);font-size:13px;margin:20px 0 0}}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}td,th{padding:9px 13px;border-bottom:1px solid var(--rule)}th{text-align:right;font-weight:500;color:var(--muted)}
+tbody tr:hover,tr.active{background:#343126}tbody tr{cursor:pointer}td:first-child,th:first-child{text-align:left}td:first-child button{font:inherit;text-align:left;border:0;padding:0;color:var(--gold)}
+small{display:block;color:#b5aea2;margin-top:13px;max-width:96ch;line-height:1.6}footer{margin-top:26px;border-top:1px solid var(--rule);padding-top:16px}a:hover{color:var(--gold)}
+@media(max-width:850px){dl{grid-template-columns:repeat(3,1fr)}nav{gap:15px}button,select{padding:8px 13px}canvas{height:250px}#reading{font-size:12px}.links{gap:12px}}@media(max-width:460px){button{padding:8px 12px}dt{font-size:10px}dd{font-size:18px}.switch{justify-content:flex-start}dl{gap:15px 4px}}
+</style></head><body>
+<header><b>Amaya &nbsp; / &nbsp; Field record</b><nav><a href="walk.html">Walking log</a><a href="comparison.html">Camera review</a><a href="budgets.json">Budgets</a></nav></header>
+<h1>Renderer timings</h1>
+<p>Compare three presets on the same walk. Point to a frame, move the slider or select a location in the table.</p>
+<div class="row"><div class="switch" role="group" aria-label="Recorded walk"><button>Low</button><button>High</button><button>Cinematic</button><button data-stream="evening" hidden>High · Night</button></div><select id="metric" aria-label="Measurement"><option value="0">Frame interval · ms</option><option value="1">Draw calls</option><option value="2">Triangles</option></select></div>
+<p id="route" aria-live="polite"></p><dl id="stats"></dl>
+<div id="platform"></div>
+<figure><canvas role="img" aria-label="Time series by sample, with room changes and a selected frame" id="chart"></canvas>
+<input type="range" aria-label="Frame number" min="0" max="1" value="0" id="sample">
+<output id="reading" for="sample"></output>
+<figcaption><small>Each sample is the elapsed wall time between animation callbacks. The foreground line follows the selected metric. Shaded intervals mark changes of location. The dotted guide on the frame chart is 16.67 ms per callback, equivalent to 60 Hz. The horizontal scale follows frame number.</small></figcaption></figure>
+<p class="tip">Scroll across the table for frame times and peak geometry counts.</p>
+<div class="scroller" role="region" aria-label="Measurements by location" tabindex="0"><table><thead><tr><th>Location</th><th>Frames</th><th>Mean fps</th><th>P50 ms</th><th>P95 ms</th><th>P99 ms</th><th>Max ms</th><th>Max draws</th><th>Max triangles</th></tr></thead><tbody id="rooms"></tbody></table></div>
+<div class="links"><a id="json" href="#">Full measurements</a><a id="csv" href="#">Raw samples</a><span id="memory"></span></div>
+<footer><small>Headless Playwright. No traces or screenshots during measurement. The capture starts after 0.78 seconds of walking. Load time is separate. GPU completion and display presentation can differ from callback intervals. Graphics memory is an estimate. See the <a href="verification.md">test report</a> for hardware, routes and limits.</small></footer>
+<script>
+const {records,names}=/*RUNS*/null
+const el=id=>document.getElementById(id),quality=[...document.querySelectorAll('.switch button')],chart=el('chart'),sample=el('sample')
+const stream=b=>b.dataset.stream||b.textContent
+for(const b of quality)b.hidden=!records[stream(b)]
+const commas=n=>n.toLocaleString('en-US')
+let current,times,limit,metric=0
+function draw(){
+ const box=chart.getBoundingClientRect(),w=Math.round(box.width),h=Math.round(box.height),scale=Math.min(2,window.devicePixelRatio)
+ chart.width=w*scale;chart.height=h*scale
+ const g=chart.getContext('2d'),data=current.intervals,count=data.length,idx=sample.valueAsNumber,row=data[idx]
+ g.scale(scale,scale);g.font='12px monospace';g.lineWidth=1
+ const mx=w-18,my=h-28,x=i=>66+(mx-66)*i/(count-1),y=v=>my-(my-39)*v/limit
+ let room
+ for(const [i,r] of current.groups.entries()){
+  const left=x(r.first),right=x(r.last),name=names[r.key]
+  g.fillStyle=i%2?'#242520':'#1a1b18'
+  g.fillRect(left,33,right-left,my-33)
+  if(name.length*7.5+8<right-left){g.fillStyle='#c2bdaf';g.fillText(name,left+6,21)}
+  if(idx>=r.first&&idx<=r.last)room=r.key
+ }
+ for(let i=0;i<=4;i++){
+  const v=limit*i/4,dy=y(v)
+  g.textAlign='right';g.fillStyle='#aaa597';g.fillText(v>=1000?+(v/1000).toFixed(1)+'k':+v.toFixed(2),57,dy+4)
+  g.fillStyle='#393930';g.fillRect(66,dy,mx-66,.7)
+  g.textAlign='center';g.fillStyle='#aaa597';const k=Math.round((count-1)*i/4);g.fillText(commas(k+1),x(k),h-6)
+ }
+ if(metric===0){g.setLineDash([4,4]);g.strokeStyle='#93d4d1';g.beginPath();g.moveTo(66,y(1000/60));g.lineTo(mx,y(1000/60));g.stroke();g.setLineDash([])}
+ g.beginPath();for(let i=0;i<count;i++)g.lineTo(x(i),y(data[i][metric]))
+ g.strokeStyle='#d9ab65';g.stroke()
+ g.fillStyle='#fff1cc';g.fillRect(x(idx),33,1,my-33)
+ g.beginPath();g.arc(x(idx),y(row[metric]),4,0,2*Math.PI);g.fill()
+ el('reading').textContent=[names[room],times[idx].toFixed(2)+' s','Frame '+commas(idx+1),row[0].toFixed(2)+' ms',row[1]+' draws',commas(row[2])+' triangles'].join('  ·  ')
+ for(const tr of el('rooms').children)tr.classList.toggle('active',tr.dataset.area===room)
+}
+function preset(key){
+ const r=current=records[key],s=r.stats
+ for(const b of quality)b.setAttribute('aria-pressed',String(stream(b)===key))
+ el('route').textContent=key==='evening'?'Night on High · A separate visit in third person with an orbit, two cabin cameras and a first-person desk stop.':'Daylight · Walk from the redwoods to the theatre, watch the pendulum and replay the crossing.'
+ let t=0;times=r.intervals.map(f=>(t+=f[0]/1000));sample.max=r.intervals.length-1
+ sample.value=r.intervals.reduce((m,v,i,a)=>v[0]>a[m][0]?i:m,0)
+ el('stats').replaceChildren()
+ for(const [title,value] of Object.entries({'Mean fps':s.meanFps.toFixed(2),'P50 ms':s.msP50.toFixed(1),'P95 ms':s.msP95.toFixed(1),'P99 ms':s.msP99.toFixed(1),'Worst ms':s.worstMs.toFixed(1),'Ready':Number.isFinite(r.bootMs)?(r.bootMs/1e3).toFixed(2)+' s':'—'})){
+  const d=document.createElement('div'),label=document.createElement('dt'),dd=document.createElement('dd');label.textContent=title;dd.textContent=value;d.append(label,dd);el('stats').append(d)
+ }
+ el('platform').textContent=r.browser+' · '+r.graphics+' · '+r.viewport.width+' × '+r.viewport.height+' viewport · '+r.buffer.join(' × ')+' buffer'
+ el('rooms').replaceChildren()
+ for(const [k,v] of Object.entries(r.stages)){
+  const tr=el('rooms').insertRow();tr.dataset.area=k
+  const b=document.createElement('button');b.textContent=names[k];tr.insertCell().append(b)
+  const section=r.groups.find(g=>g.key===k)
+  tr.onclick=()=>{sample.value=(section.first+section.last)>>1;draw()}
+  for(const n of [v.frames,v.meanFps,v.msP50,v.msP95,v.msP99,v.worstMs,v.maxDrawCalls,v.maxTriangles])tr.insertCell().textContent=commas(n)
+ }
+ el('memory').textContent=Number.isFinite(r.estimatedMiB)?'Graphics estimate · '+r.estimatedMiB+' MiB':''
+ for(const ext of ['json','csv'])el(ext).href='performance/'+key+'.'+ext
+ metricChanged()
+}
+function metricChanged(){
+ metric=Number(el('metric').value)
+ const peak=Math.max(...current.intervals.map(v=>v[metric]))
+ const unit=[4,100,200000][metric]
+ limit=Math.max(metric===0?20:0,Math.ceil(peak*1.03/unit)*unit)
+ draw()
+}
+el('metric').onchange=metricChanged
+quality.forEach(b=>b.onclick=()=>{preset(stream(b));history.replaceState(null,'','#'+stream(b))})
+sample.oninput=draw
+chart.onpointermove=chart.onpointerdown=e=>{
+ const box=chart.getBoundingClientRect()
+ sample.value=Math.round(Number(sample.max)*(e.clientX-box.left-66)/(box.width-84))
+ draw()
+}
+window.addEventListener('resize',draw)
+const selected=location.hash.slice(1)
+preset(Object.hasOwn(records,selected)?selected:'High')
+</script></body></html>

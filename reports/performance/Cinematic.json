@@ -1,0 +1,234 @@
+{
+  "date": null,
+  "method": "Playwright Chromium headless. Wall intervals measured with performance.now at animation callbacks, after first walk frame and 0.78 seconds settling. No trace or screenshots. New page for each quality. GPU commands may complete asynchronously. Closed gate, transit, machine stop, two automatic doors, the complete seating movement, 3.8 seconds of the pendulum and selection plus five seconds of the personal replay included.",
+  "signature": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "browser": "Chromium 160.0.8195.19",
+  "platform": "darwin",
+  "version": "2.0.0",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "three": "0.187.0"
+  },
+  "hardware": true,
+  "quality": "Cinematic",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "graphics": "ANGLE Metal",
+  "buffer": [
+    2400,
+    1350
+  ],
+  "estimate": {
+    "quality": "Cinematic",
+    "buffer": [
+      2400,
+      1350
+    ],
+    "msaa": 4,
+    "hdr": true,
+    "count": {
+      "geometries": 335,
+      "arrays": 1819,
+      "textures": 75,
+      "ids": 21798
+    },
+    "startup": [
+      {
+        "pass": "room probes",
+        "calls": 1547,
+        "triangles": 2226472,
+        "cpuMs": 593.2
+      },
+      {
+        "pass": "sun + meadow",
+        "calls": 379,
+        "triangles": 1518052,
+        "cpuMs": 984.9
+      },
+      {
+        "pass": "replay warm-up",
+        "calls": 85,
+        "triangles": 127690,
+        "cpuMs": 245.4
+      },
+      {
+        "pass": "shader warm-up",
+        "calls": 782,
+        "triangles": 1174814,
+        "cpuMs": 219.8
+      }
+    ],
+    "bytes": {
+      "geometryAndInstances": 31952168,
+      "authoredTextures": 208915030,
+      "drawingBuffer": 38880000,
+      "hdrAndBloom": 205179816,
+      "replay": 47185920,
+      "roomProbes": 18472960,
+      "planar": 62742304,
+      "actor": 2184534,
+      "markers": 12976128,
+      "sun": 33554432,
+      "environmentAllowance": 18874368
+    },
+    "estimatedMiB": 649.37
+  },
+  "bootMs": 4439,
+  "overall": {
+    "frames": 2346,
+    "elapsedSeconds": 49.27,
+    "meanFps": 47.62,
+    "msP50": 20,
+    "msP95": 28.9,
+    "msP99": 32.9,
+    "worstMs": 44,
+    "over50ms": 0,
+    "maxDrawCalls": 929,
+    "maxTriangles": 1755326,
+    "maxTextures": 103,
+    "maxGeometryBuffers": 327,
+    "maxPrograms": 127
+  },
+  "stages": {
+    "GROVE": {
+      "frames": 673,
+      "elapsedSeconds": 13.4,
+      "meanFps": 50.22,
+      "msP50": 19.7,
+      "msP95": 24.3,
+      "msP99": 26.6,
+      "worstMs": 44,
+      "over50ms": 0,
+      "maxDrawCalls": 417,
+      "maxTriangles": 1013433,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 317,
+      "maxPrograms": 126
+    },
+    "BUNKER": {
+      "frames": 69,
+      "elapsedSeconds": 1.48,
+      "meanFps": 46.61,
+      "msP50": 22,
+      "msP95": 27.1,
+      "msP99": 27.6,
+      "worstMs": 28.5,
+      "over50ms": 0,
+      "maxDrawCalls": 929,
+      "maxTriangles": 1755326,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 317,
+      "maxPrograms": 126
+    },
+    "THRESHOLD": {
+      "frames": 73,
+      "elapsedSeconds": 1.85,
+      "meanFps": 39.38,
+      "msP50": 25.3,
+      "msP95": 30.9,
+      "msP99": 32.4,
+      "worstMs": 34.5,
+      "over50ms": 0,
+      "maxDrawCalls": 854,
+      "maxTriangles": 1497090,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 317,
+      "maxPrograms": 126
+    },
+    "DOCK": {
+      "frames": 193,
+      "elapsedSeconds": 4.99,
+      "meanFps": 38.7,
+      "msP50": 25.2,
+      "msP95": 33.3,
+      "msP99": 35.9,
+      "worstMs": 40.6,
+      "over50ms": 0,
+      "maxDrawCalls": 871,
+      "maxTriangles": 1449970,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 317,
+      "maxPrograms": 126
+    },
+    "CROSSING": {
+      "frames": 243,
+      "elapsedSeconds": 6.2,
+      "meanFps": 39.18,
+      "msP50": 25.4,
+      "msP95": 30.8,
+      "msP99": 34.7,
+      "worstMs": 36.3,
+      "over50ms": 0,
+      "maxDrawCalls": 785,
+      "maxTriangles": 1379036,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 317,
+      "maxPrograms": 126
+    },
+    "LAB": {
+      "frames": 306,
+      "elapsedSeconds": 7.7,
+      "meanFps": 39.76,
+      "msP50": 26,
+      "msP95": 29.9,
+      "msP99": 32.1,
+      "worstMs": 40.5,
+      "over50ms": 0,
+      "maxDrawCalls": 848,
+      "maxTriangles": 1614134,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 322,
+      "maxPrograms": 126
+    },
+    "SCANNER": {
+      "frames": 66,
+      "elapsedSeconds": 1.59,
+      "meanFps": 41.46,
+      "msP50": 24.8,
+      "msP95": 29.1,
+      "msP99": 31.4,
+      "worstMs": 32.6,
+      "over50ms": 0,
+      "maxDrawCalls": 695,
+      "maxTriangles": 1344144,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 322,
+      "maxPrograms": 126
+    },
+    "PROJECTOR": {
+      "frames": 422,
+      "elapsedSeconds": 7.04,
+      "meanFps": 59.94,
+      "msP50": 16.7,
+      "msP95": 19.3,
+      "msP99": 21.5,
+      "worstMs": 23.7,
+      "over50ms": 0,
+      "maxDrawCalls": 167,
+      "maxTriangles": 357520,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 323,
+      "maxPrograms": 127
+    },
+    "REPLAY": {
+      "frames": 301,
+      "elapsedSeconds": 5.01,
+      "meanFps": 60.03,
+      "msP50": 16.8,
+      "msP95": 18.8,
+      "msP99": 20.2,
+      "worstMs": 21.3,
+      "over50ms": 0,
+      "maxDrawCalls": 177,
+      "maxTriangles": 426530,
+      "maxTextures": 103,
+      "maxGeometryBuffers": 327,
+      "maxPrograms": 127
+    }
+  },
+  "errors": []
+}

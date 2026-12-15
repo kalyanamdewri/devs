@@ -1,0 +1,940 @@
+{
+  "study": "Amaya architectural study",
+  "views": 51,
+  "records": {
+    "CON1": {
+      "observation": "Whole elevation. Three visible scales, a large central void, secondary and small squares.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Pale grey mass and rectilinear chamber tiles superseded by C07."
+      ]
+    },
+    "CON2": {
+      "observation": "Central collar projects from glass centre between punctured returns.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Concept door proportions and figure are unreliable anchors."
+      ]
+    },
+    "CON3": {
+      "observation": "Opposing portals perpendicular to one horizontal crossing, formed metallic panels and panel joints.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Mounted handrails differ from C09."
+      ]
+    },
+    "CON4": {
+      "observation": "Longitudinal work bank behind an extended partition, repeated casters.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Finished DESK22 shows full fixed monitors, dark floor and grid."
+      ]
+    },
+    "CON5": {
+      "observation": "Internal glass door frames and square grid around a central shaft.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Replace concept machine and inverted white floor scheme per ART15."
+      ]
+    },
+    "DESK22": {
+      "observation": "Seamed dark reflective floor, gridded soffit, bolt-down monitor legs, aluminium frames, rows of five-spoke black chairs, low perimeter strip. Red post at glass corner. In the right-hand crop (x 1834–2488, y 517–977), six sloping housings stand above narrow frames, with two groups of three and a lower crossbar. Two separate low rectangular frames are visible under the small openings at the far end of the aisle. Chair bases project beyond the desk edge while the fronts of the seats tuck under.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Desk count obscured by overlap. Facing screens appear to alternate the same way in ART15 despite a change in viewing side. Reflection, dressing or different desks could account for the change."
+      ]
+    },
+    "POD-A": {
+      "observation": "Near inner dock with dark underside, tapered door cheek, thin platform and two transparent sides. Small warm square line below office.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Laterally cropped Squires still."
+      ]
+    },
+    "POD-B": {
+      "observation": "Outer side of the trip. Broad divided lintel lights, paired thresholds, red foot indicators and rosette through fixed portal.",
+      "source": "S2",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Squires",
+      "timecode": null,
+      "conflicts": [
+        "Web image lower resolution."
+      ]
+    },
+    "C02": {
+      "observation": "Diagonal wide showing belt lights above and below office quarter, glass bands and relief on every surrounding surface.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Braced spanning structure belongs to a different transit state. It is not the ordinary travelling pod."
+      ]
+    },
+    "C06": {
+      "observation": "Setting sun over side ribs, wooded rim of clearing and bright reflective top.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Golden hour differs from GR02."
+      ]
+    },
+    "C07": {
+      "observation": "Side elevation. Top-lit scallops fall to near black below. Mid-air cabin through glass, thick end cheeks. Multiple inset sizes on charcoal.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Lens compression changes apparent gap."
+      ]
+    },
+    "C08": {
+      "observation": "Frontal white-gold centre with two glass leaves and visible centre seam. Side windows align to the apparatus, dark mechanical recesses above and below.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Screen image, no physical scale marked."
+      ]
+    },
+    "C09": {
+      "observation": "Looking outward through layered sliding glass, through a vented return and small side displays. No large interior handrail.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Axis and depth inferred from wall behind portal."
+      ]
+    },
+    "MODEL10": {
+      "observation": "Roofless model. Nine bays, long workstation bank, closed corner, square gridded core, clipped corner and curved partition. A loose capsule form sits to the right.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / Miya Mizuno",
+      "timecode": null,
+      "conflicts": [
+        "Model orientation, room use and final interior divisions need interpretation."
+      ]
+    },
+    "MODEL11": {
+      "observation": "Visible clearance around a square mass with size hierarchy 1/3, 1/9 and 1/27.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / Miya Mizuno",
+      "timecode": null,
+      "conflicts": [
+        "Clear model supports and printed solid centre omitted."
+      ]
+    },
+    "MODEL12": {
+      "observation": "Staggered gold posts, square sections around a worn path in the physical approach study.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / Miya Mizuno",
+      "timecode": null,
+      "conflicts": [
+        "View is a mock-up. GR02 and FX05 take priority."
+      ]
+    },
+    "DOCK15": {
+      "observation": "Low reverse. Red lighting state, two small bright buttons on overhead soffit, glass seams and blue control plates on each side.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / Miya Mizuno",
+      "timecode": null,
+      "conflicts": [
+        "Red is situational. Warm default follows C09."
+      ]
+    },
+    "DG01": {
+      "observation": "Alternate light knit outfit. Scaled furniture out of focus behind the subject.",
+      "source": "S4",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Different costume from selected VIS01–03. No likeness transferred."
+      ]
+    },
+    "VP02": {
+      "observation": "Mid-crossing two-occupant side view. Bright lintels face each other, wafer-thin deck, outer sill raked.",
+      "source": "S5",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Ian Failes / Andrew Whitehurst",
+      "timecode": null,
+      "conflicts": [
+        "Distinct position from POD-A and C07."
+      ]
+    },
+    "VP03": {
+      "observation": "Stage view opposite VP02. Dark beveled outer face slopes, open top access, red illumination.",
+      "source": "S5",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Ian Failes / Andrew Whitehurst",
+      "timecode": null,
+      "conflicts": [
+        "Omit stage lifts, trusses and dolly."
+      ]
+    },
+    "CORE14": {
+      "observation": "Midsection front. Loop bridges, centre spindle and fine radiating runs against a highly reflective transparent wall.",
+      "source": "S10",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Adam Rogers / WIRED",
+      "timecode": null,
+      "conflicts": [
+        "Bottom and top cropped."
+      ]
+    },
+    "FX05": {
+      "observation": "Gold posts mirror the treeline with wavering edges among straw-coloured grasses.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:05",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX27": {
+      "observation": "Single rectangular pale display with green spill under screen mounted on narrow central support. No real scan is represented.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:27",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX30": {
+      "observation": "Tallest block behind parallel ribs, roof spine and stepped recess at path end.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:30",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX33": {
+      "observation": "Circular filigree lamps and small blue controls mirror about the corridor axis. Dark centre seam through many sheets of glass.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:33",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX35": {
+      "observation": "Wider position reveals central annulus and smaller circular elements around the edges.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:35",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX38": {
+      "observation": "Reverse from apparatus across the light at the far hall, glossy floor and clear glazing.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:38",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX47": {
+      "observation": "Production construction behind a partially clad facade. Supports excluded.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:47",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FX61": {
+      "observation": "Practical mid-level corner. Small punched squares, middle aperture with projecting angled lip and dense luminous inlays.",
+      "source": "S7",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "01:01",
+      "conflicts": [
+        "Selected frame only. Player timing rounded to seconds."
+      ]
+    },
+    "FXU07": {
+      "observation": "Low angle on underside. Amber peripheral pads, white concentric nodes, central raised floor plate and repeat across surrounding base.",
+      "source": "S8",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:07",
+      "conflicts": [
+        "Apparent number of far fixtures changes with occlusion."
+      ]
+    },
+    "FXU10": {
+      "observation": "Warm metal monitor back, twin struts, keyboard inset, dark mesh flooring in square frames.",
+      "source": "S8",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks",
+      "timecode": "00:10",
+      "conflicts": [
+        "Only one part of the run visible."
+      ]
+    },
+    "BENCH": {
+      "observation": "On-set bench beneath square perforations, dark walls and padded ochre-red seat.",
+      "source": "S13",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Sony Cine / Rob Hardy BSC",
+      "timecode": null,
+      "conflicts": [
+        "The exact bay is unresolved. The middle west window is clear in DESK22 and ART13. A corner by smaller apertures fits better."
+      ]
+    },
+    "PROJ00": {
+      "observation": "Oblique screen edge rises from a dark skirting. White granular volumes in front of faint amber architectural lines.",
+      "source": "S14",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX still via tvobsessive.com",
+      "timecode": null,
+      "conflicts": [
+        "No precise seating count visible."
+      ]
+    },
+    "PROJ01": {
+      "observation": "Front sample of powder-like grey light and cold, soft detail.",
+      "source": "S15",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX still via www.digitalspy.com",
+      "timecode": null,
+      "conflicts": [
+        "Close crop excludes bezel."
+      ]
+    },
+    "POD-C": {
+      "observation": "Frame at departure. Intense gold wall, cream light strips, narrow floor-light support.",
+      "source": "S16",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX still via ca.news.yahoo.com",
+      "timecode": null,
+      "conflicts": [
+        "Brighter than VP02."
+      ]
+    },
+    "PROJ07": {
+      "observation": "Two seated silhouettes with space between, low in composition. Black perimeter, very slight curvature across wide projection. Reverse image of cabin.",
+      "source": "S15",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX still via www.digitalspy.com",
+      "timecode": null,
+      "conflicts": [
+        "Screen curvature could be lens effect."
+      ]
+    },
+    "DESK10": {
+      "observation": "Cool grey-blue screen with thin subdivisions in a thick dark inset frame on two stanchions.",
+      "source": "S17",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX still via www.quantaneo.fr",
+      "timecode": null,
+      "conflicts": [
+        "Text too small for transcription."
+      ]
+    },
+    "POD-D": {
+      "observation": "Cabin near the inner collar with edge lights visible below. Side inlays alternate in scales and brightness.",
+      "source": "S18",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX still via www.domusweb.it",
+      "timecode": null,
+      "conflicts": [
+        "Portal occlusion changes with approach."
+      ]
+    },
+    "DIM-POD": {
+      "observation": "Practical glass transport nominally 12 feet cubed. Minimise sightline obstructions.",
+      "source": "S9",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Mark Digby / Hugh Hart, The Credits",
+      "timecode": null,
+      "conflicts": [
+        "Disregard 15 and 20 foot studio clearances."
+      ]
+    },
+    "DIM-SCR": {
+      "observation": "Live 4K projection, wide eight by sixteen foot surface. Drift around source features gradually resolves and colour returns.",
+      "source": "S5",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Ian Failes / Andrew Whitehurst",
+      "timecode": null,
+      "conflicts": [
+        "Intensity, camera pose and seat spacing unknown."
+      ]
+    },
+    "SET-ROOMS": {
+      "observation": "Set visit mentions a washroom, snack refrigeration, an inlaid scanning table and terminals.",
+      "source": "S10",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Adam Rogers / WIRED",
+      "timecode": null,
+      "conflicts": [
+        "Room assignment on MODEL10 is inferred.",
+        "The cooling cabinets, original product labels, washroom fittings and their interactions are designed for this study."
+      ]
+    },
+    "LIGHT": {
+      "observation": "Deep interior values with selected bright gold and controlled highlight transitions.",
+      "source": "S6",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Sony Pro / Rob Hardy BSC",
+      "timecode": null,
+      "conflicts": [
+        "Creative curve and actual levels unavailable."
+      ]
+    },
+    "SHELL-FIT": {
+      "observation": "Fit of collar to centre third and crossing to cabin side, using C08 and C07.",
+      "source": "S3",
+      "status": "inferred",
+      "confidence": "medium",
+      "creator": "Mark Digby / Interiors",
+      "timecode": null,
+      "conflicts": [
+        "Unknown camera trim and perspective."
+      ]
+    },
+    "FICTION": {
+      "observation": "All system readouts, names, original scenes, events and visitor design authored here.",
+      "source": "S3",
+      "status": "inferred",
+      "confidence": "medium",
+      "creator": "Mark Digby / Interiors",
+      "timecode": null,
+      "conflicts": [
+        "Screen lettering unreadable. Original content carries no historical claim."
+      ]
+    },
+    "ART01": {
+      "observation": "Warm low-angle view up through the copper stack. Wide encapsulated silver rims, screw heads under the plates, a thin dark rim, and hanging fins against the square ceiling lights.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Upper stack cropped. Perspective enlarges the lowest rim in frame."
+      ]
+    },
+    "ART02": {
+      "observation": "Red lighting seen from a steep low angle, with the exposed wire arrays and a squared ceiling portal.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Same photograph as ART10 in a different crop. Excluded from distinct view count."
+      ]
+    },
+    "ART03": {
+      "observation": "A slotted radial carrier plate with folded brackets attached to the periphery. Each test arm carries a stepped set of smoked fins with visible dark edges.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Parts on workbench. A partial installation cannot establish the total count."
+      ]
+    },
+    "ART04": {
+      "observation": "From above the plate. Gold posts have silver clamping collars. Rounded rectangular connector beds carry staggered hex sockets and narrow stems. A four-spoke hub and four bright flat inserts surround the axis.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Green test illumination differs from warm installed lighting in ART09 and ART15."
+      ]
+    },
+    "ART05": {
+      "observation": "Assembly detail. Parallel lines leave vertical stacks of copper blocks, angle out and turn downward in ranks to a lower plate. A cage with a coil and stepped weights hangs among the cables.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Apparatus is still being assembled. The surrounding supports do not belong in the lab."
+      ]
+    },
+    "ART06": {
+      "observation": "Separate tapered wing frames on a jig. Staggered wire arches bridge their diverging sides and grow taller towards their broad ends.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Orientation on bench differs from installed wings in ART14."
+      ]
+    },
+    "ART07": {
+      "observation": "Raw plate being machined. Rounded trapezoidal ports near the perimeter, smaller inner slots, a central opening, counterbores and circular score marks.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Before plating. This finish is unsuitable as a guide to the installed colour."
+      ]
+    },
+    "ART08": {
+      "observation": "Closer view of the flare. Cantilevered slotted steel tangs hold angled smoked fins in combs. Fine black cables follow the circumference and fan into the brackets. Pale narrow patterns appear at the tips.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "The role of the black cable bundle after installation is unclear."
+      ]
+    },
+    "ART09": {
+      "observation": "Oblique on-set view. Broad, bright-rimmed crown above a bell of dark fins, lateral wire wings, a narrow waist and looping wire bundles at the foot. Narrow glass seam crosses near the instrument axis. White perimeter lights reflect in the dark floor.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Top and foot are cropped. The apparent heights are foreshortened."
+      ]
+    },
+    "ART10": {
+      "observation": "Red lighting seen from below. Radial tiers of folded steel, smoked fins, black wire arcs and bright square underlights are distinct from the cold-white square reveal beyond.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Same view as ART02. Red is an alternate lighting state."
+      ]
+    },
+    "ART11": {
+      "observation": "Warm upwards close-up. Closely spaced gold and silver annular rims step wider near the top. Cylindrical housings and curved tubes lie above the fine vertical conductors. The fin skirt flares sharply below them.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "The top is cropped. The apparent spacing is affected by camera elevation."
+      ]
+    },
+    "ART12": {
+      "observation": "Lower rack internals. Gold hex sockets in regular tiers on rectangular copper blocks, curved rigid jumpers and right-angle line bundles surround a silver caged piston with a heavy helical spring.",
+      "source": "S1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Artem, individual camera credit unspecified",
+      "timecode": null,
+      "conflicts": [
+        "Coloured lighting in this close-up differs from overall room photography."
+      ]
+    },
+    "ART13": {
+      "observation": "Near frontal view through glass. Narrow inner cylinder of wires between an overhanging comb and a wing of arched rods. Offset spring assembly, small mirrored sockets and tight bundles loop at the base. The two nearest glass seams are well outside the wide wing. Embedded EXIF gives a 24 mm full-frame equivalent lens.",
+      "source": "S9",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Miya Mizuno / FX, via The Credits",
+      "timecode": null,
+      "conflicts": [
+        "DEVS_SET_012 is also published by Interiors. Do not count both copies. Both ends extend beyond the image."
+      ]
+    },
+    "ART14": {
+      "observation": "Reverse frontal view. The dark flared upper comb and arch wings nearly match widths. Small inverted U conduits and slender central barrel appear above the lower rack with high wire loops winding back into the plate below. In the left crop (x 127–578, y 426–731), angled cases top slim metallic frames behind the glass.",
+      "source": "S11",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Miya Mizuno / FX, via KQED",
+      "timecode": null,
+      "conflicts": [
+        "The red and green illumination in ART10 and ART04 is absent. KQED spells the credited photographer’s name Mia.",
+        "Similar shapes appear in several layers. The reverse view cannot confirm a second set of the six visible in DESK22."
+      ]
+    },
+    "ART15": {
+      "observation": "Wide oblique lab. Glass edges outline an inner square shaft set into black grating at floor and ceiling. A larger glazed boundary separates the grating from desk circulation. Stacked radial assemblies continue below walking level and above the ceiling reveal. The near post on the desk side is left of the shaft and in front of it. Empty chairs are close to the tables.",
+      "source": "S10",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX Networks © 2019, via WIRED",
+      "timecode": null,
+      "conflicts": [
+        "The top and bottom anchoring hardware are occluded. Reflection lines complicate counting panes. The monitor faces seem to alternate as in DESK22 despite the change of viewing side."
+      ]
+    },
+    "ART-FAB": {
+      "observation": "Fabricator counts and dimensions. The moving parts were driven by actuators. The two transport sections were assembled on set.",
+      "source": "S1",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Artem",
+      "timecode": null,
+      "conflicts": [
+        "S9 gives a looser lower bound on the overall height. It is compatible with the manufacturer's account."
+      ]
+    },
+    "ART-WIDTH": {
+      "observation": "Diameter about 5 ft. Height greater than 12 ft. We use the diameter as the widest envelope including fins.",
+      "source": "S9",
+      "status": "explicitly documented",
+      "confidence": "medium",
+      "creator": "Mark Digby interviewed by Hugh Hart for The Credits",
+      "timecode": null,
+      "conflicts": [
+        "The interview does not distinguish the width of a plate from that of the projecting wings."
+      ]
+    },
+    "GR01": {
+      "observation": "In a dry clearing the practical entrance stands at the end of a narrow pale worn track, with slender upright posts on both sides. Large trees edge right and left. Low blue flats run across the ground outside the portal.",
+      "source": "S5",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG, via Ian Failes",
+      "timecode": null,
+      "conflicts": [
+        "Same camera as GR02. Equipment, temporary site vehicles and screens excluded. The posts and shadows are altered in the final."
+      ]
+    },
+    "GR02": {
+      "observation": "High frontal view. Tawny meadow meets concrete. Thin track passes staggered gold posts. Buttresses in two pairs and splayed side profiles frame a stepped, shadowed rectangular reveal with a smaller bright central door. The upper face has parallel raised strips. A slender spine rises beyond a glossy roof.",
+      "source": "S5",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "DNEG / FX, via Ian Failes",
+      "timecode": null,
+      "conflicts": [
+        "Replaces an earlier animated metal-panel concept. The larger S3 copy of the same shot is excluded from the view count."
+      ]
+    },
+    "GR06": {
+      "observation": "Rectilinear pillars amid backlit wild oats. Highly polished faces disturb reflections into wavering highlights, with a broad pale ground reflection and an irregular dark tree band. Tops appear flat. Flattened straw partly obscures the dirt at foot level.",
+      "source": "GRS1",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX, via Inverse",
+      "timecode": null,
+      "conflicts": [
+        "Oblique perspective exaggerates the near posts. Absolute heights, post section, and entity count are uncertain."
+      ]
+    },
+    "GR07": {
+      "observation": "Rear. Broad glossy roof, centered projecting spine and dark circular recess below a narrow round-ended slot. Buttresses bracket the slab. Distant trees form a densely irregular skyline.",
+      "source": "GRS2",
+      "status": "directly observed",
+      "confidence": "medium",
+      "creator": "FX, reproduced by Jack Bandy",
+      "timecode": null,
+      "conflicts": [
+        "The portal at the front cannot be inferred from this reverse view. Glare hides roof material. Original timestamp unavailable."
+      ]
+    },
+    "GR08": {
+      "observation": "Low daytime view between trees. Solid pale warm rings with dark top portions disappear behind trunks. Floor is mostly dry red debris and a trodden path. Evergreen saplings rise beside the track. Distant canopy is cool and much darker.",
+      "source": "GRS3",
+      "status": "directly observed",
+      "confidence": "medium",
+      "creator": "FX, screen still via aster.hn",
+      "timecode": null,
+      "conflicts": [
+        "Original timestamp unavailable. Centerlines and distances under the trees cannot be fitted from a single angle."
+      ]
+    },
+    "GR09": {
+      "observation": "Raking view of horizontal ring lights mounted around redwood trunks. Amber light falls across fissured bark below the rings and catches fine branches on the understory. Needles form mounds at the flared trunk bases. Branch litter lies over sloping ground.",
+      "source": "S12",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Miya Mizuno / FX, via Architectural Digest",
+      "timecode": null,
+      "conflicts": [
+        "Motion blur and long exposure broaden the left lights. Ring diameters and mounting heights are not specified."
+      ]
+    },
+    "GR10": {
+      "observation": "Rear three-quarter view. Central slab projects over the green-gray specular roof. Narrow wedge-like side ribs sit between larger buttresses. Denser forward ribs indicate the outer canopy. Woodland wraps the clearing beyond the bunker.",
+      "source": "GRS5",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX, via Inverse",
+      "timecode": null,
+      "conflicts": [
+        "Interpretation of the roof as a water surface is unconfirmed. The side profile is foreshortened."
+      ]
+    },
+    "GR11": {
+      "observation": "Night view along the path. Staggered rings emit soft warm localized light. Tree trunks above those fixtures are nearly invisible. Central ground remains comparatively dark. A bank rises at the left.",
+      "source": "GRS6",
+      "status": "directly observed",
+      "confidence": "medium",
+      "creator": "FX, still via IMDb",
+      "timecode": null,
+      "conflicts": [
+        "Distinct time-of-day treatment. This study uses a daylight approach. No episode playback or timestamp is implied."
+      ]
+    },
+    "GR12": {
+      "observation": "Rear oblique night view across descending ground. Only some trees are ringed. Each lamp picks out a narrow pool below, while saplings catch stronger yellow-green accents. Broad reddish shadows cover the foreground.",
+      "source": "S9",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Raymond Liu / FX, via The Credits",
+      "timecode": null,
+      "conflicts": [
+        "Practical-light photo. Fixture mounting hardware, exact layout and heights remain uncertain."
+      ]
+    },
+    "VIS01": {
+      "observation": "Lateral view. A relaxed dark hood falls away from the nape. A broad ribbed hem finishes near the upper hip. Sleeves bunch at the forearms with hands in front pockets. Warm screen light silhouettes the figure.",
+      "source": "S9",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Miya Mizuno / FX for episode 8, via The Credits",
+      "timecode": null,
+      "conflicts": [
+        "Strong backlight obscures hue and textile. Crop excludes lower legs."
+      ]
+    },
+    "VIS02": {
+      "observation": "Front detail against patterned gold and reflective glazing. Dull dark fabric, twin drawstrings, a metal zipper pull and the open upper section of a zip hoodie are distinct. The source shows a close crop of dark hair and a small pendant.",
+      "source": "S11",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "Miya Mizuno / FX, via KQED",
+      "timecode": null,
+      "conflicts": [
+        "Gold spill affects garment colour. No measurement or exact match between garments across stills is implied."
+      ]
+    },
+    "VIS03": {
+      "observation": "Frontal waist-level framing. Central zipper, front pockets and a dark trouser top with slightly lighter value than the jacket. Recessed rectangular returns are visible behind the subject, with radial lighting and dark glazing divisions to either side.",
+      "source": "SV3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX, via Gizmodo",
+      "timecode": null,
+      "conflicts": [
+        "Lower legs and footwear are outside the crop. This is a published still, not a viewing of the trailer."
+      ]
+    }
+  },
+  "limits": {
+    "suspension": {
+      "indirect": true,
+      "note": "The crossing is documented. Side openings, the height of the shell and the upper and lower levels are estimated."
+    },
+    "traverse": {
+      "note": "Gap width is fitted from the apparent size of the car. The amber strip’s directional response is inferred."
+    },
+    "passenger": {
+      "note": "The visitor is original. This frame checks clearance and scale inside the cabin. No photographed character is used."
+    },
+    "registration": {
+      "note": "The glass collar and three opening sizes follow the frontal view. Hidden machinery and access lights are authored."
+    },
+    "departure": {
+      "note": "The car keeps its raked outer cheek in both directions. Signal timing and rail hardware are estimates."
+    },
+    "landing": {
+      "note": "The opening faces the laboratory across a continuous gap. The door track and light response are estimated."
+    },
+    "capsule": {
+      "note": "The framed passage is visible. The far recess and fittings are inferred from the other end of the trip."
+    },
+    "below": {
+      "indirect": true,
+      "note": "The array has no surveyed section. The lower supports, separation and dark volumes are an interpretation."
+    },
+    "office": {
+      "note": "This legacy landing angle preserves the earlier framing. See Corner alignment for the revised landmark fit."
+    },
+    "corner": {
+      "note": "The near glass corner is west of the well. The wall openings and desk locations stay fixed between this crossing angle and the view along the tables."
+    },
+    "gallery": {
+      "note": "DESK22 shows six angled housings. Their spacing, function, colour and relation to the repeated silhouettes in ART14 are uncertain."
+    },
+    "instrument": {
+      "note": "Fabrication anchors constrain the stack. Artem describes the 4.5 m prop, eleven 15 mm discs, about 3,000 connectors and 40 illuminated panels."
+    },
+    "wiring": {
+      "note": "Visible bends and copper groups inform the looms. Hidden paths and the connector distribution are estimated."
+    },
+    "underplate": {
+      "note": "The low camera rotates around the central shaft to avoid a glass edge. Fastener positions and hidden cables are inferred."
+    },
+    "reverse": {
+      "indirect": true,
+      "note": "Rear sightlines use the same docking axis. The reverse lens, concealed mullions and service walls are inferred."
+    },
+    "workstations": {
+      "note": "The middle monitor reverses on each shared bench. The floor contacts and cable channels are estimates."
+    },
+    "terminal": {
+      "note": "The housing follows the reference. The traces, controls, measurements and type are fictional."
+    },
+    "bench": {
+      "indirect": true,
+      "note": "The middle of the west window is clear behind the machine in ART13. The angle is retained from the first edition."
+    },
+    "alcove": {
+      "note": "The low red seat is visible in part. Its southwest location, length, brackets and two seating places are inferred."
+    },
+    "scanner": {
+      "indirect": true,
+      "note": "The scanning table is documented. Its corner, test object, section display and partitions are authored."
+    },
+    "pantry": {
+      "indirect": true,
+      "note": "A refrigerated food area is documented. Its location, three sliding cabinets, product labels, contents and lighting controls are original choices."
+    },
+    "wash": {
+      "indirect": true,
+      "note": "A washroom is documented. Its position, size, mirror, fixtures and timed flow are interpretations."
+    },
+    "projection": {
+      "note": "The screen follows the reported 2:1 format. Both reels use an original scripted cradle. Grain and clarity are simulated."
+    },
+    "seated": {
+      "indirect": true,
+      "note": "Seated sightlines and spacing are estimates. The two reels are fictional, with no prediction or episode footage."
+    },
+    "threshold": {
+      "indirect": true,
+      "note": "The pair of circular lamps is visible. Their tracery, door travel and simulated terminal are original."
+    },
+    "entry": {
+      "indirect": true,
+      "note": "The reversed corridor follows the cabin axis. The depth of the vestibule and off-camera lighting are inferred."
+    },
+    "bunker": {
+      "note": "The final composite constrains the opening and mass. The height, roof depth, planting and grade are estimates."
+    },
+    "meadow": {
+      "note": "Second fit to GR02. The marker count, lower flight and depth of the clearing are inferred. Both aerial lenses use the same trees."
+    },
+    "rear": {
+      "note": "Rear bores and spine follow the exterior imagery. The construction beyond the shadow line is uncertain."
+    },
+    "flank": {
+      "note": "The angled returns are visible. The bay count, footprint, roof slope and daylight are estimates."
+    },
+    "access": {
+      "indirect": true,
+      "note": "The reader is visible, but the text is unreadable. The interface and local clearance sequence are original."
+    },
+    "forest": {
+      "note": "The rings and forest floor follow visible motifs. Planting, understory species and the join to the meadow are inferred."
+    },
+    "rings": {
+      "note": "The reverse walk uses the same trees. Lamp supports, branch positions and ground grade are estimated."
+    },
+    "nocturne": {
+      "note": "GR11 and GR12 indicate dark upper trunks and overlapping lamp pools. The exact hour, light strength, atmosphere and sound are interpretations."
+    },
+    "understory": {
+      "note": "The reference has a steeper bank than this walkable edge. Trunk locations, the number of lit trees and brightness falloff remain uncertain."
+    },
+    "posts": {
+      "note": "Reflected meadow tones are approximate. The post locations and hidden faces are inferred."
+    },
+    "clearing": {
+      "indirect": true,
+      "note": "The approach combines a path view and a transverse study of the markers. Their exact separation is uncertain."
+    },
+    "visitor": {
+      "indirect": true,
+      "note": "The zip front and hood reference practical clothing. Face, hair, proportions and colors belong to an original visitor."
+    }
+  }
+}

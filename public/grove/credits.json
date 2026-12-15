@@ -1,0 +1,122 @@
+{
+  "provider": "Poly Haven",
+  "license": "CC0-1.0",
+  "rights": "distributable",
+  "accessed": "2026-12-14",
+  "terms": "https://polyhaven.com/license",
+  "dedication": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "processing": "Encoded from JPEG to WebP with cwebp 1.6.0\nlibsharpyuv: 0.4.2 (-sharp_yuv -m 6). ARM channels reduced to 512px. Runtime tints and layering in grove-materials.ts.",
+  "materials": [
+    {
+      "key": "bark",
+      "id": "metasequoia_bark",
+      "name": "Metasequoia Bark",
+      "creator": "Charlotte Baglioni",
+      "metres": 1.94,
+      "url": "https://polyhaven.com/a/metasequoia_bark",
+      "files": [
+        {
+          "filename": "bark-diff.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/metasequoia_bark/metasequoia_bark_diff_2k.jpg",
+          "inputSha256": "e9c79aad6365591488fa231894d90af936df8be570eb8d1e03faf818c4c3cb2f",
+          "sha256": "53f639e3bd7fafc6280b60ffa576431bb6904a2e217f557162f2c912a7279a7f",
+          "bytes": 1357544,
+          "dimension": 2048,
+          "quality": 92
+        },
+        {
+          "filename": "bark-nor_gl.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metasequoia_bark/metasequoia_bark_nor_gl_1k.jpg",
+          "inputSha256": "4f5d765c31965b37ec2aa3b803a3e0e29c6c8edb8df2e7040a2907df65cb062f",
+          "sha256": "b67187adb97e8646ae81a6c09976b4fef787e6d86800d770b26886f7b7068d2c",
+          "bytes": 570182,
+          "dimension": 1024,
+          "quality": 96
+        },
+        {
+          "filename": "bark-arm.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metasequoia_bark/metasequoia_bark_arm_1k.jpg",
+          "inputSha256": "4fbc4aad045702408b2e3060875d7b666ccb8fc0a00b9a3994bec8c549a18404",
+          "sha256": "1f0df0c13efa79d9fa65d3e0fcc2a0c9c28c3d39cee9a35073dea10f204db3e3",
+          "bytes": 55034,
+          "dimension": 512,
+          "quality": 90
+        }
+      ]
+    },
+    {
+      "key": "needles",
+      "id": "forrest_ground_03",
+      "name": "Forest Ground 03",
+      "creator": "Rob Tuytel",
+      "metres": 2,
+      "url": "https://polyhaven.com/a/forrest_ground_03",
+      "files": [
+        {
+          "filename": "needles-diff.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_03/forrest_ground_03_diff_2k.jpg",
+          "inputSha256": "187a8e33773473939c0e85b5e10ae94eb9e8d91463ab8b74e122d833d2d84dc6",
+          "sha256": "f25eb3646422ec73a449c2f089e0f02b5daedb94a9ddb31f0a382fa7ca25194a",
+          "bytes": 2576534,
+          "dimension": 2048,
+          "quality": 92
+        },
+        {
+          "filename": "needles-nor_gl.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_03/forrest_ground_03_nor_gl_1k.jpg",
+          "inputSha256": "2f2a18622ff1fde203ad7b17f12da5e46608b77b27307f6a91cc5a016cc72e41",
+          "sha256": "48cd1a997758117a32d06c48d996aa1f2e5ab3f1c59f8406cb1f6e93e6019eb0",
+          "bytes": 843844,
+          "dimension": 1024,
+          "quality": 96
+        },
+        {
+          "filename": "needles-arm.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forrest_ground_03/forrest_ground_03_arm_1k.jpg",
+          "inputSha256": "7856a569af65d19e2982c1f062277f24e507b7954a74fbeb808fab2907006b53",
+          "sha256": "d6cbbf481f445aa586b221a6cf31e613693585dba4b3570a6eb321abba03d2af",
+          "bytes": 84124,
+          "dimension": 512,
+          "quality": 90
+        }
+      ]
+    },
+    {
+      "key": "trail",
+      "id": "forest_ground_06",
+      "name": "Forest Ground 06",
+      "creator": "Charlotte Baglioni",
+      "metres": 2.11,
+      "url": "https://polyhaven.com/a/forest_ground_06",
+      "files": [
+        {
+          "filename": "trail-diff.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_06/forest_ground_06_diff_1k.jpg",
+          "inputSha256": "2bcfe6e3de263e50c236b1e7db09b674a4385e79f8906c94dce4c9d10afa7e18",
+          "sha256": "b3499e4dbc8cd5b3b37ec8eefd478fbbcdaeb5808f98e1062b71654d6d8669af",
+          "bytes": 350212,
+          "dimension": 1024,
+          "quality": 92
+        },
+        {
+          "filename": "trail-nor_gl.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_06/forest_ground_06_nor_gl_1k.jpg",
+          "inputSha256": "73d28252b149b46c9274b3da84d2ffb6b7749ad9e2cf1c73906811dd90643822",
+          "sha256": "555773cff935d2604a7332d3ab2321b9faf0d65b98583e5c396e591b3770c56c",
+          "bytes": 755918,
+          "dimension": 1024,
+          "quality": 96
+        },
+        {
+          "filename": "trail-arm.webp",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/forest_ground_06/forest_ground_06_arm_1k.jpg",
+          "inputSha256": "5e2f5aa8199c1b8979701be2c472ee733280b338e3b12fc54e75d131496fe02c",
+          "sha256": "d98217a57658b25dbb65a00cbd99e551fe0712c9a28f22daadece9d379e9898f",
+          "bytes": 103820,
+          "dimension": 512,
+          "quality": 90
+        }
+      ]
+    }
+  ]
+}

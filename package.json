@@ -1,0 +1,55 @@
+{
+  "name": "devs-facility-study",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5178 --strictPort",
+    "build": "npm run typecheck && vite build",
+    "portable": "node scripts/portable.mjs",
+    "test:frames": "node --import tsx scripts/portable-frames.mjs",
+    "test:portable": "node --import tsx scripts/compatibility.ts --portable",
+    "preview": "vite preview --host 127.0.0.1 --port 4178 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "research": "npm run instrument && node scripts/evidence.mjs && npm run plans && node scripts/manifest.mjs",
+    "plans": "node --import tsx scripts/plans.ts",
+    "instrument": "node --import tsx scripts/instrument.ts",
+    "bake": "node --import tsx scripts/bake.ts",
+    "surfaces": "node scripts/surfaces.mjs --cache && node scripts/grove-textures.mjs --cache",
+    "capture": "node --import tsx scripts/capture.ts",
+    "film": "node --import tsx scripts/walk-film.ts",
+    "upgrade": "node scripts/upgrade.mjs && node scripts/check-upgrade.mjs",
+    "compare": "node scripts/comparison.mjs",
+    "benchmark:night": "node --import tsx scripts/evening.ts && npm run timing:report",
+    "benchmark": "node --import tsx scripts/benchmark.ts && npm run timing:report",
+    "timing:report": "node scripts/timing-report.mjs",
+    "budget": "node scripts/budget.mjs",
+    "test:record": "mkdir -p output/playwright/scratch && npm test > output/playwright/scratch/release-unit.tap && npm run test:e2e && node scripts/test-report.mjs && npm run walk:report",
+    "walk:report": "node scripts/walk-report.mjs",
+    "test:extras": "node scripts/check-extras.mjs",
+    "test:release": "node scripts/check-static.mjs",
+    "test:engines": "node --import tsx scripts/compatibility.ts",
+    "fixtures": "node scripts/fixture.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "22.20.8",
+    "@types/pngjs": "6.0.5",
+    "@types/three": "0.187.0",
+    "pngjs": "7.0.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vite": "8.4.3"
+  }
+}

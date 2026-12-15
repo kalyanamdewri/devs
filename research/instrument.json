@@ -1,0 +1,406 @@
+{
+  "id": "INSTRUMENT",
+  "scope": "Production prop. The reconstructed parts have no computational function.",
+  "units": "metres",
+  "evidenceFile": "instrument-evidence.json",
+  "anchors": [
+    {
+      "id": "ART-FAB",
+      "sourceId": "S1",
+      "url": "https://www.artem.com/projects/devs-quantum-computer",
+      "creator": "Artem",
+      "accessed": "2026-12-14",
+      "type": "fabricator report",
+      "image": "Project Breakdown, paragraphs 3 and 4, operation and installation notes",
+      "timecode": null,
+      "objects": [
+        "INSTRUMENT"
+      ],
+      "observation": "Fabricator counts and dimensions. The moving parts were driven by actuators. The two transport sections were assembled on set.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "range": null,
+      "conflicts": [
+        "S9 gives a looser lower bound on the overall height. It is compatible with the manufacturer's account."
+      ],
+      "rights": "reference-only",
+      "height": 4.5,
+      "plates": 11,
+      "plateThickness": 0.015,
+      "plateMaterial": "gold plate on aluminium",
+      "connectorsApprox": 3000,
+      "litAcrylicInserts": 40,
+      "rimBands": 11,
+      "rimLighting": "LED, inward facing",
+      "other": [
+        "formed stainless steel",
+        "bent rods",
+        "coils",
+        "wiring",
+        "central shaft",
+        "base frame"
+      ]
+    },
+    {
+      "id": "ART-WIDTH",
+      "sourceId": "S9",
+      "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+      "creator": "Mark Digby interviewed by Hugh Hart for The Credits",
+      "accessed": "2026-12-14",
+      "type": "designer interview",
+      "image": "Answer on design of the computer",
+      "timecode": null,
+      "objects": [
+        "INSTRUMENT"
+      ],
+      "observation": "Diameter about 5 ft. Height greater than 12 ft. We use the diameter as the widest envelope including fins.",
+      "status": "explicitly documented",
+      "confidence": "medium",
+      "range": {
+        "heightLowerBound": 3.6576,
+        "diameterNominal": 1.524
+      },
+      "conflicts": [
+        "The interview does not distinguish the width of a plate from that of the projecting wings."
+      ],
+      "rights": "reference-only"
+    }
+  ],
+  "fit": {
+    "status": "inferred",
+    "confidence": "medium",
+    "evidence": [
+      "ART13",
+      "ART14",
+      "ART15",
+      "ART-WIDTH",
+      "ART-FAB"
+    ],
+    "method": "ART13 has 24 mm equivalent EXIF and a 1400 × 934 frame. With no extra crop, the focal length in image coordinates is 933 px. A roughly 510 px wide circular comb of diameter 1.52 m implies a distance to its axis of 0.76 * sqrt(1 + (933 / 255)^2), about 2.89 m. A 1010 px wide near glass face then gives a square width close to 2.03 m. These values constrain a design, and do not establish a survey.",
+    "art13VerticalFovDegrees": 53.16,
+    "art13CameraToAxis": [
+      2.65,
+      3.15
+    ],
+    "innerGlassWidth": [
+      1.8,
+      2.3
+    ],
+    "recessBelowFloor": [
+      0.34,
+      0.64
+    ],
+    "verticalControlPairs": {
+      "description": "Approximate image rows from top of each photograph, aligned by matching frame edges, conduits and plates. A linear fit y15 = 0.647 y13 + 528 yields ~209 px/m along the ART15 axis. Ring ellipses, differing sightlines and lens distortion limit precision.",
+      "art13": [
+        24,
+        145,
+        238,
+        441,
+        535,
+        696,
+        815,
+        923
+      ],
+      "art15": [
+        567,
+        605,
+        672,
+        807,
+        873,
+        981,
+        1057,
+        1128
+      ]
+    },
+    "occlusions": "A portion of each end lies in floor or ceiling voids. The highest plate, lower frame, internal connections, exact axial distances and individual wiring paths remain uncertain. Red and green tests do not define the warm installed state."
+  },
+  "inventory": {
+    "generator": "../src/world/instrument.ts",
+    "status": "inferred",
+    "units": "metres",
+    "coordinates": "Local origin at base of frame. For the walk shift Y by −0.49. Positive azimuth goes from +Z towards +X.",
+    "sources": [
+      "ART-FAB",
+      "ART-WIDTH",
+      "ART03",
+      "ART04",
+      "ART05",
+      "ART06",
+      "ART08",
+      "ART09",
+      "ART11",
+      "ART12",
+      "ART13",
+      "ART14",
+      "ART15"
+    ],
+    "height": 4.5,
+    "nominalDiameter": 1.52,
+    "plateGauge": 0.015,
+    "stations": [
+      {
+        "id": "INSTRUMENT.P01",
+        "y": 0.38,
+        "radius": 0.457,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P02",
+        "y": 0.64,
+        "radius": 0.454,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P03",
+        "y": 0.95,
+        "radius": 0.413,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P04",
+        "y": 1.325,
+        "radius": 0.414,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P05",
+        "y": 1.835,
+        "radius": 0.361,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P06",
+        "y": 2.79,
+        "radius": 0.403,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P07",
+        "y": 3.13,
+        "radius": 0.435,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P08",
+        "y": 3.505,
+        "radius": 0.462,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P09",
+        "y": 3.86,
+        "radius": 0.527,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P10",
+        "y": 4.175,
+        "radius": 0.526,
+        "inserts": 4,
+        "connectorBeds": 8,
+        "connectors": 216
+      },
+      {
+        "id": "INSTRUMENT.P11",
+        "y": 4.47,
+        "radius": 0.506,
+        "inserts": 0,
+        "connectorBeds": 0,
+        "connectors": 0
+      }
+    ],
+    "socketsPerBedRow": [
+      5,
+      6,
+      5,
+      6,
+      5
+    ],
+    "racks": 8,
+    "rowsPerRack": 15,
+    "socketsPerRackRow": 7,
+    "arms": 72,
+    "finsPerArm": 5,
+    "petalFrames": 8,
+    "archesPerPetal": 17,
+    "levelDistances": [
+      0,
+      4.8,
+      11.5
+    ],
+    "assembly": [
+      {
+        "id": "INSTRUMENT.FRAME",
+        "count": 1,
+        "feature": "Foot, four bolted members, cap and stepped axial spindle."
+      },
+      {
+        "id": "INSTRUMENT.P01–P11",
+        "count": 11,
+        "feature": "15 mm plates in edge bands with inward luminous strips. Apertures and inset beds in the nearest mesh."
+      },
+      {
+        "id": "INSTRUMENT.ACRYLIC",
+        "count": 40,
+        "feature": "Four warm emissive inserts per plate for P01–P10. Refractive volume is approximated by opaque glowing faces."
+      },
+      {
+        "id": "INSTRUMENT.BEDS",
+        "count": 80,
+        "feature": "Eight staggered 27-socket beds per plate for P01–P10."
+      },
+      {
+        "id": "INSTRUMENT.RACKS",
+        "count": 8,
+        "feature": "Two groups of four layered copper racks with external returns."
+      },
+      {
+        "id": "INSTRUMENT.TERMINALS",
+        "count": 3000,
+        "feature": "Instanced near sockets. Ring beds supply 2160, rack faces and sides supply 840."
+      },
+      {
+        "id": "INSTRUMENT.VANES",
+        "count": 360,
+        "feature": "Smoke-tinted plates carried on radial brackets. These visual fins are separate from the documented illuminated acrylic inserts."
+      },
+      {
+        "id": "INSTRUMENT.ARCHES",
+        "count": 136,
+        "feature": "Repeated wire arches on eight tapered lateral frames."
+      },
+      {
+        "id": "INSTRUMENT.SPRINGS",
+        "count": 13,
+        "feature": "Twelve rod cages plus one large central winding. Shown at rest."
+      },
+      {
+        "id": "INSTRUMENT.CROWN",
+        "count": 32,
+        "feature": "Inferred cabled returns at eight azimuths across four tiers behind the upper flanges, guided by ART11."
+      },
+      {
+        "id": "INSTRUMENT.CARRIERS",
+        "count": 40,
+        "feature": "Estimated conductor stays and bobbins in five bays, eight per bay. Upper plates have radial slots. Uprights remain distinct from the 3,000 counted terminals."
+      }
+    ],
+    "limitations": [
+      "Height, large plate count and thickness, approximate terminal count, illuminated insert count and presence of edge bands are anchor data. Precise radii, pitches, seat allocation and inferred returns are editable design decisions.",
+      "The terminal layout preserves a staggered drilling rhythm and fabricated count. Some paths join a common feed-through or disappear into a plate. Electrical continuity was not simulated.",
+      "The distant view omits subpixel fasteners, smooths out some conductors, collapses layers and replaces hidden ports by panel surfaces. The two closest levels preserve the visible strips.",
+      "The actuator, coil and connector dimensions are interpretations of the detail shots. Moving elements are at rest. Metal response uses the shared room environment, without recursive self-reflections."
+    ],
+    "levels": [
+      {
+        "name": "INSTRUMENT.close",
+        "fromDistance": 0,
+        "draws": 5,
+        "vertices": 191983,
+        "triangles": 303964,
+        "bufferBytes": 9468168,
+        "socketInstances": 3000,
+        "diameter": 1.516,
+        "height": 4.5
+      },
+      {
+        "name": "INSTRUMENT.room",
+        "fromDistance": 4.8,
+        "draws": 5,
+        "vertices": 56312,
+        "triangles": 68084,
+        "bufferBytes": 2449224,
+        "socketInstances": 840,
+        "diameter": 1.516,
+        "height": 4.5
+      },
+      {
+        "name": "INSTRUMENT.distant",
+        "fromDistance": 11.5,
+        "draws": 4,
+        "vertices": 13719,
+        "triangles": 14904,
+        "bufferBytes": 583308,
+        "socketInstances": 0,
+        "diameter": 1.516,
+        "height": 4.5
+      }
+    ],
+    "measurement": "Attribute, index and instance buffer sums. Excludes driver allocations, shared lighting, shaders, postprocessing and JavaScript objects. Draws and submitted triangles assume one WebGL colour pass and no frustum rejection.",
+    "verification": {
+      "method": "Two fresh generators under Node and tsx. Compared SHA-256 byte streams in one runtime, counted instances and checked indexed face orientation, unit normals, radial bounds and LOD transitions at eye height. This checks geometry independently of the displayed image.",
+      "finiteVertices": true,
+      "degenerateOrReversedFaces": 0,
+      "deterministicWithinRuntime": true,
+      "art13AxisRows": [
+        [
+          "INSTRUMENT.P01",
+          1003
+        ],
+        [
+          "INSTRUMENT.P02",
+          919
+        ],
+        [
+          "INSTRUMENT.P03",
+          819
+        ],
+        [
+          "INSTRUMENT.P04",
+          698
+        ],
+        [
+          "INSTRUMENT.P05",
+          533
+        ],
+        [
+          "INSTRUMENT.P06",
+          225
+        ],
+        [
+          "INSTRUMENT.P07",
+          115
+        ],
+        [
+          "INSTRUMENT.P08",
+          -6
+        ],
+        [
+          "INSTRUMENT.P09",
+          -121
+        ],
+        [
+          "INSTRUMENT.P10",
+          -223
+        ],
+        [
+          "INSTRUMENT.P11",
+          -318
+        ]
+      ],
+      "art13AxisNote": "Estimated projected station centres for camera (0,1.55,2.89), horizontal −Z, 53.16° vertical field, 1400 × 934. Outside-frame rows are intentional. Not a render comparison.",
+      "sha256": "f000b5e21218a715d337486dff18bbdc4371577ecf81e2b8b30438b728a736b7"
+    },
+    "upperSectors": 8,
+    "upperLevels": 4
+  }
+}

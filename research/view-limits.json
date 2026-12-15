@@ -1,0 +1,129 @@
+{
+  "suspension": {
+    "indirect": true,
+    "note": "The crossing is documented. Side openings, the height of the shell and the upper and lower levels are estimated."
+  },
+  "traverse": {
+    "note": "Gap width is fitted from the apparent size of the car. The amber strip’s directional response is inferred."
+  },
+  "passenger": {
+    "note": "The visitor is original. This frame checks clearance and scale inside the cabin. No photographed character is used."
+  },
+  "registration": {
+    "note": "The glass collar and three opening sizes follow the frontal view. Hidden machinery and access lights are authored."
+  },
+  "departure": {
+    "note": "The car keeps its raked outer cheek in both directions. Signal timing and rail hardware are estimates."
+  },
+  "landing": {
+    "note": "The opening faces the laboratory across a continuous gap. The door track and light response are estimated."
+  },
+  "capsule": {
+    "note": "The framed passage is visible. The far recess and fittings are inferred from the other end of the trip."
+  },
+  "below": {
+    "indirect": true,
+    "note": "The array has no surveyed section. The lower supports, separation and dark volumes are an interpretation."
+  },
+  "office": {
+    "note": "This legacy landing angle preserves the earlier framing. See Corner alignment for the revised landmark fit."
+  },
+  "corner": {
+    "note": "The near glass corner is west of the well. The wall openings and desk locations stay fixed between this crossing angle and the view along the tables."
+  },
+  "gallery": {
+    "note": "DESK22 shows six angled housings. Their spacing, function, colour and relation to the repeated silhouettes in ART14 are uncertain."
+  },
+  "instrument": {
+    "note": "Fabrication anchors constrain the stack. Artem describes the 4.5 m prop, eleven 15 mm discs, about 3,000 connectors and 40 illuminated panels."
+  },
+  "wiring": {
+    "note": "Visible bends and copper groups inform the looms. Hidden paths and the connector distribution are estimated."
+  },
+  "underplate": {
+    "note": "The low camera rotates around the central shaft to avoid a glass edge. Fastener positions and hidden cables are inferred."
+  },
+  "reverse": {
+    "indirect": true,
+    "note": "Rear sightlines use the same docking axis. The reverse lens, concealed mullions and service walls are inferred."
+  },
+  "workstations": {
+    "note": "The middle monitor reverses on each shared bench. The floor contacts and cable channels are estimates."
+  },
+  "terminal": {
+    "note": "The housing follows the reference. The traces, controls, measurements and type are fictional."
+  },
+  "bench": {
+    "indirect": true,
+    "note": "The middle of the west window is clear behind the machine in ART13. The angle is retained from the first edition."
+  },
+  "alcove": {
+    "note": "The low red seat is visible in part. Its southwest location, length, brackets and two seating places are inferred."
+  },
+  "scanner": {
+    "indirect": true,
+    "note": "The scanning table is documented. Its corner, test object, section display and partitions are authored."
+  },
+  "pantry": {
+    "indirect": true,
+    "note": "A refrigerated food area is documented. Its location, three sliding cabinets, product labels, contents and lighting controls are original choices."
+  },
+  "wash": {
+    "indirect": true,
+    "note": "A washroom is documented. Its position, size, mirror, fixtures and timed flow are interpretations."
+  },
+  "projection": {
+    "note": "The screen follows the reported 2:1 format. Both reels use an original scripted cradle. Grain and clarity are simulated."
+  },
+  "seated": {
+    "indirect": true,
+    "note": "Seated sightlines and spacing are estimates. The two reels are fictional, with no prediction or episode footage."
+  },
+  "threshold": {
+    "indirect": true,
+    "note": "The pair of circular lamps is visible. Their tracery, door travel and simulated terminal are original."
+  },
+  "entry": {
+    "indirect": true,
+    "note": "The reversed corridor follows the cabin axis. The depth of the vestibule and off-camera lighting are inferred."
+  },
+  "bunker": {
+    "note": "The final composite constrains the opening and mass. The height, roof depth, planting and grade are estimates."
+  },
+  "meadow": {
+    "note": "Second fit to GR02. The marker count, lower flight and depth of the clearing are inferred. Both aerial lenses use the same trees."
+  },
+  "rear": {
+    "note": "Rear bores and spine follow the exterior imagery. The construction beyond the shadow line is uncertain."
+  },
+  "flank": {
+    "note": "The angled returns are visible. The bay count, footprint, roof slope and daylight are estimates."
+  },
+  "access": {
+    "indirect": true,
+    "note": "The reader is visible, but the text is unreadable. The interface and local clearance sequence are original."
+  },
+  "forest": {
+    "note": "The rings and forest floor follow visible motifs. Planting, understory species and the join to the meadow are inferred."
+  },
+  "rings": {
+    "note": "The reverse walk uses the same trees. Lamp supports, branch positions and ground grade are estimated."
+  },
+  "nocturne": {
+    "note": "GR11 and GR12 indicate dark upper trunks and overlapping lamp pools. The exact hour, light strength, atmosphere and sound are interpretations."
+  },
+  "understory": {
+    "note": "The reference has a steeper bank than this walkable edge. Trunk locations, the number of lit trees and brightness falloff remain uncertain."
+  },
+  "posts": {
+    "note": "Reflected meadow tones are approximate. The post locations and hidden faces are inferred."
+  },
+  "clearing": {
+    "indirect": true,
+    "note": "The approach combines a path view and a transverse study of the markers. Their exact separation is uncertain."
+  },
+  "visitor": {
+    "indirect": true,
+    "note": "The zip front and hood reference practical clothing. Face, hair, proportions and colors belong to an original visitor."
+  }
+}

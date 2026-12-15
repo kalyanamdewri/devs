@@ -1,0 +1,37 @@
+import {readFileSync as read, writeFileSync as write, existsSync} from 'node:fs'
+import {createHash} from 'node:crypto'
+const readData=name=>JSON.parse(read('research/'+name+'.json'))
+const {sources,records}=readData('architecture-evidence')
+const shots=[...records,...readData('instrument-evidence'), ...readData('instrument').anchors,...readData('grove-evidence'),...readData('visitor-evidence')]
+const ids=new Set()
+const seen=new Map()
+const variants={ART02:'ART10',GR01:'GR02',FX30:'GR02',FX35:'FX33', 'POD-C':'VP02'}
+for(const s of shots){
+ if(ids.has(s.id))throw Error('Duplicated '+s.id)
+ ids.add(s.id)
+ const src=sources.find(t=>t.url===s.url)
+ if(src)s.sourceId=src.id
+ else sources.push({id:s.sourceId,url:s.url,creator:s.creator,accessed:s.accessed,type:s.type,rights:s.rights,observation:'Inspected as reference for '+s.objects.join(', ')+'.'})
+ if(s.local && existsSync('research/'+s.local)){
+  const sha=createHash('sha256').update(read('research/'+s.local)).digest('hex')
+  if(s.sha256&&s.sha256!==sha)throw Error('Mismatched local reference '+s.id)
+  if(seen.has(sha))throw Error('Duplicate '+s.id+' / '+seen.get(sha))
+  seen.set(sha,s.id)
+ }
+ if(s.id==='VIS03')s.objects.push('THRESHOLD')
+ if(s.id==='VIS01')s.objects.push('PROJECTOR')
+ s.variantOf=variants[s.id]||null
+ s.counted=Boolean((s.local||s.timecode)&&!s.variantOf&&s.id!=='DG01'&&!s.id.startsWith('CON')&&!['FX47','MODEL11','FX05'].includes(s.id))
+}
+if(new Set(sources.map(s=>s.id)).size!==sources.length)throw Error('Source identity conflict')
+for(const [file,value] of Object.entries({sources,shots}))write('research/'+file+'.json',JSON.stringify(value,null,2)+'\n')
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+const labels=[...new Set(shots.flatMap(s=>s.objects))].sort()
+const n=shots.filter(s=>s.counted).length
+write('research/reference-board.html',`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Devs · Frame index</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:4vw;color:#e8dfcb;background:#151512;font:15px/1.5 system-ui}h1{font:normal clamp(40px,6vw,82px)/1.08 Georgia;margin:0.3em 0}h2,b{font:12px monospace;letter-spacing:.13em;color:#d9ac6e}header{max-width:62ch}nav{position:sticky;z-index:1;top:0;background:#151512ed;padding:14px 0;display:flex;gap:8px;flex-wrap:wrap}input,select{background:#24241f;color:inherit;border:1px solid #6d6554;padding:10px}main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:2.1vw}article{border-top:1px solid #615541;padding-bottom:14px}a{color:#e8bd81;text-underline-offset:4px;overflow-wrap:anywhere}small{display:block;color:#b9afa0;margin:10px 0}img{width:100%;height:clamp(200px,18vw,400px);object-fit:contain;background:#0c0c0c}p{margin:.6em 0}</style>
+<header><b>DEVS / FIELD NOTES &nbsp; 01</b><h1>Frame index</h1>${n} distinct visual references under a conservative count. Angles, process images and alternate states are tracked separately. External images stay in an ignored, local study folder. If absent, use the source link. No remote media loads automatically. Times refer to the public FX featurettes.</header>
+<nav><select aria-label="Area"><option value="">All spaces</option>${labels.map(l=>'<option>'+l+'</option>').join('')}</select><input placeholder="Search observations" aria-label="Search"><output></output></nav>
+<main>${shots.map(s=>`<article data-tags="${s.objects.join(' ')}"><h2>${s.id} &nbsp; / &nbsp; ${s.objects.join(' · ')}</h2>${s.local?`<a href="${esc(s.local)}"><img loading="lazy" src="${esc(s.local)}" alt="${esc(s.image)}" onerror="this.parentElement.hidden=true"></a>`:''}<p>${esc(s.observation)}</p><small>${esc(s.status)} · ${esc(s.confidence)} confidence${s.variantOf?' · alternate of '+s.variantOf:''}<br>${esc(s.conflicts.join(' '))}</small><a href="${esc(s.url)}${s.timecode?'&t='+(Number(s.timecode.slice(0,2))*60+Number(s.timecode.slice(-2)))+'s':''}">${s.sourceId} / ${esc(s.image)}</a><small>${esc(s.creator)} · ${esc(s.rights)}</small></article>`).join('')}</main>
+<script>function update(){let n=0;for(const el of document.querySelectorAll("article")){el.hidden=!el.dataset.tags.includes(document.querySelector("select").value)||!el.textContent.toLowerCase().includes(document.querySelector("input").value.toLowerCase());if(!el.hidden)n++}document.querySelector('output').value=n+' records'}document.addEventListener('input',update);update()</script></html>`)
+console.log({sources:sources.length,records:shots.length,distinct:n,verifiedLocal:seen.size})

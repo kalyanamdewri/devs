@@ -1,0 +1,788 @@
+{
+  "name": "firefox",
+  "version": "162.0",
+  "offline": true,
+  "sha256": "ce9f65a018ab455ef1ad9cddf6c30d37a0df166accc0526af512f880a525be06",
+  "staticBuild": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "quality": "High",
+  "headless": true,
+  "graphics": "ANGLE Metal",
+  "log": [
+    {
+      "key": "cover",
+      "image": "output/playwright/portable/firefox/cover.jpg",
+      "sha256": "2a08b718d3ffaac12c1b1f5f24fbd07cd6761f57ab858b83e393df36a238de20",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 0,
+          "y": 0,
+          "z": 83.5
+        },
+        "yaw": 0,
+        "pitch": 0,
+        "mode": "cover",
+        "page": "",
+        "area": "GROVE",
+        "action": "",
+        "pod": {
+          "phase": "docked/open",
+          "from": 0,
+          "t": 0,
+          "riding": false,
+          "z": 16.451199999999996,
+          "gap": 1
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": false,
+        "side": false,
+        "target": "",
+        "seat": "",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 0,
+        "gaitPhase": 0,
+        "grounded": false,
+        "seconds": 0,
+        "step": 68,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 0,
+          "duration": 16,
+          "frame": 0,
+          "playing": true,
+          "reel": "past",
+          "quality": 0.46,
+          "crossingReady": false,
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 215,
+          "calls": 363,
+          "triangles": 683246,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 302,
+          "textures": 100
+        },
+        "programs": 118,
+        "sound": "off",
+        "restored": false,
+        "avatar": true,
+        "body": false,
+        "camera": [
+          -16.6,
+          2.22,
+          15.63
+        ]
+      }
+    },
+    {
+      "key": "grove",
+      "image": "output/playwright/portable/firefox/grove.jpg",
+      "sha256": "59768068e6b7a3e7f0dcf8773c0d4501a9e2d408d066cc9f1240e1a2fd717053",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 0.000005494006394712869,
+          "y": -0.009999999999999998,
+          "z": 77.98575647597983
+        },
+        "yaw": 0,
+        "pitch": 0,
+        "mode": "walk",
+        "page": "",
+        "area": "GROVE",
+        "action": "",
+        "pod": {
+          "phase": "docked/open",
+          "from": 0,
+          "t": 0,
+          "riding": false,
+          "z": 16.451199999999996,
+          "gap": 1
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": true,
+        "side": false,
+        "target": "",
+        "seat": "",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 5.514452868255417,
+        "gaitPhase": 2.4040278138452322,
+        "grounded": true,
+        "seconds": 1.7499999999999987,
+        "step": 249,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 0,
+          "duration": 16,
+          "frame": 0,
+          "playing": true,
+          "reel": "past",
+          "quality": 0.46,
+          "crossingReady": false,
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 2451,
+          "calls": 315,
+          "triangles": 992907,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 316,
+          "textures": 103
+        },
+        "programs": 126,
+        "sound": "running",
+        "restored": false,
+        "avatar": true,
+        "body": false,
+        "camera": [
+          0.4379255635769819,
+          1.9668650630483446,
+          80.722756910796
+        ]
+      }
+    },
+    {
+      "key": "crossing",
+      "image": "output/playwright/portable/firefox/crossing.jpg",
+      "sha256": "562145005dbf1fd8ea8d5e565e67b266d2c9eee92f4b005b0e3f9c1e032ba05a",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 0.00047903806554580597,
+          "y": 0.0000793527473579407,
+          "z": 14.99354267166924
+        },
+        "yaw": 0,
+        "pitch": 0,
+        "mode": "walk",
+        "page": "",
+        "area": "POD",
+        "action": "notice",
+        "pod": {
+          "phase": "travelling",
+          "from": 0,
+          "t": 2.466666666666663,
+          "riding": true,
+          "z": 14.923898785489529,
+          "gap": 0
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": true,
+        "side": false,
+        "target": "",
+        "seat": "",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 66.97994680819116,
+        "gaitPhase": 28.71217977786433,
+        "grounded": true,
+        "seconds": 22.066666666666695,
+        "step": 2337,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 0,
+          "duration": 16,
+          "frame": 0,
+          "playing": true,
+          "reel": "past",
+          "quality": 0.46,
+          "crossingReady": false,
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "POD-1/E/laminate",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 30741,
+          "calls": 803,
+          "triangles": 1523798,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 317,
+          "textures": 103
+        },
+        "programs": 126,
+        "sound": "running",
+        "restored": false,
+        "avatar": true,
+        "body": false,
+        "camera": [
+          0.2153059552458556,
+          1.7747662464420138,
+          16.336210904046176
+        ]
+      }
+    },
+    {
+      "key": "arrival",
+      "image": "output/playwright/portable/firefox/arrival.jpg",
+      "sha256": "20b288ba8311fd80c5a1f9c67fcca24277f4d682ccfc6988dcd5daeabbde1803",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 0.0005208750224170444,
+          "y": 1.0408340855860843e-17,
+          "z": 7.303231001583995
+        },
+        "yaw": 0,
+        "pitch": 0,
+        "mode": "walk",
+        "page": "",
+        "area": "LAB",
+        "action": "",
+        "pod": {
+          "phase": "docked/open",
+          "from": 1,
+          "t": 0,
+          "riding": false,
+          "z": 12.073799999999999,
+          "gap": 1
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": false,
+        "side": false,
+        "target": "",
+        "seat": "",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 71.82016721177678,
+        "gaitPhase": 30.828884395518422,
+        "grounded": true,
+        "seconds": 29.28333333333295,
+        "step": 2887,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 0,
+          "duration": 16,
+          "frame": 0,
+          "playing": true,
+          "reel": "past",
+          "quality": 0.46,
+          "crossingReady": true,
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "CORE-S/GL1",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 38991,
+          "calls": 772,
+          "triangles": 1390080,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 317,
+          "textures": 103
+        },
+        "programs": 126,
+        "sound": "running",
+        "restored": false,
+        "avatar": false,
+        "body": true,
+        "camera": [
+          0.0005208750224170444,
+          1.58,
+          7.174231001583996
+        ]
+      }
+    },
+    {
+      "key": "projection",
+      "image": "output/playwright/portable/firefox/projection.jpg",
+      "sha256": "de6d798772efb6ffe37904a8100459d294f0f696f3a74755ccf6bd2420f4d8d2",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 5.079996348369264,
+          "y": 1.0408340855860843e-17,
+          "z": -4.499832630157471
+        },
+        "yaw": -0.1994201168544708,
+        "pitch": 0.079,
+        "mode": "walk",
+        "page": "",
+        "area": "PROJECTOR",
+        "action": "stand",
+        "pod": {
+          "phase": "docked/open",
+          "from": 1,
+          "t": 0,
+          "riding": false,
+          "z": 12.073799999999999,
+          "gap": 1
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": false,
+        "side": false,
+        "target": "SEAT-L",
+        "seat": "SEAT-L",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 92.05647170043929,
+        "gaitPhase": 40.74932622532671,
+        "grounded": true,
+        "seconds": 39.46666666666571,
+        "step": 3913,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 2.916599999999992,
+          "duration": 16,
+          "frame": 69,
+          "playing": true,
+          "reel": "future",
+          "quality": 0.6187505425855232,
+          "crossingReady": true,
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 53514,
+          "calls": 84,
+          "triangles": 296024,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 323,
+          "textures": 103
+        },
+        "programs": 127,
+        "sound": "running",
+        "restored": false,
+        "avatar": false,
+        "body": true,
+        "camera": [
+          5.5475,
+          1.22,
+          -5.793999999999999
+        ]
+      }
+    },
+    {
+      "key": "replay",
+      "image": "output/playwright/portable/firefox/replay.jpg",
+      "sha256": "8b4f395771cab9cd6bc4c75a9f70dcd8e95552fef404837ea1416241f0c2ad27",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 5.079996348369264,
+          "y": 1.0408340855860843e-17,
+          "z": -4.499832630157471
+        },
+        "yaw": -0.1994201168544708,
+        "pitch": 0.079,
+        "mode": "walk",
+        "page": "",
+        "area": "PROJECTOR",
+        "action": "stand",
+        "pod": {
+          "phase": "docked/open",
+          "from": 1,
+          "t": 0,
+          "riding": false,
+          "z": 12.073799999999999,
+          "gap": 1
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": false,
+        "side": false,
+        "target": "SEAT-L",
+        "seat": "SEAT-L",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 92.05653083213352,
+        "gaitPhase": 40.749392909466906,
+        "grounded": true,
+        "seconds": 43.61666666666547,
+        "step": 4408,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 4.10831999999999,
+          "duration": 10.1,
+          "frame": 98,
+          "playing": true,
+          "reel": "crossing",
+          "quality": 0.7452219857534739,
+          "crossingReady": true,
+          "ride": {
+            "z": 15.04128902919506,
+            "phase": "travelling",
+            "gap": 0,
+            "x": 0.0004790440249138328,
+            "riderZ": 15.110933348488999,
+            "yaw": 0
+          },
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 60050,
+          "calls": 84,
+          "triangles": 296024,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 327,
+          "textures": 103
+        },
+        "programs": 127,
+        "sound": "running",
+        "restored": false,
+        "avatar": false,
+        "body": true,
+        "camera": [
+          5.5475,
+          1.22,
+          -5.793999999999999
+        ]
+      }
+    },
+    {
+      "key": "return",
+      "image": "output/playwright/portable/firefox/return.jpg",
+      "sha256": "b52f9b745e2361823ee23bb20ba3530068d6608bb8c0d538a7201780eca3804c",
+      "state": {
+        "suspended": false,
+        "pos": {
+          "x": 0.023738866671919823,
+          "y": -0.009999999999999998,
+          "z": 33.24086380004883
+        },
+        "yaw": 0,
+        "pitch": 0,
+        "mode": "walk",
+        "page": "",
+        "area": "GROVE",
+        "action": "",
+        "pod": {
+          "phase": "docked/open",
+          "from": 0,
+          "t": 0,
+          "riding": false,
+          "z": 16.451199999999996,
+          "gap": 1
+        },
+        "services": {
+          "cooler": "",
+          "gap": 0,
+          "intended": "",
+          "water": false,
+          "flow": 0
+        },
+        "rescues": 0,
+        "third": false,
+        "side": false,
+        "target": "",
+        "seat": "",
+        "panel": null,
+        "pad": 0,
+        "tap": 0,
+        "speed": 0,
+        "orbit": 0,
+        "distance": 130.47674541581316,
+        "gaitPhase": 59.08315056473533,
+        "grounded": true,
+        "seconds": 68.68333333333072,
+        "step": 6693,
+        "settings": {
+          "quality": "High",
+          "exposure": 1.03,
+          "sensitivity": 1,
+          "sound": true,
+          "volume": 0.64,
+          "bob": false,
+          "reduced": false,
+          "invert": false,
+          "reticle": true,
+          "night": false
+        },
+        "timeline": {
+          "time": 0,
+          "duration": 10.1,
+          "frame": 0,
+          "playing": true,
+          "reel": "crossing",
+          "quality": 0.46,
+          "crossingReady": true,
+          "ride": {
+            "z": 12.29806717947535,
+            "phase": "travelling",
+            "gap": 0,
+            "x": 0.00047966958582179586,
+            "riderZ": 12.367705286574665,
+            "yaw": 0
+          },
+          "local": false
+        },
+        "graphics": "ANGLE Metal",
+        "viewport": [
+          1152,
+          648
+        ],
+        "buffer": [
+          1152,
+          648
+        ],
+        "pane": "",
+        "lens": {
+          "focus": 3.4,
+          "aperture": 0,
+          "extra": 0
+        },
+        "render": {
+          "frame": 93039,
+          "calls": 363,
+          "triangles": 698875,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 327,
+          "textures": 103
+        },
+        "programs": 127,
+        "sound": "running",
+        "restored": false,
+        "avatar": false,
+        "body": true,
+        "camera": [
+          0.023738866671919823,
+          1.57,
+          33.11186380004883
+        ]
+      }
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "[JavaScript Warning: \"The execution of microtasks on this page was reordered to avoid unsafe execution.\" {file: \"file:///<local>/devs-v2-play.html?qa=1\" line: 0}]",
+    "[JavaScript Warning: \"WebGL warning: generateMipmap: Tex image TEXTURE_CUBE_MAP_POSITIVE_X level 0 is incurring lazy initialization.\"]",
+    "[JavaScript Warning: \"WebGL warning: generateMipmap: Tex image TEXTURE_CUBE_MAP_NEGATIVE_X level 0 is incurring lazy initialization.\"]",
+    "[JavaScript Warning: \"WebGL warning: generateMipmap: Tex image TEXTURE_CUBE_MAP_POSITIVE_Y level 0 is incurring lazy initialization.\"]",
+    "[JavaScript Warning: \"WebGL warning: generateMipmap: Tex image TEXTURE_CUBE_MAP_NEGATIVE_Y level 0 is incurring lazy initialization.\"]",
+    "[JavaScript Warning: \"WebGL warning: generateMipmap: Tex image TEXTURE_CUBE_MAP_POSITIVE_Z level 0 is incurring lazy initialization.\"]",
+    "[JavaScript Warning: \"WebGL warning: generateMipmap: Tex image TEXTURE_CUBE_MAP_NEGATIVE_Z level 0 is incurring lazy initialization.\"]",
+    "[JavaScript Warning: \"WebGL warning: drawElementsInstanced: Tex image TEXTURE_2D level 0 is incurring lazy initialization.\"]"
+  ]
+}

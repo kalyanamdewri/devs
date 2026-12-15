@@ -1,0 +1,1 @@
+export const launchOptions={args:[...(process.platform==='darwin'&&!process.env.SOFTWARE?['--use-angle=metal','--enable-gpu','--ignore-gpu-blocklist']:['--enable-unsafe-swiftshader']),'--disable-background-timer-throttling','--disable-renderer-backgrounding']}

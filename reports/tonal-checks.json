@@ -1,0 +1,918 @@
+{
+  "signature": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "method": "BT.709 weights on display RGB from the two browser image elements. P05, P50, P95 in 0–255. Letterboxing excluded. Content and crop differences affect the distributions. No fidelity score.",
+  "stats": [
+    {
+      "id": "suspension",
+      "ref": "C07",
+      "sourceHash": "70fe195552d80eb5da47c139217b06b85884e3f94b001a7cae6f8129566ae7aa",
+      "captureHash": "249ee6f65970d8cc759ad1be4b78b93d6ab90746acdd0252487ab4aff1058593",
+      "source": {
+        "original": [
+          2500,
+          1250
+        ],
+        "lumaP05": 7,
+        "lumaP50": 35,
+        "lumaP95": 212
+      },
+      "browser": {
+        "original": [
+          1440,
+          810
+        ],
+        "lumaP05": 10,
+        "lumaP50": 42,
+        "lumaP95": 214
+      }
+    },
+    {
+      "id": "traverse",
+      "ref": "C07",
+      "sourceHash": "70fe195552d80eb5da47c139217b06b85884e3f94b001a7cae6f8129566ae7aa",
+      "captureHash": "5ee6501d29c7f3d660348a881ca42ed932f3434776311941f4a3159f145050d8",
+      "source": {
+        "original": [
+          2500,
+          1250
+        ],
+        "lumaP05": 7,
+        "lumaP50": 35,
+        "lumaP95": 212
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 8,
+        "lumaP50": 39,
+        "lumaP95": 202
+      }
+    },
+    {
+      "id": "passenger",
+      "ref": "C07",
+      "sourceHash": "70fe195552d80eb5da47c139217b06b85884e3f94b001a7cae6f8129566ae7aa",
+      "captureHash": "98fee3bb1f99064e9e2729bcf0add54e53b39391319cb764a45190ea5e115cfd",
+      "source": {
+        "original": [
+          2500,
+          1250
+        ],
+        "lumaP05": 7,
+        "lumaP50": 35,
+        "lumaP95": 212
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 8,
+        "lumaP50": 39,
+        "lumaP95": 201
+      }
+    },
+    {
+      "id": "registration",
+      "ref": "C08",
+      "sourceHash": "20621b86ce578fdc1d66b75119b0042e791118542cd5a9c3376e7bf6e3a39d53",
+      "captureHash": "7de592babc00b2072c101584c0715eba64603e853006c1f75b3aafe1d455b212",
+      "source": {
+        "original": [
+          2500,
+          1250
+        ],
+        "lumaP05": 9,
+        "lumaP50": 20,
+        "lumaP95": 140
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 7,
+        "lumaP50": 21,
+        "lumaP95": 131
+      }
+    },
+    {
+      "id": "departure",
+      "ref": "VP02",
+      "sourceHash": "98873a1798743213094c211522463c748808312ba211f6a9d662158f5cddcd50",
+      "captureHash": "77d4f6c609e775f8b2dfafc375a2cf95bf0fb3b2e95419cae997706055c93a44",
+      "source": {
+        "original": [
+          1200,
+          602
+        ],
+        "lumaP05": 3,
+        "lumaP50": 32,
+        "lumaP95": 157
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 9,
+        "lumaP50": 41,
+        "lumaP95": 205
+      }
+    },
+    {
+      "id": "landing",
+      "ref": "POD-D",
+      "sourceHash": "568e2cdcc18a005484ed3b7b019a31b3b7ae4fd7af3835425ff8f08f2affcb5d",
+      "captureHash": "6e570fd161f40924230f945fd1946bc69fabcee7af55db59bacb928d2e147fab",
+      "source": {
+        "original": [
+          1411,
+          721
+        ],
+        "lumaP05": 6,
+        "lumaP50": 46,
+        "lumaP95": 137
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 8,
+        "lumaP50": 34,
+        "lumaP95": 174
+      }
+    },
+    {
+      "id": "capsule",
+      "ref": "C09",
+      "sourceHash": "20337e778159df80cd7d20358b31cb98f9f611db1a956fa2c7d48032ad44abd3",
+      "captureHash": "fff0b4ce38fc6ee85b7f581b72942b1fadcc51d1a50e42191cb1053fac6ae457",
+      "source": {
+        "original": [
+          2048,
+          1024
+        ],
+        "lumaP05": 16,
+        "lumaP50": 78,
+        "lumaP95": 195
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 24,
+        "lumaP50": 72,
+        "lumaP95": 209
+      }
+    },
+    {
+      "id": "below",
+      "ref": "C02",
+      "sourceHash": "12a9e7dc6bae766e1eafd0a01660e564c081f3606238bdeb246c8a6334a4f1e6",
+      "captureHash": "2fe95db44bcc4b4d9067be6375189617857f7ee6152e3381842f1221989981d2",
+      "source": {
+        "original": [
+          2500,
+          1250
+        ],
+        "lumaP05": 21,
+        "lumaP50": 50,
+        "lumaP95": 145
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 11,
+        "lumaP50": 35,
+        "lumaP95": 164
+      }
+    },
+    {
+      "id": "office",
+      "ref": "ART15",
+      "sourceHash": "99bc98003da725740a55deb25a9990c1e7b652e2dca1aac50e899a25d98debea",
+      "captureHash": "2b9b0ffd174003ab65ebff5141fbecc13f52eb5c9c96385d652de989866f42e3",
+      "source": {
+        "original": [
+          2400,
+          1601
+        ],
+        "lumaP05": 10,
+        "lumaP50": 56,
+        "lumaP95": 220
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 24,
+        "lumaP50": 56,
+        "lumaP95": 222
+      }
+    },
+    {
+      "id": "corner",
+      "ref": "ART15",
+      "sourceHash": "99bc98003da725740a55deb25a9990c1e7b652e2dca1aac50e899a25d98debea",
+      "captureHash": "de2ff2c8263ddeb22639e0925189e7025768b1544ee61cef111392ce7a84e230",
+      "source": {
+        "original": [
+          2400,
+          1601
+        ],
+        "lumaP05": 10,
+        "lumaP50": 56,
+        "lumaP95": 220
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 17,
+        "lumaP50": 45,
+        "lumaP95": 217
+      }
+    },
+    {
+      "id": "gallery",
+      "ref": "ART14",
+      "sourceHash": "5e3ebc1848f8b3da5f1521fd3ee914fc68be7a828fce865c7ee1cf22ffa02c37",
+      "captureHash": "f48c3245fecaaa0fdd1ec0f620b9a9bbc507d93da1e51405ab3a063674da0b95",
+      "source": {
+        "original": [
+          1600,
+          1067
+        ],
+        "lumaP05": 5,
+        "lumaP50": 51,
+        "lumaP95": 211
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 16,
+        "lumaP50": 48,
+        "lumaP95": 220
+      }
+    },
+    {
+      "id": "instrument",
+      "ref": "ART13",
+      "sourceHash": "64f09b16833cef96528164a040a26b4576298e3e28ec953506ca6a9a6c6cadd4",
+      "captureHash": "266eb270f1c9a88934a59fc9fd8ce90687d8930e8d0cfd130745e582aaaabca4",
+      "source": {
+        "original": [
+          1400,
+          934
+        ],
+        "lumaP05": 8,
+        "lumaP50": 66,
+        "lumaP95": 232
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 20,
+        "lumaP50": 59,
+        "lumaP95": 223
+      }
+    },
+    {
+      "id": "wiring",
+      "ref": "CORE14",
+      "sourceHash": "1a9af74443a4d19c077d619cfdc6c6f884293e06e548f3b0d481734eb9d46105",
+      "captureHash": "76d9d0c099454972e442bf177336d54c5a614dfbc298709fdbc4f178bcfcaafd",
+      "source": {
+        "original": [
+          1600,
+          1067
+        ],
+        "lumaP05": 12,
+        "lumaP50": 67,
+        "lumaP95": 206
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 17,
+        "lumaP50": 55,
+        "lumaP95": 176
+      }
+    },
+    {
+      "id": "underplate",
+      "ref": "ART11",
+      "sourceHash": "19771e0a23b6d138f9bddbd86b248b286317de681336dad09aba3d1dad3378f5",
+      "captureHash": "109a9b7dd71eb8d6c25ac482311e45372b20136234b42191ac19f78c080f090f",
+      "source": {
+        "original": [
+          2051,
+          2800
+        ],
+        "lumaP05": 16,
+        "lumaP50": 50,
+        "lumaP95": 218
+      },
+      "browser": {
+        "original": [
+          1172,
+          1600
+        ],
+        "lumaP05": 16,
+        "lumaP50": 58,
+        "lumaP95": 189
+      }
+    },
+    {
+      "id": "reverse",
+      "ref": "CORE14",
+      "sourceHash": "1a9af74443a4d19c077d619cfdc6c6f884293e06e548f3b0d481734eb9d46105",
+      "captureHash": "b134716bd9a608fc11a1d35f19964e6f2b302d94164bfb82993560ef7cbca53b",
+      "source": {
+        "original": [
+          1600,
+          1067
+        ],
+        "lumaP05": 12,
+        "lumaP50": 67,
+        "lumaP95": 206
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 19,
+        "lumaP50": 49,
+        "lumaP95": 186
+      }
+    },
+    {
+      "id": "workstations",
+      "ref": "DESK22",
+      "sourceHash": "ec15616cba715745bfebb278b0d3eb0749b5ca42719d3f8023463efe4e7856a4",
+      "captureHash": "c97c2a2d55422de4be41e3dd7f72bf22cf62f5ba3815d98ce76755bcf218148d",
+      "source": {
+        "original": [
+          2500,
+          1668
+        ],
+        "lumaP05": 2,
+        "lumaP50": 46,
+        "lumaP95": 184
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 15,
+        "lumaP50": 45,
+        "lumaP95": 162
+      }
+    },
+    {
+      "id": "terminal",
+      "ref": "DESK10",
+      "sourceHash": "12d22463968863bbfc04f9bcc2b231d37e521f4b78e0c615dc0e7d40c835d856",
+      "captureHash": "ad80e520b1422b2da69cdf02b1bcebe6639b59b75e43aceb50a31a1ab2811865",
+      "source": {
+        "original": [
+          1000,
+          500
+        ],
+        "lumaP05": 2,
+        "lumaP50": 100,
+        "lumaP95": 197
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 10,
+        "lumaP50": 68,
+        "lumaP95": 218
+      }
+    },
+    {
+      "id": "bench",
+      "ref": "ART13",
+      "sourceHash": "64f09b16833cef96528164a040a26b4576298e3e28ec953506ca6a9a6c6cadd4",
+      "captureHash": "c852d0a8f455602606ae544ff1d1bd61a539ed9692120203bbf7b7bbb3111848",
+      "source": {
+        "original": [
+          1400,
+          934
+        ],
+        "lumaP05": 9,
+        "lumaP50": 67,
+        "lumaP95": 226
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 19,
+        "lumaP50": 74,
+        "lumaP95": 236
+      }
+    },
+    {
+      "id": "alcove",
+      "ref": "BENCH",
+      "sourceHash": "0254b0983cda67d5088e73c2ada3083350be5a5050faaf8433675ecfcacf3fe3",
+      "captureHash": "6403ec004e9c691e1a26f189d23ef73f1605a9e2d91a7c18ac98cbb77d216c8f",
+      "source": {
+        "original": [
+          1600,
+          900
+        ],
+        "lumaP05": 1,
+        "lumaP50": 27,
+        "lumaP95": 205
+      },
+      "browser": {
+        "original": [
+          1440,
+          810
+        ],
+        "lumaP05": 11,
+        "lumaP50": 33,
+        "lumaP95": 185
+      }
+    },
+    {
+      "id": "scanner",
+      "ref": "MODEL10",
+      "sourceHash": "7f921a94e0db510aa7eb4b2e30742668d7c9f288c87f3d5ffb9c720a16d973d8",
+      "captureHash": "fa9a370ddca83d1c0455f4e7aff71e5714090b1fe00087c2f4fd3027c65f01e1",
+      "source": {
+        "original": [
+          2000,
+          1334
+        ],
+        "lumaP05": 15,
+        "lumaP50": 65,
+        "lumaP95": 201
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 12,
+        "lumaP50": 28,
+        "lumaP95": 208
+      }
+    },
+    {
+      "id": "pantry",
+      "ref": "MODEL10",
+      "sourceHash": "7f921a94e0db510aa7eb4b2e30742668d7c9f288c87f3d5ffb9c720a16d973d8",
+      "captureHash": "c642ffb5e56e5400ab0030e4fc09ffc08265bcb5741e9f072b3ee26518feb2ff",
+      "source": {
+        "original": [
+          2000,
+          1334
+        ],
+        "lumaP05": 15,
+        "lumaP50": 65,
+        "lumaP95": 201
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 6,
+        "lumaP50": 20,
+        "lumaP95": 112
+      }
+    },
+    {
+      "id": "wash",
+      "ref": "MODEL10",
+      "sourceHash": "7f921a94e0db510aa7eb4b2e30742668d7c9f288c87f3d5ffb9c720a16d973d8",
+      "captureHash": "3c844b68b26caaebc3aa634ed3b716b2f33dc278bb214af78400daf223908801",
+      "source": {
+        "original": [
+          2000,
+          1334
+        ],
+        "lumaP05": 15,
+        "lumaP50": 65,
+        "lumaP95": 201
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 3,
+        "lumaP50": 13,
+        "lumaP95": 122
+      }
+    },
+    {
+      "id": "projection",
+      "ref": "PROJ07",
+      "sourceHash": "7a5aee15706e5ed1dee124c0fc2d6c34220001e96931d023297f5ca9addee506",
+      "captureHash": "8c84fc6816bad4ddac5f3d4d43c694bbac543a5c3e8f0f9238b93dcf0c532d13",
+      "source": {
+        "original": [
+          1880,
+          962
+        ],
+        "lumaP05": 2,
+        "lumaP50": 54,
+        "lumaP95": 189
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 7,
+        "lumaP50": 45,
+        "lumaP95": 198
+      }
+    },
+    {
+      "id": "seated",
+      "ref": "PROJ00",
+      "sourceHash": "ab8af4f3a1ab91518e211fce60f0f91458c2817f9041e92ad73ec70bfd26b692",
+      "captureHash": "87fe162ad6064d263d412294a52cdf86132dbe4209fe955cb3d5ac9d2b0750d5",
+      "source": {
+        "original": [
+          1250,
+          834
+        ],
+        "lumaP05": 3,
+        "lumaP50": 41,
+        "lumaP95": 250
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 6,
+        "lumaP50": 30,
+        "lumaP95": 207
+      }
+    },
+    {
+      "id": "threshold",
+      "ref": "DOCK15",
+      "sourceHash": "3a2634ba8e7300966a216472a1e7a3442e5841db6a7bb6e917d25eed86455549",
+      "captureHash": "27cc7a7785f02e58f29fb20163cbacf4b24505a01dcddeaa9d1c7fe6237d7fdf",
+      "source": {
+        "original": [
+          2000,
+          1334
+        ],
+        "lumaP05": 10,
+        "lumaP50": 49,
+        "lumaP95": 133
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 16,
+        "lumaP50": 55,
+        "lumaP95": 225
+      }
+    },
+    {
+      "id": "entry",
+      "ref": "VIS03",
+      "sourceHash": "3fa0a0534236f7d6a96806f074b3a7a735b6d52d5ab143bb7b332273db032a23",
+      "captureHash": "ac52f68cd9cc6e2178df3738d27d1c95ea7a9624670f4395b273c870f141ed89",
+      "source": {
+        "original": [
+          1024,
+          516
+        ],
+        "lumaP05": 7,
+        "lumaP50": 33,
+        "lumaP95": 130
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 20,
+        "lumaP50": 54,
+        "lumaP95": 148
+      }
+    },
+    {
+      "id": "bunker",
+      "ref": "GR02",
+      "sourceHash": "465ef7f6783c7ec3daf1c61b59a8173bad0a88bd5fe59dbb3dc9ee1945498ec8",
+      "captureHash": "bc18fdc0a3aaf5bb96ed250f4ee6a6aa389cbcf35f473eb91e5c44a1c3b4d07b",
+      "source": {
+        "original": [
+          1170,
+          585
+        ],
+        "lumaP05": 14,
+        "lumaP50": 64,
+        "lumaP95": 150
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 27,
+        "lumaP50": 66,
+        "lumaP95": 119
+      }
+    },
+    {
+      "id": "meadow",
+      "ref": "GR02",
+      "sourceHash": "465ef7f6783c7ec3daf1c61b59a8173bad0a88bd5fe59dbb3dc9ee1945498ec8",
+      "captureHash": "710fa733875f9dc4c55ea8a91466bd4b9ca2c9f457c82bb9b7391070d99206ed",
+      "source": {
+        "original": [
+          1170,
+          585
+        ],
+        "lumaP05": 14,
+        "lumaP50": 64,
+        "lumaP95": 150
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 17,
+        "lumaP50": 61,
+        "lumaP95": 150
+      }
+    },
+    {
+      "id": "rear",
+      "ref": "GR07",
+      "sourceHash": "7bc22eb2ea634199d50a3362be1d2f2b24ac06eda825841c581b1c8cfaa976aa",
+      "captureHash": "682c6c63e87e6e26370980a5adf2451478f9f0fad39812e6ba08685326c47dc5",
+      "source": {
+        "original": [
+          1400,
+          691
+        ],
+        "lumaP05": 25,
+        "lumaP50": 60,
+        "lumaP95": 198
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 26,
+        "lumaP50": 72,
+        "lumaP95": 215
+      }
+    },
+    {
+      "id": "flank",
+      "ref": "GR10",
+      "sourceHash": "dccc810a31b9b56603a26a132f16a9f9bc67fbfe6537b6928b26a5d1c1784b87",
+      "captureHash": "fe9aa6d00773a803c59f9912219095667fc746ae68de13ff40732ccc25dd3068",
+      "source": {
+        "original": [
+          2554,
+          1246
+        ],
+        "lumaP05": 19,
+        "lumaP50": 66,
+        "lumaP95": 219
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 37,
+        "lumaP50": 79,
+        "lumaP95": 234
+      }
+    },
+    {
+      "id": "access",
+      "ref": "VIS03",
+      "sourceHash": "3fa0a0534236f7d6a96806f074b3a7a735b6d52d5ab143bb7b332273db032a23",
+      "captureHash": "f13c2537675190372fe06f6d9426335553938c53d74668c0d7c146b0ac53d663",
+      "source": {
+        "original": [
+          1024,
+          516
+        ],
+        "lumaP05": 7,
+        "lumaP50": 33,
+        "lumaP95": 130
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 15,
+        "lumaP50": 34,
+        "lumaP95": 60
+      }
+    },
+    {
+      "id": "forest",
+      "ref": "GR08",
+      "sourceHash": "c02b594a0eb3a7665b074911a20fe3c4f9f17882bc8e1efeabf2c24fb4876fd9",
+      "captureHash": "6cefb83f46a9df99e284ed94008558ab96d3867d10223099630a519d32b1940a",
+      "source": {
+        "original": [
+          1280,
+          640
+        ],
+        "lumaP05": 17,
+        "lumaP50": 37,
+        "lumaP95": 113
+      },
+      "browser": {
+        "original": [
+          1440,
+          810
+        ],
+        "lumaP05": 11,
+        "lumaP50": 37,
+        "lumaP95": 114
+      }
+    },
+    {
+      "id": "rings",
+      "ref": "GR08",
+      "sourceHash": "c02b594a0eb3a7665b074911a20fe3c4f9f17882bc8e1efeabf2c24fb4876fd9",
+      "captureHash": "37c45734f18b77d876f793d940bbfbdbcd6ca5548288eb76a2d28377b139d8e9",
+      "source": {
+        "original": [
+          1280,
+          640
+        ],
+        "lumaP05": 17,
+        "lumaP50": 37,
+        "lumaP95": 113
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 16,
+        "lumaP50": 41,
+        "lumaP95": 94
+      }
+    },
+    {
+      "id": "nocturne",
+      "ref": "GR11",
+      "sourceHash": "981d5af62f9ddcbb34d162228db2a58f4afa27dfb46174fb1adeee1b2119aaac",
+      "captureHash": "33b46b5484b17f191e0b1c3432a9d6bd32a83e1550da74239ab1e163f2a3c80d",
+      "source": {
+        "original": [
+          1920,
+          1080
+        ],
+        "lumaP05": 0,
+        "lumaP50": 8,
+        "lumaP95": 41
+      },
+      "browser": {
+        "original": [
+          1440,
+          810
+        ],
+        "lumaP05": 4,
+        "lumaP50": 14,
+        "lumaP95": 60
+      }
+    },
+    {
+      "id": "understory",
+      "ref": "GR12",
+      "sourceHash": "5aa32f33929d413bd08d9996cc7f249fbdbb904edae736aa458331b59f416b53",
+      "captureHash": "71a61d89dae6508278ae7eff95222af4cf38eb1f0755907d8a9047fcc93590ca",
+      "source": {
+        "original": [
+          1024,
+          563
+        ],
+        "lumaP05": 1,
+        "lumaP50": 8,
+        "lumaP95": 77
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 6,
+        "lumaP50": 22,
+        "lumaP95": 75
+      }
+    },
+    {
+      "id": "posts",
+      "ref": "GR06",
+      "sourceHash": "e15360a3dc4996831eed798af46ea6a84901e03f7dbbe08cb5c387bd4316c9a8",
+      "captureHash": "eb8430efbd8aa56f52333bfec2ce34ac53258774d8e5e255d4ebf6b424cf4001",
+      "source": {
+        "original": [
+          3000,
+          2000
+        ],
+        "lumaP05": 36,
+        "lumaP50": 138,
+        "lumaP95": 223
+      },
+      "browser": {
+        "original": [
+          1440,
+          960
+        ],
+        "lumaP05": 14,
+        "lumaP50": 68,
+        "lumaP95": 163
+      }
+    },
+    {
+      "id": "clearing",
+      "ref": "GR06",
+      "sourceHash": "e15360a3dc4996831eed798af46ea6a84901e03f7dbbe08cb5c387bd4316c9a8",
+      "captureHash": "f588a1962bead0f8c1e0fb7d659ad345240a2af15f6d498a116493260fa49a37",
+      "source": {
+        "original": [
+          3000,
+          2000
+        ],
+        "lumaP05": 37,
+        "lumaP50": 138,
+        "lumaP95": 223
+      },
+      "browser": {
+        "original": [
+          1440,
+          720
+        ],
+        "lumaP05": 36,
+        "lumaP50": 65,
+        "lumaP95": 146
+      }
+    },
+    {
+      "id": "visitor",
+      "ref": "VIS01",
+      "sourceHash": "4afe012d2804f1f7a6b2d467473a457f1b4419cbd4d9864aa2eb8ebe89f68648",
+      "captureHash": "7633d87317874c73acef25e4d1abc027ae497ce266fb710c54c820d30a155d40",
+      "source": {
+        "original": [
+          1400,
+          779
+        ],
+        "lumaP05": 7,
+        "lumaP50": 161,
+        "lumaP95": 254
+      },
+      "browser": {
+        "original": [
+          1440,
+          810
+        ],
+        "lumaP05": 8,
+        "lumaP50": 25,
+        "lumaP95": 92
+      }
+    }
+  ]
+}

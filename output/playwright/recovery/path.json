@@ -1,0 +1,1247 @@
+[
+  {
+    "name": "01-after-reload",
+    "suspended": false,
+    "pos": {
+      "x": 0.04143185168504715,
+      "y": -0.00001305029180364084,
+      "z": 12.090032577514648
+    },
+    "yaw": 0,
+    "pitch": 0,
+    "mode": "walk",
+    "page": "",
+    "area": "POD",
+    "action": "ride",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 0.8693029795879348,
+    "gaitPhase": 0.5414525617198119,
+    "grounded": true,
+    "seconds": 7.033333333333314,
+    "step": 386,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "CORE-S/GL1",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 5915,
+      "calls": 871,
+      "triangles": 1449970,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 303,
+      "textures": 100
+    },
+    "programs": 118,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      0.04143185168504715,
+      1.5799869497081964,
+      11.961032577514649
+    ]
+  },
+  {
+    "name": "01b-window-seat",
+    "suspended": false,
+    "pos": {
+      "x": -7.4299109000558445,
+      "y": 1.0408340855860843e-17,
+      "z": 8.04887664410446
+    },
+    "yaw": 0,
+    "pitch": -1.149,
+    "mode": "walk",
+    "page": "",
+    "area": "DESKS",
+    "action": "stand",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "BENCH-L",
+    "seat": "BENCH-L",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 12.381479387409302,
+    "gaitPhase": 5.554057470189381,
+    "grounded": true,
+    "seconds": 12.683333333333543,
+    "step": 704,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 10501,
+      "calls": 242,
+      "triangles": 634252,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 304,
+      "textures": 101
+    },
+    "programs": 120,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -7.43,
+      1.22,
+      8.841095051020407
+    ]
+  },
+  {
+    "name": "01c-chair",
+    "suspended": false,
+    "pos": {
+      "x": -7.429926753570079,
+      "y": 1.0408340855860843e-17,
+      "z": 7.112257717988015
+    },
+    "yaw": 0,
+    "pitch": -0.16,
+    "mode": "walk",
+    "page": "",
+    "area": "DESKS",
+    "action": "stand",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "STOOL-DESK-R3",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "transfer": {
+      "sit": null,
+      "at": {
+        "x": -7.62,
+        "z": 7.09
+      },
+      "swivel": 0.243,
+      "pull": 0.026411169210902218
+    },
+    "speed": 0,
+    "orbit": 0,
+    "distance": 13.318144349163145,
+    "gaitPhase": 6.124666876326501,
+    "grounded": true,
+    "seconds": 16.0833333333337,
+    "step": 910,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 13385,
+      "calls": 365,
+      "triangles": 719106,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 304,
+      "textures": 101
+    },
+    "programs": 120,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -7.462118256196443,
+      1.58,
+      7.013734423887312
+    ]
+  },
+  {
+    "name": "02-review",
+    "suspended": false,
+    "pos": {
+      "x": -7.429926753570079,
+      "y": 1.0408340855860843e-17,
+      "z": 7.112257717988015
+    },
+    "yaw": 0,
+    "pitch": -0.16,
+    "mode": "walk",
+    "page": "terminal",
+    "area": "DESKS",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "STOOL-DESK-R3",
+    "panel": "terminal",
+    "pad": 1,
+    "tap": 0.7407407407407407,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 13.318205387486234,
+    "gaitPhase": 6.12473571061453,
+    "grounded": true,
+    "seconds": 19.916666666666817,
+    "step": 1141,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "DESK-R3/cover",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 16835,
+      "calls": 643,
+      "triangles": 1147728,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 304,
+      "textures": 101
+    },
+    "programs": 120,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -7.405,
+      1.199,
+      6.4
+    ]
+  },
+  {
+    "name": "02b-sideways",
+    "suspended": false,
+    "pos": {
+      "x": -7.429926753570079,
+      "y": 1.0408340855860843e-17,
+      "z": 7.112257717988015
+    },
+    "yaw": 0,
+    "pitch": -0.16,
+    "mode": "walk",
+    "page": "terminal",
+    "area": "DESKS",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "STOOL-DESK-R3",
+    "panel": "terminal",
+    "pad": 1,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 13.31821042978249,
+    "gaitPhase": 6.12474139692528,
+    "grounded": true,
+    "seconds": 20.233333333333466,
+    "step": 1160,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      844,
+      390
+    ],
+    "buffer": [
+      844,
+      390
+    ],
+    "pane": "DESK-R3/cover",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 17120,
+      "calls": 715,
+      "triangles": 1147558,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 304,
+      "textures": 101
+    },
+    "programs": 120,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -7.405,
+      1.199,
+      6.4
+    ]
+  },
+  {
+    "name": "03-station",
+    "suspended": false,
+    "pos": {
+      "x": -7.429926753570079,
+      "y": 1.0408340855860843e-17,
+      "z": 7.112257717988015
+    },
+    "yaw": 0,
+    "pitch": -0.16,
+    "mode": "walk",
+    "page": "",
+    "area": "DESKS",
+    "action": "stand",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "STOOL-DESK-R3",
+    "panel": null,
+    "pad": 1,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 13.318215472078744,
+    "gaitPhase": 6.124747083236031,
+    "grounded": true,
+    "seconds": 20.550000000000114,
+    "step": 1202,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "DESK-R3/cover",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 17405,
+      "calls": 643,
+      "triangles": 1147728,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 304,
+      "textures": 101
+    },
+    "programs": 120,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -7.405,
+      1.199,
+      6.4
+    ]
+  },
+  {
+    "name": "03a-hand",
+    "suspended": false,
+    "pos": {
+      "x": -7.429926753570079,
+      "y": 1.0408340855860843e-17,
+      "z": 7.112257717988015
+    },
+    "yaw": 0,
+    "pitch": -0.6200000000000003,
+    "mode": "walk",
+    "page": "",
+    "area": "DESKS",
+    "action": "stand",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "STOOL-DESK-R3",
+    "panel": null,
+    "pad": 1,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 13.318224229751188,
+    "gaitPhase": 6.124756959459965,
+    "grounded": true,
+    "seconds": 21.100000000000083,
+    "step": 1236,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "DESK-R3/cover",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 17915,
+      "calls": 533,
+      "triangles": 1013376,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 304,
+      "textures": 101
+    },
+    "programs": 120,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -7.376396441958708,
+      1.199,
+      6.4
+    ]
+  },
+  {
+    "name": "03b-sample",
+    "suspended": false,
+    "pos": {
+      "x": 5.107190846797749,
+      "y": 1.0408340855860843e-17,
+      "z": 5.529077290889546
+    },
+    "yaw": 0,
+    "pitch": -0.02299999999999995,
+    "mode": "walk",
+    "page": "scan",
+    "area": "SCANNER",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "",
+    "seat": "",
+    "panel": "scan",
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 32.33210110687001,
+    "gaitPhase": 14.707128667714581,
+    "grounded": true,
+    "seconds": 32.64999999999943,
+    "step": 1893,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "F1/T4.13-2-pane",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 27583,
+      "calls": 405,
+      "triangles": 795408,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 310,
+      "textures": 101
+    },
+    "programs": 121,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      5.223130885034486,
+      1.58,
+      5.585636176430759
+    ]
+  },
+  {
+    "name": "03b-station",
+    "suspended": false,
+    "pos": {
+      "x": -5.331143141184839,
+      "y": 1.0408340855860843e-17,
+      "z": 6.3913967605485595
+    },
+    "yaw": 0,
+    "pitch": -0.02299999999999995,
+    "mode": "walk",
+    "page": "terminal",
+    "area": "DESKS",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "",
+    "panel": "terminal",
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 43.633526532574614,
+    "gaitPhase": 19.91061886127358,
+    "grounded": true,
+    "seconds": 38.233333333332446,
+    "step": 2210,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "DESK-R3/cover",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 32279,
+      "calls": 492,
+      "triangles": 943282,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 310,
+      "textures": 101
+    },
+    "programs": 121,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -5.46013970604644,
+      1.58,
+      6.392338171142746
+    ]
+  },
+  {
+    "name": "03c-reflection",
+    "suspended": false,
+    "pos": {
+      "x": -1.6596298217773438,
+      "y": 1.0408340855860843e-17,
+      "z": -7.627503395080566
+    },
+    "yaw": 0,
+    "pitch": -0.02299999999999995,
+    "mode": "walk",
+    "page": "",
+    "area": "WASHROOM",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 61.323709593982805,
+    "gaitPhase": 28.061197705529626,
+    "grounded": true,
+    "seconds": 43.766666666665465,
+    "step": 2543,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 37119,
+      "calls": 499,
+      "triangles": 1003144,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 311,
+      "textures": 102
+    },
+    "programs": 122,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -1.6596298217773438,
+      1.58,
+      -7.756503395080566
+    ]
+  },
+  {
+    "name": "03d-refreshment",
+    "suspended": false,
+    "pos": {
+      "x": 1.626937389999938,
+      "y": 1.0408340855860843e-17,
+      "z": -7.56645393371582
+    },
+    "yaw": 0,
+    "pitch": -0.02299999999999995,
+    "mode": "walk",
+    "page": "",
+    "area": "PANTRY",
+    "action": "cooler",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "DESK-R3",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 69.50447319148589,
+    "gaitPhase": 32.07759478044907,
+    "grounded": true,
+    "seconds": 46.799999999998626,
+    "step": 2725,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": false,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "COOLER-1/glass",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 39812,
+      "calls": 569,
+      "triangles": 1209774,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 311,
+      "textures": 102
+    },
+    "programs": 122,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      1.626937389999938,
+      1.58,
+      -7.69545393371582
+    ]
+  },
+  {
+    "name": "04-second-return",
+    "suspended": false,
+    "pos": {
+      "x": 0.008384702840901426,
+      "y": -0.00011452701035884541,
+      "z": 16.45947265625
+    },
+    "yaw": 0,
+    "pitch": -0.02299999999999995,
+    "mode": "walk",
+    "page": "",
+    "area": "POD",
+    "action": "ride",
+    "pod": {
+      "phase": "docked/open",
+      "from": 0,
+      "t": 0,
+      "riding": false,
+      "z": 16.451199999999996,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0
+    },
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 99.64235510421842,
+    "gaitPhase": 45.193752799261766,
+    "grounded": true,
+    "seconds": 85.4166666666631,
+    "step": 5042,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.46,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "POD-1/W/laminate",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 74478,
+      "calls": 774,
+      "triangles": 1359314,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 311,
+      "textures": 102
+    },
+    "programs": 122,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      0.008384702840901426,
+      1.5798854729896412,
+      16.33047265625
+    ]
+  }
+]

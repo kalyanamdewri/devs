@@ -1,0 +1,504 @@
+{
+  "method": "Development WebGL study with the standing inspection change in both passes. First pass gathered before the pane box test, second after. Each uses the same display canvas and camera list in order. Image differences are absolute RGB steps per pixel, before compression for display. Triangle totals include the shadow draw under post.",
+  "driver": "scripts/draw-study.mjs",
+  "viewport": [
+    1280,
+    720
+  ],
+  "quality": "High",
+  "samples": [
+    {
+      "view": "bodyAway/0,2.5,0,-.081",
+      "from": 1918408,
+      "to": 1615164,
+      "priorCalls": 690,
+      "calls": 686,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 945734,
+          "scene": 582992,
+          "oxide": 290982
+        },
+        "imageSha256": "8b92b7c5671f79170c8e9cf02ca1a6e69a6ae235d55f940192ee8e026f7a3c30"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 642490,
+          "scene": 582992,
+          "oxide": 290982
+        },
+        "imageSha256": "8b92b7c5671f79170c8e9cf02ca1a6e69a6ae235d55f940192ee8e026f7a3c30"
+      }
+    },
+    {
+      "view": "bodyCheckA/5.11,5.5,0,-.023",
+      "from": 794688,
+      "to": 794688,
+      "priorCalls": 398,
+      "calls": 398,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 370312,
+          "scene": 188442,
+          "oxide": 137234
+        },
+        "imageSha256": "25fa2d114fda2e5ce5631c04ed3fe18e33cf5664ad5903461125db659d4d3e06"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 370312,
+          "scene": 188442,
+          "oxide": 137234
+        },
+        "imageSha256": "25fa2d114fda2e5ce5631c04ed3fe18e33cf5664ad5903461125db659d4d3e06"
+      }
+    },
+    {
+      "view": "bodyCheckB/6.9,5.19,0,-1.29",
+      "from": 1719461,
+      "to": 1719461,
+      "priorCalls": 742,
+      "calls": 742,
+      "matchingOtherDraws": true,
+      "changedPixels": 1,
+      "peak": 5,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 354548,
+          "scene": 776875,
+          "oxide": 489338
+        },
+        "imageSha256": "821262b2b4ee205835fdb32629cabc7aa15968516cac597e2cb7ee56ffd3e8f5"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 354548,
+          "scene": 776875,
+          "oxide": 489338
+        },
+        "imageSha256": "c6285d4614c8d3d6e0502fe8143fa196f0dfec2b68980e1822591a764384ab8d"
+      }
+    },
+    {
+      "view": "bodyCheckE/-2,0,1.57,0",
+      "from": 1553844,
+      "to": 1250600,
+      "priorCalls": 517,
+      "calls": 513,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 594832,
+          "scene": 574650,
+          "oxide": 285662
+        },
+        "imageSha256": "851cc879561ac4e84d783ae2a02eb31b67324132699060b3fdb7829dc37b8fbd"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 291588,
+          "scene": 574650,
+          "oxide": 285662
+        },
+        "imageSha256": "851cc879561ac4e84d783ae2a02eb31b67324132699060b3fdb7829dc37b8fbd"
+      }
+    },
+    {
+      "view": "bodyCheckG/-7.71,4.76,1.57,0",
+      "from": 1115414,
+      "to": 1115414,
+      "priorCalls": 658,
+      "calls": 658,
+      "matchingOtherDraws": true,
+      "changedPixels": 15,
+      "peak": 3,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 286330,
+          "scene": 363466,
+          "oxide": 366918
+        },
+        "imageSha256": "70188c18708eb30427247b47d1b234f23f5c45b8b73ad785d3a06baf3ef97098"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 286330,
+          "scene": 363466,
+          "oxide": 366918
+        },
+        "imageSha256": "3b109d4a7c3ffe78f22d6e9319486705607353479651034d629b55b3dd250c9a"
+      }
+    },
+    {
+      "view": "bodyCheckN/0,2,0,0",
+      "from": 1918882,
+      "to": 1615638,
+      "priorCalls": 688,
+      "calls": 684,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 945740,
+          "scene": 582818,
+          "oxide": 291624
+        },
+        "imageSha256": "c16ae0933d4113e70b22b914b5cf016bf80cd90d1f9e55740933e34954499b99"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 642496,
+          "scene": 582818,
+          "oxide": 291624
+        },
+        "imageSha256": "c16ae0933d4113e70b22b914b5cf016bf80cd90d1f9e55740933e34954499b99"
+      }
+    },
+    {
+      "view": "bodyCheckNA/0,3.66,0,0",
+      "from": 1572168,
+      "to": 1572168,
+      "priorCalls": 657,
+      "calls": 657,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 596382,
+          "scene": 584548,
+          "oxide": 292538
+        },
+        "imageSha256": "29fdd527c95bda5a110d33b67a8c60db8f0f63f057e4b35fae9c0bd67568768d"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 596382,
+          "scene": 584548,
+          "oxide": 292538
+        },
+        "imageSha256": "29fdd527c95bda5a110d33b67a8c60db8f0f63f057e4b35fae9c0bd67568768d"
+      }
+    },
+    {
+      "view": "bodyCheckP/0,-2.66,0,0",
+      "from": 2442405,
+      "to": 2139161,
+      "priorCalls": 785,
+      "calls": 781,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 604048,
+          "scene": 1130549,
+          "oxide": 609108
+        },
+        "imageSha256": "67431326662f4654abd11ebd420d57588a2914b2ddd362acdd8a7d3ecb48803e"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 300804,
+          "scene": 1130549,
+          "oxide": 609108
+        },
+        "imageSha256": "67431326662f4654abd11ebd420d57588a2914b2ddd362acdd8a7d3ecb48803e"
+      }
+    },
+    {
+      "view": "bodyCheckS/0,-2,0,-1.2",
+      "from": 2440823,
+      "to": 2137579,
+      "priorCalls": 770,
+      "calls": 766,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 603218,
+          "scene": 1130521,
+          "oxide": 608384
+        },
+        "imageSha256": "5d1ae00e2abfe84a7959bcb0b202542b6925ae6f613707f1adafa7cbfd1b66f1"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 299974,
+          "scene": 1130521,
+          "oxide": 608384
+        },
+        "imageSha256": "5d1ae00e2abfe84a7959bcb0b202542b6925ae6f613707f1adafa7cbfd1b66f1"
+      }
+    },
+    {
+      "view": "bodyCheckS3/0,-3.84,0,0",
+      "from": 2151951,
+      "to": 2151951,
+      "priorCalls": 784,
+      "calls": 784,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 297498,
+          "scene": 1140121,
+          "oxide": 615632
+        },
+        "imageSha256": "e2686b507123cc610c48c20676bedfc838227040b2387c2b1b3afdd31f0bb58c"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 297498,
+          "scene": 1140121,
+          "oxide": 615632
+        },
+        "imageSha256": "e2686b507123cc610c48c20676bedfc838227040b2387c2b1b3afdd31f0bb58c"
+      }
+    },
+    {
+      "view": "bodyCheckSE/1.82,-1.88,3,0",
+      "from": 1626816,
+      "to": 1323572,
+      "priorCalls": 571,
+      "calls": 567,
+      "matchingOtherDraws": true,
+      "changedPixels": 3,
+      "peak": 2,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 601332,
+          "scene": 609180,
+          "oxide": 317604
+        },
+        "imageSha256": "638b31bca104d209c321ef15f45994b8c6c2cf328a6f1006f43eb29274582d35"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 298088,
+          "scene": 609180,
+          "oxide": 317604
+        },
+        "imageSha256": "7df7c4b1af5d981cd96196794a1a7d7f182ea794b5907407aacc6eb7d5e2e3b2"
+      }
+    },
+    {
+      "view": "bodyCheckT/0,-4.34,0,0",
+      "from": 2152135,
+      "to": 2152135,
+      "priorCalls": 796,
+      "calls": 796,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 297500,
+          "scene": 1140247,
+          "oxide": 615688
+        },
+        "imageSha256": "1537334f14a1e37feec2e639a678d22000405cd69fda984c48a20402a7b3058d"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 297500,
+          "scene": 1140247,
+          "oxide": 615688
+        },
+        "imageSha256": "1537334f14a1e37feec2e639a678d22000405cd69fda984c48a20402a7b3058d"
+      }
+    },
+    {
+      "view": "bodyCheckU/0,-1.43,0,0",
+      "from": 2437471,
+      "to": 2134227,
+      "priorCalls": 762,
+      "calls": 758,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 602762,
+          "scene": 1130053,
+          "oxide": 605956
+        },
+        "imageSha256": "97edca91f5373fe3498a9c538da961cf6015e18644fd7871b57e61e4e4a0a318"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 299518,
+          "scene": 1130053,
+          "oxide": 605956
+        },
+        "imageSha256": "97edca91f5373fe3498a9c538da961cf6015e18644fd7871b57e61e4e4a0a318"
+      }
+    },
+    {
+      "view": "bodyCheckW/2,0,0,0",
+      "from": 1462786,
+      "to": 1159542,
+      "priorCalls": 430,
+      "calls": 426,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 567692,
+          "scene": 544364,
+          "oxide": 252030
+        },
+        "imageSha256": "84c0fbc4ea729ec809edebe1372328b592b7d64ffdf91c80ec06f41bc2480e6f"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 264448,
+          "scene": 544364,
+          "oxide": 252030
+        },
+        "imageSha256": "84c0fbc4ea729ec809edebe1372328b592b7d64ffdf91c80ec06f41bc2480e6f"
+      }
+    },
+    {
+      "view": "bodyCheckX/-.45,-2.21,0,-.4",
+      "from": 2464483,
+      "to": 2161239,
+      "priorCalls": 789,
+      "calls": 785,
+      "matchingOtherDraws": true,
+      "changedPixels": 26,
+      "peak": 3,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 616534,
+          "scene": 1135357,
+          "oxide": 613892
+        },
+        "imageSha256": "87407e8f40e1bd774f7ea21b42b2cf30472ee57c88be32fb11dffaf2bce1f72a"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 313290,
+          "scene": 1135357,
+          "oxide": 613892
+        },
+        "imageSha256": "610d15cd6cbf24fe80c279a7e71a79868f507993ac0430a7492cd0b3194120e8"
+      }
+    },
+    {
+      "view": "bodyGlass/-1.41,-2.16,2.3,-.34",
+      "from": 2015968,
+      "to": 2015968,
+      "priorCalls": 754,
+      "calls": 754,
+      "matchingOtherDraws": true,
+      "changedPixels": 13,
+      "peak": 1,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 721340,
+          "scene": 596266,
+          "oxide": 599662
+        },
+        "imageSha256": "2786231cd804b7c6cb3952651708b7ef352c1c7c0c26b855ed9ec1b7d1585de5"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 721340,
+          "scene": 596266,
+          "oxide": 599662
+        },
+        "imageSha256": "8a52c54e973076ae12d735392ed53caf51151648a1e5da4513ec8676157e10b1"
+      }
+    },
+    {
+      "view": "bodyToward/0,-2,3.141,0",
+      "from": 2465161,
+      "to": 2161917,
+      "priorCalls": 792,
+      "calls": 788,
+      "matchingOtherDraws": true,
+      "changedPixels": 0,
+      "peak": 0,
+      "aboveEight": 0,
+      "original": {
+        "triangles": {
+          "post": 98700,
+          "pane": 616594,
+          "scene": 1135691,
+          "oxide": 614176
+        },
+        "imageSha256": "db237281334f9b1cd553b0c6994f35d250e3eef844fb642c0a3d696a2490d911"
+      },
+      "bounded": {
+        "triangles": {
+          "post": 98700,
+          "pane": 313350,
+          "scene": 1135691,
+          "oxide": 614176
+        },
+        "imageSha256": "db237281334f9b1cd553b0c6994f35d250e3eef844fb642c0a3d696a2490d911"
+      }
+    }
+  ]
+}

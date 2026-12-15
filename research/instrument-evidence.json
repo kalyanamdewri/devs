@@ -1,0 +1,434 @@
+[
+  {
+    "id": "ART01",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/fs-banner_landscape.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvZnMtYmFubmVyX2xhbmRzY2FwZS5qcGc%3D%3Fw%3D1600%26h%3D805%26fit%3Dcrop-50-50&w=3840&q=75",
+    "local": "local-reference/artem/ART01.jpg",
+    "timecode": null,
+    "observation": "Warm low-angle view up through the copper stack. Wide encapsulated silver rims, screw heads under the plates, a thin dark rim, and hanging fins against the square ceiling lights.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Upper stack cropped. Perspective enlarges the lowest rim in frame."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1600,
+      805
+    ],
+    "sha256": "750b083c9f8ba1080b07bef58c4224b3cc225dc098258f23a70449da2cfcf46a"
+  },
+  {
+    "id": "ART02",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/project_breakdown/devs-ezine-multi-image.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvcHJvamVjdF9icmVha2Rvd24vZGV2cy1lemluZS1tdWx0aS1pbWFnZS5qcGc%3D%3Fw%3D710%26h%3D581%26fit%3Dcrop-50-50&w=3840&q=75",
+    "local": "local-reference/artem/ART02.jpg",
+    "timecode": null,
+    "observation": "Red lighting seen from a steep low angle, with the exposed wire arrays and a squared ceiling portal.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same photograph as ART10 in a different crop. Excluded from distinct view count."
+    ],
+    "rights": "reference-only",
+    "size": [
+      710,
+      581
+    ],
+    "sha256": "d258c9cb3cf000774a89f9040e59b4cf46206c3648d9b1c1aa86df1fbbf7805e",
+    "duplicateOf": "ART10"
+  },
+  {
+    "id": "ART03",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/project_breakdown/devs-quantum-computer-build--(87).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvcHJvamVjdF9icmVha2Rvd24vZGV2cy1xdWFudHVtLWNvbXB1dGVyLWJ1aWxkLS0oODcpLmpwZw%3D%3D%3Fw%3D710%26h%3D581%26fit%3Dcrop-50-50&w=3840&q=75",
+    "local": "local-reference/artem/ART03.jpg",
+    "timecode": null,
+    "observation": "A slotted radial carrier plate with folded brackets attached to the periphery. Each test arm carries a stepped set of smoked fins with visible dark edges.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Parts on workbench. A partial installation cannot establish the total count."
+    ],
+    "rights": "reference-only",
+    "size": [
+      710,
+      581
+    ],
+    "sha256": "0aa7d1f0da59036202f5e0fa17ef2b53b83768029a99683ff6a02fca1a342ba8"
+  },
+  {
+    "id": "ART04",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(21).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDIxKS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART04.jpg",
+    "timecode": null,
+    "observation": "From above the plate. Gold posts have silver clamping collars. Rounded rectangular connector beds carry staggered hex sockets and narrow stems. A four-spoke hub and four bright flat inserts surround the axis.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Green test illumination differs from warm installed lighting in ART09 and ART15."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "d14612da0f989254f6c93fdae8b027917448868c45b205536f685abdf105ba7d"
+  },
+  {
+    "id": "ART05",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build-(47)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtKDQ3KS1wb3J0cmFpdC5qcGc%3D%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART05.jpg",
+    "timecode": null,
+    "observation": "Assembly detail. Parallel lines leave vertical stacks of copper blocks, angle out and turn downward in ranks to a lower plate. A cage with a coil and stepped weights hangs among the cables.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Apparatus is still being assembled. The surrounding supports do not belong in the lab."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "cb666bf333006936c8fb75aa928b72ee9187b6334d2ca06bddf4f88fd01bd7be"
+  },
+  {
+    "id": "ART06",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build--(90).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtLSg5MCkuanBn%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART06.jpg",
+    "timecode": null,
+    "observation": "Separate tapered wing frames on a jig. Staggered wire arches bridge their diverging sides and grow taller towards their broad ends.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Orientation on bench differs from installed wings in ART14."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "55919af0cdf05d7ac7932b0796f8e2454209f3a1fd68e3b644a4be1689e75dba"
+  },
+  {
+    "id": "ART07",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build--(20)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtLSgyMCktcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART07.jpg",
+    "timecode": null,
+    "observation": "Raw plate being machined. Rounded trapezoidal ports near the perimeter, smaller inner slots, a central opening, counterbores and circular score marks.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Before plating. This finish is unsuitable as a guide to the installed colour."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "9a90d52af25ee328c205d5fdac06a676545a66a1fbd0b3fb26222733918de52e"
+  },
+  {
+    "id": "ART08",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(52).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDUyKS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART08.jpg",
+    "timecode": null,
+    "observation": "Closer view of the flare. Cantilevered slotted steel tangs hold angled smoked fins in combs. Fine black cables follow the circumference and fan into the brackets. Pale narrow patterns appear at the tips.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The role of the black cable bundle after installation is unclear."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "d36c3ba77f300739f0073eefd096e581315d63edda9944da2450b03023690e82"
+  },
+  {
+    "id": "ART09",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(117)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDExNyktcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART09.jpg",
+    "timecode": null,
+    "observation": "Oblique on-set view. Broad, bright-rimmed crown above a bell of dark fins, lateral wire wings, a narrow waist and looping wire bundles at the foot. Narrow glass seam crosses near the instrument axis. White perimeter lights reflect in the dark floor.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Top and foot are cropped. The apparent heights are foreshortened."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "4ad40939989dd24257441439501001a4e6477acd0ca14bd556a5d5ca8ff3069e"
+  },
+  {
+    "id": "ART10",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(78)-red-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDc4KS1yZWQtcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART10.jpg",
+    "timecode": null,
+    "observation": "Red lighting seen from below. Radial tiers of folded steel, smoked fins, black wire arcs and bright square underlights are distinct from the cold-white square reveal beyond.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same view as ART02. Red is an alternate lighting state."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "32489bb5d7c6ec48feb9b54a5fe4b0ccb6e539f99efc9cd4da9c3e950952dac5"
+  },
+  {
+    "id": "ART11",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(98)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDk4KS1wb3J0cmFpdC5qcGc%3D%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART11.jpg",
+    "timecode": null,
+    "observation": "Warm upwards close-up. Closely spaced gold and silver annular rims step wider near the top. Cylindrical housings and curved tubes lie above the fine vertical conductors. The fin skirt flares sharply below them.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The top is cropped. The apparent spacing is affected by camera elevation."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "19771e0a23b6d138f9bddbd86b248b286317de681336dad09aba3d1dad3378f5"
+  },
+  {
+    "id": "ART12",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(85).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDg1KS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART12.jpg",
+    "timecode": null,
+    "observation": "Lower rack internals. Gold hex sockets in regular tiers on rectangular copper blocks, curved rigid jumpers and right-angle line bundles surround a silver caged piston with a heavy helical spring.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Coloured lighting in this close-up differs from overall room photography."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "33ef29238b07cfbfc594e2677a01b43f49f80415cfc5a486e5a84ef7812a8536"
+  },
+  {
+    "id": "ART13",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Miya Mizuno / FX, via The Credits",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_SET_012.jpg",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DEVS_SET_012.jpg",
+    "local": "local-reference/artem/ART13.jpg",
+    "timecode": null,
+    "observation": "Near frontal view through glass. Narrow inner cylinder of wires between an overhanging comb and a wing of arched rods. Offset spring assembly, small mirrored sockets and tight bundles loop at the base. The two nearest glass seams are well outside the wide wing. Embedded EXIF gives a 24 mm full-frame equivalent lens.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "DEVS_SET_012 is also published by Interiors. Do not count both copies. Both ends extend beyond the image."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1400,
+      934
+    ],
+    "sha256": "64f09b16833cef96528164a040a26b4576298e3e28ec953506ca6a9a6c6cadd4"
+  },
+  {
+    "id": "ART14",
+    "sourceId": "S11",
+    "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
+    "creator": "Miya Mizuno / FX, via KQED",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_SET_033.jpg",
+    "imageUrl": "https://ww2.kqed.org/app/uploads/sites/2/2020/03/DEVS_SET_033.jpg",
+    "local": "local-reference/artem/ART14.jpg",
+    "timecode": null,
+    "observation": "Reverse frontal view. The dark flared upper comb and arch wings nearly match widths. Small inverted U conduits and slender central barrel appear above the lower rack with high wire loops winding back into the plate below. In the left crop (x 127–578, y 426–731), angled cases top slim metallic frames behind the glass.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB",
+      "STANDS"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The red and green illumination in ART10 and ART04 is absent. KQED spells the credited photographer’s name Mia.",
+      "Similar shapes appear in several layers. The reverse view cannot confirm a second set of the six visible in DESK22."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1600,
+      1067
+    ],
+    "sha256": "5e3ebc1848f8b3da5f1521fd3ee914fc68be7a828fce865c7ee1cf22ffa02c37"
+  },
+  {
+    "id": "ART15",
+    "sourceId": "S10",
+    "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
+    "creator": "FX Networks © 2019, via WIRED",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "Backchannel-DEVS_SET_017.jpg",
+    "imageUrl": "https://media.wired.com/photos/5e5edec6a1742600084ae374/master/w_2560%2Cc_limit/Backchannel-DEVS_SET_017.jpg",
+    "local": "local-reference/artem/ART15.jpg",
+    "timecode": null,
+    "observation": "Wide oblique lab. Glass edges outline an inner square shaft set into black grating at floor and ceiling. A larger glazed boundary separates the grating from desk circulation. Stacked radial assemblies continue below walking level and above the ceiling reveal. The near post on the desk side is left of the shaft and in front of it. Empty chairs are close to the tables.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB",
+      "DESKS"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The top and bottom anchoring hardware are occluded. Reflection lines complicate counting panes. The monitor faces seem to alternate as in DESK22 despite the change of viewing side."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2400,
+      1601
+    ],
+    "sha256": "99bc98003da725740a55deb25a9990c1e7b652e2dca1aac50e899a25d98debea"
+  }
+]

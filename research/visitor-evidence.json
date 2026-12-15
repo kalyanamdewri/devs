@@ -1,0 +1,86 @@
+[
+  {
+    "id": "VIS01",
+    "sourceId": "SV1",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Miya Mizuno / FX for episode 8, via The Credits",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DSC00223.jpg",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DSC00223.jpg",
+    "local": "local-reference/visitor/DSC00223.jpg",
+    "timecode": null,
+    "observation": "Lateral view. A relaxed dark hood falls away from the nape. A broad ribbed hem finishes near the upper hip. Sleeves bunch at the forearms with hands in front pockets. Warm screen light silhouettes the figure.",
+    "objects": [
+      "VISITOR"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Strong backlight obscures hue and textile. Crop excludes lower legs."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1400,
+      779
+    ],
+    "sha256": "4afe012d2804f1f7a6b2d467473a457f1b4419cbd4d9864aa2eb8ebe89f68648"
+  },
+  {
+    "id": "VIS02",
+    "sourceId": "SV2",
+    "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
+    "creator": "Miya Mizuno / FX, via KQED",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "RS42016_DSC00441-qut.jpg",
+    "imageUrl": "https://ww2.kqed.org/app/uploads/sites/2/2020/03/RS42016_DSC00441-qut.jpg",
+    "local": "local-reference/visitor/DSC00441.jpg",
+    "timecode": null,
+    "observation": "Front detail against patterned gold and reflective glazing. Dull dark fabric, twin drawstrings, a metal zipper pull and the open upper section of a zip hoodie are distinct. The source shows a close crop of dark hair and a small pendant.",
+    "objects": [
+      "VISITOR"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Gold spill affects garment colour. No measurement or exact match between garments across stills is implied."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1920,
+      1283
+    ],
+    "sha256": "b9634df3518a139c7bbe90c5c677e85766ef5714daa8967990f5a6031aea62ee"
+  },
+  {
+    "id": "VIS03",
+    "sourceId": "SV3",
+    "url": "https://gizmodo.com/alex-garlands-tech-horror-series-devs-series-drops-an-e-1840905404",
+    "creator": "FX, via Gizmodo",
+    "accessed": "2026-12-14",
+    "type": "press still",
+    "image": "yupjb7mw9qwtaat9eaqz-1024x516.jpg",
+    "imageUrl": "https://gizmodo.com/app/uploads/2020/01/yupjb7mw9qwtaat9eaqz-1024x516.jpg",
+    "local": "local-reference/visitor/gizmodo.jpg",
+    "timecode": null,
+    "observation": "Frontal waist-level framing. Central zipper, front pockets and a dark trouser top with slightly lighter value than the jacket. Recessed rectangular returns are visible behind the subject, with radial lighting and dark glazing divisions to either side.",
+    "objects": [
+      "VISITOR"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Lower legs and footwear are outside the crop. This is a published still, not a viewing of the trailer."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1024,
+      516
+    ],
+    "sha256": "3fa0a0534236f7d6a96806f074b3a7a735b6d52d5ab143bb7b332273db032a23"
+  }
+]

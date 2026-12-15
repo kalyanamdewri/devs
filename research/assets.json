@@ -1,0 +1,1005 @@
+{
+  "purpose": "Independent architectural study. Authorship describes the implementation. Underlying production design, marks, characters and photography remain third-party material. No distribution permission for them is represented.",
+  "runtime": "Editable geometry, shaders, canvas artwork, skeletal poses and sound are generated on device. Locally bundled CC0 scans, motion curves and a precomputed diffuse field complement the procedural assets. No character scan, episode, reference photograph, soundtrack, paid SDK, cloud service or runtime model.",
+  "evidence": "research/shots.json identifies the reference-only material. The ignored local study cache is excluded from both archives. Optional local media stays in browser memory during use.",
+  "models": [
+    {
+      "id": "SHELL",
+      "description": "Chamber, Menger-inspired skin, field arrays and collars",
+      "source": [
+        {
+          "path": "src/world/chamber.ts",
+          "bytes": 12697,
+          "sha256": "1b99703320f82c54f0a1fa721db053684fbc745e61f2d4ff8f91c6b67ffdd363"
+        },
+        {
+          "path": "src/world/plan.ts",
+          "bytes": 1434,
+          "sha256": "3d0d102fb7806460d69afc11e46ed2c63c5bb68f4968e1ddd8e3d23829b68105"
+        },
+        {
+          "path": "src/visual/foil.ts",
+          "bytes": 9663,
+          "sha256": "61f59f0ebb003ea650475b249e7c3da8b9a7a00697faaea08802fff80b6800e4"
+        }
+      ],
+      "guidedBy": [
+        "C07",
+        "C08",
+        "C02",
+        "FXU07"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "TRANSIT",
+      "description": "Capsule, asymmetric reveals, call pads, both doors and a tracking view",
+      "source": [
+        {
+          "path": "src/world/transport.ts",
+          "bytes": 14119,
+          "sha256": "09bc2790d834594074e8aee0c85a9e0d9024a03e79e2cf7d236e3f9d07ac3d85"
+        },
+        {
+          "path": "src/systems/capsule.ts",
+          "bytes": 3522,
+          "sha256": "c816b9f902ff26e545c7b0234c921e67fe658b596f04c8c483eb954360bfd694"
+        },
+        {
+          "path": "src/visual/crossing-camera.ts",
+          "bytes": 1236,
+          "sha256": "372b9fbb539ad8184c01f223a4d0abb730691ef3bb259132df0797aecf233337"
+        }
+      ],
+      "guidedBy": [
+        "POD-A",
+        "POD-B",
+        "C07",
+        "C08",
+        "C09",
+        "VP02"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "APPROACH",
+      "description": "Redwood planting, lamp toruses, bark, soil, litter, meadow and marker shaders",
+      "source": [
+        {
+          "path": "src/world/grove.ts",
+          "bytes": 95491,
+          "sha256": "cf874239f26117fcc334f037222e7df75ead54880be2aa703fb354665cc7f75c"
+        },
+        {
+          "path": "src/world/grove-materials.ts",
+          "bytes": 19637,
+          "sha256": "c0402cd82a10f1cca2284eeeddf7e9488496df65f187dcb9d90278c9a5a0e789"
+        },
+        {
+          "path": "src/world/grove-probe.ts",
+          "bytes": 5195,
+          "sha256": "5a5563ad8500f87c4449f140b599efc0133607210159ce27f605347a068c6dd3"
+        },
+        {
+          "path": "src/visual/night.ts",
+          "bytes": 6688,
+          "sha256": "58e4532774488c1ae41184bc133e41cfc0470dc177fcd10d601935b997d9d8f5"
+        }
+      ],
+      "guidedBy": [
+        "GR02",
+        "GR06",
+        "GR08",
+        "GR09",
+        "GR11",
+        "GR12"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "EXTERIOR",
+      "description": "Concrete shell, sky dome, fins, roof, apertures",
+      "source": [
+        {
+          "path": "src/world/exterior.ts",
+          "bytes": 8595,
+          "sha256": "2bfce63dede273d1a6d4cc05726da47c01a0bc8e52724fb1989e93a243bd0f10"
+        },
+        {
+          "path": "src/visual/daylight.ts",
+          "bytes": 6226,
+          "sha256": "4bed4e9787f4c5f6ca513fc19fd72f5ef0120c09e9d6b3979afb875e84ae8661"
+        }
+      ],
+      "guidedBy": [
+        "GR02",
+        "GR07",
+        "GR10"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "FOYER",
+      "description": "Decorative rosettes, threshold and invented reader interface",
+      "source": [
+        {
+          "path": "src/world/threshold.ts",
+          "bytes": 4238,
+          "sha256": "ce8ebf77541dc14921f4659b2b55b6e5be1ec45755352bf775eb59c13433b54b"
+        },
+        {
+          "path": "src/world/filigree.ts",
+          "bytes": 5792,
+          "sha256": "8932427255025eec4263a1bd555d6976e6b07b6d098c3bfc5ccd6c8f700025ba"
+        }
+      ],
+      "guidedBy": [
+        "FX27",
+        "FX33",
+        "VIS03"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "LAB",
+      "description": "Glass partitions, floor grating, equipment stands, ceiling and layout",
+      "source": [
+        {
+          "path": "src/world/layout.ts",
+          "bytes": 6682,
+          "sha256": "ce05c1391d72c83eae8384f4e868f736429b9fb936289528c1f0703f94994159"
+        },
+        {
+          "path": "src/world/laboratory.ts",
+          "bytes": 7466,
+          "sha256": "d0a96460cdcd61d610b2ef5a651e065017bf7470beee668640623ef7041bf92b"
+        },
+        {
+          "path": "src/world/stands.ts",
+          "bytes": 4066,
+          "sha256": "feb5afff207fd73d97e2b923917f6804f00317fa28c95cb84f2d482865359647"
+        },
+        {
+          "path": "src/world/interior.ts",
+          "bytes": 5493,
+          "sha256": "f0dde73b96b4f1e2a2e84044ec58e0ee6fa63ebb18c0b44ae3631c70b8c9689d"
+        },
+        {
+          "path": "src/world/well.ts",
+          "bytes": 4364,
+          "sha256": "7e2ff3a8933ee7de231c496cb65152534d9835702878a1f8efc7976ee82f07ae"
+        }
+      ],
+      "guidedBy": [
+        "MODEL10",
+        "ART13",
+        "ART14",
+        "ART15",
+        "DESK22"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "STATIONS",
+      "description": "Chairs, workstation arrays, bench, side bays, display content and scanner sample",
+      "source": [
+        {
+          "path": "src/world/furniture.ts",
+          "bytes": 25360,
+          "sha256": "6b11a5afc35a912467d676ee71dfd8a678086f5d88d0eb305c4d588af5cd058f"
+        },
+        {
+          "path": "src/world/provisions.ts",
+          "bytes": 7310,
+          "sha256": "2bdb79575b809103c5179fef411b33145bbf676d7c2c675ea9cd967259b3d184"
+        },
+        {
+          "path": "src/world/water.ts",
+          "bytes": 3706,
+          "sha256": "e8dd5baeff8337342ebfa885ba751d52556276aef82a8671bcb2d666b3c9f5ab"
+        },
+        {
+          "path": "src/systems/services.ts",
+          "bytes": 1880,
+          "sha256": "49e65794eeb4b2b492d89cc9dd442644010651449c50e929a397144b9f470292"
+        },
+        {
+          "path": "src/world/furniture-finishes.ts",
+          "bytes": 6302,
+          "sha256": "06c7533e98b867f80359b032f241ad03aac1218cfd36360db839e0cc6c720fa1"
+        },
+        {
+          "path": "src/world/furniture-forms.ts",
+          "bytes": 9696,
+          "sha256": "68786b02ebc4ed08c93d7e2b2164e864dcb2585bc12e70398d048320c3f5dd37"
+        },
+        {
+          "path": "src/world/swivel.ts",
+          "bytes": 2355,
+          "sha256": "db02f614f9b6fbc1525f3b22eff236c352fb296813f1a440a8ea7950195f3533"
+        },
+        {
+          "path": "src/systems/sweep.ts",
+          "bytes": 2373,
+          "sha256": "c36c9ed7525fad0de911a3c63713fb37a19906afa9341df2a02a2ced63ca1ba8"
+        },
+        {
+          "path": "src/ui/instruments.ts",
+          "bytes": 2849,
+          "sha256": "ea1e2aaa1b15ba23c24ee83d2dc8fc24849abf3683947b55eec640d4abc2fd50"
+        }
+      ],
+      "guidedBy": [
+        "DESK10",
+        "DESK22",
+        "SET-ROOMS",
+        "BENCH"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "INSTRUMENT",
+      "description": "Column, connector instances, inserts, plate optics, rods and shaped copper conductors",
+      "source": [
+        {
+          "path": "src/world/instrument.ts",
+          "bytes": 41169,
+          "sha256": "3ad03d21b38ac00c4f0c03b8f5583ebc88f57c33d303839ecea5a7aaf67713cc"
+        },
+        {
+          "path": "src/world/instrument-optics.ts",
+          "bytes": 14558,
+          "sha256": "859f9563c627a10609160ad882c4c46201ca9e28050343896e7d3fe69aca2a01"
+        }
+      ],
+      "guidedBy": [
+        "ART-FAB",
+        "ART11",
+        "ART12",
+        "ART13",
+        "CORE14"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "VISITOR",
+      "description": "Original adult researcher. Hand-coded skin, pose solver, hood, knit, hair, shoes and contact",
+      "source": [
+        {
+          "path": "src/visual/body-view.ts",
+          "bytes": 2619,
+          "sha256": "f08e149ab7e24f32e558baffbf6ff5d6cb64c41de7fc031d7a9080f825b7b538"
+        },
+        {
+          "path": "src/player/visitor-ao.ts",
+          "bytes": 79053,
+          "sha256": "a03af8c1ca714fbdfd730e8a1d350fec99aac708fb5336eed4dea53dbc72843c"
+        },
+        {
+          "path": "src/player/visitor-gait.ts",
+          "bytes": 9719,
+          "sha256": "17346fd354daa735598fedcb4d0028a00f1f774f0e4f77da41e472364dde2e63"
+        },
+        {
+          "path": "src/player/visitor-garments.ts",
+          "bytes": 10462,
+          "sha256": "dee357d9861c3bcb94d7a7a8aa7506e5dcc2a819ece87663efa096b0efd59894"
+        },
+        {
+          "path": "src/player/visitor-hair.ts",
+          "bytes": 8436,
+          "sha256": "6e89f1b7007038e899493da3fcc624c982461e35dc26647dcba2bb6e4ec63ed6"
+        },
+        {
+          "path": "src/player/visitor-hand.ts",
+          "bytes": 6596,
+          "sha256": "cd7054f6eed3eada67d56a1a0d89fa3b29323c62bf5082f97a560e7502076afc"
+        },
+        {
+          "path": "src/player/visitor-head.ts",
+          "bytes": 12890,
+          "sha256": "08b5b7a6f8fe2096b96f3830744c09374c896363f66c80de9e5d84004aff610f"
+        },
+        {
+          "path": "src/player/visitor-jacket.ts",
+          "bytes": 9909,
+          "sha256": "f0c4946620f902e0b4a2455aa74eb6a2d1cb43a38b459f33a1cbd300cbd97287"
+        },
+        {
+          "path": "src/player/visitor-reach.ts",
+          "bytes": 3999,
+          "sha256": "8d0b440d078bcb985f7ac7bbb1ccf2dc837672b9cc3ad21df2563a787b05b201"
+        },
+        {
+          "path": "src/player/visitor-motion.ts",
+          "bytes": 3573,
+          "sha256": "ec12c3a4b6633eef6ac68762eca749a5a2fd0a0aabc9424bbac9ef9efd5f2331"
+        },
+        {
+          "path": "src/player/visitor-pattern.ts",
+          "bytes": 22430,
+          "sha256": "2a3c9364195f8e71dacb6a5e8e94b091c07312c48ca8b3a216ec9f5056770659"
+        },
+        {
+          "path": "src/player/visitor.ts",
+          "bytes": 20138,
+          "sha256": "f7fd75bfa4cbbd1a1e3f7a95addddb6b2006b888fadc1e56b3f5127cce0e457b"
+        },
+        {
+          "path": "src/systems/seating.ts",
+          "bytes": 8656,
+          "sha256": "60ef9ca669e8d634a5b41b1ef242c38278778a07dcf9a17b33b3b6a25c32ecc8"
+        }
+      ],
+      "guidedBy": [
+        "VIS01",
+        "VIS02",
+        "VIS03"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "LIGHT",
+      "description": "Hand-authored relief field, materials, light rigs, ambient return, probes and optical passes",
+      "source": [
+        {
+          "path": "src/visual/kit.ts",
+          "bytes": 4817,
+          "sha256": "e34bea382882ab1c743b7ae62028833a353e4b1d6cb3215db4e2b28902c33dd1"
+        },
+        {
+          "path": "src/visual/finishing.ts",
+          "bytes": 7047,
+          "sha256": "493fed40f479ce9b369912a405e46ea55365a9d4b8b47c1f4d72a9cb05fb79c3"
+        },
+        {
+          "path": "src/visual/irradiance.ts",
+          "bytes": 3337,
+          "sha256": "d5dc07aff2f5a1588dc1e47a98bd000733687e856c224ed66d7e75e73fa2bd8a"
+        },
+        {
+          "path": "src/visual/materials.ts",
+          "bytes": 11447,
+          "sha256": "7071c8e0ef0765a538d97fd14ef6fad4d73f903d720f6dffcd31efa985189f35"
+        },
+        {
+          "path": "src/visual/reflection.ts",
+          "bytes": 5727,
+          "sha256": "9f37ae440ddbbc1c755d872ea78c6e95ef4723a5ef7eec8c6147f34fd99486c1"
+        },
+        {
+          "path": "src/visual/reflected-detail.ts",
+          "bytes": 2365,
+          "sha256": "8bd626affbb32801d1f730e8a09f37a5a751a4d30de8f98c421d141c48b056ed"
+        },
+        {
+          "path": "src/visual/stage.ts",
+          "bytes": 18896,
+          "sha256": "e95fec33f3056175e7eadd345db403754d2f4e9ca697995c858196e979f238a3"
+        },
+        {
+          "path": "src/visual/light-shaders.ts",
+          "bytes": 7206,
+          "sha256": "07124d90c02be45f55088cf78180ea051c4e58a4d2d7ceaa2b2d210b85d3c8c1"
+        },
+        {
+          "path": "src/visual/zones.ts",
+          "bytes": 2733,
+          "sha256": "afa161f11a4dd477ee9ba7648be825916a5a3a57448443ed579212f37b1f5bf1"
+        },
+        {
+          "path": "src/visual/local.ts",
+          "bytes": 1791,
+          "sha256": "870ce3ae2cf098d309a9416bea2ad21191ddc0f845e85b6bc16194394a93d57c"
+        },
+        {
+          "path": "src/visual/surfaces.ts",
+          "bytes": 6757,
+          "sha256": "5bf18a748e4ff30db4336538921cdb0893a97e3af367b3817cb4f32664604733"
+        },
+        {
+          "path": "src/visual/bounce.ts",
+          "bytes": 5421,
+          "sha256": "921ec843e2a5edc55f4a7ea0e058c00c9ebda60b70d75d6c2c80fd62ad4141c0"
+        },
+        {
+          "path": "src/visual/pane.ts",
+          "bytes": 7489,
+          "sha256": "18b5409ddf98e978cd9a928c95fdaf11dcc26708571ae28afe7b67b053e271d2"
+        },
+        {
+          "path": "src/visual/portals.ts",
+          "bytes": 2904,
+          "sha256": "862348f4ead5dc0facb3cabb81a2010fe3ca7e5c02b580ca469a8cbf03e7aacb"
+        },
+        {
+          "path": "src/visual/entry-volume.ts",
+          "bytes": 2299,
+          "sha256": "d4f66982fc991a9e19903d322c00dde32b8f48b0d89195ea926ceab351ec00d6"
+        },
+        {
+          "path": "src/visual/contact.ts",
+          "bytes": 5760,
+          "sha256": "37f06039df875e59465feaacaae505fb4e8b80db777dd630c32dfaa1dc4c9593"
+        }
+      ],
+      "guidedBy": [
+        "C07",
+        "C08",
+        "ART15",
+        "GR02"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "REELS",
+      "description": "Isolated pendulum scenes, reconstruction shader and timeline",
+      "source": [
+        {
+          "path": "src/systems/timeline.ts",
+          "bytes": 1354,
+          "sha256": "52045d9d2bef510b6b5c9a0de10f9c63a56bb5fdc0e023ebf71df29732300bb0"
+        },
+        {
+          "path": "src/systems/projection.ts",
+          "bytes": 4632,
+          "sha256": "8b912aff20e03d2f562c66cb7ee6e8393d1f3bdc453bd0f208ec8d56ffe9ebe3"
+        },
+        {
+          "path": "src/ui/player.ts",
+          "bytes": 3358,
+          "sha256": "71b1884d95b1f08c636c5f7f2966c9c8ab5d0aff2a09913ca278f843e07d3a20"
+        },
+        {
+          "path": "src/systems/media.ts",
+          "bytes": 4910,
+          "sha256": "eb5416ac5bef90531f1c2b9ff87374ad330b897d7765b34d763085f66bee7454"
+        },
+        {
+          "path": "src/visual/spill.ts",
+          "bytes": 2683,
+          "sha256": "b106a5202038897c2cc9b78142b3165c5466aedb7e55f00926ab119caf83cd68"
+        },
+        {
+          "path": "src/visual/reconstruction.ts",
+          "bytes": 3280,
+          "sha256": "187474c6455a4fd96072d8c3f785d8b0298c6893bc8cd2203aa1782361e915ca"
+        },
+        {
+          "path": "src/world/tabletop.ts",
+          "bytes": 20888,
+          "sha256": "44894d88bde70ebfaa43b7bd94e705383c82975cf73c9fabbca0d44020de20c1"
+        }
+      ],
+      "guidedBy": [
+        "PROJ00",
+        "PROJ01",
+        "PROJ07"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "CROSSING",
+      "description": "Optional session-only replay of the latest complete ride in a dedicated scene",
+      "source": [
+        {
+          "path": "src/systems/crossing-record.ts",
+          "bytes": 4141,
+          "sha256": "bfab31f24a7037fe4f7e7e511060f86ce007d9dc24799816c77634de0c6a8ca3"
+        },
+        {
+          "path": "src/world/crossing-film.ts",
+          "bytes": 6862,
+          "sha256": "055d9a781516e4dddf916c55802d8c3f804f983930680071fa6c772787956acb"
+        }
+      ],
+      "guidedBy": [
+        "POD-A",
+        "POD-B",
+        "C07",
+        "PROJ07"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "SOUND",
+      "description": "Seeded synthetic forest, sealed room, foot, machine, chair, pad, capsule, projector, cooler and basin sounds",
+      "source": [
+        {
+          "path": "src/systems/audio.ts",
+          "bytes": 14413,
+          "sha256": "30c92b25a7ddd0d9a8bdd0f2000a3cb21a8fe20bdc9fd0d0bc0e706ead69e4c3"
+        },
+        {
+          "path": "src/systems/audio-space.ts",
+          "bytes": 7562,
+          "sha256": "1abfff372b4890c534a621f48d8618fea35ff244434b52a4cd186ca31bc737b3"
+        },
+        {
+          "path": "src/systems/audio-samples.ts",
+          "bytes": 14105,
+          "sha256": "9f08aed1fa4af1b8649e8869acd9cdedbffa2eae461e107fad9cc349b2ee27b3"
+        }
+      ],
+      "guidedBy": [],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "TRAVERSAL",
+      "description": "Walking controller, simulation, orbit and settings",
+      "source": [
+        {
+          "path": "src/player/input.ts",
+          "bytes": 4989,
+          "sha256": "b3d3e19f042d64a2a90c7528e828a3e53880e423c597b2bbcd1a685e29cb636f"
+        },
+        {
+          "path": "src/player/physics.ts",
+          "bytes": 7216,
+          "sha256": "20651b3204df12f27ec902daf867e282ad40fe74af54818f80521a00ead8b6ae"
+        },
+        {
+          "path": "src/systems/journey.ts",
+          "bytes": 13347,
+          "sha256": "12016b70108badab603fe20662699492945e70d5032dec134608fcb4fce1a3c0"
+        },
+        {
+          "path": "src/systems/storage.ts",
+          "bytes": 1398,
+          "sha256": "b74e4c914db057f594ae37327251f9bffa6417029a21b8126fb6762c24dca904"
+        },
+        {
+          "path": "src/visual/follow.ts",
+          "bytes": 2548,
+          "sha256": "dbe6c65af2d8a51546e7361b4d4a5010f9b0dce0ec7e846e0fd6d208b8e75004"
+        }
+      ],
+      "guidedBy": [],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    },
+    {
+      "id": "SURVEY",
+      "description": "Camera fitting assumptions, model coordinates, surface probe and in-app plan",
+      "source": [
+        {
+          "path": "src/visual/cameras.ts",
+          "bytes": 8479,
+          "sha256": "3ede1a47f6137b5ec5c50e1fd08460fe1b4705b18d511bef6e36f5db23da96a1"
+        },
+        {
+          "path": "src/visual/probe.ts",
+          "bytes": 1624,
+          "sha256": "5ffff131a52992fcd7ffdd10c925cdce04b68297c456de0f0091d5eec7a07282"
+        },
+        {
+          "path": "src/visual/photograph.ts",
+          "bytes": 6030,
+          "sha256": "0460ded4ce40760f02310304f9bddeeea1bba8eb40f56decd37104dfbe9dea3a"
+        },
+        {
+          "path": "src/ui/inspection.ts",
+          "bytes": 10288,
+          "sha256": "2a94753324a9b65dac1931652048c60519007e1ce45cbe5a8777b1f8ebe4c6af"
+        },
+        {
+          "path": "src/ui/plan.ts",
+          "bytes": 4674,
+          "sha256": "4239d246f2a66e033465fc167f0e25fa4482438302df8b077691a3ee1bb20b71"
+        }
+      ],
+      "guidedBy": [
+        "MODEL10"
+      ],
+      "origin": "Local implementation. External data and material origins are listed separately."
+    }
+  ],
+  "thirdParty": [
+    {
+      "name": "three",
+      "version": "0.187.0",
+      "license": "MIT",
+      "homepage": "https://threejs.org/",
+      "notice": {
+        "path": "public/licenses/Three-MIT.txt",
+        "bytes": 1081,
+        "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      }
+    },
+    {
+      "name": "@dimforge/rapier3d-compat",
+      "version": "0.21.0",
+      "license": "Apache-2.0",
+      "homepage": "https://rapier.rs",
+      "notice": {
+        "path": "public/licenses/Rapier-Apache-2.0.txt",
+        "bytes": 11343,
+        "sha256": "4c05555705e3efde601fb1252ae48f1d63992af8a8fb8947745b7fa834e8f519"
+      }
+    },
+    {
+      "name": "@fontsource-variable/manrope",
+      "version": "5.3.2",
+      "license": "OFL-1.1",
+      "homepage": "https://fontsource.org/fonts/manrope",
+      "notice": {
+        "path": "public/licenses/Manrope.txt",
+        "bytes": 4386,
+        "sha256": "638bcd49dc65d44e9b7c427147ace7929dce7f1b51ea36c841c00c1fd500df21"
+      }
+    },
+    {
+      "name": "@fontsource/ibm-plex-mono",
+      "version": "5.3.2",
+      "license": "OFL-1.1",
+      "homepage": "https://fontsource.org/fonts/ibm-plex-mono",
+      "notice": {
+        "path": "public/licenses/IBM-Plex-Mono.txt",
+        "bytes": 5299,
+        "sha256": "23b0a9d0c6d3f140a0b77e483c5cfa6bba574325ef5cb189ed9f2fec4884533f"
+      }
+    }
+  ],
+  "motion": {
+    "id": "MOTION01",
+    "accessed": "2026-12-14",
+    "creator": "Riglet et al. (2024)",
+    "license": "CC0-1.0",
+    "rights": "distributable",
+    "url": "https://doi.org/10.6084/m9.figshare.25592865.v1",
+    "observed": "Measured overground motion averaged to two cycles. No performer likeness.",
+    "generator": {
+      "path": "scripts/visitor-gait.py",
+      "bytes": 11945,
+      "sha256": "8198c99c38fffabba658de89577ba63b7a5999a3516a6719101cca5e42bb96d3"
+    },
+    "output": {
+      "path": "src/player/visitor-gait.ts",
+      "bytes": 9719,
+      "sha256": "17346fd354daa735598fedcb4d0028a00f1f774f0e4f77da41e472364dde2e63"
+    },
+    "notes": "research/visitor-motion.md"
+  },
+  "packs": [
+    {
+      "id": "grove",
+      "license": "CC0-1.0",
+      "rights": "distributable",
+      "accessed": "2026-12-14",
+      "credits": {
+        "path": "public/grove/credits.json",
+        "bytes": 5194,
+        "sha256": "da195f3c07c0d6896fe4a51af3646db16393b908e3bb75373306caa137c53e68"
+      },
+      "generator": {
+        "path": "scripts/grove-textures.mjs",
+        "bytes": 3721,
+        "sha256": "33f792b078180567efebc3df596d2f9fbbf96d2565659e420b657cbffd41fbd8"
+      },
+      "maps": [
+        {
+          "name": "Metasequoia Bark",
+          "url": "https://polyhaven.com/a/metasequoia_bark",
+          "creators": [
+            "Charlotte Baglioni"
+          ],
+          "files": [
+            {
+              "path": "public/grove/bark-diff.webp",
+              "bytes": 1357544,
+              "sha256": "53f639e3bd7fafc6280b60ffa576431bb6904a2e217f557162f2c912a7279a7f"
+            },
+            {
+              "path": "public/grove/bark-nor_gl.webp",
+              "bytes": 570182,
+              "sha256": "b67187adb97e8646ae81a6c09976b4fef787e6d86800d770b26886f7b7068d2c"
+            },
+            {
+              "path": "public/grove/bark-arm.webp",
+              "bytes": 55034,
+              "sha256": "1f0df0c13efa79d9fa65d3e0fcc2a0c9c28c3d39cee9a35073dea10f204db3e3"
+            }
+          ]
+        },
+        {
+          "name": "Forest Ground 03",
+          "url": "https://polyhaven.com/a/forrest_ground_03",
+          "creators": [
+            "Rob Tuytel"
+          ],
+          "files": [
+            {
+              "path": "public/grove/needles-diff.webp",
+              "bytes": 2576534,
+              "sha256": "f25eb3646422ec73a449c2f089e0f02b5daedb94a9ddb31f0a382fa7ca25194a"
+            },
+            {
+              "path": "public/grove/needles-nor_gl.webp",
+              "bytes": 843844,
+              "sha256": "48cd1a997758117a32d06c48d996aa1f2e5ab3f1c59f8406cb1f6e93e6019eb0"
+            },
+            {
+              "path": "public/grove/needles-arm.webp",
+              "bytes": 84124,
+              "sha256": "d6cbbf481f445aa586b221a6cf31e613693585dba4b3570a6eb321abba03d2af"
+            }
+          ]
+        },
+        {
+          "name": "Forest Ground 06",
+          "url": "https://polyhaven.com/a/forest_ground_06",
+          "creators": [
+            "Charlotte Baglioni"
+          ],
+          "files": [
+            {
+              "path": "public/grove/trail-diff.webp",
+              "bytes": 350212,
+              "sha256": "b3499e4dbc8cd5b3b37ec8eefd478fbbcdaeb5808f98e1062b71654d6d8669af"
+            },
+            {
+              "path": "public/grove/trail-nor_gl.webp",
+              "bytes": 755918,
+              "sha256": "555773cff935d2604a7332d3ab2321b9faf0d65b98583e5c396e591b3770c56c"
+            },
+            {
+              "path": "public/grove/trail-arm.webp",
+              "bytes": 103820,
+              "sha256": "d98217a57658b25dbb65a00cbd99e551fe0712c9a28f22daadece9d379e9898f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "surfaces",
+      "license": "CC0-1.0",
+      "rights": "distributable",
+      "accessed": "2026-12-14",
+      "credits": {
+        "path": "public/surfaces/credits.json",
+        "bytes": 5192,
+        "sha256": "222792738da93f07be17274a7d54c501eb8890b5b5051d05673084699712880d"
+      },
+      "generator": {
+        "path": "scripts/surfaces.mjs",
+        "bytes": 4022,
+        "sha256": "5908ec507cfc8f2f3aea16f05f9648374881a1cec2e932f6ac0c84c315a47c09"
+      },
+      "maps": [
+        {
+          "name": "Concrete Wall 007",
+          "url": "https://polyhaven.com/a/concrete_wall_007",
+          "creators": [
+            "Charlotte Baglioni",
+            "Rico Cilliers",
+            "Dario Barresi"
+          ],
+          "files": [
+            {
+              "path": "public/surfaces/form-diff.webp",
+              "bytes": 1251574,
+              "sha256": "3e796b726e0b296d187a162b53a7c86be98329afa8a98ab33e22f93b7cb6778d"
+            },
+            {
+              "path": "public/surfaces/form-nor_gl.webp",
+              "bytes": 214620,
+              "sha256": "f7be3df2da0ef01de5349432f22dced873c0b7fe0ee309b2a17556ad77f24659"
+            },
+            {
+              "path": "public/surfaces/form-arm.webp",
+              "bytes": 31318,
+              "sha256": "39abc88965e50d59ce216732bac75461db96a8e2f123d1eb4098779496e88603"
+            }
+          ]
+        },
+        {
+          "name": "Smooth Concrete Floor",
+          "url": "https://polyhaven.com/a/smooth_concrete_floor",
+          "creators": [
+            "Dimitrios Savva"
+          ],
+          "files": [
+            {
+              "path": "public/surfaces/oxide-diff.webp",
+              "bytes": 363164,
+              "sha256": "ead0ec0be78f11a6ff98d23f3f4d15fd31e5418102ee93e69dd1660967eecaee"
+            },
+            {
+              "path": "public/surfaces/oxide-nor_gl.webp",
+              "bytes": 174146,
+              "sha256": "2c9a6821de70d579a0e2b63904e675c09da1519d5eab4f356afb545e90b58957"
+            },
+            {
+              "path": "public/surfaces/oxide-arm.webp",
+              "bytes": 22330,
+              "sha256": "d3fada63b9cbd27f85bb532b5c57650e3c9e8611eb2cce9b06c70f3ecaf5876a"
+            }
+          ]
+        },
+        {
+          "name": "Metal 049 A",
+          "url": "https://ambientcg.com/view?id=Metal049A",
+          "creators": [
+            "Lennart Demes"
+          ],
+          "files": [
+            {
+              "path": "public/surfaces/alloy-nor_gl.webp",
+              "bytes": 17014,
+              "sha256": "5e6cdc252fa652528362e1b7ebdb7cb13d02721adfca0db6e8ee98b2b71d1c44"
+            },
+            {
+              "path": "public/surfaces/alloy-rough.webp",
+              "bytes": 11068,
+              "sha256": "9efcd305bdaf17567325f66ad471203fb857f8caa1ccf2b86790fbdfa5b14544"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generated": [
+    {
+      "id": "BOUNCE",
+      "inputs": [
+        {
+          "path": "scripts/bake.ts",
+          "bytes": 7808,
+          "sha256": "747057f4644e3fa8d4e63edbd6c7b2815fb0dc8d4bcc8d2a474668b6b73b62a4"
+        },
+        {
+          "path": "scripts/trace.cpp",
+          "bytes": 9926,
+          "sha256": "a3408eb01c93dd2795aba021f51075410c849056e694eda7ab5951afe170c6f4"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "public/lighting/diffuse.bin",
+          "bytes": 1016825,
+          "sha256": "d3a554aea692245cbf1c9cb6ea936607a330c29f72fa29b33e11d57d32028eb2"
+        },
+        {
+          "path": "public/lighting/bake.json",
+          "bytes": 845,
+          "sha256": "ef80b739ad411776cc7c32dc3cebd5138d0b6948381412f2dfa562a9bb1a29ba"
+        }
+      ]
+    },
+    {
+      "id": "CLOTHING_AO",
+      "inputs": [
+        {
+          "path": "scripts/visitor-bake.mjs",
+          "bytes": 6396,
+          "sha256": "33b9df2614156b49924e8cff6ae463c37bfd45999617eff84b1a5e30216cd5e5"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "src/player/visitor-ao.ts",
+          "bytes": 79053,
+          "sha256": "a03af8c1ca714fbdfd730e8a1d350fec99aac708fb5336eed4dea53dbc72843c"
+        }
+      ]
+    },
+    {
+      "id": "ASSEMBLY",
+      "inputs": [
+        {
+          "path": "scripts/instrument.ts",
+          "bytes": 3401,
+          "sha256": "4b15576b03a1dc65d9d6d2bee21f81a7f69b131e58b5a5ad8ea1413a90f7b138"
+        },
+        {
+          "path": "scripts/plans.ts",
+          "bytes": 12653,
+          "sha256": "369d5a0b9b54a77186eedc09beef5d7e0c4fec4909da0acc6ba4ba0d4ffd0ae7"
+        }
+      ],
+      "outputs": [
+        {
+          "path": "research/instrument.json",
+          "bytes": 12159,
+          "sha256": "26767731a1f931867b576bc03134fcfe9be34754d82ff8cdda2157644548259d"
+        },
+        {
+          "path": "research/world.json",
+          "bytes": 39032,
+          "sha256": "a28dd6ee06751a43966b53d187de8b41565daebd3202bd04edbd08be6913444d"
+        },
+        {
+          "path": "research/plan.svg",
+          "bytes": 21936,
+          "sha256": "57390ec86b0ab00c0b38a7312697c7a8020b878fdf10b621ad112c57b79e8bf6"
+        },
+        {
+          "path": "research/section.svg",
+          "bytes": 51915,
+          "sha256": "e33d7585434ccd96d33320857de0c167ddb16a95f3eb31260012e0e497405c93"
+        },
+        {
+          "path": "research/adjacency.svg",
+          "bytes": 9010,
+          "sha256": "46ecda83b1065dc805191f94316cc6c5eee11f577a1fdef44b15045f55ed776f"
+        }
+      ]
+    }
+  ],
+  "graphicDesign": [
+    {
+      "path": "index.html",
+      "bytes": 15772,
+      "sha256": "76a05da4b911dd27893c4e40adf679275d56796f198a12dfabe4c3cf08f670f8"
+    },
+    {
+      "path": "src/main.ts",
+      "bytes": 975,
+      "sha256": "bdc5dd9b1889c8e716897974e33e6e9d88b1e205af38e0331352d100374f6d43"
+    },
+    {
+      "path": "src/experience.ts",
+      "bytes": 19010,
+      "sha256": "bb8521ddc74b2e838649deddd2ae992ae3e411adc80a7619b90cf5b887505b1a"
+    },
+    {
+      "path": "src/ui/dom.ts",
+      "bytes": 3438,
+      "sha256": "12d59dd6cd860ec3b4e93726bfdf0836e3dab9d1ef9dc2efdcad3def5365cad9"
+    },
+    {
+      "path": "src/ui/style.css",
+      "bytes": 18495,
+      "sha256": "a98761d10fe6e93b2bcc5047af9d3f2ad3df39c1a290eb9a13f5a3bcf9a1bac4"
+    },
+    {
+      "path": "src/ui/overlay.ts",
+      "bytes": 1567,
+      "sha256": "e0539a577b9b82f0b86bdd7852db0cbba913c2ec789df829f59b7e3ff899fdf6"
+    },
+    {
+      "path": "src/ui/settings.ts",
+      "bytes": 1771,
+      "sha256": "688aab701571d8e480a088d9e729812ee11384c943b7214e967ed4f042e3ea23"
+    },
+    {
+      "path": "src/visual/inventory.ts",
+      "bytes": 3936,
+      "sha256": "c35a0c1ce2efbdd7516c41786b1a40b73bd5329a212f1abd22d1cb718e36c620"
+    },
+    {
+      "path": "public/cube.svg",
+      "bytes": 255,
+      "sha256": "203f3b1c43902361f41632d062e3391abeb87553366c6a27d500baa82246fa81"
+    }
+  ],
+  "bundledMetadata": {
+    "path": "public/ledger.json",
+    "bytes": 40346,
+    "sha256": "535d89e3f50f43075fccf6da87f6df8f0544949414544c83cb56b733e0130bf9"
+  },
+  "machineInventory": "research/instrument.json",
+  "roomInventory": "research/world.json",
+  "visiblePartIndex": "reports/performance/assembly.json",
+  "qaOnly": {
+    "purposes": "Moving calibration dot and synthetic sine. Original local fixtures for decoder and timing tests. Excluded from the application.",
+    "generator": {
+      "path": "scripts/fixture.mjs",
+      "bytes": 836,
+      "sha256": "374174ccf16dac0f93c5377596a2f8d42da2dc32f284392d0811fdea08c1999d"
+    },
+    "files": [
+      {
+        "path": "tests/fixtures/oscillation.webm",
+        "bytes": 17249,
+        "sha256": "7119de8681720a8790eded735f3de73928f0ac80851b28251ad00d630d3be803"
+      },
+      {
+        "path": "tests/fixtures/oscillation.mp4",
+        "bytes": 18708,
+        "sha256": "a11704769d526d4bea667f150cc9b8372ee2421b3d23ce1848a0aca7f841b518"
+      }
+    ]
+  },
+  "screenshots": "Original browser renders under output/playwright. See views/manifest.json for cameras, settings, hashes and buffer sizes."
+}

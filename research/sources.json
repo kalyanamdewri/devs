@@ -1,0 +1,218 @@
+[
+  {
+    "id": "S1",
+    "creator": "Artem",
+    "type": "fabrication account and gallery",
+    "observation": "Read, assembly and installed details inspected. Counts apply to the practical object.",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S2",
+    "creator": "Adam Squires",
+    "type": "production design portfolio",
+    "observation": "The 2018 section groups finished stills with five design renders, no dimensioned survey.",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S3",
+    "creator": "Mark Digby / Interiors",
+    "type": "interview and scale models",
+    "observation": "Inspected DNEG composites, removable roof model and set photography. Practical set statement qualified by S5.",
+    "url": "https://www.intjournal.com/mark-digby",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S4",
+    "creator": "DNEG",
+    "type": "VFX project page",
+    "observation": "Hero portrait available. Sparse text, no geometry inferred from the portrait.",
+    "url": "https://www.dneg.com/our-work/devs",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S5",
+    "creator": "Ian Failes / Andrew Whitehurst",
+    "type": "VFX supervisor interview",
+    "observation": "Read projection, practical-extension and bunker sections. Includes paired plates.",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S6",
+    "creator": "Sony Pro / Rob Hardy BSC",
+    "type": "cinematography interview",
+    "observation": "Article text available via web. Direct cache returned 403. Sony Cine parallel text at S13.",
+    "url": "https://pro.sony/ue_US/insight/cinematography-stories/rob-hardy-devs-venice-case-study",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S7",
+    "creator": "FX Networks",
+    "type": "official video",
+    "observation": "Selected visible frames via in-app YouTube player, Designing the World of Devs. Minute and second read from player. No video copied.",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S8",
+    "creator": "FX Networks",
+    "type": "official video",
+    "observation": "Welcome to Devs. Web text unavailable, selected frames inspected through in-app playback. No video copied.",
+    "url": "https://www.youtube.com/watch?v=3nY_4rMBGbU",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S9",
+    "creator": "Mark Digby / Hugh Hart, The Credits",
+    "type": "production designer interview",
+    "observation": "Glass transport, tree lamps and diameter. Conflicting studio elevations excluded.",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S10",
+    "creator": "Adam Rogers / WIRED",
+    "type": "set visit and stills",
+    "observation": "Auxiliary rooms and fixtures recorded. Soundstage height is not cube height.",
+    "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S11",
+    "creator": "KQED / Miya Mizuno / FX",
+    "type": "press photography",
+    "observation": "Stills inspected, used for detail only.",
+    "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S12",
+    "creator": "Architectural Digest / Emily Zemler",
+    "type": "production design interview",
+    "observation": "Embedded keyboards, panels and design context. Fabrication totals are not geometry counts for VFX extensions.",
+    "url": "https://www.architecturaldigest.com/story/devs-fx-series-set-design",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S13",
+    "creator": "Sony Cine / Rob Hardy BSC",
+    "type": "cinematography interview",
+    "observation": "Alternate published case study and bench view.",
+    "url": "https://sony-cinematography.com/articles/alex-garland-s-devs-shot-on-sony-venice-by-rob-hardy-bsc/",
+    "accessed": "2026-12-14",
+    "rights": "reference-only"
+  },
+  {
+    "id": "S14",
+    "url": "https://tvobsessive.com/2020/03/16/devs-s1e3-is-bookended-by-two-mind-bendingly-great-scenes/",
+    "creator": "FX still via tvobsessive.com",
+    "type": "editorial still",
+    "observation": "Still inspected. No episode accessed.",
+    "rights": "reference-only",
+    "accessed": "2026-12-14"
+  },
+  {
+    "id": "S15",
+    "url": "https://www.digitalspy.com/tv/ustv/a32313543/devs-ending-explained-alex-garland/",
+    "creator": "FX still via www.digitalspy.com",
+    "type": "editorial still",
+    "observation": "Still inspected. No episode accessed.",
+    "rights": "reference-only",
+    "accessed": "2026-12-14"
+  },
+  {
+    "id": "S16",
+    "url": "https://ca.news.yahoo.com/devs-rob-hardy-cinematography-brought-175942390.html",
+    "creator": "FX still via ca.news.yahoo.com",
+    "type": "editorial still",
+    "observation": "Still inspected. No episode accessed.",
+    "rights": "reference-only",
+    "accessed": "2026-12-14"
+  },
+  {
+    "id": "S17",
+    "url": "https://www.quantaneo.fr/Devs--une-mini-serie-qui-tourne-autour-de-l-informatique-quantique_a344.html",
+    "creator": "FX still via www.quantaneo.fr",
+    "type": "editorial still",
+    "observation": "Still inspected. No episode accessed.",
+    "rights": "reference-only",
+    "accessed": "2026-12-14"
+  },
+  {
+    "id": "S18",
+    "url": "https://www.domusweb.it/it/notizie/gallery/2020/05/12/devs-racconta-una-silicon-valley-che-si-nasconde-in-pieno-giorno.html",
+    "creator": "FX still via www.domusweb.it",
+    "type": "editorial still",
+    "observation": "Still inspected. No episode accessed.",
+    "rights": "reference-only",
+    "accessed": "2026-12-14"
+  },
+  {
+    "id": "GRS1",
+    "url": "https://www.inverse.com/entertainment/devs-episode-1-recap-explained-ending-spoilers-computer",
+    "creator": "FX, via Inverse",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "rights": "reference-only",
+    "observation": "Inspected as reference for GROVE."
+  },
+  {
+    "id": "GRS2",
+    "url": "https://jackbandy.medium.com/to-understand-alex-garlands-devs-you-need-the-both-and-principle-88fc3cf3791a",
+    "creator": "FX, reproduced by Jack Bandy",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "rights": "reference-only",
+    "observation": "Inspected as reference for GROVE, BUNKER."
+  },
+  {
+    "id": "GRS3",
+    "url": "https://aster.hn/side_projects/embedded_eng/mmwave_presence_detection",
+    "creator": "FX, screen still via aster.hn",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "rights": "reference-only",
+    "observation": "Inspected as reference for GROVE."
+  },
+  {
+    "id": "GRS5",
+    "url": "https://www.inverse.com/entertainment/devs-theories-title-meaning-deus",
+    "creator": "FX, via Inverse",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "rights": "reference-only",
+    "observation": "Inspected as reference for GROVE, BUNKER."
+  },
+  {
+    "id": "GRS6",
+    "url": "https://m.imdb.com/title/tt8888568/characters/nm0644406/",
+    "creator": "FX, still via IMDb",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "rights": "reference-only",
+    "observation": "Inspected as reference for GROVE."
+  },
+  {
+    "id": "SV3",
+    "url": "https://gizmodo.com/alex-garlands-tech-horror-series-devs-series-drops-an-e-1840905404",
+    "creator": "FX, via Gizmodo",
+    "accessed": "2026-12-14",
+    "type": "press still",
+    "rights": "reference-only",
+    "observation": "Inspected as reference for VISITOR."
+  }
+]

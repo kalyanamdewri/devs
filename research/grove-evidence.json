@@ -1,0 +1,258 @@
+[
+  {
+    "id": "GR01",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "FX / DNEG, via Ian Failes",
+    "accessed": "2026-12-14",
+    "type": "original photography plate",
+    "image": "devs101_016_1025_1scan-copy.jpg",
+    "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/devs101_016_1025_1scan-copy.jpg?resize=1170%2C588&ssl=1",
+    "local": "local-reference/grove/GR01.jpg",
+    "timecode": null,
+    "observation": "In a dry clearing the practical entrance stands at the end of a narrow pale worn track, with slender upright posts on both sides. Large trees edge right and left. Low blue flats run across the ground outside the portal.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same camera as GR02. Equipment, temporary site vehicles and screens excluded. The posts and shadows are altered in the final."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1170,
+      588
+    ],
+    "sha256": "0847d0dc1573b34ba69633c710b58a58dbd808c05a9b7d99ff587fe33af5eb84"
+  },
+  {
+    "id": "GR02",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "DNEG / FX, via Ian Failes",
+    "accessed": "2026-12-14",
+    "type": "finished VFX still",
+    "image": "devs101_016_1025_comp-copy.jpg",
+    "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/devs101_016_1025_comp-copy.jpg?resize=1170%2C585&ssl=1",
+    "local": "local-reference/grove/GR02.jpg",
+    "timecode": null,
+    "observation": "High frontal view. Tawny meadow meets concrete. Thin track passes staggered gold posts. Buttresses in two pairs and splayed side profiles frame a stepped, shadowed rectangular reveal with a smaller bright central door. The upper face has parallel raised strips. A slender spine rises beyond a glossy roof.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Replaces an earlier animated metal-panel concept. The larger S3 copy of the same shot is excluded from the view count."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1170,
+      585
+    ],
+    "sha256": "465ef7f6783c7ec3daf1c61b59a8173bad0a88bd5fe59dbb3dc9ee1945498ec8"
+  },
+  {
+    "id": "GR06",
+    "sourceId": "GRS1",
+    "url": "https://www.inverse.com/entertainment/devs-episode-1-recap-explained-ending-spoilers-computer",
+    "creator": "FX, via Inverse",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "b0a7e7ea-270b-432b-9bdd-9fd62ed3d599-devs_101_1233-copy.jpg",
+    "imageUrl": "https://imgix.bustle.com/uploads/image/2020/3/5/b0a7e7ea-270b-432b-9bdd-9fd62ed3d599-devs_101_1233-copy.jpg",
+    "local": "local-reference/grove/T0.jpg",
+    "timecode": null,
+    "observation": "Rectilinear pillars amid backlit wild oats. Highly polished faces disturb reflections into wavering highlights, with a broad pale ground reflection and an irregular dark tree band. Tops appear flat. Flattened straw partly obscures the dirt at foot level.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Oblique perspective exaggerates the near posts. Absolute heights, post section, and entity count are uncertain."
+    ],
+    "rights": "reference-only",
+    "size": [
+      3000,
+      2000
+    ],
+    "sha256": "e15360a3dc4996831eed798af46ea6a84901e03f7dbbe08cb5c387bd4316c9a8"
+  },
+  {
+    "id": "GR07",
+    "sourceId": "GRS2",
+    "url": "https://jackbandy.medium.com/to-understand-alex-garlands-devs-you-need-the-both-and-principle-88fc3cf3791a",
+    "creator": "FX, reproduced by Jack Bandy",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "1*gHgS1_hGXyavQa417d9j4Q.png",
+    "imageUrl": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AgHgS1_hGXyavQa417d9j4Q.png",
+    "local": "local-reference/grove/T1.jpg",
+    "timecode": null,
+    "observation": "Rear. Broad glossy roof, centered projecting spine and dark circular recess below a narrow round-ended slot. Buttresses bracket the slab. Distant trees form a densely irregular skyline.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "medium",
+    "range": null,
+    "conflicts": [
+      "The portal at the front cannot be inferred from this reverse view. Glare hides roof material. Original timestamp unavailable."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1400,
+      691
+    ],
+    "sha256": "7bc22eb2ea634199d50a3362be1d2f2b24ac06eda825841c581b1c8cfaa976aa"
+  },
+  {
+    "id": "GR08",
+    "sourceId": "GRS3",
+    "url": "https://aster.hn/side_projects/embedded_eng/mmwave_presence_detection",
+    "creator": "FX, screen still via aster.hn",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "devs_lights.jpeg",
+    "imageUrl": "https://aster.hn/side_projects/embedded_eng/devs_lights.jpeg",
+    "local": "local-reference/grove/T2.jpg",
+    "timecode": null,
+    "observation": "Low daytime view between trees. Solid pale warm rings with dark top portions disappear behind trunks. Floor is mostly dry red debris and a trodden path. Evergreen saplings rise beside the track. Distant canopy is cool and much darker.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "medium",
+    "range": null,
+    "conflicts": [
+      "Original timestamp unavailable. Centerlines and distances under the trees cannot be fitted from a single angle."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1280,
+      640
+    ],
+    "sha256": "c02b594a0eb3a7665b074911a20fe3c4f9f17882bc8e1efeabf2c24fb4876fd9"
+  },
+  {
+    "id": "GR09",
+    "sourceId": "S12",
+    "url": "https://www.architecturaldigest.com/story/devs-fx-series-set-design",
+    "creator": "Miya Mizuno / FX, via Architectural Digest",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_079.jpg",
+    "imageUrl": "https://media.architecturaldigest.com/photos/5e46d392952b9f00095593c0/16%3A9/w_1280%2Cc_limit/DEVS_079.jpg",
+    "local": "local-reference/grove/T4.jpg",
+    "timecode": null,
+    "observation": "Raking view of horizontal ring lights mounted around redwood trunks. Amber light falls across fissured bark below the rings and catches fine branches on the understory. Needles form mounds at the flared trunk bases. Branch litter lies over sloping ground.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Motion blur and long exposure broaden the left lights. Ring diameters and mounting heights are not specified."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "08267c8997524b31cb74af776f2cd8ffaa96c4464ee0755f481ecb7a34005161"
+  },
+  {
+    "id": "GR10",
+    "sourceId": "GRS5",
+    "url": "https://www.inverse.com/entertainment/devs-theories-title-meaning-deus",
+    "creator": "FX, via Inverse",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "6e3936a7-4c79-4c1a-bf99-2cbb9e9ce3e7-screen-shot-2020-03-10-at-10509-pm.png",
+    "imageUrl": "https://imgix.bustle.com/uploads/image/2020/3/10/6e3936a7-4c79-4c1a-bf99-2cbb9e9ce3e7-screen-shot-2020-03-10-at-10509-pm.png",
+    "local": "local-reference/grove/T5.jpg",
+    "timecode": null,
+    "observation": "Rear three-quarter view. Central slab projects over the green-gray specular roof. Narrow wedge-like side ribs sit between larger buttresses. Denser forward ribs indicate the outer canopy. Woodland wraps the clearing beyond the bunker.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Interpretation of the roof as a water surface is unconfirmed. The side profile is foreshortened."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2554,
+      1246
+    ],
+    "sha256": "dccc810a31b9b56603a26a132f16a9f9bc67fbfe6537b6928b26a5d1c1784b87"
+  },
+  {
+    "id": "GR11",
+    "sourceId": "GRS6",
+    "url": "https://m.imdb.com/title/tt8888568/characters/nm0644406/",
+    "creator": "FX, still via IMDb",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "MV5BOWYyOWViNmEtYTNhYi00ODllLTk1NmMtZWVkZWU3YjFkNzJkXkEyXkFqcGc@._V1_.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BOWYyOWViNmEtYTNhYi00ODllLTk1NmMtZWVkZWU3YjFkNzJkXkEyXkFqcGc%40._V1_.jpg",
+    "local": "local-reference/grove/T8.jpg",
+    "timecode": null,
+    "observation": "Night view along the path. Staggered rings emit soft warm localized light. Tree trunks above those fixtures are nearly invisible. Central ground remains comparatively dark. A bank rises at the left.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "medium",
+    "range": null,
+    "conflicts": [
+      "Distinct time-of-day treatment. This study uses a daylight approach. No episode playback or timestamp is implied."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "981d5af62f9ddcbb34d162228db2a58f4afa27dfb46174fb1adeee1b2119aaac"
+  },
+  {
+    "id": "GR12",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Raymond Liu / FX, via The Credits",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_254-copy-1024x563.jpg",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DEVS_254-copy-1024x563.jpg",
+    "local": "local-reference/grove/R0.jpg",
+    "timecode": null,
+    "observation": "Rear oblique night view across descending ground. Only some trees are ringed. Each lamp picks out a narrow pool below, while saplings catch stronger yellow-green accents. Broad reddish shadows cover the foreground.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Practical-light photo. Fixture mounting hardware, exact layout and heights remain uncertain."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1024,
+      563
+    ],
+    "sha256": "5aa32f33929d413bd08d9996cc7f249fbdbb904edae736aa458331b59f416b53"
+  }
+]

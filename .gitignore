@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.DS_Store
+research/local-reference/
+.venv/
+test-results/
+playwright-report/
+output/playwright/scratch/
+*.log
+release/
+output/playwright/checkpoints/
+
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,221 @@
+{
+  "staticBuild": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "sha256": "ce9f65a018ab455ef1ad9cddf6c30d37a0df166accc0526af512f880a525be06",
+  "browser": "160.0.8195.19",
+  "tolerance": {
+    "channelStep": 12,
+    "areaFraction": 0.001,
+    "mean": 0.25
+  },
+  "method": "Matched frozen renders from the same Chromium worker. Measures RGB differences due to packaging only.",
+  "results": [
+    {
+      "id": "cover",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        1280,
+        720
+      ],
+      "frame": 0,
+      "camera": [
+        -16.6,
+        2.22,
+        15.63
+      ],
+      "draws": 363,
+      "triangles": 683246,
+      "staticPNG": "921166942aba9f1735b51ef83c5d3e297d288323c04e295b515bbbeb898e2529",
+      "standalonePNG": "261adc80b300c16818c5781a062f69a8f8fa257243a5adf5991308de1680c0f6",
+      "width": 1280,
+      "height": 720,
+      "peak": 4,
+      "changed": 13,
+      "beyond": 0,
+      "mean": 0.000012297453703703704,
+      "ok": true
+    },
+    {
+      "id": "compact",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        390,
+        844
+      ],
+      "frame": 0,
+      "camera": [
+        -16.16,
+        2.02,
+        14.94
+      ],
+      "draws": 151,
+      "triangles": 492678,
+      "staticPNG": "dbd2c2c785e96d6c17070f59fbc9767dcde6f50c62e6b8f131b22a304737ef06",
+      "standalonePNG": "638ee78e0e05f693127c1ba0c62c5f9c14a126150d46d7418e7d8a526cb3d889",
+      "width": 390,
+      "height": 844,
+      "peak": 5,
+      "changed": 14,
+      "beyond": 0,
+      "mean": 0.00005974804553003605,
+      "ok": true
+    },
+    {
+      "id": "forest",
+      "quality": "Low",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        831,
+        468
+      ],
+      "frame": 0,
+      "camera": [
+        0,
+        1.58,
+        83.5
+      ],
+      "draws": 500,
+      "triangles": 580803,
+      "staticPNG": "b470eff5ce32ea06c722542fb11b22fd02e82b07c4176f96ffa4f0252a78d004",
+      "standalonePNG": "b470eff5ce32ea06c722542fb11b22fd02e82b07c4176f96ffa4f0252a78d004",
+      "width": 1080,
+      "height": 608,
+      "peak": 0,
+      "changed": 0,
+      "beyond": 0,
+      "mean": 0,
+      "ok": true
+    },
+    {
+      "id": "nocturne",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        1080,
+        608
+      ],
+      "frame": 0,
+      "camera": [
+        0.56,
+        1.57,
+        76.4
+      ],
+      "draws": 90,
+      "triangles": 546854,
+      "staticPNG": "78c8c9e3f03de14f3ca734e51047c1d6de8fe0e279086f286e36b47d6cfd8007",
+      "standalonePNG": "78c8c9e3f03de14f3ca734e51047c1d6de8fe0e279086f286e36b47d6cfd8007",
+      "width": 1080,
+      "height": 608,
+      "peak": 0,
+      "changed": 0,
+      "beyond": 0,
+      "mean": 0,
+      "ok": true
+    },
+    {
+      "id": "traverse",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        1080,
+        540
+      ],
+      "frame": 0,
+      "camera": [
+        13.76,
+        1.98,
+        13.93
+      ],
+      "draws": 327,
+      "triangles": 473924,
+      "staticPNG": "96b9d3f23533fc5c7858280fa7583c77b1ad372a105350be37450ee087508b14",
+      "standalonePNG": "199cce999a4563d2cac169215b97b13c0fa93622e16013a0026f4a021d3a246b",
+      "width": 1080,
+      "height": 540,
+      "peak": 3,
+      "changed": 15,
+      "beyond": 0,
+      "mean": 0.000021719250114311843,
+      "ok": true
+    },
+    {
+      "id": "corner",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        1080,
+        720
+      ],
+      "frame": 0,
+      "camera": [
+        2.43,
+        1.644,
+        6.681
+      ],
+      "draws": 702,
+      "triangles": 1121192,
+      "staticPNG": "f333c43725217df9bdf5ffc5c57711e9cb79566b2c6ed01060de6da240db407f",
+      "standalonePNG": "cb883041ff8f8ef48a46f2389cd1dd8b741a11b1e12859da94b9613e393f12ce",
+      "width": 1080,
+      "height": 720,
+      "peak": 1,
+      "changed": 9,
+      "beyond": 0,
+      "mean": 0.0000051440329218107,
+      "ok": true
+    },
+    {
+      "id": "wiring",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        1080,
+        720
+      ],
+      "frame": 0,
+      "camera": [
+        -0.84,
+        1.49,
+        -1.4
+      ],
+      "draws": 802,
+      "triangles": 1942231,
+      "staticPNG": "d61de52eef8c285b74680f5e605928133e607fa4c15af23e52ee44a31e5570b8",
+      "standalonePNG": "fcb6a7464ec800344f1ef1610de2fb42b1553952807d32cbc06f67506449adbe",
+      "width": 1080,
+      "height": 720,
+      "peak": 4,
+      "changed": 21,
+      "beyond": 0,
+      "mean": 0.0000360082304526749,
+      "ok": true
+    },
+    {
+      "id": "projection",
+      "quality": "High",
+      "renderer": "ANGLE Metal",
+      "buffer": [
+        1080,
+        540
+      ],
+      "frame": 155,
+      "camera": [
+        6.56,
+        1.11,
+        -3.59
+      ],
+      "draws": 132,
+      "triangles": 193456,
+      "staticPNG": "892c4cd83894369bf3210675882bed6c9fdede18eb3f818d0e7d1d05d6ada27a",
+      "standalonePNG": "892c4cd83894369bf3210675882bed6c9fdede18eb3f818d0e7d1d05d6ada27a",
+      "width": 1080,
+      "height": 540,
+      "peak": 0,
+      "changed": 0,
+      "beyond": 0,
+      "mean": 0,
+      "ok": true
+    }
+  ]
+}

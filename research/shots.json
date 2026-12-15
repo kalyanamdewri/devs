@@ -1,0 +1,2169 @@
+[
+  {
+    "id": "CON1",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "design render",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE",
+      "CHAMBER"
+    ],
+    "observation": "Whole elevation. Three visible scales, a large central void, secondary and small squares.",
+    "conflicts": [
+      "Pale grey mass and rectilinear chamber tiles superseded by C07."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_RENDER5_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586612328028-CVPBHX2GOO5JG0PTIZMY/DEVS_RENDER5_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "local": "local-reference/s2-01.img",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "83749a2f293cc16a74db2cc4f6cf45348d772fc4cdfcd933d1b581d278e9f940",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "CON2",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "design render",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE",
+      "DOCK-I"
+    ],
+    "observation": "Central collar projects from glass centre between punctured returns.",
+    "conflicts": [
+      "Concept door proportions and figure are unreliable anchors."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_RENDER3_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586608266814-8NAAY044FUK3PMBYLE4Q/DEVS_RENDER3_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "local": "local-reference/s2-02.img",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "481aea9ed6519f360c3e28ffd022405e0587f484a47ae772ff3abd36462e127d",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "CON3",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "design render",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "POD",
+      "CHAMBER"
+    ],
+    "observation": "Opposing portals perpendicular to one horizontal crossing, formed metallic panels and panel joints.",
+    "conflicts": [
+      "Mounted handrails differ from C09."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_RENDER1_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586608262685-O7MOK9ZFQV7KK6LOMYCO/DEVS_RENDER1_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "local": "local-reference/s2-03.img",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "ae184dfa50c24739fed0b4636ec27a892c09cca98ef6866160a4a12c4871a9a9",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "CON4",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "design render",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "DESKS",
+      "LAB"
+    ],
+    "observation": "Longitudinal work bank behind an extended partition, repeated casters.",
+    "conflicts": [
+      "Finished DESK22 shows full fixed monitors, dark floor and grid."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_RENDER2_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586608261959-BJTIX8ZQSX3P9OTYYDAJ/DEVS_RENDER2_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "local": "local-reference/s2-04.img",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "a48210f5d3e83289f45e3cbae5de5dd97aca97bd8a410c2109928c5a4e984b47",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "CON5",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "design render",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "WELL",
+      "INSTRUMENT"
+    ],
+    "observation": "Internal glass door frames and square grid around a central shaft.",
+    "conflicts": [
+      "Replace concept machine and inverted white floor scheme per ART15."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_RENDER4_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586611529342-C8UR0O942WDVN22YRYVM/DEVS_RENDER4_ADAM+SQUIRES_ART+DIRECTOR_2020.jpg",
+    "local": "local-reference/s2-05.img",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "a713e1cbf272496053ddc7a8a140710dec485766a7891c58f8aafb3916fe102c",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "DESK22",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "DESKS",
+      "LAB",
+      "STANDS",
+      "WELL"
+    ],
+    "observation": "Seamed dark reflective floor, gridded soffit, bolt-down monitor legs, aluminium frames, rows of five-spoke black chairs, low perimeter strip. Red post at glass corner. In the right-hand crop (x 1834–2488, y 517–977), six sloping housings stand above narrow frames, with two groups of three and a lower crossbar. Two separate low rectangular frames are visible under the small openings at the far end of the aisle. Chair bases project beyond the desk edge while the fronts of the seats tuck under.",
+    "conflicts": [
+      "Desk count obscured by overlap. Facing screens appear to alternate the same way in ART15 despite a change in viewing side. Reflection, dressing or different desks could account for the change."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_SET_022.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586608363813-MHQ1M792IBYDFOLVB28R/DEVS_SET_022.jpg",
+    "local": "local-reference/s2-06.img",
+    "size": [
+      2500,
+      1668
+    ],
+    "sha256": "ec15616cba715745bfebb278b0d3eb0749b5ca42719d3f8023463efe4e7856a4",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "POD-A",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "POD",
+      "DOCK-I"
+    ],
+    "observation": "Near inner dock with dark underside, tapered door cheek, thin platform and two transparent sides. Small warm square line below office.",
+    "conflicts": [
+      "Laterally cropped Squires still."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs-hulu.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586608359662-XA2PVO9W9OQ6XQ33VU81/devs-hulu.jpg",
+    "local": "local-reference/s2-08.img",
+    "size": [
+      2500,
+      1242
+    ],
+    "sha256": "b7a5460570e8db7bb8567cac8ffed5bcd755dbd7ef683145c24833e50355d3b2",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "POD-B",
+    "sourceId": "S2",
+    "url": "https://www.adamsquires.co.uk/drawings",
+    "creator": "Adam Squires",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "POD",
+      "DOCK-O"
+    ],
+    "observation": "Outer side of the trip. Broad divided lintel lights, paired thresholds, red foot indicators and rosette through fixed portal.",
+    "conflicts": [
+      "Web image lower resolution."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs-hulu2.png",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/54212847e4b09b4760c656f9/1586608363158-FWI8FTHTT8KKELSW547N/devs-hulu2.png",
+    "local": "local-reference/s2-09.img",
+    "size": [
+      800,
+      518
+    ],
+    "sha256": "26ade465149c8facdd61a68fd712b638c324a7e9a4508c5f733a1a67674a254f",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "C02",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / DNEG",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "CUBE"
+    ],
+    "observation": "Diagonal wide showing belt lights above and below office quarter, glass bands and relief on every surrounding surface.",
+    "conflicts": [
+      "Braced spanning structure belongs to a different transit state. It is not the ordinary travelling pod."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs108_064_8200_comp.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1590634246516-4XCQ58CXF33MHMMV31DV/devs108_064_8200_comp.jpg",
+    "local": "local-reference/s3-02.img",
+    "size": [
+      2500,
+      1250
+    ],
+    "sha256": "12a9e7dc6bae766e1eafd0a01660e564c081f3606238bdeb246c8a6334a4f1e6",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "C06",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / DNEG",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "observation": "Setting sun over side ribs, wooded rim of clearing and bright reflective top.",
+    "conflicts": [
+      "Golden hour differs from GR02."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs106_031_6010_comp.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1590634433923-QTHXLS811L817YY7UPQE/devs106_031_6010_comp.jpg",
+    "local": "local-reference/s3-06.img",
+    "size": [
+      2500,
+      1250
+    ],
+    "sha256": "53579032d43c4199cd824db1129347f5448b62f438c0282fe4c4bb04f43c91eb",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "C07",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / DNEG",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "POD",
+      "CUBE"
+    ],
+    "observation": "Side elevation. Top-lit scallops fall to near black below. Mid-air cabin through glass, thick end cheeks. Multiple inset sizes on charcoal.",
+    "conflicts": [
+      "Lens compression changes apparent gap."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs104_005_4010_comp.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1590634468553-L29Z1T8KOZTTGKJFS52N/devs104_005_4010_comp.jpg",
+    "local": "local-reference/s3-07.img",
+    "size": [
+      2500,
+      1250
+    ],
+    "sha256": "70fe195552d80eb5da47c139217b06b85884e3f94b001a7cae6f8129566ae7aa",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "C08",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / DNEG",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE",
+      "DOCK-I",
+      "LAB"
+    ],
+    "observation": "Frontal white-gold centre with two glass leaves and visible centre seam. Side windows align to the apparatus, dark mechanical recesses above and below.",
+    "conflicts": [
+      "Screen image, no physical scale marked."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs108_013_8205_comp.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1590634489666-1LY7990QAENZEMDMV83V/devs108_013_8205_comp.jpg",
+    "local": "local-reference/s3-08.img",
+    "size": [
+      2500,
+      1250
+    ],
+    "sha256": "20621b86ce578fdc1d66b75119b0042e791118542cd5a9c3376e7bf6e3a39d53",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "C09",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / DNEG",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "POD",
+      "DOCK-O",
+      "THRESHOLD"
+    ],
+    "observation": "Looking outward through layered sliding glass, through a vented return and small side displays. No large interior handrail.",
+    "conflicts": [
+      "Axis and depth inferred from wall behind portal."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "O_101_023_1060_comp_v006.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1590634527711-TNMACH9OB1ZQC7BD8H4O/O_101_023_1060_comp_v006.jpg",
+    "local": "local-reference/s3-09.img",
+    "size": [
+      2048,
+      1024
+    ],
+    "sha256": "20337e778159df80cd7d20358b31cb98f9f611db1a956fa2c7d48032ad44abd3",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "MODEL10",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / Miya Mizuno",
+    "type": "scale model photograph",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "LAB",
+      "DESKS",
+      "WELL",
+      "PROJECTOR",
+      "SERVICES",
+      "SCANNER"
+    ],
+    "observation": "Roofless model. Nine bays, long workstation bank, closed corner, square gridded core, clipped corner and curved partition. A loose capsule form sits to the right.",
+    "conflicts": [
+      "Model orientation, room use and final interior divisions need interpretation."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DSC09283.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1589674440935-X6MC9CGNW76Z4GLR0MX0/DSC09283.jpg",
+    "local": "local-reference/s3-10.img",
+    "size": [
+      2000,
+      1334
+    ],
+    "sha256": "7f921a94e0db510aa7eb4b2e30742668d7c9f288c87f3d5ffb9c720a16d973d8",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "MODEL11",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / Miya Mizuno",
+    "type": "scale model photograph",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "CUBE"
+    ],
+    "observation": "Visible clearance around a square mass with size hierarchy 1/3, 1/9 and 1/27.",
+    "conflicts": [
+      "Clear model supports and printed solid centre omitted."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DSC09280.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1589674422203-PR6BADTSIM4FX5HJCYEO/DSC09280.jpg",
+    "local": "local-reference/s3-11.img",
+    "size": [
+      2000,
+      1334
+    ],
+    "sha256": "59ad1e4cd77c2c1c4baae1b5fc9fb082a24747f0cd5f61502376133df0fe0719",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "MODEL12",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / Miya Mizuno",
+    "type": "scale model photograph",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "GROVE"
+    ],
+    "observation": "Staggered gold posts, square sections around a worn path in the physical approach study.",
+    "conflicts": [
+      "View is a mock-up. GR02 and FX05 take priority."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DSC09328.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1589674457491-GRT2BUHIN9GOQ4L7TRKA/DSC09328.jpg",
+    "local": "local-reference/s3-12.img",
+    "size": [
+      2000,
+      1334
+    ],
+    "sha256": "dd16fbf4715c09b56411e9c7e4997b27b1fde228785cad8a87b3c411fd944b7c",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "DOCK15",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / Miya Mizuno",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "POD",
+      "DOCK-O",
+      "THRESHOLD"
+    ],
+    "observation": "Low reverse. Red lighting state, two small bright buttons on overhead soffit, glass seams and blue control plates on each side.",
+    "conflicts": [
+      "Red is situational. Warm default follows C09."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DSC00096.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1589674674825-G3BVP3DVF9I6EUG3J0V2/DSC00096.jpg",
+    "local": "local-reference/s3-15.img",
+    "size": [
+      2000,
+      1334
+    ],
+    "sha256": "3a2634ba8e7300966a216472a1e7a3442e5841db6a7bb6e917d25eed86455549",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "DG01",
+    "sourceId": "S4",
+    "url": "https://www.dneg.com/our-work/devs",
+    "creator": "DNEG",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "VISITOR"
+    ],
+    "observation": "Alternate light knit outfit. Scaled furniture out of focus behind the subject.",
+    "conflicts": [
+      "Different costume from selected VIS01–03. No likeness transferred."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs2_50_50.jpeg",
+    "imageUrl": "https://www.dneg.com/_next/image?url=https%3A%2F%2Fimages.ctfassets.net%2F3sjsytt3tkv5%2F7038FqoPVkI5618ANahFv3%2Fd96206768302846b8c53e54a956bc6fc%2Fdevs2_50_50.jpeg&w=3840&q=75",
+    "local": "local-reference/s4-00.img",
+    "size": [
+      1500,
+      1000
+    ],
+    "sha256": "aeb4fdcdd254d94e007299ab6bea180d45b202b4ee699236b6a9052483fd3e2a",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "VP02",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "Ian Failes / Andrew Whitehurst",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "POD"
+    ],
+    "observation": "Mid-crossing two-occupant side view. Bright lintels face each other, wafer-thin deck, outer sill raked.",
+    "conflicts": [
+      "Distinct position from POD-A and C07."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "Devs-featured.jpg",
+    "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/Devs-featured.jpg?fit=1200%2C602&ssl=1",
+    "local": "local-reference/s5-02.img",
+    "size": [
+      1200,
+      602
+    ],
+    "sha256": "98873a1798743213094c211522463c748808312ba211f6a9d662158f5cddcd50",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "VP03",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "Ian Failes / Andrew Whitehurst",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "POD",
+      "DOCK-I"
+    ],
+    "observation": "Stage view opposite VP02. Dark beveled outer face slopes, open top access, red illumination.",
+    "conflicts": [
+      "Omit stage lifts, trusses and dolly."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "Devs_cube.jpeg",
+    "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/Devs_cube.jpeg?resize=828%2C551&ssl=1",
+    "local": "local-reference/s5-03.img",
+    "size": [
+      828,
+      551
+    ],
+    "sha256": "4b188a58285adf2a1f845e7afa35a2b989b75b638911fb5d9ddef532a0345fa9",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "CORE14",
+    "sourceId": "S10",
+    "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
+    "creator": "Adam Rogers / WIRED",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "WELL",
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "observation": "Midsection front. Loop bridges, centre spindle and fine radiating runs against a highly reflective transparent wall.",
+    "conflicts": [
+      "Bottom and top cropped."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "Backchannel-DEVS_SET_014.jpg",
+    "imageUrl": "https://media.wired.com/photos/5e5ede941e06690008353d15/master/w_1600%2Cc_limit/Backchannel-DEVS_SET_014.jpg",
+    "local": "local-reference/s10-08.img",
+    "size": [
+      1600,
+      1067
+    ],
+    "sha256": "1a9af74443a4d19c077d619cfdc6c6f884293e06e548f3b0d481734eb9d46105",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "FX05",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "GROVE"
+    ],
+    "observation": "Gold posts mirror the treeline with wavering edges among straw-coloured grasses.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:05",
+    "image": "rpy8eaz23e4 @ 00:05",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "FX27",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "BUNKER",
+      "TERMINAL"
+    ],
+    "observation": "Single rectangular pale display with green spill under screen mounted on narrow central support. No real scan is represented.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:27",
+    "image": "rpy8eaz23e4 @ 00:27",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "FX30",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "BUNKER"
+    ],
+    "observation": "Tallest block behind parallel ribs, roof spine and stepped recess at path end.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:30",
+    "image": "rpy8eaz23e4 @ 00:30",
+    "variantOf": "GR02",
+    "counted": false
+  },
+  {
+    "id": "FX33",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "THRESHOLD",
+      "DOCK-O",
+      "POD"
+    ],
+    "observation": "Circular filigree lamps and small blue controls mirror about the corridor axis. Dark centre seam through many sheets of glass.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:33",
+    "image": "rpy8eaz23e4 @ 00:33",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "FX35",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "THRESHOLD"
+    ],
+    "observation": "Wider position reveals central annulus and smaller circular elements around the edges.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:35",
+    "image": "rpy8eaz23e4 @ 00:35",
+    "variantOf": "FX33",
+    "counted": false
+  },
+  {
+    "id": "FX38",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "LAB",
+      "WELL"
+    ],
+    "observation": "Reverse from apparatus across the light at the far hall, glossy floor and clear glazing.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:38",
+    "image": "rpy8eaz23e4 @ 00:38",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "FX47",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE"
+    ],
+    "observation": "Production construction behind a partially clad facade. Supports excluded.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:47",
+    "image": "rpy8eaz23e4 @ 00:47",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "FX61",
+    "sourceId": "S7",
+    "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE",
+      "DESKS"
+    ],
+    "observation": "Practical mid-level corner. Small punched squares, middle aperture with projecting angled lip and dense luminous inlays.",
+    "conflicts": [
+      "Selected frame only. Player timing rounded to seconds."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "01:01",
+    "image": "rpy8eaz23e4 @ 01:01",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "FXU07",
+    "sourceId": "S8",
+    "url": "https://www.youtube.com/watch?v=3nY_4rMBGbU",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "CUBE"
+    ],
+    "observation": "Low angle on underside. Amber peripheral pads, white concentric nodes, central raised floor plate and repeat across surrounding base.",
+    "conflicts": [
+      "Apparent number of far fixtures changes with occlusion."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:07",
+    "image": "3nY_4rMBGbU @ 00:07",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "FXU10",
+    "sourceId": "S8",
+    "url": "https://www.youtube.com/watch?v=3nY_4rMBGbU",
+    "creator": "FX Networks",
+    "type": "official video",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "DESKS",
+      "LAB"
+    ],
+    "observation": "Warm metal monitor back, twin struts, keyboard inset, dark mesh flooring in square frames.",
+    "conflicts": [
+      "Only one part of the run visible."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": "00:10",
+    "image": "3nY_4rMBGbU @ 00:10",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "BENCH",
+    "sourceId": "S13",
+    "url": "https://sony-cinematography.com/articles/alex-garland-s-devs-shot-on-sony-venice-by-rob-hardy-bsc/",
+    "creator": "Sony Cine / Rob Hardy BSC",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "LAB",
+      "DESKS"
+    ],
+    "observation": "On-set bench beneath square perforations, dark walls and padded ochre-red seat.",
+    "conflicts": [
+      "The exact bay is unresolved. The middle west window is clear in DESK22 and ART13. A corner by smaller apertures fits better."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_BTS_Rialto-1600.jpg",
+    "imageUrl": "https://77snszqv.media.zestyio.com/DEVS_BTS_Rialto-1600.jpg",
+    "local": "local-reference/p-06.img",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "0254b0983cda67d5088e73c2ada3083350be5a5050faaf8433675ecfcacf3fe3",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "PROJ00",
+    "sourceId": "S14",
+    "url": "https://tvobsessive.com/2020/03/16/devs-s1e3-is-bookended-by-two-mind-bendingly-great-scenes/",
+    "creator": "FX still via tvobsessive.com",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "observation": "Oblique screen edge rises from a dark skirting. White granular volumes in front of faint amber architectural lines.",
+    "conflicts": [
+      "No precise seating count visible."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "DEVS_Ep3_feature.jpg",
+    "imageUrl": "https://tvobsessive.com/wp-content/uploads/2020/03/DEVS_Ep3_feature.jpg",
+    "local": "local-reference/p-00.img",
+    "size": [
+      1250,
+      834
+    ],
+    "sha256": "ab8af4f3a1ab91518e211fce60f0f91458c2817f9041e92ad73ec70bfd26b692",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "PROJ01",
+    "sourceId": "S15",
+    "url": "https://www.digitalspy.com/tv/ustv/a32313543/devs-ending-explained-alex-garland/",
+    "creator": "FX still via www.digitalspy.com",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "observation": "Front sample of powder-like grey light and cold, soft detail.",
+    "conflicts": [
+      "Close crop excludes bezel."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs-lily-and-forest-1588243542.png",
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/devs-lily-and-forest-1588243542.png?crop=0.881xw%3A1.00xh%3B0.0850xw",
+    "local": "local-reference/p-01.img",
+    "size": [
+      1914,
+      928
+    ],
+    "sha256": "c8bd2b6d2558e53da13ac7d6a446d56108e70734f509d4240ee2b0ff49ac654e",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "POD-C",
+    "sourceId": "S16",
+    "url": "https://ca.news.yahoo.com/devs-rob-hardy-cinematography-brought-175942390.html",
+    "creator": "FX still via ca.news.yahoo.com",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CHAMBER",
+      "POD"
+    ],
+    "observation": "Frame at departure. Intense gold wall, cream light strips, narrow floor-light support.",
+    "conflicts": [
+      "Brighter than VP02."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "2b566609e32563bb5946c63018c4db39",
+    "imageUrl": "https://s.yimg.com/ny/api/res/1.2/5d.DutUtcHGhP1hVxpjRvQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD03NDU7Y2Y9d2VicA--/https%3A/media.zenfs.com/en-US/indiewire_268/2b566609e32563bb5946c63018c4db39",
+    "local": "local-reference/p-05.img",
+    "size": [
+      1000,
+      600
+    ],
+    "sha256": "42b9d1079369ae2d03d6f8842bccb052cd99652576ffa0e7ab2c615d41b1843b",
+    "variantOf": "VP02",
+    "counted": false
+  },
+  {
+    "id": "PROJ07",
+    "sourceId": "S15",
+    "url": "https://www.digitalspy.com/tv/ustv/a32313543/devs-ending-explained-alex-garland/",
+    "creator": "FX still via www.digitalspy.com",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "PROJECTOR",
+      "POD"
+    ],
+    "observation": "Two seated silhouettes with space between, low in composition. Black perimeter, very slight curvature across wide projection. Reverse image of cabin.",
+    "conflicts": [
+      "Screen curvature could be lens effect."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs-projection-1588245083.png",
+    "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/devs-projection-1588245083.png",
+    "local": "local-reference/p-07.img",
+    "size": [
+      1880,
+      962
+    ],
+    "sha256": "7a5aee15706e5ed1dee124c0fc2d6c34220001e96931d023297f5ca9addee506",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "DESK10",
+    "sourceId": "S17",
+    "url": "https://www.quantaneo.fr/Devs--une-mini-serie-qui-tourne-autour-de-l-informatique-quantique_a344.html",
+    "creator": "FX still via www.quantaneo.fr",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "DESKS",
+      "TERMINAL"
+    ],
+    "observation": "Cool grey-blue screen with thin subdivisions in a thick dark inset frame on two stanchions.",
+    "conflicts": [
+      "Text too small for transcription."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "42913015-35596988.jpg",
+    "imageUrl": "https://www.quantaneo.fr/photo/art/grande/42913015-35596988.jpg?v=1582079450",
+    "local": "local-reference/p-10.img",
+    "size": [
+      1000,
+      500
+    ],
+    "sha256": "12d22463968863bbfc04f9bcc2b231d37e521f4b78e0c615dc0e7d40c835d856",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "POD-D",
+    "sourceId": "S18",
+    "url": "https://www.domusweb.it/it/notizie/gallery/2020/05/12/devs-racconta-una-silicon-valley-che-si-nasconde-in-pieno-giorno.html",
+    "creator": "FX still via www.domusweb.it",
+    "type": "published still",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE",
+      "POD"
+    ],
+    "observation": "Cabin near the inner collar with edge lights visible below. Side inlays alternate in scales and brightness.",
+    "conflicts": [
+      "Portal occlusion changes with approach."
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "devs-garland-domus.jpg",
+    "imageUrl": "https://www.domusweb.it/content/dam/domusweb/it/news/gallery/2020/05/12/devs-racconta-una-silicon-valley-che-si-nasconde-in-pieno-giorno/devs-garland-domus.jpg",
+    "local": "local-reference/p-12.img",
+    "size": [
+      1411,
+      721
+    ],
+    "sha256": "568e2cdcc18a005484ed3b7b019a31b3b7ae4fd7af3835425ff8f08f2affcb5d",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "DIM-POD",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Mark Digby / Hugh Hart, The Credits",
+    "type": "production designer interview",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "POD"
+    ],
+    "observation": "Practical glass transport nominally 12 feet cubed. Minimise sightline obstructions.",
+    "conflicts": [
+      "Disregard 15 and 20 foot studio clearances."
+    ],
+    "status": "explicitly documented",
+    "confidence": "high",
+    "range": {
+      "sideMetres": 3.6576
+    },
+    "timecode": null,
+    "image": "Lift design answer",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "DIM-SCR",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "Ian Failes / Andrew Whitehurst",
+    "type": "VFX supervisor interview",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "observation": "Live 4K projection, wide eight by sixteen foot surface. Drift around source features gradually resolves and colour returns.",
+    "conflicts": [
+      "Intensity, camera pose and seat spacing unknown."
+    ],
+    "status": "explicitly documented",
+    "confidence": "high",
+    "range": {
+      "height": 2.4384,
+      "width": 4.8768
+    },
+    "timecode": null,
+    "image": "Projection answer",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "SET-ROOMS",
+    "sourceId": "S10",
+    "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
+    "creator": "Adam Rogers / WIRED",
+    "type": "set visit and stills",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "SERVICES",
+      "SCANNER",
+      "DESKS"
+    ],
+    "observation": "Set visit mentions a washroom, snack refrigeration, an inlaid scanning table and terminals.",
+    "conflicts": [
+      "Room assignment on MODEL10 is inferred.",
+      "The cooling cabinets, original product labels, washroom fittings and their interactions are designed for this study."
+    ],
+    "status": "explicitly documented",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "Stage visit",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "LIGHT",
+    "sourceId": "S6",
+    "url": "https://pro.sony/ue_US/insight/cinematography-stories/rob-hardy-devs-venice-case-study",
+    "creator": "Sony Pro / Rob Hardy BSC",
+    "type": "cinematography interview",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "LAB",
+      "CHAMBER"
+    ],
+    "observation": "Deep interior values with selected bright gold and controlled highlight transitions.",
+    "conflicts": [
+      "Creative curve and actual levels unavailable."
+    ],
+    "status": "explicitly documented",
+    "confidence": "high",
+    "range": null,
+    "timecode": null,
+    "image": "Introduction to case study",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "SHELL-FIT",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "Mark Digby / Interiors",
+    "type": "interview and scale models",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "CUBE",
+      "CHAMBER"
+    ],
+    "observation": "Fit of collar to centre third and crossing to cabin side, using C08 and C07.",
+    "conflicts": [
+      "Unknown camera trim and perspective."
+    ],
+    "status": "inferred",
+    "confidence": "medium",
+    "range": {
+      "side": [
+        18,
+        22.5
+      ],
+      "gap": [
+        7,
+        10
+      ]
+    },
+    "timecode": null,
+    "image": "C07 + C08",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "FICTION",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "Mark Digby / Interiors",
+    "type": "interview and scale models",
+    "accessed": "2026-12-14",
+    "rights": "reference-only",
+    "objects": [
+      "TERMINAL",
+      "PROJECTOR",
+      "VISITOR"
+    ],
+    "observation": "All system readouts, names, original scenes, events and visitor design authored here.",
+    "conflicts": [
+      "Screen lettering unreadable. Original content carries no historical claim."
+    ],
+    "status": "inferred",
+    "confidence": "medium",
+    "range": null,
+    "timecode": null,
+    "image": "C09, DESK10 and VIS01",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "ART01",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/fs-banner_landscape.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvZnMtYmFubmVyX2xhbmRzY2FwZS5qcGc%3D%3Fw%3D1600%26h%3D805%26fit%3Dcrop-50-50&w=3840&q=75",
+    "local": "local-reference/artem/ART01.jpg",
+    "timecode": null,
+    "observation": "Warm low-angle view up through the copper stack. Wide encapsulated silver rims, screw heads under the plates, a thin dark rim, and hanging fins against the square ceiling lights.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Upper stack cropped. Perspective enlarges the lowest rim in frame."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1600,
+      805
+    ],
+    "sha256": "750b083c9f8ba1080b07bef58c4224b3cc225dc098258f23a70449da2cfcf46a",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART02",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/project_breakdown/devs-ezine-multi-image.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvcHJvamVjdF9icmVha2Rvd24vZGV2cy1lemluZS1tdWx0aS1pbWFnZS5qcGc%3D%3Fw%3D710%26h%3D581%26fit%3Dcrop-50-50&w=3840&q=75",
+    "local": "local-reference/artem/ART02.jpg",
+    "timecode": null,
+    "observation": "Red lighting seen from a steep low angle, with the exposed wire arrays and a squared ceiling portal.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same photograph as ART10 in a different crop. Excluded from distinct view count."
+    ],
+    "rights": "reference-only",
+    "size": [
+      710,
+      581
+    ],
+    "sha256": "d258c9cb3cf000774a89f9040e59b4cf46206c3648d9b1c1aa86df1fbbf7805e",
+    "duplicateOf": "ART10",
+    "variantOf": "ART10",
+    "counted": false
+  },
+  {
+    "id": "ART03",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/project_breakdown/devs-quantum-computer-build--(87).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvcHJvamVjdF9icmVha2Rvd24vZGV2cy1xdWFudHVtLWNvbXB1dGVyLWJ1aWxkLS0oODcpLmpwZw%3D%3D%3Fw%3D710%26h%3D581%26fit%3Dcrop-50-50&w=3840&q=75",
+    "local": "local-reference/artem/ART03.jpg",
+    "timecode": null,
+    "observation": "A slotted radial carrier plate with folded brackets attached to the periphery. Each test arm carries a stepped set of smoked fins with visible dark edges.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Parts on workbench. A partial installation cannot establish the total count."
+    ],
+    "rights": "reference-only",
+    "size": [
+      710,
+      581
+    ],
+    "sha256": "0aa7d1f0da59036202f5e0fa17ef2b53b83768029a99683ff6a02fca1a342ba8",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART04",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(21).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDIxKS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART04.jpg",
+    "timecode": null,
+    "observation": "From above the plate. Gold posts have silver clamping collars. Rounded rectangular connector beds carry staggered hex sockets and narrow stems. A four-spoke hub and four bright flat inserts surround the axis.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Green test illumination differs from warm installed lighting in ART09 and ART15."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "d14612da0f989254f6c93fdae8b027917448868c45b205536f685abdf105ba7d",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART05",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build-(47)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtKDQ3KS1wb3J0cmFpdC5qcGc%3D%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART05.jpg",
+    "timecode": null,
+    "observation": "Assembly detail. Parallel lines leave vertical stacks of copper blocks, angle out and turn downward in ranks to a lower plate. A cage with a coil and stepped weights hangs among the cables.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Apparatus is still being assembled. The surrounding supports do not belong in the lab."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "cb666bf333006936c8fb75aa928b72ee9187b6334d2ca06bddf4f88fd01bd7be",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART06",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build--(90).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtLSg5MCkuanBn%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART06.jpg",
+    "timecode": null,
+    "observation": "Separate tapered wing frames on a jig. Staggered wire arches bridge their diverging sides and grow taller towards their broad ends.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Orientation on bench differs from installed wings in ART14."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "55919af0cdf05d7ac7932b0796f8e2454209f3a1fd68e3b644a4be1689e75dba",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART07",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build--(20)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtLSgyMCktcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART07.jpg",
+    "timecode": null,
+    "observation": "Raw plate being machined. Rounded trapezoidal ports near the perimeter, smaller inner slots, a central opening, counterbores and circular score marks.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Before plating. This finish is unsuitable as a guide to the installed colour."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "9a90d52af25ee328c205d5fdac06a676545a66a1fbd0b3fb26222733918de52e",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART08",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "fabrication photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(52).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDUyKS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART08.jpg",
+    "timecode": null,
+    "observation": "Closer view of the flare. Cantilevered slotted steel tangs hold angled smoked fins in combs. Fine black cables follow the circumference and fan into the brackets. Pale narrow patterns appear at the tips.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The role of the black cable bundle after installation is unclear."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "d36c3ba77f300739f0073eefd096e581315d63edda9944da2450b03023690e82",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART09",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(117)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDExNyktcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART09.jpg",
+    "timecode": null,
+    "observation": "Oblique on-set view. Broad, bright-rimmed crown above a bell of dark fins, lateral wire wings, a narrow waist and looping wire bundles at the foot. Narrow glass seam crosses near the instrument axis. White perimeter lights reflect in the dark floor.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Top and foot are cropped. The apparent heights are foreshortened."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "4ad40939989dd24257441439501001a4e6477acd0ca14bd556a5d5ca8ff3069e",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART10",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(78)-red-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDc4KS1yZWQtcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART10.jpg",
+    "timecode": null,
+    "observation": "Red lighting seen from below. Radial tiers of folded steel, smoked fins, black wire arcs and bright square underlights are distinct from the cold-white square reveal beyond.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same view as ART02. Red is an alternate lighting state."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "32489bb5d7c6ec48feb9b54a5fe4b0ccb6e539f99efc9cd4da9c3e950952dac5",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART11",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(98)-portrait.jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDk4KS1wb3J0cmFpdC5qcGc%3D%3Fw%3D2051%26h%3D2800&w=3840&q=75",
+    "local": "local-reference/artem/ART11.jpg",
+    "timecode": null,
+    "observation": "Warm upwards close-up. Closely spaced gold and silver annular rims step wider near the top. Cylindrical housings and curved tubes lie above the fine vertical conductors. The fin skirt flares sharply below them.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The top is cropped. The apparent spacing is affected by camera elevation."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2051,
+      2800
+    ],
+    "sha256": "19771e0a23b6d138f9bddbd86b248b286317de681336dad09aba3d1dad3378f5",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART12",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem, individual camera credit unspecified",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(85).jpg",
+    "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDg1KS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
+    "local": "local-reference/artem/ART12.jpg",
+    "timecode": null,
+    "observation": "Lower rack internals. Gold hex sockets in regular tiers on rectangular copper blocks, curved rigid jumpers and right-angle line bundles surround a silver caged piston with a heavy helical spring.",
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Coloured lighting in this close-up differs from overall room photography."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2800,
+      1401
+    ],
+    "sha256": "33ef29238b07cfbfc594e2677a01b43f49f80415cfc5a486e5a84ef7812a8536",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART13",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Miya Mizuno / FX, via The Credits",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_SET_012.jpg",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DEVS_SET_012.jpg",
+    "local": "local-reference/artem/ART13.jpg",
+    "timecode": null,
+    "observation": "Near frontal view through glass. Narrow inner cylinder of wires between an overhanging comb and a wing of arched rods. Offset spring assembly, small mirrored sockets and tight bundles loop at the base. The two nearest glass seams are well outside the wide wing. Embedded EXIF gives a 24 mm full-frame equivalent lens.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "DEVS_SET_012 is also published by Interiors. Do not count both copies. Both ends extend beyond the image."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1400,
+      934
+    ],
+    "sha256": "64f09b16833cef96528164a040a26b4576298e3e28ec953506ca6a9a6c6cadd4",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART14",
+    "sourceId": "S11",
+    "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
+    "creator": "Miya Mizuno / FX, via KQED",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_SET_033.jpg",
+    "imageUrl": "https://ww2.kqed.org/app/uploads/sites/2/2020/03/DEVS_SET_033.jpg",
+    "local": "local-reference/artem/ART14.jpg",
+    "timecode": null,
+    "observation": "Reverse frontal view. The dark flared upper comb and arch wings nearly match widths. Small inverted U conduits and slender central barrel appear above the lower rack with high wire loops winding back into the plate below. In the left crop (x 127–578, y 426–731), angled cases top slim metallic frames behind the glass.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB",
+      "STANDS"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The red and green illumination in ART10 and ART04 is absent. KQED spells the credited photographer’s name Mia.",
+      "Similar shapes appear in several layers. The reverse view cannot confirm a second set of the six visible in DESK22."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1600,
+      1067
+    ],
+    "sha256": "5e3ebc1848f8b3da5f1521fd3ee914fc68be7a828fce865c7ee1cf22ffa02c37",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART15",
+    "sourceId": "S10",
+    "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
+    "creator": "FX Networks © 2019, via WIRED",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "Backchannel-DEVS_SET_017.jpg",
+    "imageUrl": "https://media.wired.com/photos/5e5edec6a1742600084ae374/master/w_2560%2Cc_limit/Backchannel-DEVS_SET_017.jpg",
+    "local": "local-reference/artem/ART15.jpg",
+    "timecode": null,
+    "observation": "Wide oblique lab. Glass edges outline an inner square shaft set into black grating at floor and ceiling. A larger glazed boundary separates the grating from desk circulation. Stacked radial assemblies continue below walking level and above the ceiling reveal. The near post on the desk side is left of the shaft and in front of it. Empty chairs are close to the tables.",
+    "objects": [
+      "INSTRUMENT",
+      "LAB",
+      "DESKS"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "The top and bottom anchoring hardware are occluded. Reflection lines complicate counting panes. The monitor faces seem to alternate as in DESK22 despite the change of viewing side."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2400,
+      1601
+    ],
+    "sha256": "99bc98003da725740a55deb25a9990c1e7b652e2dca1aac50e899a25d98debea",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "ART-FAB",
+    "sourceId": "S1",
+    "url": "https://www.artem.com/projects/devs-quantum-computer",
+    "creator": "Artem",
+    "accessed": "2026-12-14",
+    "type": "fabricator report",
+    "image": "Project Breakdown, paragraphs 3 and 4, operation and installation notes",
+    "timecode": null,
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "observation": "Fabricator counts and dimensions. The moving parts were driven by actuators. The two transport sections were assembled on set.",
+    "status": "explicitly documented",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "S9 gives a looser lower bound on the overall height. It is compatible with the manufacturer's account."
+    ],
+    "rights": "reference-only",
+    "height": 4.5,
+    "plates": 11,
+    "plateThickness": 0.015,
+    "plateMaterial": "gold plate on aluminium",
+    "connectorsApprox": 3000,
+    "litAcrylicInserts": 40,
+    "rimBands": 11,
+    "rimLighting": "LED, inward facing",
+    "other": [
+      "formed stainless steel",
+      "bent rods",
+      "coils",
+      "wiring",
+      "central shaft",
+      "base frame"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "ART-WIDTH",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Mark Digby interviewed by Hugh Hart for The Credits",
+    "accessed": "2026-12-14",
+    "type": "designer interview",
+    "image": "Answer on design of the computer",
+    "timecode": null,
+    "objects": [
+      "INSTRUMENT"
+    ],
+    "observation": "Diameter about 5 ft. Height greater than 12 ft. We use the diameter as the widest envelope including fins.",
+    "status": "explicitly documented",
+    "confidence": "medium",
+    "range": {
+      "heightLowerBound": 3.6576,
+      "diameterNominal": 1.524
+    },
+    "conflicts": [
+      "The interview does not distinguish the width of a plate from that of the projecting wings."
+    ],
+    "rights": "reference-only",
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "GR01",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "FX / DNEG, via Ian Failes",
+    "accessed": "2026-12-14",
+    "type": "original photography plate",
+    "image": "devs101_016_1025_1scan-copy.jpg",
+    "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/devs101_016_1025_1scan-copy.jpg?resize=1170%2C588&ssl=1",
+    "local": "local-reference/grove/GR01.jpg",
+    "timecode": null,
+    "observation": "In a dry clearing the practical entrance stands at the end of a narrow pale worn track, with slender upright posts on both sides. Large trees edge right and left. Low blue flats run across the ground outside the portal.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same camera as GR02. Equipment, temporary site vehicles and screens excluded. The posts and shadows are altered in the final."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1170,
+      588
+    ],
+    "sha256": "0847d0dc1573b34ba69633c710b58a58dbd808c05a9b7d99ff587fe33af5eb84",
+    "variantOf": "GR02",
+    "counted": false
+  },
+  {
+    "id": "GR02",
+    "sourceId": "S5",
+    "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
+    "creator": "DNEG / FX, via Ian Failes",
+    "accessed": "2026-12-14",
+    "type": "finished VFX still",
+    "image": "devs101_016_1025_comp-copy.jpg",
+    "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/devs101_016_1025_comp-copy.jpg?resize=1170%2C585&ssl=1",
+    "local": "local-reference/grove/GR02.jpg",
+    "timecode": null,
+    "observation": "High frontal view. Tawny meadow meets concrete. Thin track passes staggered gold posts. Buttresses in two pairs and splayed side profiles frame a stepped, shadowed rectangular reveal with a smaller bright central door. The upper face has parallel raised strips. A slender spine rises beyond a glossy roof.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Replaces an earlier animated metal-panel concept. The larger S3 copy of the same shot is excluded from the view count."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1170,
+      585
+    ],
+    "sha256": "465ef7f6783c7ec3daf1c61b59a8173bad0a88bd5fe59dbb3dc9ee1945498ec8",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR06",
+    "sourceId": "GRS1",
+    "url": "https://www.inverse.com/entertainment/devs-episode-1-recap-explained-ending-spoilers-computer",
+    "creator": "FX, via Inverse",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "b0a7e7ea-270b-432b-9bdd-9fd62ed3d599-devs_101_1233-copy.jpg",
+    "imageUrl": "https://imgix.bustle.com/uploads/image/2020/3/5/b0a7e7ea-270b-432b-9bdd-9fd62ed3d599-devs_101_1233-copy.jpg",
+    "local": "local-reference/grove/T0.jpg",
+    "timecode": null,
+    "observation": "Rectilinear pillars amid backlit wild oats. Highly polished faces disturb reflections into wavering highlights, with a broad pale ground reflection and an irregular dark tree band. Tops appear flat. Flattened straw partly obscures the dirt at foot level.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Oblique perspective exaggerates the near posts. Absolute heights, post section, and entity count are uncertain."
+    ],
+    "rights": "reference-only",
+    "size": [
+      3000,
+      2000
+    ],
+    "sha256": "e15360a3dc4996831eed798af46ea6a84901e03f7dbbe08cb5c387bd4316c9a8",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR07",
+    "sourceId": "GRS2",
+    "url": "https://jackbandy.medium.com/to-understand-alex-garlands-devs-you-need-the-both-and-principle-88fc3cf3791a",
+    "creator": "FX, reproduced by Jack Bandy",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "1*gHgS1_hGXyavQa417d9j4Q.png",
+    "imageUrl": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AgHgS1_hGXyavQa417d9j4Q.png",
+    "local": "local-reference/grove/T1.jpg",
+    "timecode": null,
+    "observation": "Rear. Broad glossy roof, centered projecting spine and dark circular recess below a narrow round-ended slot. Buttresses bracket the slab. Distant trees form a densely irregular skyline.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "medium",
+    "range": null,
+    "conflicts": [
+      "The portal at the front cannot be inferred from this reverse view. Glare hides roof material. Original timestamp unavailable."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1400,
+      691
+    ],
+    "sha256": "7bc22eb2ea634199d50a3362be1d2f2b24ac06eda825841c581b1c8cfaa976aa",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR08",
+    "sourceId": "GRS3",
+    "url": "https://aster.hn/side_projects/embedded_eng/mmwave_presence_detection",
+    "creator": "FX, screen still via aster.hn",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "devs_lights.jpeg",
+    "imageUrl": "https://aster.hn/side_projects/embedded_eng/devs_lights.jpeg",
+    "local": "local-reference/grove/T2.jpg",
+    "timecode": null,
+    "observation": "Low daytime view between trees. Solid pale warm rings with dark top portions disappear behind trunks. Floor is mostly dry red debris and a trodden path. Evergreen saplings rise beside the track. Distant canopy is cool and much darker.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "medium",
+    "range": null,
+    "conflicts": [
+      "Original timestamp unavailable. Centerlines and distances under the trees cannot be fitted from a single angle."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1280,
+      640
+    ],
+    "sha256": "c02b594a0eb3a7665b074911a20fe3c4f9f17882bc8e1efeabf2c24fb4876fd9",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR09",
+    "sourceId": "S12",
+    "url": "https://www.architecturaldigest.com/story/devs-fx-series-set-design",
+    "creator": "Miya Mizuno / FX, via Architectural Digest",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_079.jpg",
+    "imageUrl": "https://media.architecturaldigest.com/photos/5e46d392952b9f00095593c0/16%3A9/w_1280%2Cc_limit/DEVS_079.jpg",
+    "local": "local-reference/grove/T4.jpg",
+    "timecode": null,
+    "observation": "Raking view of horizontal ring lights mounted around redwood trunks. Amber light falls across fissured bark below the rings and catches fine branches on the understory. Needles form mounds at the flared trunk bases. Branch litter lies over sloping ground.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Motion blur and long exposure broaden the left lights. Ring diameters and mounting heights are not specified."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "08267c8997524b31cb74af776f2cd8ffaa96c4464ee0755f481ecb7a34005161",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR10",
+    "sourceId": "GRS5",
+    "url": "https://www.inverse.com/entertainment/devs-theories-title-meaning-deus",
+    "creator": "FX, via Inverse",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "6e3936a7-4c79-4c1a-bf99-2cbb9e9ce3e7-screen-shot-2020-03-10-at-10509-pm.png",
+    "imageUrl": "https://imgix.bustle.com/uploads/image/2020/3/10/6e3936a7-4c79-4c1a-bf99-2cbb9e9ce3e7-screen-shot-2020-03-10-at-10509-pm.png",
+    "local": "local-reference/grove/T5.jpg",
+    "timecode": null,
+    "observation": "Rear three-quarter view. Central slab projects over the green-gray specular roof. Narrow wedge-like side ribs sit between larger buttresses. Denser forward ribs indicate the outer canopy. Woodland wraps the clearing beyond the bunker.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Interpretation of the roof as a water surface is unconfirmed. The side profile is foreshortened."
+    ],
+    "rights": "reference-only",
+    "size": [
+      2554,
+      1246
+    ],
+    "sha256": "dccc810a31b9b56603a26a132f16a9f9bc67fbfe6537b6928b26a5d1c1784b87",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR11",
+    "sourceId": "GRS6",
+    "url": "https://m.imdb.com/title/tt8888568/characters/nm0644406/",
+    "creator": "FX, still via IMDb",
+    "accessed": "2026-12-14",
+    "type": "published screen still",
+    "image": "MV5BOWYyOWViNmEtYTNhYi00ODllLTk1NmMtZWVkZWU3YjFkNzJkXkEyXkFqcGc@._V1_.jpg",
+    "imageUrl": "https://m.media-amazon.com/images/M/MV5BOWYyOWViNmEtYTNhYi00ODllLTk1NmMtZWVkZWU3YjFkNzJkXkEyXkFqcGc%40._V1_.jpg",
+    "local": "local-reference/grove/T8.jpg",
+    "timecode": null,
+    "observation": "Night view along the path. Staggered rings emit soft warm localized light. Tree trunks above those fixtures are nearly invisible. Central ground remains comparatively dark. A bank rises at the left.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "medium",
+    "range": null,
+    "conflicts": [
+      "Distinct time-of-day treatment. This study uses a daylight approach. No episode playback or timestamp is implied."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "981d5af62f9ddcbb34d162228db2a58f4afa27dfb46174fb1adeee1b2119aaac",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "GR12",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Raymond Liu / FX, via The Credits",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DEVS_254-copy-1024x563.jpg",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DEVS_254-copy-1024x563.jpg",
+    "local": "local-reference/grove/R0.jpg",
+    "timecode": null,
+    "observation": "Rear oblique night view across descending ground. Only some trees are ringed. Each lamp picks out a narrow pool below, while saplings catch stronger yellow-green accents. Broad reddish shadows cover the foreground.",
+    "objects": [
+      "GROVE"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Practical-light photo. Fixture mounting hardware, exact layout and heights remain uncertain."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1024,
+      563
+    ],
+    "sha256": "5aa32f33929d413bd08d9996cc7f249fbdbb904edae736aa458331b59f416b53",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "VIS01",
+    "sourceId": "S9",
+    "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
+    "creator": "Miya Mizuno / FX for episode 8, via The Credits",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "DSC00223.jpg",
+    "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DSC00223.jpg",
+    "local": "local-reference/visitor/DSC00223.jpg",
+    "timecode": null,
+    "observation": "Lateral view. A relaxed dark hood falls away from the nape. A broad ribbed hem finishes near the upper hip. Sleeves bunch at the forearms with hands in front pockets. Warm screen light silhouettes the figure.",
+    "objects": [
+      "VISITOR",
+      "PROJECTOR"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Strong backlight obscures hue and textile. Crop excludes lower legs."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1400,
+      779
+    ],
+    "sha256": "4afe012d2804f1f7a6b2d467473a457f1b4419cbd4d9864aa2eb8ebe89f68648",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "VIS02",
+    "sourceId": "S11",
+    "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
+    "creator": "Miya Mizuno / FX, via KQED",
+    "accessed": "2026-12-14",
+    "type": "production photograph",
+    "image": "RS42016_DSC00441-qut.jpg",
+    "imageUrl": "https://ww2.kqed.org/app/uploads/sites/2/2020/03/RS42016_DSC00441-qut.jpg",
+    "local": "local-reference/visitor/DSC00441.jpg",
+    "timecode": null,
+    "observation": "Front detail against patterned gold and reflective glazing. Dull dark fabric, twin drawstrings, a metal zipper pull and the open upper section of a zip hoodie are distinct. The source shows a close crop of dark hair and a small pendant.",
+    "objects": [
+      "VISITOR"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Gold spill affects garment colour. No measurement or exact match between garments across stills is implied."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1920,
+      1283
+    ],
+    "sha256": "b9634df3518a139c7bbe90c5c677e85766ef5714daa8967990f5a6031aea62ee",
+    "variantOf": null,
+    "counted": true
+  },
+  {
+    "id": "VIS03",
+    "sourceId": "SV3",
+    "url": "https://gizmodo.com/alex-garlands-tech-horror-series-devs-series-drops-an-e-1840905404",
+    "creator": "FX, via Gizmodo",
+    "accessed": "2026-12-14",
+    "type": "press still",
+    "image": "yupjb7mw9qwtaat9eaqz-1024x516.jpg",
+    "imageUrl": "https://gizmodo.com/app/uploads/2020/01/yupjb7mw9qwtaat9eaqz-1024x516.jpg",
+    "local": "local-reference/visitor/gizmodo.jpg",
+    "timecode": null,
+    "observation": "Frontal waist-level framing. Central zipper, front pockets and a dark trouser top with slightly lighter value than the jacket. Recessed rectangular returns are visible behind the subject, with radial lighting and dark glazing divisions to either side.",
+    "objects": [
+      "VISITOR",
+      "THRESHOLD"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Lower legs and footwear are outside the crop. This is a published still, not a viewing of the trailer."
+    ],
+    "rights": "reference-only",
+    "size": [
+      1024,
+      516
+    ],
+    "sha256": "3fa0a0534236f7d6a96806f074b3a7a735b6d52d5ab143bb7b332273db032a23",
+    "variantOf": null,
+    "counted": true
+  }
+]
