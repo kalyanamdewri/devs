@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {outerDock,innerDock} from '../world/plan'
 import type {createVisitor} from '../player/visitor'
 import type {Preset} from './finishing'
 
@@ -69,7 +70,7 @@ export class ContactLight {
   if(this.target.width!==size)this.target.setSize(size,size)
   this.focus.set(x,y+.86,z)
   // The high strip inside each bay produces a shorter, softer return.
-  this.light.set(-.24,1,z>10.2&&z<18.3?.16:-.25).normalize().lerp(sun,day).normalize()
+  this.light.set(-.24,1,z>innerDock-.045&&z<outerDock+.02?.16:-.25).normalize().lerp(sun,day).normalize()
   const cam=this.source,wasVisible=root.visible
   cam.position.copy(this.focus).addScaledVector(this.light,3.1)
   cam.lookAt(this.focus)

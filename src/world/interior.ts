@@ -4,6 +4,7 @@ import {polishedFloor,vanityGlass} from '../visual/reflection'
 import * as T from 'three'
 import {buildChamber,buildCube} from './chamber'
 import {buildTransport} from './transport'
+import {buildSpan} from './span'
 import {threshold} from './threshold'
 import {laboratory} from './laboratory'
 import type {Journey} from '../systems/journey'
@@ -48,6 +49,7 @@ export function buildInterior(scene:T.Scene,m:Materials,projection:Projection){
  const wash=new T.PointLight(0xffd99e,12.5,10.4,2);wash.position.set(-6.89,2.77,-1.43);root.add(wash)
  const docking=new T.PointLight(0xffcf8a,5.7,7.1,2);docking.position.set(.03,3.55,14.0);root.add(docking)
  const env=studio()
+ let span:T.Group|undefined
  const targets:T.WebGLCubeRenderTarget[]=[]
  function probes(renderer:T.WebGLRenderer){
   for(const old of targets.splice(0))old.dispose()
@@ -63,19 +65,23 @@ export function buildInterior(scene:T.Scene,m:Materials,projection:Projection){
    target.texture.generateMipmaps=true
   }
   const set=m.laminates
-  set.forEach(g=>g.visible=false)
+  set.forEach(g=>{g.uniforms.probe.value=null;g.uniforms.valid.value=0;g.visible=false})
   const labEye=new T.CubeCamera(.12,47,tight),voidEye=new T.CubeCamera(.12,62,wide)
   labEye.position.set(0,1.59,0)
   voidEye.position.set(.40,1.55,(berth[0]+berth[1])/2)
+  const withCar=transit.cabin.visible,withSpan=span?.visible
   try{
    transit.cabin.visible=false
+   if(span)span.visible=false
    screen.visible=false
    lab.instrument.visible=false
    labEye.update(renderer,scene)
    lab.instrument.visible=true
    voidEye.update(renderer,scene)
   }finally{
-   transit.cabin.visible=lab.instrument.visible=screen.visible=true
+   transit.cabin.visible=withCar
+   if(span)span.visible=!!withSpan
+   lab.instrument.visible=screen.visible=true
    set.forEach(g=>g.visible=true)
   }
   set.forEach(g=>{
@@ -87,8 +93,21 @@ export function buildInterior(scene:T.Scene,m:Materials,projection:Projection){
   return {wide,tight}
  }
  const ghost=new Capsule()
- function update(j:Journey,podZ?:number,opened?:0|1){
-  if(podZ===undefined)transit.update(j.pod)
+ function update(j:Journey,podZ?:number,opened?:0|1,redStudy=false,spanStudy=false){
+  // Never allow the alternate display to replace the moving cabin in
+  // a live walk. Both views retain the gate planes and stationary shell.
+  const alternate=spanStudy&&podZ!==undefined
+  if(alternate&&!span){
+   span=buildSpan(m)
+   transit.root.add(span)
+  }
+  if(span)span.visible=alternate
+  transit.cabin.visible=!alternate
+  if(alternate){
+   podZ=(berth[0]+berth[1])*.5
+   opened=undefined
+  }
+  if(podZ===undefined)transit.update(j.pod,redStudy)
   else{
    const u=(podZ-berth[0])/(berth[1]-berth[0])
    let lo=0,hi=1
@@ -97,17 +116,19 @@ export function buildInterior(scene:T.Scene,m:Materials,projection:Projection){
     if(a*a*(3-2*a)<u)lo=a;else hi=a
    }
    ghost.restore(opened!==undefined?{phase:'docked/open',from:opened,t:0,riding:false}:{phase:'travelling',from:0,t:(lo+hi)/2*p.pod.speedTime,riding:false})
-   transit.update(ghost)
+   transit.update(ghost,redStudy)
   }
   const carrierZ=podZ??j.pod.z
-  const alarm=podZ===undefined&&j.pod.phase==='recovery'
+  const alarm=podZ===undefined&&j.pod.phase==='recovery',red=alarm||redStudy
   docking.position.z=carrierZ
-  docking.color.set(alarm?0xff381b:0xffcf8a)
-  docking.intensity=alarm?13:5.7
+  docking.color.set(red?0xff1931:0xffcf8a)
+  docking.position.y=red?2.26:3.55
+  docking.intensity=red?18:5.7
   shell.signal(Math.abs(berth[0]-carrierZ),Math.abs(carrierZ-berth[1]))
-  hall.signal(j.unlocked,j.pod.idle,alarm)
+  hall.signal(j.unlocked,j.pod.idle,alarm,red)
   lab.updateDoors(j)
   furniture.panes(j.services)
+  furniture.depress(j.services.depression)
   water.update(j.services,j.time)
  }
  return {root,cube,lab,furniture,mirror,vanity,fill,env,transit,hall,chamber,probes,update,dispose(){

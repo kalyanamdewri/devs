@@ -5,7 +5,6 @@
     "type": "fabrication account and gallery",
     "observation": "Read, assembly and installed details inspected. Counts apply to the practical object.",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -14,7 +13,6 @@
     "type": "production design portfolio",
     "observation": "The 2018 section groups finished stills with five design renders, no dimensioned survey.",
     "url": "https://www.adamsquires.co.uk/drawings",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -23,7 +21,6 @@
     "type": "interview and scale models",
     "observation": "Inspected DNEG composites, removable roof model and set photography. Practical set statement qualified by S5.",
     "url": "https://www.intjournal.com/mark-digby",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -32,7 +29,6 @@
     "type": "VFX project page",
     "observation": "Hero portrait available. Sparse text, no geometry inferred from the portrait.",
     "url": "https://www.dneg.com/our-work/devs",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -41,7 +37,6 @@
     "type": "VFX supervisor interview",
     "observation": "Read projection, practical-extension and bunker sections. Includes paired plates.",
     "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -50,7 +45,6 @@
     "type": "cinematography interview",
     "observation": "Article text available via web. Direct cache returned 403. Sony Cine parallel text at S13.",
     "url": "https://pro.sony/ue_US/insight/cinematography-stories/rob-hardy-devs-venice-case-study",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -59,7 +53,6 @@
     "type": "official video",
     "observation": "Selected visible frames via in-app YouTube player, Designing the World of Devs. Minute and second read from player. No video copied.",
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -68,7 +61,6 @@
     "type": "official video",
     "observation": "Welcome to Devs. Web text unavailable, selected frames inspected through in-app playback. No video copied.",
     "url": "https://www.youtube.com/watch?v=3nY_4rMBGbU",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -77,16 +69,14 @@
     "type": "production designer interview",
     "observation": "Glass transport, tree lamps and diameter. Conflicting studio elevations excluded.",
     "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
     "id": "S10",
     "creator": "Adam Rogers / WIRED",
     "type": "set visit and stills",
-    "observation": "Auxiliary rooms and fixtures recorded. Soundstage height is not cube height.",
+    "observation": "Auxiliary rooms and fixtures recorded. Soundstage height is not cube height. The story summary reports 12 feet of concrete. The supplied first episode at L273 says 13 yards. Prefer the latter for the fictional section.",
     "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -95,7 +85,6 @@
     "type": "press photography",
     "observation": "Stills inspected, used for detail only.",
     "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -104,7 +93,6 @@
     "type": "production design interview",
     "observation": "Embedded keyboards, panels and design context. Fabrication totals are not geometry counts for VFX extensions.",
     "url": "https://www.architecturaldigest.com/story/devs-fx-series-set-design",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -113,7 +101,6 @@
     "type": "cinematography interview",
     "observation": "Alternate published case study and bench view.",
     "url": "https://sony-cinematography.com/articles/alex-garland-s-devs-shot-on-sony-venice-by-rob-hardy-bsc/",
-    "accessed": "2026-12-14",
     "rights": "reference-only"
   },
   {
@@ -122,8 +109,7 @@
     "creator": "FX still via tvobsessive.com",
     "type": "editorial still",
     "observation": "Still inspected. No episode accessed.",
-    "rights": "reference-only",
-    "accessed": "2026-12-14"
+    "rights": "reference-only"
   },
   {
     "id": "S15",
@@ -131,8 +117,7 @@
     "creator": "FX still via www.digitalspy.com",
     "type": "editorial still",
     "observation": "Still inspected. No episode accessed.",
-    "rights": "reference-only",
-    "accessed": "2026-12-14"
+    "rights": "reference-only"
   },
   {
     "id": "S16",
@@ -140,8 +125,7 @@
     "creator": "FX still via ca.news.yahoo.com",
     "type": "editorial still",
     "observation": "Still inspected. No episode accessed.",
-    "rights": "reference-only",
-    "accessed": "2026-12-14"
+    "rights": "reference-only"
   },
   {
     "id": "S17",
@@ -149,8 +133,7 @@
     "creator": "FX still via www.quantaneo.fr",
     "type": "editorial still",
     "observation": "Still inspected. No episode accessed.",
-    "rights": "reference-only",
-    "accessed": "2026-12-14"
+    "rights": "reference-only"
   },
   {
     "id": "S18",
@@ -158,14 +141,22 @@
     "creator": "FX still via www.domusweb.it",
     "type": "editorial still",
     "observation": "Still inspected. No episode accessed.",
+    "rights": "reference-only"
+  },
+  {
+    "id": "SUB",
+    "title": "Devs · Episodes 1–8",
+    "creator": "Devs · English dialogue and sound cues",
+    "type": "episode index",
     "rights": "reference-only",
-    "accessed": "2026-12-14"
+    "lines": 4713,
+    "observation": "Line references use a continuous numbering scheme across the eight episodes. Each heading, cue and blank line counts once. The original text is excluded.",
+    "url": "../reports/reading.html#episodes"
   },
   {
     "id": "GRS1",
     "url": "https://www.inverse.com/entertainment/devs-episode-1-recap-explained-ending-spoilers-computer",
     "creator": "FX, via Inverse",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "rights": "reference-only",
     "observation": "Inspected as reference for GROVE."
@@ -174,7 +165,6 @@
     "id": "GRS2",
     "url": "https://jackbandy.medium.com/to-understand-alex-garlands-devs-you-need-the-both-and-principle-88fc3cf3791a",
     "creator": "FX, reproduced by Jack Bandy",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "rights": "reference-only",
     "observation": "Inspected as reference for GROVE, BUNKER."
@@ -183,7 +173,6 @@
     "id": "GRS3",
     "url": "https://aster.hn/side_projects/embedded_eng/mmwave_presence_detection",
     "creator": "FX, screen still via aster.hn",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "rights": "reference-only",
     "observation": "Inspected as reference for GROVE."
@@ -192,7 +181,6 @@
     "id": "GRS5",
     "url": "https://www.inverse.com/entertainment/devs-theories-title-meaning-deus",
     "creator": "FX, via Inverse",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "rights": "reference-only",
     "observation": "Inspected as reference for GROVE, BUNKER."
@@ -201,7 +189,6 @@
     "id": "GRS6",
     "url": "https://m.imdb.com/title/tt8888568/characters/nm0644406/",
     "creator": "FX, still via IMDb",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "rights": "reference-only",
     "observation": "Inspected as reference for GROVE."
@@ -210,7 +197,6 @@
     "id": "SV3",
     "url": "https://gizmodo.com/alex-garlands-tech-horror-series-devs-series-drops-an-e-1840905404",
     "creator": "FX, via Gizmodo",
-    "accessed": "2026-12-14",
     "type": "press still",
     "rights": "reference-only",
     "observation": "Inspected as reference for VISITOR."

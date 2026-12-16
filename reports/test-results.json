@@ -1,13 +1,13 @@
 {
-  "signature": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "signature": "744b3be192dc5dd5f4e7cb248386989af2057d12fafef69c7fe807304a7c1e92",
   "node": "v22.14.0",
   "platform": "darwin",
   "simulation": {
-    "total": 121,
-    "passed": 121,
+    "total": 172,
+    "passed": 172,
     "skipped": 0,
     "failed": 0,
-    "durationMs": 6404.937875,
+    "durationMs": 11092.933208,
     "tests": [
       "The public inventory matches all calibrated channels, the production bake and the evidence ledger",
       "A missing, substituted or mislabelled scan fails even when the manifest hash is updated",
@@ -19,15 +19,25 @@
       "Application, package-only metadata, startup and full site have independent exact-byte totals",
       "Walking checks use exact allocation bytes, actual peak frames and the nominal 1080p viewport",
       "One-time passes are separate from every steady study frame, without reducing the observed peak",
+      "the five workstation markers match the audible screen contacts at equal lookback",
+      "the excerpt runs once at varied frame rates without editing the theatre timeline",
+      "switches, stops and invalid deltas leave no outstanding contact",
       "original impact buffers have finite bounded samples, quiet edges and distinct soles",
       "ambient loops close within two derivative RMS values and stereo returns retain unit energy",
       "screen impacts follow the actual pendulum zero crossings with no catch-up on edits",
       "surface materials, closed entry and vacuum separation follow the built thresholds",
+      "the same dry footstep receives an early side and end response inside the passage",
+      "the position of audible workstations moves continuously between the two banks",
+      "the early audio loses more detail per increment of lookback toward the far end",
+      "source-time signal loss repeats and sound recovery restores the original impacts",
+      "one-second comparison follows the visible swing and the future cutoff releases the signal",
+      "the flush is local to the washroom and fires once per accepted press",
       "only locally coupled capsule events sound at each dock and an obstruction reverses the seal",
       "the sound facade starts silent, tolerates missing Web Audio and closes once",
       "standing focus turns the eye and torso together on either side, keeping the return pose",
       "the first-person draw shares feet, cloth and hands with its reflection but excludes the head",
       "first-person eye sweep respects closed glass, the cabin and the seated frame",
+      "each separate smoke sheet meets a folded steel support in the upper half",
       "both scripted projections seek by time, repeat and stop outside the theatre",
       "media size and MIME boundaries, preference validation",
       "an actual closed section of the calibration object at all 13 stops",
@@ -49,7 +59,7 @@
       "dispatch and call against right dock panel at entrance",
       "dispatch and call against left dock panel at laboratory",
       "dispatch and call against right dock panel at laboratory",
-      "diagonal loop through both scanner and well doors, projection seats, six workstations, benches and services",
+      "diagonal loop through both scanner and well doors, projection seats, eight workstations, benches and services",
       "empty dispatch and call from both ends, sealed gate pressure, obstruction recovery and entrance hold",
       "continuous turning and diagonal movement in transit, load in every phase, reset while moving",
       "corrupt checkpoint data cannot strand a visitor or leave transit stuck",
@@ -57,10 +67,18 @@
       "the padded dock retains every sightline through the physical opening, including rays grazing angled boxes",
       "entry visibility follows rigid motion and instance edits and preserves existing hidden objects",
       "a simultaneous second eye starts with the full scene and no exclusions persist after the frame",
+      "a floor reflection beyond the dock keeps the low return and tests its own frustum",
+      "box rejection respects rotating rails, hidden state and the safety margin",
+      "the end fins surround five smaller fins, followed by six upright canopy blades",
+      "both round cuts are open through the sloped face and terminate in the dark return",
+      "the side fins and both corners of the sloped return meet the actual meadow mesh",
+      "the seven GR10 fin heads project in order under a single pinhole camera",
+      "both landmark overlays project the same cap corners and use the actual inspector lenses",
+      "the shorter front lens lies within the foreground grove and retains its measured framing",
       "all 69 station keycaps fit the tray with space between neighbors",
       "closed upholstery, coherent welds and finite furniture attributes",
-      "the six alternating stations retain mounts, controls and grounded casters",
-      "all six task chairs align to their desks and relax to distinct angles without rotating the casters",
+      "the eight alternating stations retain mounts, controls and grounded casters",
+      "all eight task chairs align to their desks and relax to distinct angles without rotating the casters",
       "paper follows the container facets and the 15 shelf tickets have unique atlas slots",
       "three complete opening strokes fit behind the cabinet face and pass the other two panes",
       "a ray from every seated position meets a cushion, clear of the armrests",
@@ -102,12 +120,22 @@
       "the virtual eye cannot switch the walking eye’s model or distance history",
       "the upper and lower slots meet their reveals on four sides without fouling the shaft",
       "interior glass runs on its own guide through every stage of opening",
+      "the two projection axes use the measured lens and both 1.15 metre chairs have clearance",
+      "old standing points in the former centre aisle migrate along the row normal, invalid saves remain rejected",
+      "safe approaches around the compact pair from every offered 75 mm floor sample",
+      "two staggered tracks of individually retained lenses on the tunnel relief",
+      "the five stepped openings narrow evenly across the centre and match walkable collision",
+      "a valid old foyer save moves only to clear the new liner, never across the entrance",
+      "old scanner, doorway and marker saves refit on their own floor and stay put on the second load",
+      "old crossing checkpoints move inward only under the newly recessed outer shutter",
+      "closed glass joins lie inside the leaves and remain attached throughout opening",
       "Seated workstation and theatre screens stay in frame when the controls open and close",
       "both hands remain visible in the monitor approach with wide, portrait and landscape panels",
       "all offered seats have clear approaches from the surrounding floor sample",
       "walk, turn, sit and reverse from SEAT-L",
       "walk, turn, sit and reverse from SEAT-R",
       "walk, turn, sit and reverse from BENCH-L",
+      "walk, turn, sit and reverse from BENCH-R",
       "walk, turn, sit and reverse from STOOL-DESK-L1",
       "walk, turn, sit and reverse from STOOL-DESK-R2",
       "a weight shift can reverse twice, reset or respect reduced motion",
@@ -115,8 +143,29 @@
       "a reversal and a neighbour request return the moving cooler to its jamb before changing track",
       "the water column follows its outlet, contracts, drains, and stops rendering after automatic shutoff",
       "mirror covers both orientations, scales with resolution and remains within its render target allowance",
+      "the structural comparison keeps the ordinary lens and projects the measured pins",
+      "the alternate enclosure has bounded parts, a continuous membrane each side and no walkable floor",
+      "sugar has a welded, outward-facing skin and separate inward-facing pockets",
+      "the mounted mesh uses the same triangles as the cutter and fits the independent draw budget",
+      "every measured contour traces an original cut segment with closed, oppositely wound cavities",
+      "inference has two sampled inputs, optional independent validation and a finite outward buffer",
+      "the live readout only reveals crossed planes and retains the full stack during review",
       "both wires stay attached to every pivot and every steel sphere throughout both releases",
       "scrubbing is deterministic and leaves the isolated apparatus within its draw and disposal budgets",
+      "C08 projects through two real perpendicular panes on each side of the berth",
+      "offset trail walks keep support and signed stride in both directions",
+      "a glancing trunk contact deflects the walk and a clear tangent holds its line",
+      "continued reverse pressure respects the backstop and walking away restores stride",
+      "reading covers every numbered line, keeps private notes off the camera ledger and assigns no fake video frames",
+      "nominal shielding and visual shell remain independent, two docking allowances and a whole moving car fit",
+      "a physical section hits both caps at the stated separation and all sixteen runs have nine independent lamps",
+      "v1 restores both directions at every transit phase with local position preserved and no slip",
+      "six-to-eight station refit preserves legitimate saves on both sides of the glass and along the desk banks",
+      "v1 browser slots remain byte-identical when a migrated checkpoint is stored",
+      "sound restoration keeps a picture bit-for-bit fixed, far lookback degrades faster and full loss follows source time",
+      "blank is independent of a paused picture, static and source changes",
+      "the shared trace returns the desk value exactly, including held sample offsets",
+      "the side fixture and basin are independently usable and a second flush is gated by the refill time",
       "authored visitor has a current occlusion field, skin and finite attributes",
       "reduced walking and running cycles wrap at either end and pace lengthens continuously",
       "stance locks world-space ankles during level travel, strafing, reversing and turns",
@@ -129,12 +178,14 @@
       "visitor geometry, materials and textures are released on disposal",
       "an omitted transfer is identical to the fully seated endpoint at any breathing phase",
       "the feet stay planted in every chair orientation, including the reverse transfer",
-      "a mesh sweep bounds upholstery compression and clears the lap, armrests, desk and swivel base"
+      "a mesh sweep bounds upholstery compression and clears the lap, armrests, desk and swivel base",
+      "both well plates are pierced and keep the added cost bounded",
+      "installed fittings clear both cube backers and remain in sight beside the glass"
     ]
   },
   "browser": {
-    "duration": 454168.643,
-    "expected": 26,
+    "duration": 563741.9099999999,
+    "expected": 31,
     "skipped": 0,
     "unexpected": 0,
     "flaky": 0,
@@ -144,7 +195,7 @@
         "file": "controls.spec.ts",
         "test": "delayed key release is corrected by walking back to the turn",
         "status": "passed",
-        "seconds": 7.482,
+        "seconds": 7.862,
         "attempts": 1,
         "notes": []
       },
@@ -152,7 +203,7 @@
         "file": "controls.spec.ts",
         "test": "quality and input preferences, resumable walk, photo state, reset and drag fallback",
         "status": "passed",
-        "seconds": 10.593,
+        "seconds": 13.055,
         "attempts": 1,
         "notes": []
       },
@@ -160,7 +211,7 @@
         "file": "controls.spec.ts",
         "test": "response to missing notes, damaged save and unavailable local storage",
         "status": "passed",
-        "seconds": 4.793,
+        "seconds": 5.572,
         "attempts": 1,
         "notes": []
       },
@@ -168,7 +219,7 @@
         "file": "controls.spec.ts",
         "test": "unsupported graphics reports a recoverable message",
         "status": "passed",
-        "seconds": 0.365,
+        "seconds": 0.388,
         "attempts": 1,
         "notes": []
       },
@@ -176,7 +227,7 @@
         "file": "controls.spec.ts",
         "test": "lost WebGL context offers recovery with local position and reload",
         "status": "passed",
-        "seconds": 8.487,
+        "seconds": 10.05,
         "attempts": 1,
         "notes": []
       },
@@ -184,7 +235,7 @@
         "file": "controls.spec.ts",
         "test": "focused walk controls keep native Enter and Space activation",
         "status": "passed",
-        "seconds": 4.277,
+        "seconds": 4.946,
         "attempts": 1,
         "notes": []
       },
@@ -192,7 +243,7 @@
         "file": "controls.spec.ts",
         "test": "small touch viewport and suspended audio permission do not block walking",
         "status": "passed",
-        "seconds": 5.604,
+        "seconds": 11.315,
         "attempts": 1,
         "notes": []
       },
@@ -200,7 +251,7 @@
         "file": "controls.spec.ts",
         "test": "a narrow touch screen can reach the laboratory without a keyboard",
         "status": "passed",
-        "seconds": 33.991,
+        "seconds": 39.61,
         "attempts": 1,
         "notes": []
       },
@@ -208,7 +259,7 @@
         "file": "controls.spec.ts",
         "test": "a missing physics dependency reports failure and can be retried",
         "status": "passed",
-        "seconds": 4.317,
+        "seconds": 4.984,
         "attempts": 1,
         "notes": []
       },
@@ -216,7 +267,7 @@
         "file": "lifecycle.spec.ts",
         "test": "backgrounded tab, in-flight save and reload, operator terminal, sweep and another round trip",
         "status": "passed",
-        "seconds": 116.714,
+        "seconds": 142.77,
         "attempts": 1,
         "notes": []
       },
@@ -224,7 +275,7 @@
         "file": "lifecycle.spec.ts",
         "test": "projection local image and synchronized video, unsupported media, cleanup and no offsite calls",
         "status": "passed",
-        "seconds": 41.981,
+        "seconds": 49.537,
         "attempts": 1,
         "notes": [
           {
@@ -237,7 +288,7 @@
         "file": "night.spec.ts",
         "test": "the same trail switches from day to lit rings at night and remembers the setting in Low",
         "status": "passed",
-        "seconds": 10.609,
+        "seconds": 12.328,
         "attempts": 1,
         "notes": []
       },
@@ -245,7 +296,7 @@
         "file": "photograph.spec.ts",
         "test": "focus on the visitor and grove, export, resize, then release the lens",
         "status": "passed",
-        "seconds": 6.413,
+        "seconds": 7.202,
         "attempts": 1,
         "notes": []
       },
@@ -253,7 +304,7 @@
         "file": "rendering.spec.ts",
         "test": "first light shows real boot stages, keeping early keystrokes outside the walk",
         "status": "passed",
-        "seconds": 4.166,
+        "seconds": 5.351,
         "attempts": 1,
         "notes": []
       },
@@ -261,7 +312,7 @@
         "file": "rendering.spec.ts",
         "test": "the walk can start while optional surfaces are delayed and refreshes both probes on delivery",
         "status": "passed",
-        "seconds": 7.143,
+        "seconds": 7.655,
         "attempts": 1,
         "notes": []
       },
@@ -269,7 +320,7 @@
         "file": "rendering.spec.ts",
         "test": "walk and orbit survive missing finish, bark and corrupt lighting",
         "status": "passed",
-        "seconds": 4.985,
+        "seconds": 5.753,
         "attempts": 1,
         "notes": []
       },
@@ -277,7 +328,7 @@
         "file": "route.spec.ts",
         "test": "walk in from the forest, inspect the computer, screen three reels and return by capsule",
         "status": "passed",
-        "seconds": 84.938,
+        "seconds": 94.901,
         "attempts": 1,
         "notes": []
       },
@@ -285,7 +336,7 @@
         "file": "service.spec.ts",
         "test": "visit the washroom and all three break-area coolers via the west aisle",
         "status": "passed",
-        "seconds": 60.509,
+        "seconds": 77.399,
         "attempts": 1,
         "notes": []
       },
@@ -293,7 +344,7 @@
         "file": "visual.spec.ts",
         "test": "frontispiece and the compact control layout",
         "status": "passed",
-        "seconds": 5.052,
+        "seconds": 5.408,
         "attempts": 1,
         "notes": []
       },
@@ -301,7 +352,7 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · forest · Low",
         "status": "passed",
-        "seconds": 4.239,
+        "seconds": 4.532,
         "attempts": 1,
         "notes": []
       },
@@ -309,7 +360,7 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · traverse · High",
         "status": "passed",
-        "seconds": 4.379,
+        "seconds": 4.633,
         "attempts": 1,
         "notes": []
       },
@@ -317,7 +368,7 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · instrument · High",
         "status": "passed",
-        "seconds": 4.293,
+        "seconds": 4.684,
         "attempts": 1,
         "notes": []
       },
@@ -325,7 +376,7 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · workstations · High",
         "status": "passed",
-        "seconds": 4.448,
+        "seconds": 4.747,
         "attempts": 1,
         "notes": []
       },
@@ -333,7 +384,7 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · projection · High",
         "status": "passed",
-        "seconds": 4.275,
+        "seconds": 4.524,
         "attempts": 1,
         "notes": []
       },
@@ -341,7 +392,7 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · nocturne · High",
         "status": "passed",
-        "seconds": 4.386,
+        "seconds": 4.652,
         "attempts": 1,
         "notes": []
       },
@@ -349,7 +400,47 @@
         "file": "visual.spec.ts",
         "test": "frozen camera · underplate · High",
         "status": "passed",
-        "seconds": 4.686,
+        "seconds": 5.091,
+        "attempts": 1,
+        "notes": []
+      },
+      {
+        "file": "visual.spec.ts",
+        "test": "frozen camera · passenger · High",
+        "status": "passed",
+        "seconds": 4.703,
+        "attempts": 1,
+        "notes": []
+      },
+      {
+        "file": "visual.spec.ts",
+        "test": "frozen camera · registration · High",
+        "status": "passed",
+        "seconds": 4.653,
+        "attempts": 1,
+        "notes": []
+      },
+      {
+        "file": "visual.spec.ts",
+        "test": "frozen camera · seatline · High",
+        "status": "passed",
+        "seconds": 4.599,
+        "attempts": 1,
+        "notes": []
+      },
+      {
+        "file": "visual.spec.ts",
+        "test": "frozen camera · sugar · High",
+        "status": "passed",
+        "seconds": 4.577,
+        "attempts": 1,
+        "notes": []
+      },
+      {
+        "file": "visual.spec.ts",
+        "test": "frozen camera · span · High",
+        "status": "passed",
+        "seconds": 4.625,
         "attempts": 1,
         "notes": []
       }
@@ -373,12 +464,18 @@
         "08-docked",
         "09-arrival",
         "09b-plan",
+        "09c-section",
+        "09d-evidence",
         "10-inspect",
         "11-scanner",
         "12-past",
+        "12b-signal",
+        "12c-blank",
         "13-clear",
+        "13b-horizon",
         "14-future",
         "14b-crossing",
+        "14c-offset",
         "15-seated",
         "15b-right",
         "15c-portrait",
@@ -399,123 +496,153 @@
       "images": [
         {
           "file": "01-trail.png",
-          "bytes": 1603662,
-          "sha256": "d72d1da7d649bf004d8f60cad59fb3f198929ef120415c625aecec05f95d75ac"
+          "bytes": 1726530,
+          "sha256": "3b6852143033cc80a0ca6a2954b9d8261f86291ef20c6e2beacd1a3c138bd561"
         },
         {
           "file": "01b-looking-down.png",
-          "bytes": 1442443,
-          "sha256": "5dedc92256eea3bccc7708a91ca08699845f624c9ec85495d5baff43fa2f21ae"
+          "bytes": 1861453,
+          "sha256": "661e01a681214b9e4b263cb6efd9d0841f08c7567a203b4a1dcc36cc2df161a1"
         },
         {
           "file": "02-visitor.png",
-          "bytes": 1630326,
-          "sha256": "42c1e7d26b2a89114c28921bb07d0e436f1f099cd4c80be1d5b77793c34aab68"
+          "bytes": 1795781,
+          "sha256": "2f3fb56fc6bee2f7380bb46e3d4b94c3f070f5193b793156df08e82e078b240a"
         },
         {
           "file": "03-bunker.png",
-          "bytes": 1473901,
-          "sha256": "223e2a6f2d24c615898b6578be6f2a44aa22ce3007e5b5aa6659ed41330e642a"
+          "bytes": 1550775,
+          "sha256": "3b9b4ac1dfd32f9156f9fd5904566260e937749f6fa7e92bc752a579f3888e07"
         },
         {
           "file": "04-locked.png",
-          "bytes": 1159113,
-          "sha256": "d662e6fad2fc73a9b1d01fd8b9002dfaa8236025ecf112615abe49c5a9a14ee2"
+          "bytes": 1068739,
+          "sha256": "981c25f911b37b5e87c44962af51d84c42c4469fe90f074261cef861a25ef85f"
         },
         {
           "file": "05-vestibule.png",
-          "bytes": 1436635,
-          "sha256": "435710719d2ce68b5acd6359ca33d6782a8ba56d7dce13a9ba058e1f16697fba"
+          "bytes": 1283371,
+          "sha256": "7d4a541048ca6662e2a32ef04c6f8595f1c3ccfa9374f40958ecafcbe2796abd"
         },
         {
           "file": "06-board.png",
-          "bytes": 1326713,
-          "sha256": "92b23bb5c126d60dcfd7d10eee20d43d2cad65ebd658217c88d3d7e7f10fbe7c"
+          "bytes": 1329706,
+          "sha256": "3639843400b208bceddf89967b36c668d6352c60625fabbf0040895d1b960d3e"
         },
         {
           "file": "07-continuous-trip.png",
-          "bytes": 1359137,
-          "sha256": "e0c359d5b37b9cd7c85d5e7156bda07d3b729c4d302131fa6825e3ed1362e9ab"
+          "bytes": 1351793,
+          "sha256": "a316876717d4f4f5ff84a4b299613ef14a33a73afe642fb7f7ab8bf31cf96cd9"
         },
         {
           "file": "07b-side.png",
-          "bytes": 1467166,
-          "sha256": "9a970da4454676f522358b149690b8ca40f87a5364b0d9f5de55bb6fa17cd807"
+          "bytes": 1496088,
+          "sha256": "e2bd12ab703ae4b0601704b5bc9f2d66dcc410ba62e4d22f1096267aa2143104"
         },
         {
           "file": "08-docked.png",
-          "bytes": 1256244,
-          "sha256": "e8ebbf3dc9e3085094f3b3df73ff2c5b5f8fc1adf2457d4187adeae02c62aed3"
+          "bytes": 1234250,
+          "sha256": "01a0cb0a57058de34216f8d78f00f5955feaee10f3b2fd7156a6070b6caa761f"
         },
         {
           "file": "09-arrival.png",
-          "bytes": 1316098,
-          "sha256": "e33cf1076d2e2a1ef753104ba4954a7b88a1c249d541f7b48dd426d84b04f44d"
+          "bytes": 1329617,
+          "sha256": "556dad49b044b86316a28c8d6b7f24642ece1df3521e621b5358bc25536a9431"
         },
         {
           "file": "09b-plan.png",
-          "bytes": 826851,
-          "sha256": "cf0d655e5c40057ea02bd28f5dca3acb3864962669f6319468dcb49ac71c9a2e"
+          "bytes": 842428,
+          "sha256": "06025cfe7744cf5f5e9c718e30a64aa6e05a0c2409838ccc558869dbeca6130e"
+        },
+        {
+          "file": "09c-section.png",
+          "bytes": 850927,
+          "sha256": "85ed19269b0a056af343790ca8c753a337b621736058ce3258362128e12932e6"
+        },
+        {
+          "file": "09d-evidence.png",
+          "bytes": 1244235,
+          "sha256": "1090be18efe10d7c152679add83658a9366e20bce111a6303f549b0730212252"
         },
         {
           "file": "10-inspect.png",
-          "bytes": 1159344,
-          "sha256": "a2ecffc4d52f3491620162aa29154a91a9eff24b78e515fcdf9919692022827a"
+          "bytes": 1167593,
+          "sha256": "6f22d2d48a1641dc3501f752cc336fbf65390f6822ecf7900fe7741241a180a4"
         },
         {
           "file": "11-scanner.png",
-          "bytes": 1298990,
-          "sha256": "0600c9e236ef067320da71f3d5d9e4eca3ecbf732fe1f854ec06cd7be4481edf"
+          "bytes": 997767,
+          "sha256": "8532574abcf35c26dd23264835c831ce1898b5aee65c4678afcc6a46dd2deb79"
         },
         {
           "file": "12-past.png",
-          "bytes": 1725343,
-          "sha256": "9c73745ca01a1fcced5c36a4c9a696dcf73391dd97faa5f6b4822f7927b3f8e4"
+          "bytes": 1801492,
+          "sha256": "b1ab4ba62f00648f27190f44a8e4df8b04dea779e3528d87a6eebbc80af646e7"
+        },
+        {
+          "file": "12b-signal.png",
+          "bytes": 1689590,
+          "sha256": "a4f06bba4a95fde52862cdf97931d0fe30507c06b0347bb4558b36e9b3284f40"
+        },
+        {
+          "file": "12c-blank.png",
+          "bytes": 380474,
+          "sha256": "f28801b37d3c3b220033fa204b6b5c4d6b9f277e5d219f12a6474efd35cb2985"
         },
         {
           "file": "13-clear.png",
-          "bytes": 992191,
-          "sha256": "bbe139edeeeb22946cb99e963f131eda9252beffa86bedefa1a1dca8fbfefe06"
+          "bytes": 984191,
+          "sha256": "224e7334f22d92d7ba886fbb7b479cc0eaaf3b7b4a854e51a62736284a5a5765"
+        },
+        {
+          "file": "13b-horizon.png",
+          "bytes": 1221851,
+          "sha256": "64baa8a87564b7d1d2995d4f9f503e61477a066620d8e75addfaf98e2d4cf242"
         },
         {
           "file": "14-future.png",
-          "bytes": 1722798,
-          "sha256": "87bbcdbabca12d8e29e0f988e11eeaab7555a0e37c0352808c1f2d7b532a1bcd"
+          "bytes": 1009607,
+          "sha256": "59ed0325b045cf5241f8b47cd8d8e124e4b5605219975134fffcd3021d83727e"
         },
         {
           "file": "14b-crossing.png",
-          "bytes": 1589230,
-          "sha256": "f7d5aaa1813d9a25948e7ed8377ce6e1b5a5845370823dac90f1b7b81cd0b25a"
+          "bytes": 1195692,
+          "sha256": "21c32ab5c8d2f99cc2fdfbd3ff3f4c32fd235c4417c89cd9d83df544a9b7d526"
+        },
+        {
+          "file": "14c-offset.png",
+          "bytes": 1149317,
+          "sha256": "3dd0cbb2c6db85d88c3a296a72eefe1172b3308c6bc384b4ea84031a11a650ec"
         },
         {
           "file": "15-seated.png",
-          "bytes": 1348175,
-          "sha256": "47518d379eb08da92a524467efdbb84948db3691157905e1f1d86a2d486e7a2b"
+          "bytes": 1179683,
+          "sha256": "1aa1580fb7c94e7accec87d81cee6ad13f3eb503a23ba41c07149fff089d2e98"
         },
         {
           "file": "15b-right.png",
-          "bytes": 1785012,
-          "sha256": "93426d5166962f9569fa7c32b751508abf1dd531231f1086f5c59b87e9370de6"
+          "bytes": 1383122,
+          "sha256": "4d9dd76ab60ba66e0dfff893bc3f3271190a4acde2cb87d354e8074a35731219"
         },
         {
           "file": "15c-portrait.png",
-          "bytes": 414728,
-          "sha256": "9e45102042ebd9fcd0c0114e1e5f47ac0b18adae102f16dd61f2dd7a66e90a1a"
+          "bytes": 390906,
+          "sha256": "742b8e6d783fc944ff5880c8e33d63443d55fb984361be93b2e5a5871fafebdd"
         },
         {
           "file": "16-return.png",
-          "bytes": 1256765,
-          "sha256": "8ffe7769e4a574fb2d28e45df0da5417f1a5c528be7d35d1c962cbb479728333"
+          "bytes": 1245897,
+          "sha256": "0493635a0bb1ece5c7381b1b7a4383758470b3a4c4f2ad3e9f1a396acea5ec36"
         },
         {
           "file": "16b-side.png",
-          "bytes": 1480654,
-          "sha256": "df58dde49d81a84e78e52e647ed42aac3362c4e536fb7cba9aa231345883d013"
+          "bytes": 1505008,
+          "sha256": "40e1dac005d0823596cf434f14bd7c8e0970410b3d0c961e184bd3c35c4a753e"
         },
         {
           "file": "17-outside.png",
-          "bytes": 1208300,
-          "sha256": "4b0d843526614e0a2adf32fc7daae9e70199e432f363a515f81b4439ab9f1237"
+          "bytes": 1228606,
+          "sha256": "123ddbc29efbe208fe91f01de192966aea29b678eb121d5e5896c25bfbbe865e"
         }
       ]
     },
@@ -529,9 +656,13 @@
         "01c-chair",
         "02-review",
         "02b-sideways",
+        "02c-code",
+        "02d-listen",
         "03-station",
         "03a-hand",
         "03b-sample",
+        "03b-slice",
+        "03b-span",
         "03b-station",
         "03c-reflection",
         "03d-refreshment",
@@ -539,8 +670,8 @@
       ],
       "zones": [
         "POD",
-        "DESKS",
         "SCANNER",
+        "DESKS",
         "WASHROOM",
         "PANTRY"
       ],
@@ -548,63 +679,83 @@
       "images": [
         {
           "file": "01-after-reload.png",
-          "bytes": 1252572,
-          "sha256": "74a5944a47115c9c91e26271dd0390a8b42f87153e318b9eb5d7ce1ad18f81e7"
+          "bytes": 1241242,
+          "sha256": "d1ffc3065db606f675512d14c12a215ff1d8072fe472b7d7346e764dca466477"
         },
         {
           "file": "01b-window-seat.png",
-          "bytes": 995578,
-          "sha256": "4db702c446285143733207a281f969f049dad650c5fa8b42609d51d6e4b59dd3"
+          "bytes": 1030266,
+          "sha256": "48f061b8ed7dbcbebdfac93ddbafdbadbfe1a0fb04115610688a46bc485c6747"
         },
         {
           "file": "01c-chair.png",
-          "bytes": 1106925,
-          "sha256": "48d454862710dfd4262bf33717bf5bbc12fada51dd8b94b894ce4e4f3e682814"
+          "bytes": 1093212,
+          "sha256": "ffc8173b586e96d781bfa86fb8ba984315ea0edaa030d7536b5aaa47042edc9f"
         },
         {
           "file": "02-review.png",
-          "bytes": 900029,
-          "sha256": "c45413463d506005ee47a189c263c4ad87396461c970da4a3f0d6121e3f13f8a"
+          "bytes": 898784,
+          "sha256": "f0fc1af1fce15a9922ca7ccb0e9ac5fde700cce931fd1d28cb84856299c9af7d"
         },
         {
           "file": "02b-sideways.png",
-          "bytes": 376978,
-          "sha256": "170d1e5a5e770fe381659751d240fdaea32400bcd6d5bf7f2c8d2c076bf1c997"
+          "bytes": 347465,
+          "sha256": "3589f6f02dd49aa0cf29a67d765bfd3063ac530680cf7f77fb408d1b37483ebb"
+        },
+        {
+          "file": "02c-code.png",
+          "bytes": 877968,
+          "sha256": "638177e3b129f54d8a43cd66eba9f4b426fdc4f29cd4c58bef3f180d537c00f6"
+        },
+        {
+          "file": "02d-listen.png",
+          "bytes": 875022,
+          "sha256": "078204fd424c76fa41b3d5fdc939e9feac7c3b10b9aa3bd01a39533b9af229ff"
         },
         {
           "file": "03-station.png",
-          "bytes": 1080320,
-          "sha256": "d65b2ec369814577dc8b97acc7b0151b15351660c7fe6a57f55a44ab63aa4b61"
+          "bytes": 1103738,
+          "sha256": "d1fcb0f5c865a91bda9ae13a5484ce3277576a3252f42b3f806206fbd68757dc"
         },
         {
           "file": "03a-hand.png",
-          "bytes": 884932,
-          "sha256": "0d5aadad1a868514b5dc5d31f09368f3eb5ddad70f76840eebb2ce8075453158"
+          "bytes": 901275,
+          "sha256": "78421cd33dc142067f90a781619cbffd7590cee2cabaf6de9aac82bd0e0d29f1"
         },
         {
           "file": "03b-sample.png",
-          "bytes": 987633,
-          "sha256": "a6fc7d499e2f87eabe2e0b82acd9310af37d43e79bf3a2fd6858312a69bb707d"
+          "bytes": 1011302,
+          "sha256": "b4cb73b11e11cd790849e0d5c7151e9350234925e6625601e566f4fe87f4d882"
+        },
+        {
+          "file": "03b-slice.png",
+          "bytes": 1016096,
+          "sha256": "e22343e7117723524acef7468bc4af7664879603ddaf8b2d0084135d1114023e"
+        },
+        {
+          "file": "03b-span.png",
+          "bytes": 1009811,
+          "sha256": "889abb536e308870013902384b0c15ccd52f19dd11c4d0961d11e01ea08c7a3f"
         },
         {
           "file": "03b-station.png",
-          "bytes": 938559,
-          "sha256": "c4ce34963926297771a4a4df6fad8f2bf82d3b90fd18a51b61e974ae79cc81f3"
+          "bytes": 950346,
+          "sha256": "ecbb547c3e32517c3db47befea0d53096b4638d46965be0eabcd23c2c7211020"
         },
         {
           "file": "03c-reflection.png",
-          "bytes": 890084,
-          "sha256": "6615fd99c330fa5c1bc8f56d099037606d882b6aa0001a8042a0a6c2311f6ad9"
+          "bytes": 887295,
+          "sha256": "36c40bb6931a4f50e379cf0654755d775067a539de25cb86be6f82f0224718e6"
         },
         {
           "file": "03d-refreshment.png",
-          "bytes": 1158233,
-          "sha256": "d274767f2e10437a50616b72ea5dfd0dcac0138fff78db4423de06c3b846f44c"
+          "bytes": 1216210,
+          "sha256": "32a1f80ecaa38129ab1b1cde3a31b27782f7a5f8ede7aff558b2cfe4fa1fa664"
         },
         {
           "file": "04-second-return.png",
-          "bytes": 1334695,
-          "sha256": "3084a82d21e0bcc148680af7802c243ef836b5468ef787efd9d820eae8aa2f1b"
+          "bytes": 1335020,
+          "sha256": "21cb6507c3ee27b526beaa5563b90a722ec1afd6ce9453153ee16c92fc78bece"
         }
       ]
     },
@@ -614,42 +765,62 @@
       "renderer": "ANGLE Metal",
       "checkpoints": [
         "01-basin",
+        "01b-flush",
         "02-center",
         "03-left",
         "04-right",
-        "05-rear-aisle"
+        "05-rear-aisle",
+        "06-west-door",
+        "07-cross-aisle"
       ],
       "zones": [
         "WASHROOM",
         "PANTRY",
-        "LAB"
+        "LAB",
+        "DESKS",
+        "WELL"
       ],
       "rescues": 0,
       "images": [
         {
           "file": "01-basin.png",
-          "bytes": 850966,
-          "sha256": "70b22d8254c335ff5db654fffaaa33c9c53839aa89f3b1374bcabd2948f986e8"
+          "bytes": 854476,
+          "sha256": "c7bab432a7e3c1300b99e66e4dc738f368a8cbf4ed5d790c77a3e7a4b4d769fd"
+        },
+        {
+          "file": "01b-flush.png",
+          "bytes": 780482,
+          "sha256": "ce1754541184338257e1e85108609753b542b6eb299ac7d96cb9d56fdf0f83e8"
         },
         {
           "file": "02-center.png",
-          "bytes": 1194926,
-          "sha256": "82277bc02bf5abbef358c6d03f70e160c0dc44a984cc403e1405d4fb925682a3"
+          "bytes": 1209821,
+          "sha256": "a0e3d9dc77d6be6699dd89173c6a8519f792a283e247317bbc8fd0f981a311fc"
         },
         {
           "file": "03-left.png",
-          "bytes": 1062163,
-          "sha256": "cb41fa61baf89181f81d7593b68b1d868c51395477a0afc315654986a46dfb85"
+          "bytes": 1075566,
+          "sha256": "7e3ebff908436895c7499551225f88f7cc607b396c97b4fe3ef4eecf1c0909a1"
         },
         {
           "file": "04-right.png",
-          "bytes": 1068814,
-          "sha256": "9f0356438dedee49d9326e6ef46590330ca054a0bc11187fbcb1c1c0d94ac7aa"
+          "bytes": 1077461,
+          "sha256": "f43f21d18bf56f39b151dc78eba1a91fae20f65a5a8e5748f4773b04fe70528a"
         },
         {
           "file": "05-rear-aisle.png",
-          "bytes": 1020557,
-          "sha256": "5e775b799da650bf18d7c3c1ade9290c9505a4831df8a8658d3b57fa32f518e9"
+          "bytes": 1049476,
+          "sha256": "326511c4058def6d0ffb001b795074a20d677ba75bbabf9d633e267238afba66"
+        },
+        {
+          "file": "06-west-door.png",
+          "bytes": 1494783,
+          "sha256": "2fa9a8ae7785ec3b4a5516fd86f51c98ca7e336fbda7fe206f7ef19c3878ff0a"
+        },
+        {
+          "file": "07-cross-aisle.png",
+          "bytes": 1539125,
+          "sha256": "85b523755db12a5360c094c29a33f461adedcd2a8dfedf5d88e7d97f878ccf11"
         }
       ]
     }
@@ -660,7 +831,12 @@
     "forest.png",
     "instrument.png",
     "nocturne.png",
+    "passenger.png",
     "projection.png",
+    "registration.png",
+    "seatline.png",
+    "span.png",
+    "sugar.png",
     "traverse.png",
     "underplate.png",
     "workstations.png"

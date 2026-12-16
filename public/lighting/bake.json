@@ -1,15 +1,15 @@
 {
   "revision": 2,
   "method": "CPU ray integration over the closed visual mesh in metres. Uniform-sphere L1 field, cosine-weighted ground, two diffuse bounces. Glass transmits. Static beam intensities, effective albedos and window radiance are inferred.",
-  "geometrySha256": "685bfe262aa1a038f7b79e7f707b4cf9b344741117d28570639f6857fef72821",
-  "triangles": 147846,
+  "geometrySha256": "5971a2a4e8f6b2c12c11940f8b63b2b433c8b0b6ae8a94959662ec522ada3a84",
+  "triangles": 221160,
   "groups": {
     "cube": 11352,
     "instrument": 14832,
-    "laboratory": 120532,
-    "threshold": 1100
+    "laboratory": 193492,
+    "threshold": 1454
   },
-  "emitting": 18136,
+  "emitting": 18266,
   "field": [
     64,
     12,
@@ -24,6 +24,6 @@
   "rights": "distributable",
   "source": "scripts/bake.ts and scripts/trace.cpp",
   "rawBytes": 3072024,
-  "compressedBytes": 1016825,
-  "sha256": "d3a554aea692245cbf1c9cb6ea936607a330c29f72fa29b33e11d57d32028eb2"
+  "compressedBytes": 1039141,
+  "sha256": "1c5ada07a362fe9e7f0c28bbc3e3bb26540172284d11336d147417ad1c2a974a"
 }

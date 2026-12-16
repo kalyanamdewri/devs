@@ -1,3 +1,5 @@
+import {previewOrigin} from '../../scripts/ports.mjs'
+import {berth} from '../../src/world/plan'
 import {expect,test} from '@playwright/test'
 import {state,walk,ready,rendered,entrance,trip,ledger} from './driver'
 import {PNG} from 'pngjs'
@@ -5,13 +7,13 @@ import {keys} from '../../src/systems/storage'
 import {scanner} from '../../src/world/layout'
 
 test('backgrounded tab, in-flight save and reload, operator terminal, sweep and another round trip',async({page})=>{
- test.setTimeout(200_000)
+ test.setTimeout(255_000)
  const {record,errors}=ledger(page,process.env.RECOVERY_RECORD??'output/playwright/recovery')
  await ready(page)
  await rendered(page)
  await page.locator('#enter').click()
  await entrance(page)
- await page.keyboard.press('e');await walk(page,'z',16.48)
+ await page.keyboard.press('e');await walk(page,'z',berth[0])
  await page.keyboard.press('e')
  await page.waitForFunction(()=>window.studyState.pod.phase==='travelling'&&window.studyState.pod.t>.87)
  await page.keyboard.press('f')
@@ -62,9 +64,14 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
  await page.waitForFunction(()=>window.studyState.pod.phase==='docked/open')
  await record('01-after-reload')
  expect((await state(page)).timeline.crossingReady).toBe(false)
- await walk(page,'z',8.08);await walk(page,'x',-7.42)
- // The relocated bench is on the south side of this same aisle.
+ await walk(page,'z',5.53);await walk(page,'x',6.28)
+ // Enter the east window bay through the west glass door.
  expect((await state(page)).action).toBe('seat')
+ // walk() can return on the last braking tick (< 1 cm/s), before the
+ // collider's Float32 translation has been read back. Sample the settled
+ // 60 Hz pose so standing must still return to exactly that point.
+ await page.waitForFunction(()=>window.studyState.speed===0&&window.studyState.grounded)
+ await page.waitForFunction(n=>window.studyState.step>=n+2,(await state(page)).step)
  const beforeBench=(await state(page)).pos
  await page.keyboard.press('e')
  await page.waitForFunction(()=>window.studyState.seat==='BENCH-L'&&!window.studyState.transfer)
@@ -75,6 +82,8 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
  await page.keyboard.press('e')
  await page.waitForFunction(()=>!window.studyState.seat&&!window.studyState.transfer)
  expect((await state(page)).pos).toEqual(beforeBench)
+ await walk(page,'x',0)
+ await walk(page,'z',8.08);await walk(page,'x',-7.42)
  await walk(page,'z',7.10,false)
  await page.keyboard.down('ArrowDown')
  await page.waitForFunction(()=>window.studyState.pitch<-.94)
@@ -104,7 +113,7 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
   expect(sheet).toBeTruthy()
   if(width===1024)expect(sheet!.x).toBeGreaterThan(520)
   else expect(sheet!.y).toBeGreaterThan(.46*height)
-  for(const name of ['channel','hold']){
+  for(const name of ['channel','hold','source-toggle','listen-toggle']){
    const control=page.locator('#'+name)
    await expect(control).toBeInViewport({ratio:.99})
    expect(await control.evaluate(el=>document.elementFromPoint(
@@ -113,7 +122,35 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
   if(width===844)await record('02b-sideways')
  }
  await page.setViewportSize({width:1280,height:720})
+ await page.locator('#source-toggle').click()
+ await expect(page.locator('#trace-code')).toContainText('function trace')
+ await page.locator('#trace-index').press('End')
+ const tick=Number((await page.locator('#trace-frame').innerText()).match(/[0-9]+/)![0])
+ const t=tick/8+2.3+6
+ const result=Math.cos(.57*120-.73*t)*Math.sin(.12*120+.63*t)*Math.exp(-.00053*60**2)
+ await expect(page.locator('#trace-value')).toHaveText(result.toFixed(6))
+ await record('02c-code')
+ const idle=(await state(page)).timeline
+ await page.locator('#listen-toggle').click()
+ await page.locator('#listen-early').click()
+ await page.waitForFunction(()=>window.studyState.audition.progress===1)
+ expect(await page.locator('#beats-early [data-hit=yes]').count()).toBe(3)
+ await page.locator('#listen-sound').click()
+ await page.waitForFunction(()=>window.studyState.audition.progress===1)
+ expect(await page.locator('#beats-sound [data-hit=yes]').count()).toBe(5)
+ expect((await state(page)).timeline).toEqual(idle)
+ await record('02d-listen')
+ await page.locator('#listen-early').click()
+ await page.waitForFunction(()=>window.studyState.audition.sample>=0)
+ await page.locator('#listen-stop').click()
+ expect((await state(page)).audition).toMatchObject({playing:false,progress:0})
+ await page.locator('#listen-toggle').click()
+ await expect(page.locator('#trace-value')).toHaveText(result.toFixed(6))
+ await page.locator('#source-toggle').click()
+ await page.locator('#listen-toggle').click()
+ await page.locator('#listen-sound').click()
  await page.locator('#menu [data-open=credits]').click()
+ expect((await state(page)).audition.playing).toBe(false)
  await expect(page.locator('#credits-page')).toBeVisible()
  await page.locator('#back').click()
  await expect(page.locator('#pause-page')).toBeVisible()
@@ -141,7 +178,8 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
  // Only actual walking may correct the stop before moving right.
  await walk(page,'z',5.54,true,12_000,365)
  expect(Math.abs((await state(page)).pos.z-5.54)).toBeLessThan(.11)
- await walk(page,'x',5.15)
+ await walk(page,'x',4.65)
+ await walk(page,'z',7.5,false)
  expect((await state(page)).action).toBe('scan')
  await page.keyboard.press('e')
  const aim=await state(page)
@@ -155,13 +193,34 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
  expect(focus.camera[2]-focus.pos.z).toBeCloseTo(.129*dz/distance,4)
  await expect(page.locator('#scan-start')).toBeDisabled()
  await expect(page.locator('#scan-status')).toContainText('complete')
+ expect((await state(page)).scans).toBe(1)
+ await expect(page.locator('#scan-x')).toHaveText('0 mm')
+ await page.locator('#scan-inward').click()
+ await expect(page.locator('#scan-x')).toHaveText('+7 mm')
+ await page.locator('#scan-check').check()
+ await expect(page.locator('#scan-description')).toContainText('cells differ')
+ await expect(page.locator('#scan-check')).toBeChecked()
+ await page.waitForTimeout(220)
+ await record('03b-slice')
+ await page.locator('#scan-outward').click()
+ await expect(page.locator('#scan-x')).toHaveText('+91 mm')
+ await page.locator('#scan-plane').press('End')
+ await expect(page.locator('#scan-x')).toHaveText('+112 mm')
+ await expect(page.locator('#scan-description')).toContainText('outside the model')
+ await record('03b-span')
+ await page.locator('#scan-measured').click()
+ await expect(page.locator('#scan-check')).toBeHidden()
+ await page.locator('#scan-start').click()
+ expect((await state(page)).scans).toBe(2)
+ await expect(page.locator('#scan-options')).toBeHidden()
  await page.keyboard.press('Escape')
  expect((await state(page)).yaw).toBe(aim.yaw)
+ await walk(page,'z',5.54,false)
  await walk(page,'x',-4.44)
  // Cross to the rear of the very same station. Its held sample and
  // channel outlive the seated session, with the controls still in reach.
  await walk(page,'z',6.4,false)
- await walk(page,'x',-5.34,false)
+ await walk(page,'x',-5.56,false)
  expect((await state(page)).action).toBe('terminal')
  await page.keyboard.press('e')
  await expect(page.locator('#station-name')).toHaveText('Workstation R3')
@@ -202,7 +261,7 @@ test('backgrounded tab, in-flight save and reload, operator terminal, sweep and 
 test('projection local image and synchronized video, unsupported media, cleanup and no offsite calls',async({page})=>{
  test.setTimeout(125_000)
  const requests:string[]=[],errors:string[]=[]
- page.on('request',r=>{if(/^https?:/.test(r.url())&&!r.url().startsWith('http://127.0.0.1:4178/'))requests.push(r.url())})
+ page.on('request',r=>{if(/^https?:/.test(r.url())&&!r.url().startsWith(previewOrigin+'/'))requests.push(r.url())})
  page.on('pageerror',e=>errors.push(e.message))
  await page.addInitScript(()=>{
   const handles=new Set<string>(),create=URL.createObjectURL,revoke=URL.revokeObjectURL
@@ -214,15 +273,29 @@ test('projection local image and synchronized video, unsupported media, cleanup 
  await ready(page)
  const initial=await handles()
  await page.locator('#enter').click()
- await entrance(page);await page.keyboard.press('e');await walk(page,'z',16.47)
+ await entrance(page);await page.keyboard.press('e');await walk(page,'z',berth[0])
  await trip(page)
- await walk(page,'z',5.49);await walk(page,'x',5.14);await walk(page,'z',-4.31)
+ await walk(page,'z',5.49);await walk(page,'x',5.14);await walk(page,'z',-4.03)
+ // The new seat row starts deeper in the room. At the threshold E
+ // controls the screen directly. Near the armrest E sits, P stays
+ // available for a standing viewer. Exercise both ways into the player.
+ await expect(page.locator('#prompt')).toContainText('Projection controls')
+ await page.locator('#prompt').click()
+ await expect(page.locator('#player')).toBeVisible()
+ expect((await state(page)).seat).toBe('')
+ await page.locator('#player [data-close]').click()
+ await walk(page,'z',-5.16,false)
+ await expect(page.locator('#prompt')).toContainText('Sit and watch')
  await expect(page.locator('#playback')).toBeVisible()
  await page.locator('#playback').click()
  const media=page.locator('#media')
  await expect(page.locator('#player')).toBeVisible()
  expect((await state(page)).seat).toBe('')
  const auto=page.locator('#auto'),playing=(await state(page)).timeline.playing
+ await expect(page.locator('#signal')).toHaveValue('early')
+ await expect(auto).toHaveAttribute('aria-pressed','false')
+ await page.locator('#signal').selectOption('auto')
+ await expect(auto).toHaveAttribute('aria-pressed','true')
  await auto.focus()
  await page.keyboard.press('Space')
  await expect(auto).toHaveAttribute('aria-pressed','false')
@@ -325,6 +398,16 @@ test('projection local image and synchronized video, unsupported media, cleanup 
  await expect.poll(async()=>(await state(page)).timeline.videoTime).toBeLessThan(.05)
  await page.locator('#play').click()
  await page.waitForFunction(()=>window.studyState.timeline.time>.42)
+ await page.locator('#blank').click()
+ await page.waitForFunction(()=>window.studyState.timeline.dark)
+ const cut=(await state(page)).timeline.videoTime
+ await page.waitForTimeout(310)
+ expect((await state(page)).timeline.videoTime).toBe(cut)
+ await page.locator('#reel').selectOption('past')
+ await page.waitForTimeout(180)
+ expect((await state(page)).timeline).toMatchObject({dark:true,time:0,playing:false})
+ await page.locator('#play').click()
+ await page.waitForFunction(()=>!window.studyState.timeline.dark&&window.studyState.timeline.time>.1)
  await page.locator('#reel').selectOption('future')
  const frame=(await state(page)).timeline.videoTime
  await page.waitForTimeout(170)

@@ -7,7 +7,7 @@ import { ShaderMaterial, type Texture } from 'three'
  */
 export function reconstruction(texture:Texture){
  return new ShaderMaterial({
-  uniforms:{picture:{value:texture},phase:{value:0},clarity:{value:.5},aspect:{value:2},video:{value:false}},
+  uniforms:{picture:{value:texture},phase:{value:0},clarity:{value:.5},aspect:{value:2},video:{value:false},loss:{value:false},blanked:{value:false}},
   vertexShader:`varying vec2 xy;
   void main(){
    xy=uv;
@@ -16,7 +16,7 @@ export function reconstruction(texture:Texture){
   fragmentShader:`varying vec2 xy;
    uniform sampler2D picture;
    uniform float phase,clarity,aspect;
-   uniform bool video;
+   uniform bool video,loss,blanked;
 
    float hash(vec2 p){
     vec3 q=fract(vec3(p.xyx)*vec3(.1031,.1030,.0973));
@@ -38,6 +38,14 @@ export function reconstruction(texture:Texture){
     return (video?sRGBTransferEOTF(c).rgb:c.rgb)*c.a;
    }
    void main(){
+    if(blanked){
+     // The dark, unlit wall has a slight residual sheen. Do not sample
+     // either a paused picture, a private file or a static field.
+     gl_FragColor=vec4(.0017,.00145,.00125,1.);
+     #include <tonemapping_fragment>
+     #include <colorspace_fragment>
+     return;
+    }
     vec2 fit=max(vec2(1.),vec2(2./aspect,aspect/2.));
     vec2 uv=(xy-.5)*fit+.5, gx=dFdx(uv),gy=dFdy(uv);
     float veil=1.-clarity;
@@ -52,6 +60,15 @@ export function reconstruction(texture:Texture){
     float eddy=plume(film*34.+vec2(.41,-.68)*t+1.8*n);
     float dust=plume(film*96.+vec2(n,eddy)*3.+vec2(.96,1.38)*t);
     float body=n*.45+eddy*.36+dust*.19;
+    if(loss){
+     // Independent of the source and the clarity slider. A low-contrast
+     // granular field with a steady mean avoids full-frame luminance flashes.
+     float flakes=.12+.15*body+.14*d+.22*a*b+.16*pow(c,4.);
+     gl_FragColor=vec4(flakes*vec3(.89,.94,1.),1.);
+     #include <tonemapping_fragment>
+     #include <colorspace_fragment>
+     return;
+    }
     vec2 flow=vec2(n,eddy)-.5;
     vec2 spread=vec2(a,b)-.5;
     float radius=veil*veil*(.103+.446*c*c*c);

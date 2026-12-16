@@ -121,7 +121,7 @@ const response=`
   float ratio=r/deck.y;
   float faceUp=abs(face.y);
   float edge=1.-smoothstep(.021,.034,gap);
-  float rim=edge*smoothstep(.958,.99,ratio);
+  float rim=edge*smoothstep(.958,.99,ratio)*(1.-smoothstep(.005,.011,r-deck.y));
   float plate=(1.-smoothstep(.010,.014,gap))*smoothstep(.975,.999,faceUp)*smoothstep(.208,.248,ratio)*(1.-rim);
   // Filter turned striations and a slight sweep of the polished face.
   vec2 grainAxis=propDatum.xz/max(r,.001);
@@ -251,6 +251,17 @@ const response=`
   }
   // Very thin wires can span an entire specular lobe per pixel.
   base=mix(base,base/(vec3(1.)+.56*base)+vec3(.048,.034,.028)*stock,unresolved*.85);
+  // The folded frames sit in the shadow of the skirt and catch narrow
+  // highlights on the machined edges. The plate-return estimate is too
+  // bright for these thin, partly occluded strips and the dark fin edges.
+  float outside=smoothstep(deck.y+.003,deck.y+.043,r);
+  float frame=outside*(1.-smoothstep(.065,.083,abs(propDatum.y-carrierY)));
+  float flare=outside*(1.-smoothstep(.158,.185,abs(propDatum.y-combY)));
+  float occlusion=max(frame*(1.-wire),flare);
+  vec3 satin=base*mix(vec3(.52,.56,.59),vec3(.29,.32,.34),faceUp);
+  base=mix(base,satin/(1.+satin*.72),occlusion);
+  float contact=flare*smoothstep(.56,.69,stock.r)*(1.-smoothstep(.25,.33,stock.b));
+  base+=contact*vec3(.39,.246,.159)*(.09+.91*(1.-side*side));
   outgoingLight=max(vec3(0.),base);
  }
  #include <opaque_fragment>
@@ -262,16 +273,25 @@ const response=`
 export function applyInstrumentOptics(metals:MeshStandardMaterial[],fins:MeshStandardMaterial,stations:Stations){
  const header='varying vec3 propDatum;\n'
  const rack='const float lowerRack='+stations[4][0].toFixed(4)+',upperRack='+(stations[5][0]-.396).toFixed(4)+';\n'
- const helpers=rack+'vec4 propPair(float y){\n'+deckPairs(stations)+'\n}\n'+library
- for(const mat of metals)extend(mat,'column-returns-3',shader=>{
+ const shade='const float carrierY='+stations[5][0].toFixed(4)+',combY='+stations[6][0].toFixed(4)+';\n'
+ const helpers=rack+shade+'vec4 propPair(float y){\n'+deckPairs(stations)+'\n}\n'+library
+ for(const mat of metals)extend(mat,'column-returns-4',shader=>{
   shader.vertexShader=header+shader.vertexShader.replace('#include <project_vertex>',vertex)
   shader.fragmentShader=header+helpers+shader.fragmentShader
    .replace('#include <roughnessmap_fragment>',grain)
    .replace('#include <opaque_fragment>',response)
  })
- extend(fins,'column-smoke-3',shader=>{
+ extend(fins,'column-smoke-4',shader=>{
   shader.fragmentShader=shader.fragmentShader.replace('#include <opaque_fragment>',`
-    outgoingLight*=vec3(.43,.331,.262);
+    // Longer paths through smoke absorb more light at grazing incidence.
+    // Bound the path length as light bends into the sheet. Filter the bare
+    // room probe to account for the shadow cast by the adjacent hangers.
+    float viewCos=abs(dot(normal,normalize(vViewPosition)));
+    float path=inversesqrt(.44+.56*viewCos*viewCos);
+    diffuseColor.a=1.-pow(1.-diffuseColor.a,path);
+    outgoingLight*=vec3(.42,.328,.292);
+    outgoingLight/=1.+outgoingLight*2.5;
+    outgoingLight+=vec3(.009,.004,.002);
     #include <opaque_fragment>
   `)
  })

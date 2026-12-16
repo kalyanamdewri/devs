@@ -1,6 +1,7 @@
 /** Compare two real WebGL boots on the same browser and device. Serve the
  * audited static files through Playwright's request handler, then read the
  * single-file edition on disk with all network access switched off. */
+import {previewOrigin} from './ports.mjs'
 import assert from 'node:assert/strict'
 import {mkdirSync,readFileSync,writeFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
@@ -12,11 +13,11 @@ import {rendered,state} from '../tests/e2e/driver.ts'
 import {cameras} from '../src/visual/cameras.ts'
 
 const site=inspectSite('dist')
-const bundle=read('release/devs-v2-play.json')
-assert.equal(bundle.path,'release/devs-v2-play.html')
+const bundle=read('release/devs-v3-play.json')
+assert.equal(bundle.path,'release/devs-v3-play.html')
 assert.equal(bundle.staticBuild,site.signature)
 assert.equal(bundle.sha256,digest(readFileSync(bundle.path)))
-const remote='http://127.0.0.1:4178/edition/'
+const remote=previewOrigin+'/edition/'
 const file=pathToFileURL(bundle.path).href
 const inputs=new Map(site.files.map(f=>[remote+f.path,{body:site.data.get(f.path),contentType:f.type}]))
 inputs.set(remote,inputs.get(remote+'index.html'))

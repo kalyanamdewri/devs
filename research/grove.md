@@ -1,5 +1,15 @@
 # Woodland and clearing
 
+## Current field
+
+[GR02H](meadow-check.md) supplies 25 separate traces and two possible overlaps in six uneven groups. The model uses 27 posts, visible height 2.50 m, burial 0.08 m and section 0.284 m square. Those are working estimates. Three centres in GR06 check the overlapping pair and right foreground post. The fitted camera in the larger clearing study is 118 m from the world origin along Z. Reflections use an approximate environment including a bright edge toward the field.
+
+Five crowns have shorter inward branches. Moving the lamp stand and approach together preserves spacing within the stand. The posts and entrance stay fixed. I compared six distances from the visitor’s starting point to the bunker lip with the same lens and [the same samples](clearing-fit.json). At 54 m, vegetation cleared 2,412 of 2,835 post samples from the meadow lens and 1,737 from the bunker lens. At 74 m it cleared all samples in both views. The western sunlit grass patch opened from 88 to 273 of 273 rays. Another four metres would recover only one additional ray at lower left. A long approach is consistent with the views. Dialogue supplies no length.
+
+This is a vegetation test. Another post can still overlap a trace, and even visible posts can be poorly registered against the plate. See [the matched points](meadow-check.md), [building landmarks](flank-fit.md) and [surface samples](surface-patches.json) for distinct tests of alignment and brightness. Reproduce with `node --import tsx scripts/clearing-fit.mjs` and `node --import tsx scripts/grove-audit.mjs`. The 45 obstacles and 24 collars cover one shared grove. Run `TRAIL_DENSE=1 node --import tsx --test tests/trail-support.test.ts` for offset walks in both directions, glancing passes at trunks and the back boundary.
+
+The isolated counts, views and timing tables below document development of the original planting.
+
 ## Elevated views of the clearing
 
 The first review above the trees exposed cut upper stems on the young stand and sparkling geometry in the distance. A tapered second trunk section now carries a gradient of shade. A spiral of 16 folded sprays wraps the upright cards on 127 leaders. The 2,032 added sprays share the existing cutout texture. One new mesh batch and 10,160 triangles cover the revision across both quality paths. A local deterministic audit and the isolated browser fixture both passed on December 14, including Metal and SwiftShader with and without the nine woodland maps. The tables below use these newer counts.
@@ -30,7 +40,7 @@ All working references are private to the ignored local-reference/grove director
 
 ## Build and asset provenance
 
-[grove.ts](../src/world/grove.ts) generates the terrain, trunk and root surfaces, rings, beams, fronds, debris, scrub, oat stems, gold posts and their instance transforms. Its small rasterizer draws the cutout maps and fallback surfaces from fixed seeds. No frame or texture from the show is in the renderer. Three CC0 materials supplement these drawings in V2. The [public manifest](../public/grove/credits.json) lists each contributor, the original file and its SHA-256, the local dimensions, conversion settings and shipped hash. Access and [Poly Haven's asset terms](https://polyhaven.com/license) checked for these three materials. The license applies to the material assets. The site’s editorial and preview images stay outside the project.
+[grove.ts](../src/world/grove.ts) generates the terrain, trunk and root surfaces, rings, beams, fronds, debris, scrub, oat stems, gold posts and their instance transforms. Its small rasterizer draws the cutout maps and fallback surfaces from fixed seeds. No frame or texture from the show is in the renderer. Three CC0 materials supplement these drawings in V2. The [public manifest](../public/grove/credits.json) lists each contributor, the original file and its SHA-256, the local dimensions, conversion settings and shipped hash. [Poly Haven's asset terms](https://polyhaven.com/license) apply to the material assets. The site’s editorial and preview images stay outside the project.
 
 | Local stem | Material and creator | Source tile | Use and uncertainty |
 |---|---|---|---|
@@ -48,9 +58,9 @@ The command reuses matching originals in `output/playwright/scratch` and fetches
 
 ## Layout and rendering choices
 
-- One local metre-based coordinate system has +Y up and +Z outwards from the front lip. The current options are `{start:54, halfWidth:23.4, depth:54}`. Translate the group and local obstacles by the same `plan.bunker.face` Z. At this revision the spawn is at world Z 83.5 m. A terrain cutout leaves the interior void clear.
-- The 159 principal trunks, 24 luminous rings, 19 gold markers and 7,069 main oat clumps are reconstruction choices. Ring centers are approximately 2.8–3.5 m above the soil and diameters approximately 2.4–3.5 m. A dark upper reflector, three thin stays and a lower warm diffuser are inferred. The pillars have a 0.284 m square section, 4 mm edge rounding and 3.02 m height including the buried end. Plausible ranges are 0.2–0.4 m wide and 2.5–3.5 m high.
-- The shared grove transitions from young edge trees to taller stands beyond the sides. A lower western bank and a band of younger growth over the center preserve the three upper sightlines. The 37 colliders cover the principal trees and markers beside the accessible strip. The actual path geometry and route length remain inferred. Every viewing position uses the same age distribution, slope and tree centers.
+- One local metre-based coordinate system has +Y up and +Z outwards from the front lip. The current options are `{start:74, halfWidth:23.4, depth:54}`. Translate the group and local obstacles by the same `plan.bunker.face` Z. The spawn is at world Z 103.5 m. A terrain cutout leaves the interior void clear.
+- V2 used 159 principal trunks, 24 luminous rings, 19 gold markers and 7,069 main oat clumps. Ring centers are approximately 2.8–3.5 m above the soil and diameters approximately 2.4–3.5 m. A dark upper reflector, three thin stays and a lower warm diffuser are inferred. The V2 pillars had a 0.284 m square section, 4 mm edge rounding and 3.02 m height including the buried end. Plausible ranges are 0.2–0.4 m wide and 2.5–3.5 m high.
+- The shared grove transitions from young edge trees to taller stands beyond the sides. A lower western bank and a band of younger growth over the center preserve the three upper sightlines. The 45 colliders cover the principal trees and markers beside the accessible strip. The actual path geometry and route length remain inferred. Every viewing position uses the same age distribution, slope and tree centers.
 - Foreground trunks carry furrowed surfaces, fluted roots, dead stubs, open whorls, tapered supporting branches and folded needle sprays. Secondary shoots follow attachment points along the curved ribs. Open, irregular groups of conifer and scrub silhouettes soften the upper ridge. Fern leaves, sorrel, low shoots, hazel, scattered scales, redwood sprays, pebbles, upright panicles and pressed straw add close parallax. Repeated distant stems and foliage use intersecting alpha-tested planes.
 - The ridge revision follows the open pasture in GR02, the overlapping stands in GR07 and the isolated tall leaders in GR10. It adds a low saddle behind the spine, a folded rise beyond the approach and irregular groups of older conifers along the shoulders. All four elevated views use the same geometry. The heights, slope and species distribution are inferred. Four seeded conifer drawings share a 1024 × 512 cutout map. On the inner slopes each conifer uses two crossed planes. Beyond 119 m from the center of the facade, mature leaders use a single plane oriented towards the valley. Closely spaced plants share a 2.46 m cell in distant stands and a 2.2 m cell along the outer scrub. The taller specimen occupies the cell. The approach, ring transforms and collision plan are unchanged.
 - The ground mesh is deliberately coarse on distant slopes. Plants there sit on the interpolated surface of the actual triangle. The second UV set samples a generated 768 × 768 two-channel mask covering a 256 m square. Red attenuates indirect light near roots. Green approximates the daylight footprint of each far canopy opposite the horizontal component of [solarVector](../src/visual/daylight.ts). The length scales with tree height and the ratio of horizontal to vertical sunlight, limited to 28 m. Both ends determine the mask bounds, including for a negative X or Z projection. A 6–16 m transition leaves direct path shading to the real shadow map. The far mask uses the sun angle at construction and stays fixed as the wind moves.
@@ -82,7 +92,7 @@ node --import tsx --test --test-name-pattern='authored grove' tests/edge.test.ts
 node --import tsx scripts/grove-audit.mjs
 ```
 
-All four asset and geometry tests and the focused body and camera collision test passed. [The geometry audit](../scripts/grove-audit.mjs) built the grove twice and verified identical hashes, finite buffers, unique obstacle IDs and restoration after a Low preset switch. Its report is `output/playwright/scratch/grove2-geometry.json`.
+[The geometry audit](../scripts/grove-audit.mjs) built the grove twice and verified identical hashes, finite buffers, unique obstacle IDs and restoration after a Low preset switch. Its report is `output/playwright/scratch/grove2-geometry.json`.
 
 | Measurement | High or Cinematic | Low |
 |---|---:|---:|
@@ -95,7 +105,7 @@ A 160 × 9 downward ray sample across local Z 0–67.575 m, X −6–6 m found g
 
 An additional Node check rebuilt the mask under an overhead sun and under each of four cardinal sun directions at 45° elevation. Root contact stayed byte-identical. The centroid of the far shadow mask shifted 22.22 m towards negative X when moving the sun from negative to positive X, and 24.14 m towards negative Z under the corresponding Z reversal. The direct-light channel stayed clear across the full 12 m wide walking strip in all five cases.
 
-The ridge revision alone used 64 fewer triangles and one more mesh batch than the 588,963-triangle grove before culling. The audit requires at most 44 batches and 600,000 triangles on High. Low must stay below 60% of that High triangle count. The walking-height revision kept both triangle and batch counts and added 19,008 bytes of geometry and 1,032,192 bytes of generated maps. The updated local report is `output/playwright/scratch/grove24-geometry.json`. The asset test checks that each of the eight litter drawings fills 14–50% of its cell at the material's alpha cutoff and that both layers share the same material.
+The ridge revision alone used 64 fewer triangles and one more mesh batch than the 588,963-triangle V2.3 grove before culling. The audit requires at most 44 batches and 600,000 triangles on High. Low must stay below 60% of that High triangle count. The walking-height revision kept both triangle and batch counts and added 19,008 bytes of geometry and 1,032,192 bytes of generated maps. The updated local report is `output/playwright/scratch/grove24-geometry.json`. The asset test checks that each of the eight litter drawings fills 14–50% of its cell at the material's alpha cutoff and that both layers share the same material.
 
 Standard material texture bytes before loading local scans are 14,829,568, excluding the shared 512² motion and shade map. The new maps require no download. The nine scan textures with full RGBA8 mip chains require an estimated 68 MiB. An HDR cube with mips and depth adds approximately 12.4 MiB. Actual allocation varies with browser, texture storage, PMREM generation, transient decode buffers, driver copies and device. These are engineering estimates, separate from hardware timing.
 
@@ -108,58 +118,8 @@ node scripts/grove-review.mjs
 SOFTWARE=1 node scripts/grove-review.mjs
 ```
 
-The 720 × 360 [fixture](../tests/grove-browser.ts) isolates the grove and two lights. The fixture passed on ANGLE Metal and ANGLE SwiftShader. In the Metal run, loading all nine maps changed 134,694 pixels by more than five summed RGB units. Wind changed 85,176 pixels at eye height and 95,208 facing up at a tree. Moving a visitor near the meadow changed 11,636. Reversing time, releasing contact, switching High → Low → High, and changing time or player position under reduced motion each restored the respective frame with zero changed pixels at that threshold. The separate one-time cube pass drew 110 calls and 954,748 triangles across all faces. A second capture added zero calls. Both renderers also passed a forced WebGL context loss, disposal, restoration and clean reconstruction with local maps.
+The 720 × 360 [fixture](../tests/grove-browser.ts) isolates the grove and two lights. It tests loading all nine maps, prevents network delivery to exercise the fallback materials, and compares wind and ground contact under both conditions.
 
-When the fixture intercepted all nine WebPs with HTTP 404, it reported their names, retained the fallback frame exactly and still showed wind and contact motion. No GL errors were reported. These checks verify function and local repeatability. Frame-time and full-route testing belong to the main application. The raw outputs are `grove2-verification.json` and `grove2-verification-software.json` in `output/playwright/scratch`.
+### Visual checkpoints
 
-The ridge revision was checked again on ANGLE Metal. The local result is `grove23-verification.json` in the same scratch directory. The normal run changed 132,832 pixels on image load, 85,236 with wind, 95,163 looking up and 11,636 with visitor contact. Reversing time, releasing contact, returning from Low and using reduced motion all restored their comparison frames. One cube capture took 116 draws and 972,508 triangles summed over six faces. A repeated capture took zero draws. The context recovery and missing-image checks passed. The SwiftShader numbers above refer to the earlier vegetation.
-
-The final walking-height check on the same Metal renderer is `grove24-verification.json`. Image load changed 129,812 pixels, wind 84,171, the upward view 95,146 and visitor contact 11,280. All restoration and reduced-motion comparisons returned zero changes at the fixture threshold. Context recovery, all nine missing files, the first and repeated probe checks passed. The cube still took 116 draws and 972,508 triangles on its first capture. This check covers the isolated renderer only.
-
-### Camera positions
-
-The local scratch images below are actual 1100 × 550 Chromium renders. The main project's matched camera comparisons use the framing and reference records in the central ledger. The additional inspection angles here help assess off-axis, seam, crown and ground quality.
-
-```sh
-PREFIX=grove24-final- node scripts/study.mjs forest rings nocturne understory posts clearing \
-  'duff/0,1.58,83.5,.09,-.25,81.95,56' 'roots/-1.01,1.13,79.65,-2.17,.01,78.25,60' \
-  'track/.43,1.58,45.62,.12,-.12,43.91,55' 'brush/-1.07,1.51,78.49,-2.39,1.64,76.85,47'
-PREFIX=grove23-final- node scripts/study.mjs rear flank bunker meadow forest rings posts clearing
-PREFIX=grove2-final- node scripts/study.mjs forest rings posts bunker rear flank clearing visitor
-PREFIX=grove2-up-final- node scripts/study.mjs \
-  'forest/0,1.58,83.5,-2.56,7.18,78.6,64' 'rings/0,1.58,83.5,3.51,7.65,78.62,64' \
-  'posts/0,1.58,83.5,.04,9,83.27,74' 'clearing/.24,1.5,69.1,-5.8,7.58,66.1,62' \
-  'visitor/1.27,1.58,85.9,5.09,7.81,90.1,61'
-PREFIX=grove2-detail-final- node scripts/study.mjs \
-  'forest/-1.24,1.58,79.46,-2.02,.72,78.65,58' 'rings/.39,1.58,82,.84,-.38,80.07,55' \
-  'posts/1.45,1.46,40.9,1.37,.08,38,55' 'clearing/.49,1.58,50.8,1.47,.3,48.4,62' \
-  'visitor/-.61,1.58,62.2,-2.14,.55,61.2,67' 'flank/-2.29,1.58,79.56,-2.45,2.41,78.64,60'
-PREFIX=grove2-low-final- node scripts/study.mjs forest//Low posts//Low rings//Low
-PREFIX=grove2-cinematic-final- node scripts/study.mjs forest//Cinematic posts//Cinematic rings//Cinematic
-```
-
-| Render suffix and reference | Reviewed result | Remaining difference |
-|---|---|---|
-| bunker · GR02 | The visible building base spans about 395 px at 1100 px wide, near GR02's scaled 400 px. Lower growth now exposes the facade, markers, opening, roof and shoulders. | The continuous playable grove still occupies more of the foreground than in the aerial plate. |
-| rear and flank · GR07, GR10 | Compare `grove23-orig-` and `grove23-final-`. Overlapping crowns now cover the bare slope. The lower rear shrubs meet the grass with contact shading and the upper profiles split into several depths. Both rear apertures, roof and fins remain visible. | The right shoulder sits higher in the oblique frame than in GR10. Four repeated cutouts remain discernible when magnified. At extreme developer angles the most distant crowns can appear edge-on. |
-| meadow · GR02 | The shorter elevated flight exposes the posts and gives a second look at the western margin. An intermediate pass exposed a brown hillside in the reverse view. Additional mixed trees cover that strip. | The tree line begins closer to the building and occupies more foreground than in the source. The rise and the off-axis approach are interpretive. |
-| forest and rings · GR08, GR09 | Approximately 3:1 ring-to-trunk size in foreground. The reverse angle has warm pools on vertical boles and darker depth beyond. Ground litter and visible roots sit on the same terrain. | The forward view reveals a section of the bunker. The walkable grade is gentler than in the hillside still. |
-| posts and clearing · GR06 | Taller seed heads interrupt the reflective field around the posts. The oblique and axial views show different reflections as the observer moves. | The blade coverage is sharper than the reference, local reflections share one capture point and the simulated fold pattern is interpretive. |
-| visitor and detail views | The path beneath the lights and near-field approaches to bark, roots, ground and gold were inspected. Contact pushes at ankle height and the cards thin around the path. | The original visitor and planting arrangements are design choices. Individual folded or crossed foliage planes, sparse needle shapes and small triangles can become visible close up. |
-| Upward inspection views | The first overhead pass had low, broad clumps. The replacement exposes longer boles, supported tiers of sprays and gaps between crowns. Compare `grove2-up-old-forest.png` and `grove2-up-final-forest.png` locally. | Crown heights near the walking axis are constrained by the aerial sightline. Needle density is approximated by the authored atlas. |
-| Low and Cinematic studies | Low retains the route, lamps, principal roots, soil and a thinner sample of understory. Cinematic keeps the fuller vegetation and local reflection. | Low shows stronger edge aliasing, more visible ground, simplified reflections and weaker contact shading. |
-
-### Walking-height review
-
-Compare `grove24-orig-` and `grove24-final-` in the scratch directory. The final forest, rings and roots frames show more distinct overlapping rusty fragments and twig shadows. In nocturne and understory the floor retains visible texture between the pools of light. The track still reads as compacted gravel in the clearing. In the brush view the serrated leaf edges and midribs appear on folded geometry. In very close views repeated twigs, faceted pebbles and the flat profiles of individual leaflets remain visible. Fine grass can shimmer at subpixel sizes.
-
-As a check on how much small detail survives the render, each number below is the mean absolute difference between luma values four pixels apart horizontally. Luma uses 0.2126 R + 0.7152 G + 0.0722 B on the 8-bit PNG. Crop coordinates start at the upper left. Scene daylight changed during the comparison, so the values describe the combined visible change. They do not measure agreement with the references.
-
-| View | Crop x, y, width, height | Earlier | Final |
-|---|---|---:|---:|
-| forest | 401, 405, 296, 133 | 2.77 | 6.44 |
-| rings | 425, 394, 219, 138 | 3.06 | 7.09 |
-| duff | 350, 180, 400, 290 | 2.27 | 5.47 |
-| roots | 705, 303, 355, 232 | 3.53 | 11.82 |
-| nocturne | 405, 402, 239, 111 | 2.60 | 3.87 |
-| understory | 324, 449, 257, 84 | 2.99 | 5.80 |
+Use the [approach views](../reports/comparison.html#forest) for the path, lamp scale and sightline to the bunker. The [clearing study](meadow-check.md) separates plant occlusion from the posts themselves. The [oblique view](flank-fit.md) tests the planting from a second angle.

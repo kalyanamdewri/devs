@@ -81,7 +81,7 @@ test('older standing points inside new furniture move locally once, with the tra
   assert.ok(j.restore(cp),s.id)
   assert.ok(j.walker.safe(j.pos))
   assert.ok(Math.hypot(j.pos.x-pos.x,j.pos.z-pos.z)<1.05)
-  assert.equal(j.area,s.x>0?'LAB':'DESKS')
+  assert.equal(j.area,s.id==='BENCH-BASE'?'SCANNER':s.x>0?'LAB':'DESKS')
   assert.deepEqual(j.save(),{...cp,pos:j.pos})
   const second=j.save()
   assert.ok(j.restore(second))

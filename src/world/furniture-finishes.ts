@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {plan} from './plan'
+import {extend} from '../visual/local'
 import {canvas,metal,rng,tau} from '../visual/kit'
 
 type Pixel=(x:number,y:number,jitter:number)=>number
@@ -67,11 +68,13 @@ function leatherGrain(){
 function taskKnit(){
  return swatch('Task chair, tensioned knit',384,384,242,(u,v,j)=>{
   const edge=min(min(u,1-u),min(v,1-v)*1.28)
-  const thread=cos(tau*96*u)*sin(tau*96*v)*.19+.073*cos(tau*128*v)
-  if(edge<.047)return .53+j*.13
-  if(edge<.050)return .96
-  if(edge<.057)return .29
-  return .745+thread+j*.21+.038*cos(tau*(u*3.6+.41*v))
+  const course=v*114+.41*sq(u-.5)
+  const thread=cos(tau*86*u)*sin(tau*course)*.25+.069*cos(tau*course)
+  if(edge<.024)return .41+j*.09
+  if(edge<.031)return .94
+  if(edge<.042)return .24
+  const hem=1-.23*exp(-sq((edge-.058)*104))
+  return hem*(.747+thread+j*.17+.033*cos(tau*(u*3.6+.41*v)))
  },false)
 }
 function grain(){
@@ -93,18 +96,88 @@ function rugMap(){
   return (.73+nap+.255*j)*(1-.82*shadow)
  },false)
 }
+// Share the same physical values between the aluminium castings and
+// their soft silhouette in the worktop. All coordinates here are metres.
+export const consoleGeometry={height:.744,caseY:1.223,caseWidth:.861,caseHeight:.512,
+ caseDepth:.084,legPitch:.405,legWidth:.043,legY:.879,legHeight:.254}
+
+export function deskOptics(top:T.MeshStandardMaterial,glass:T.ShaderMaterial){
+ const desk=plan.lab.desks,part=consoleGeometry
+ const box=plan.lab.wall.toFixed(4)
+ const u=glass.uniforms
+ // One existing static probe. The ray meets the local housing, feet
+ // or a point on the room perimeter. Small control hardware and active
+ // pixels do not appear in this approximation. No recursive captures.
+ extend(top,'station-reflection',shader=>{
+  Object.assign(shader.uniforms,{deskMap:u.probe,deskReady:u.valid,deskOrigin:u.origin})
+  const fields='varying vec3 stationPoint,stationEye;\n'
+  shader.vertexShader=fields+shader.vertexShader.replace('#include <worldpos_vertex>',`
+   #include <worldpos_vertex>
+   mat4 station=modelMatrix;
+   #ifdef USE_INSTANCING
+    station=station*instanceMatrix;
+   #endif
+   stationPoint=position;
+   stationEye=transpose(mat3(station))*(cameraPosition-station[3].xyz);
+  `)
+  shader.fragmentShader=fields+`
+   uniform samplerCube deskMap;
+   uniform vec3 deskOrigin;
+   uniform float deskReady;
+   float housing(vec2 delta,vec2 size,float feather){
+    vec2 rem=abs(delta)-size;
+    return 1.-smoothstep(-feather,feather,max(rem.x,rem.y));
+   }
+  `+shader.fragmentShader.replace('#include <opaque_fragment>',`
+   vec3 wn=inverseTransformDirection(normal,viewMatrix);
+   if(wn.y>.56){
+    vec3 v=normalize(stationEye-stationPoint);
+    vec3 reflected=reflect(-v,vec3(0.,1.,0.));
+    vec3 point=cameraPosition-(vec4(vViewPosition,0.)*viewMatrix).xyz;
+    vec3 dir=reflect(normalize(point-cameraPosition),wn);
+    vec3 wall=mix(vec3(-${box},0.,-${box}),vec3(${box},${plan.lab.ceiling.toFixed(4)},${box}),step(vec3(0.),dir));
+    vec3 crossing=abs(wall-point)/max(abs(dir),vec3(.0001));
+    vec3 hit=point+min(min(crossing.x,crossing.y),crossing.z)*dir;
+    float slant=1.-abs(v.y);
+    vec3 distant=vec3(.094,.073,.051);
+    if(deskReady>.5)distant=textureLod(deskMap,normalize(hit-deskOrigin),2.86-.94*slant).rgb;
+    float displayX=${desk.offset.toFixed(4)};
+    float start=displayX-sign(reflected.x)*${(part.caseDepth*.5).toFixed(4)};
+    float t=(start-stationPoint.x)*sign(reflected.x)/max(.0001,abs(reflected.x));
+    vec2 k=stationPoint.yz+t*reflected.yz;
+    float blur=.005+.053*abs(t);
+    vec2 offset=k-vec2(${(part.caseY-part.height).toFixed(4)},0.);
+    float hitScreen=housing(offset,vec2(${(part.caseHeight*.5).toFixed(4)},${(part.caseWidth*.5).toFixed(4)}),blur);
+    float displayFace=housing(offset,vec2(.2225,.3975),blur)*step(.0,reflected.x);
+    float stand=housing(vec2(k.x-${(part.legY-part.height).toFixed(4)},abs(k.y)-${part.legPitch.toFixed(4)}),
+       vec2(${(part.legHeight*.5).toFixed(4)},${(part.legWidth*.5).toFixed(4)}),blur);
+    float closeUp=max(hitScreen,stand)*smoothstep(.002,.028,t);
+    vec3 alloy=mix(vec3(.323,.213,.123),vec3(.026,.027,.029),displayFace);
+    vec3 surface=mix(min(distant,vec3(2.32)),alloy,closeUp);
+    float fresnel=.074+.28*pow(slant,3.6);
+    vec3 brushed=outgoingLight*vec3(.231,.213,.196)+surface*fresnel;
+    brushed+=vec3(.028,.021,.015)*smoothstep(.16,.82,v.y);
+    outgoingLight=mix(outgoingLight,brushed,smoothstep(.58,.98,wn.y));
+   }
+   #include <opaque_fragment>`)
+ })
+}
+
 export function upholsteryMaterials(){
  const skin=hide(),pores=leatherGrain(),back=taskKnit(),satin=grain(),pile=rugMap()
  const covered=(color:number,roughness:number)=>metal(color,roughness,.025,{
    map:skin,roughnessMap:pores,bumpMap:pores,bumpScale:.00046,vertexColors:true,
  })
  return {
-  bench:covered(0x844c50,.741),
+  bench:covered(0x5c2230,.785),
   theater:covered(0x66524c,.561),
-  seat:covered(0x272828,.658),
-  shell:metal(0x2c3031,.802,.04,{vertexColors:true,map:back,bumpMap:back,bumpScale:.0007}),
-  molded:metal(0x302f2e,.485,.093,{vertexColors:true,roughnessMap:back}),
-  work:metal(0x493b2c,.281,.649,{envMapIntensity:.58,map:satin,roughnessMap:satin,bumpMap:satin,bumpScale:.00012}),
+  seat:covered(0x202225,.596),
+  shell:metal(0x24282b,.739,.04,{vertexColors:true,map:back,bumpMap:back,bumpScale:.00064}),
+  molded:metal(0x282b2d,.688,.052,{vertexColors:true,map:back,bumpMap:back,bumpScale:.00046,roughnessMap:back}),
+  work:metal(0x201a16,.193,.875,{envMapIntensity:.307,map:satin,roughnessMap:satin,bumpMap:satin,bumpScale:.00012}),
+  polished:metal(0xd7dce1,.132,.96,{envMapIntensity:1.13,roughnessMap:satin}),
+  casting:metal(0xd7dce1,.145,.96,{envMapIntensity:1.07,roughnessMap:satin,vertexColors:true}),
+  frame:metal(0xb5b7b6,.23,.9,{envMapIntensity:.85,map:satin,bumpMap:satin,bumpScale:.000047,roughnessMap:satin}),
   silver:metal(0xb6a99b,.229,.883,{envMapIntensity:.674,map:satin,bumpMap:satin,bumpScale:.000066,roughnessMap:satin}),
   floor:metal(0x423734,.97,.01,{map:pile,bumpMap:pile,bumpScale:.0029}),
  }

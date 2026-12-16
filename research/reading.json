@@ -1,0 +1,2758 @@
+{
+  "source": {
+    "id": "SUB",
+    "title": "Devs · Episodes 1–8",
+    "creator": "Devs · English dialogue and sound cues",
+    "type": "episode index",
+    "rights": "reference-only",
+    "lines": 4713,
+    "observation": "Line references use a continuous numbering scheme across the eight episodes. Each heading, cue and blank line counts once. The original text is excluded.",
+    "url": "../reports/reading.html#episodes"
+  },
+  "method": "Windows cover the complete text without overlap. These are reading intervals, not inferred camera cuts. A cue may span more than one window. Confidence describes what the words establish, not the accuracy of the physical interpretation. Any recurring theme may have more occurrences than are indexed here.",
+  "episodes": [
+    {
+      "episode": 1,
+      "title": "Crossing the boundary",
+      "lines": [
+        1,
+        646
+      ],
+      "windows": [
+        {
+          "lines": [
+            1,
+            44
+          ],
+          "topic": "Morning routine and the wider campus",
+          "assessment": "Keep the domestic and corporate settings separate from the isolated laboratory."
+        },
+        {
+          "lines": [
+            45,
+            134
+          ],
+          "topic": "A forecasting test elsewhere",
+          "assessment": "A different team and task precede the invitation. No performance specification transfers."
+        },
+        {
+          "lines": [
+            135,
+            234
+          ],
+          "topic": "Interview and number sequence",
+          "assessment": "Typing and a number game do not establish the equipment or work at the new station."
+        },
+        {
+          "lines": [
+            235,
+            271
+          ],
+          "topic": "Speculation on the approach",
+          "assessment": "Guessing continues at 285–287 after the explanation of the layers. Only the stated construction sequence constrains the building."
+        },
+        {
+          "lines": [
+            272,
+            288
+          ],
+          "topic": "Nested volumes and crossing",
+          "assessment": "Read the layers in sequence and distinguish the chamber width from the car stroke."
+        },
+        {
+          "lines": [
+            289,
+            300
+          ],
+          "topic": "Suspension and the core",
+          "assessment": "Distinguish the visible assembly from its off-level continuations."
+        },
+        {
+          "lines": [
+            301,
+            326
+          ],
+          "topic": "Working practices",
+          "assessment": "Shared work, freedom to change seats, irregular hours and uncluttered desks shape the occupation of the space."
+        },
+        {
+          "lines": [
+            327,
+            362
+          ],
+          "topic": "A flush and a running result",
+          "assessment": "A fixture is heard. The next conversation establishes the program has produced results. No cut length supplies a distance."
+        },
+        {
+          "lines": [
+            363,
+            415
+          ],
+          "topic": "Exterior interval",
+          "assessment": "Night sound supplies atmosphere. Keep it outside the sealed workspace."
+        },
+        {
+          "lines": [
+            416,
+            533
+          ],
+          "topic": "Search across the company",
+          "assessment": "A sightline is described from another office. Recorded times and cellular reception are weak survey evidence."
+        },
+        {
+          "lines": [
+            534,
+            646
+          ],
+          "topic": "Domestic investigation",
+          "assessment": "Keep personal devices and their puzzles outside the station interface."
+        }
+      ]
+    },
+    {
+      "episode": 2,
+      "title": "Reliability and privacy",
+      "lines": [
+        647,
+        1228
+      ],
+      "windows": [
+        {
+          "lines": [
+            647,
+            821
+          ],
+          "topic": "Home, study and memory",
+          "assessment": "Scenes outside the facility contribute no additional campus rooms."
+        },
+        {
+          "lines": [
+            822,
+            866
+          ],
+          "topic": "Personal history",
+          "assessment": "Do not identify a location by a familiar speaker alone."
+        },
+        {
+          "lines": [
+            867,
+            905
+          ],
+          "topic": "Colleagues in discussion",
+          "assessment": "Evidence for multiple users. No authoritative desk count or seating plan follows."
+        },
+        {
+          "lines": [
+            906,
+            986
+          ],
+          "topic": "Meeting and surveillance account",
+          "assessment": "The account is disputed. Do not fit the length of the forest path to an elapsed time."
+        },
+        {
+          "lines": [
+            987,
+            1040
+          ],
+          "topic": "A distant experiment and its limits",
+          "assessment": "Separate recognition, reliability and private access. Several viewers and then one do not require different rooms."
+        },
+        {
+          "lines": [
+            1041,
+            1228
+          ],
+          "topic": "Offsite aftermath",
+          "assessment": "Conversation about Devs can occur beyond its walls. Do not attach those locations to the laboratory."
+        }
+      ]
+    },
+    {
+      "episode": 3,
+      "title": "What a screen proves",
+      "lines": [
+        1229,
+        1826
+      ],
+      "windows": [
+        {
+          "lines": [
+            1229,
+            1279
+          ],
+          "topic": "Unstable playback and internal norms",
+          "assessment": "Sound cues matter. A stated rule is different from what the machine can do."
+        },
+        {
+          "lines": [
+            1280,
+            1357
+          ],
+          "topic": "An explanation to an outsider",
+          "assessment": "Withhold the cover story from public-facing room labels."
+        },
+        {
+          "lines": [
+            1358,
+            1406
+          ],
+          "topic": "Discussion of computing outside",
+          "assessment": "The neighboring division does not supply its instruments to the lab."
+        },
+        {
+          "lines": [
+            1407,
+            1597
+          ],
+          "topic": "A crisis elsewhere in the company",
+          "assessment": "Do not treat the office as part of the inner cube."
+        },
+        {
+          "lines": [
+            1598,
+            1713
+          ],
+          "topic": "Ledge and walkway",
+          "assessment": "The later floor reference locates this sequence elsewhere. Reject a new balcony."
+        },
+        {
+          "lines": [
+            1714,
+            1798
+          ],
+          "topic": "An image under scrutiny",
+          "assessment": "The image itself is contested. Do not use it as a trustworthy exterior plan or journey clock."
+        },
+        {
+          "lines": [
+            1799,
+            1826
+          ],
+          "topic": "Closing cues",
+          "assessment": "Music does not establish machinery, a sound source or a corridor."
+        }
+      ]
+    },
+    {
+      "episode": 4,
+      "title": "Listening before seeing",
+      "lines": [
+        1827,
+        2479
+      ],
+      "windows": [
+        {
+          "lines": [
+            1827,
+            1859
+          ],
+          "topic": "Tremor and suspension",
+          "assessment": "The difference between outside disturbance and interior experience matters more than adding an alarm."
+        },
+        {
+          "lines": [
+            1860,
+            1924
+          ],
+          "topic": "An intercut and an exception to the viewing rule",
+          "assessment": "The laboratory discussion resumes around 1880. The intervening material gives no route. A thought experiment about a minute cannot fix the transport or timeline duration."
+        },
+        {
+          "lines": [
+            1925,
+            2168
+          ],
+          "topic": "Office and medical accounts",
+          "assessment": "A third-floor reference helps exclude the earlier ledge from the laboratory."
+        },
+        {
+          "lines": [
+            2169,
+            2207
+          ],
+          "topic": "An experiment in sound",
+          "assessment": "A listener moves to the core. Distinguish loss with distance in time from sudden, complete loss."
+        },
+        {
+          "lines": [
+            2208,
+            2254
+          ],
+          "topic": "Intelligible speech and a disputed interpretation",
+          "assessment": "The signal improves. The status of what is heard remains disputed."
+        },
+        {
+          "lines": [
+            2255,
+            2358
+          ],
+          "topic": "Consequences and private conversations",
+          "assessment": "A change in personnel does not erase stations or imply a new wing."
+        },
+        {
+          "lines": [
+            2359,
+            2385
+          ],
+          "topic": "Extending the idea",
+          "assessment": "Light is addressed after sound. The account supplies ordering, with no exact interval."
+        },
+        {
+          "lines": [
+            2386,
+            2479
+          ],
+          "topic": "Domestic return",
+          "assessment": "Do not merge domestic lighting or an alarm elsewhere with the room tone."
+        }
+      ]
+    },
+    {
+      "episode": 5,
+      "title": "What was sampled",
+      "lines": [
+        2480,
+        3002
+      ],
+      "windows": [
+        {
+          "lines": [
+            2480,
+            2602
+          ],
+          "topic": "Music and confrontation",
+          "assessment": "Travel in a lyric is no evidence of movement through the space. Sound bridges and cuts cannot establish adjacency."
+        },
+        {
+          "lines": [
+            2603,
+            2698
+          ],
+          "topic": "Recollection and media",
+          "assessment": "Embedded dialogue does not locate a screen or identify the device playing it."
+        },
+        {
+          "lines": [
+            2699,
+            2792
+          ],
+          "topic": "An earlier discussion of competing explanations",
+          "assessment": "A lecture venue belongs to the backstory. It does not provide the laboratory seating layout."
+        },
+        {
+          "lines": [
+            2793,
+            2827
+          ],
+          "topic": "Subjects, errors, extrapolation",
+          "assessment": "Keep the subjects distinct and the historical experiment separate from the present-day architecture."
+        },
+        {
+          "lines": [
+            2828,
+            2879
+          ],
+          "topic": "Family recollection and inquiry",
+          "assessment": "A spoken story is not a new reconstruction preset or room."
+        },
+        {
+          "lines": [
+            2880,
+            3002
+          ],
+          "topic": "Personal decisions",
+          "assessment": "Emotional context supplies motive. It offers little firm geometry."
+        }
+      ]
+    },
+    {
+      "episode": 6,
+      "title": "Selecting a place and a time",
+      "lines": [
+        3003,
+        3723
+      ],
+      "windows": [
+        {
+          "lines": [
+            3003,
+            3072
+          ],
+          "topic": "A conversation about competing explanations",
+          "assessment": "A reflection on alternatives gives context for the earlier change in method in episode 4."
+        },
+        {
+          "lines": [
+            3073,
+            3182
+          ],
+          "topic": "Motel and home",
+          "assessment": "Private hospitality supplies no evidence of lab refreshments. Clothes are mentioned without describing their appearance."
+        },
+        {
+          "lines": [
+            3183,
+            3294
+          ],
+          "topic": "Responsibility and conflicting accounts",
+          "assessment": "Questions about the project are answered offsite. Reassess the earlier exterior narrative."
+        },
+        {
+          "lines": [
+            3295,
+            3388
+          ],
+          "topic": "The pen as an explanatory model",
+          "assessment": "Use a repeatable, inspectable initial condition. The object need not sit on a laboratory table."
+        },
+        {
+          "lines": [
+            3389,
+            3444
+          ],
+          "topic": "Personal accounts",
+          "assessment": "Keep the interview location distinct from the machine under discussion."
+        },
+        {
+          "lines": [
+            3445,
+            3472
+          ],
+          "topic": "Selection and refinement",
+          "assessment": "The speaker compresses months of progress into one explanation. Treat time, location and clarity separately."
+        },
+        {
+          "lines": [
+            3473,
+            3498
+          ],
+          "topic": "A fixed boundary",
+          "assessment": "A remaining interval is given relative to one moment. It is not a countdown for visitors."
+        },
+        {
+          "lines": [
+            3499,
+            3577
+          ],
+          "topic": "Timing and interpretation",
+          "assessment": "The clock belongs to the story, not a repeating alarm schedule."
+        },
+        {
+          "lines": [
+            3578,
+            3723
+          ],
+          "topic": "Personal time",
+          "assessment": "The remaining interval is discussed again at 3685–3690. No mapped journey length can be recovered from this edit."
+        }
+      ]
+    },
+    {
+      "episode": 7,
+      "title": "Hearing the tunnel",
+      "lines": [
+        3724,
+        4311
+      ],
+      "windows": [
+        {
+          "lines": [
+            3724,
+            3803
+          ],
+          "topic": "Music, home and travel",
+          "assessment": "Keep recurring music out of the laboratory ambience."
+        },
+        {
+          "lines": [
+            3804,
+            3833
+          ],
+          "topic": "An older view and a one-second demonstration",
+          "assessment": "The system can include an observer. Repetition does not specify a second chamber."
+        },
+        {
+          "lines": [
+            3834,
+            3916
+          ],
+          "topic": "Offsite travel",
+          "assessment": "Exterior travel breaks continuous spatial inference."
+        },
+        {
+          "lines": [
+            3917,
+            4005
+          ],
+          "topic": "A separate landscape",
+          "assessment": "Do not transfer its rails or drop into the campus approach."
+        },
+        {
+          "lines": [
+            4006,
+            4059
+          ],
+          "topic": "Recitation and acoustics",
+          "assessment": "The later encounter ties this sound to the approach. Use the existing passage."
+        },
+        {
+          "lines": [
+            4060,
+            4082
+          ],
+          "topic": "A claim of complete clarity",
+          "assessment": "The later account describes an improved state. Preserve earlier modes as a study."
+        },
+        {
+          "lines": [
+            4083,
+            4223
+          ],
+          "topic": "Outside the workplace",
+          "assessment": "Do not import a domestic sound bed or infer a direct door connection."
+        },
+        {
+          "lines": [
+            4224,
+            4262
+          ],
+          "topic": "A place held fixed across time",
+          "assessment": "The conversation connects the recitation to a tunnel and describes revisiting the same site at different dates."
+        },
+        {
+          "lines": [
+            4263,
+            4282
+          ],
+          "topic": "Subject selection",
+          "assessment": "Switching subjects is supported. A file picker belongs to the player."
+        },
+        {
+          "lines": [
+            4283,
+            4311
+          ],
+          "topic": "An unusual visitor",
+          "assessment": "A specific arrival is cleared. The transcript gives direction into the facility, not compass bearings."
+        }
+      ]
+    },
+    {
+      "episode": 8,
+      "title": "The room and its image",
+      "lines": [
+        4312,
+        4713
+      ],
+      "windows": [
+        {
+          "lines": [
+            4312,
+            4356
+          ],
+          "topic": "Poetry and arrival",
+          "assessment": "Separate quoted material from physical wayfinding. A second person is elsewhere in the labs, with no room or distance given."
+        },
+        {
+          "lines": [
+            4357,
+            4396
+          ],
+          "topic": "A state of the world",
+          "assessment": "Distinguish a simulated world from a film strip. No real prediction is implied by the app."
+        },
+        {
+          "lines": [
+            4397,
+            4424
+          ],
+          "topic": "Request for a demonstration",
+          "assessment": "A seated viewer is supported. The furniture arrangement needs images."
+        },
+        {
+          "lines": [
+            4425,
+            4474
+          ],
+          "topic": "First presentation",
+          "assessment": "Identify a shown sequence before drawing conclusions about the room containing it."
+        },
+        {
+          "lines": [
+            4475,
+            4496
+          ],
+          "topic": "Naming aside",
+          "assessment": "A private explanation is poor evidence of an exterior sign."
+        },
+        {
+          "lines": [
+            4497,
+            4542
+          ],
+          "topic": "A repeated passage with a difference",
+          "assessment": "Treat the recurrence as narrative structure. Do not double the route."
+        },
+        {
+          "lines": [
+            4543,
+            4549
+          ],
+          "topic": "Position relative to the screen",
+          "assessment": "An explicit room name separates the operator from the screen subject."
+        },
+        {
+          "lines": [
+            4550,
+            4579
+          ],
+          "topic": "Alternative outcomes",
+          "assessment": "Do not turn narrated alternatives into additional physical offices."
+        },
+        {
+          "lines": [
+            4580,
+            4640
+          ],
+          "topic": "Familiar surroundings revisited",
+          "assessment": "A return to a setting is not evidence of more floors inside the cube."
+        },
+        {
+          "lines": [
+            4641,
+            4699
+          ],
+          "topic": "Memory and difference",
+          "assessment": "Distinguish continuity for a person from continuity of a floor plan."
+        },
+        {
+          "lines": [
+            4700,
+            4713
+          ],
+          "topic": "Persistence and the close",
+          "assessment": "No room location or server capacity follows from a wish for persistence."
+        }
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "T1-TEN",
+      "episode": 1,
+      "lines": [
+        [
+          45,
+          134
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Exclusion",
+      "observation": "A separate division demonstrates a brief behavioral forecast before an invitation to join the lab.",
+      "decision": "Keep its ten-second experiment out of the chamber controls.",
+      "limit": "An earlier demonstration cannot set the range of a different instrument.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T1-PERSON",
+      "episode": 1,
+      "lines": [
+        [
+          196,
+          200
+        ]
+      ],
+      "objects": [
+        "VISITOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "The shoe-size exchange concerns a different person.",
+      "decision": "Do not use it to scale the visitor or the stairs.",
+      "limit": "The text gives no calibrated body measurements for our visitor.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [
+        "VIS01",
+        "VIS02",
+        "VIS03"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-GUESSES",
+      "episode": 1,
+      "lines": [
+        [
+          235,
+          270
+        ],
+        [
+          285,
+          287
+        ]
+      ],
+      "objects": [
+        "BUNKER",
+        "GROVE"
+      ],
+      "topic": "Route",
+      "observation": "The walkers speculate about the project as they approach.",
+      "decision": "Retain a gradual reveal and reserve the first clear explanation for the threshold.",
+      "limit": "No compass, continuous walk time or path dimensions.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "GR02",
+        "FX30"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-LAYERS",
+      "episode": 1,
+      "lines": [
+        [
+          272,
+          279
+        ]
+      ],
+      "objects": [
+        "BUNKER",
+        "CHAMBER",
+        "THRESHOLD"
+      ],
+      "topic": "Structure",
+      "observation": "The account orders a lead shield, thirteen yards of concrete, gold mesh, a vacuum, the labs and finally the machine.",
+      "decision": "Show the sequence in section. Compare 11.8872 m against the entrance, side walls, roof and rear independently.",
+      "limit": "S10 gives 12 feet of concrete in its story summary, conflicting with the dialogue. Neither metal gauge is given. A visible gold relief does not identify the hidden weave.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "GR02",
+        "FX30",
+        "C07",
+        "C08"
+      ],
+      "range": {
+        "concreteYards": 13,
+        "concreteM": 11.8872,
+        "leadM": null,
+        "meshM": null
+      }
+    },
+    {
+      "id": "T1-GAP",
+      "episode": 1,
+      "lines": [
+        [
+          275,
+          283
+        ]
+      ],
+      "objects": [
+        "CHAMBER",
+        "CUBE",
+        "POD"
+      ],
+      "topic": "Structure",
+      "observation": "The envelope of vacuum around the labs is described as continuous. It is given a measure of eight yards. How to cross it is a separate question.",
+      "decision": "Check the 7.3152 m face reading against a clear span below the fixed caps. Use the latter throughout the shared model.",
+      "limit": "The endpoints are unstated. The model reserves eight yards under the fixed caps, leaving 8.3647 m between faces. That choice fits C07 better.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "C07",
+        "C08",
+        "POD-D",
+        "DIM-POD",
+        "SHELL-FIT"
+      ],
+      "range": {
+        "vacuumYards": 8,
+        "vacuumM": 7.3152
+      }
+    },
+    {
+      "id": "T1-FLOAT",
+      "episode": 1,
+      "lines": [
+        [
+          289,
+          291
+        ]
+      ],
+      "objects": [
+        "CHAMBER",
+        "CUBE"
+      ],
+      "topic": "Structure",
+      "observation": "Field support is affirmed for the whole suspended structure.",
+      "decision": "Keep the separation legible on a full orbit. Preserve the underside and absence of a permanent bridge.",
+      "limit": "Visible nodes are a scenic reading. Field mechanics, tolerances and counts are unspecified.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "C02",
+        "FXU07"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-CORE",
+      "episode": 1,
+      "lines": [
+        [
+          292,
+          300
+        ]
+      ],
+      "objects": [
+        "WELL",
+        "INSTRUMENT"
+      ],
+      "topic": "Structure",
+      "observation": "The visible machine is the central unit. More of it exists both above and below. The capacity question goes unanswered.",
+      "decision": "Keep the 4.5 m prop intact. Continue connections into dark wells at both ends.",
+      "limit": "No extra accessible floors, repeat count or hidden topology is established.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "ART-FAB",
+        "ART14",
+        "ART15",
+        "CORE14"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-HOURS",
+      "episode": 1,
+      "lines": [
+        [
+          301,
+          304
+        ]
+      ],
+      "objects": [
+        "DESKS",
+        "LAB"
+      ],
+      "topic": "Occupation",
+      "observation": "Schedules are flexible and work at night is common.",
+      "decision": "Permit the full walk in either exterior lighting state. Keep interior lighting stable.",
+      "limit": "No scheduled shift change or automated lighting sequence.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "LIGHT",
+        "DESK22"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-CARRY",
+      "episode": 1,
+      "lines": [
+        [
+          305,
+          309
+        ]
+      ],
+      "objects": [
+        "THRESHOLD",
+        "DESKS",
+        "VISITOR"
+      ],
+      "topic": "Occupation",
+      "observation": "The rule runs in both directions. Nothing comes in or goes out. Examples include bags, laptops and removable storage.",
+      "decision": "Keep the visitor unencumbered, omit portable deskside electronics and distinguish player tools from workplace props.",
+      "limit": "The text describes a policy. It does not establish a locker room, search corridor or inspection apparatus.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FX27",
+        "VIS03"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-OPEN",
+      "episode": 1,
+      "lines": [
+        [
+          310,
+          316
+        ]
+      ],
+      "objects": [
+        "DESKS",
+        "LAB"
+      ],
+      "topic": "Occupation",
+      "observation": "Staff have open access to code without passwords and a choice of stations. There are no closed doors or cleaners. Staff are asked to tidy up.",
+      "decision": "Give the eight desks one shared experiment. Allow internal passage through automatic doors without passwords.",
+      "limit": "We interpret the door statement as free internal passage. Entry, isolation and privacy still require physical doors. Desk count and orientation are estimates.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "DESK10",
+        "DESK22",
+        "FXU10",
+        "SET-ROOMS"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-READ",
+      "episode": 1,
+      "lines": [
+        [
+          315,
+          324
+        ],
+        [
+          345,
+          352
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Occupation",
+      "observation": "The first task is seated code reading. The program has produced results.",
+      "decision": "Expose the source that actually generates the traces, plus a live numerical result, at each station.",
+      "limit": "The program and screen copy here are original. No source code is legible in the text.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "DESK10",
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-FLUSH",
+      "episode": 1,
+      "lines": [
+        [
+          331,
+          335
+        ]
+      ],
+      "objects": [
+        "WASHROOM"
+      ],
+      "topic": "Sound",
+      "observation": "A toilet flush is cued around the first period of work.",
+      "decision": "Let the existing fixture key operate once per refill. Keep the sound local.",
+      "limit": "The cut gives no bearing, distance, fixture type or assurance that the basin and WC share a room.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "SET-ROOMS"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-CRICKETS",
+      "episode": 1,
+      "lines": [
+        [
+          363,
+          363
+        ]
+      ],
+      "objects": [
+        "GROVE"
+      ],
+      "topic": "Sound",
+      "observation": "Insects are heard in the transition away from lab activity.",
+      "decision": "Keep the natural bed on the exterior side.",
+      "limit": "Cue timing alone cannot locate a specific tree or prove leakage into the tunnel.",
+      "status": "inferred",
+      "confidence": "medium",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "GR07"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-SIGNAL",
+      "episode": 1,
+      "lines": [
+        [
+          431,
+          436
+        ]
+      ],
+      "objects": [
+        "BUNKER"
+      ],
+      "topic": "Exclusion",
+      "observation": "Failure to connect is explained tentatively.",
+      "decision": "Do not present cellular behavior as a measured property of the building.",
+      "limit": "The suggested explanation is speculative.",
+      "status": "unknown",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T1-OFFICE",
+      "episode": 1,
+      "lines": [
+        [
+          445,
+          447
+        ]
+      ],
+      "objects": [
+        "BUNKER",
+        "GROVE"
+      ],
+      "topic": "Route",
+      "observation": "From an office someone can see a person heading from the hub toward Devs.",
+      "decision": "Leave the grove enclosing the facility. Do not carve an unsupported sightline to a campus tower.",
+      "limit": "This need not be a view of the bunker itself. The office, distance, direction and extent of clearing are unknown.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "GR02"
+      ],
+      "range": null
+    },
+    {
+      "id": "T1-TIME",
+      "episode": 1,
+      "lines": [
+        [
+          463,
+          479
+        ],
+        [
+          495,
+          496
+        ]
+      ],
+      "objects": [
+        "GROVE",
+        "THRESHOLD"
+      ],
+      "topic": "Exclusion",
+      "observation": "An account connects departure from Devs, a parking lot, an untaken shuttle and a route toward the freeway.",
+      "decision": "Do not calculate the approach distance from those reports.",
+      "limit": "The account is unreliable. Compare E2 964–973, E3 1778–1797 and E6 3235–3256. The approximate times cannot set the length of the path.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T1-HOME",
+      "episode": 1,
+      "lines": [
+        [
+          534,
+          646
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Exclusion",
+      "observation": "A personal access problem occurs later in another setting.",
+      "decision": "Keep it separate from the onboarding instructions.",
+      "limit": "It says nothing about workstation passwords.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T2-GROUP",
+      "episode": 2,
+      "lines": [
+        [
+          867,
+          897
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Occupation",
+      "observation": "Several colleagues discuss the workplace.",
+      "decision": "Use photographs for the number and placement of desks.",
+      "limit": "The exchange identifies neither individual desks nor a particular room.",
+      "status": "inferred",
+      "confidence": "medium",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [
+        "DESK22"
+      ],
+      "range": null
+    },
+    {
+      "id": "T2-ACCOUNT",
+      "episode": 2,
+      "lines": [
+        [
+          964,
+          973
+        ]
+      ],
+      "objects": [
+        "GROVE"
+      ],
+      "topic": "Exclusion",
+      "observation": "The reliability of the reported events is challenged.",
+      "decision": "Separate the account from direct environmental evidence.",
+      "limit": "A challenge alone is no substitute for an alternate authoritative route.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T2-DISTANCE",
+      "episode": 2,
+      "lines": [
+        [
+          989,
+          1016
+        ],
+        [
+          1017,
+          1025
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "Participants describe a fuzzy result from roughly two millennia ago and argue about its reliability.",
+      "decision": "Keep an early granular mode even after clearer playback becomes possible.",
+      "limit": "The debate over zero variance, including an extreme analogy about computer size, gives no dimensions or numerical noise level.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ00",
+        "PROJ01"
+      ],
+      "range": null
+    },
+    {
+      "id": "T2-PRIVATE",
+      "episode": 2,
+      "lines": [
+        [
+          1033,
+          1040
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Occupation",
+      "observation": "One participant asks for time alone.",
+      "decision": "Support one person using either seat and leave space for others to stand. The exchange gives no reason to add a second, private screen.",
+      "limit": "A dedicated private screen is unconfirmed. Neither the floor plan nor the seat count follows from a request for solitude.",
+      "status": "inferred",
+      "confidence": "medium",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ07"
+      ],
+      "range": null
+    },
+    {
+      "id": "T3-EAR",
+      "episode": 3,
+      "lines": [
+        [
+          1232,
+          1244
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "DESKS"
+      ],
+      "topic": "Sound",
+      "observation": "Fragments of sound, interference and a short electronic cue accompany reconstruction research.",
+      "decision": "Use deterministic missing beats and band-limited audio to make the early state audible.",
+      "limit": "The cues give no waveform, room impulse response or speaker position.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ00"
+      ],
+      "range": null
+    },
+    {
+      "id": "T3-RULES",
+      "episode": 3,
+      "lines": [
+        [
+          1256,
+          1258
+        ],
+        [
+          1276,
+          1279
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Occupation",
+      "observation": "Two stated norms favor looking backward and respecting privacy.",
+      "decision": "Lead with a historical-style experiment and keep future studies optional and explicitly fictional.",
+      "limit": "Exceptions occur. Treat this as an ethical practice, not an impossible operation.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T3-STOP",
+      "episode": 3,
+      "lines": [
+        [
+          1271,
+          1276
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "SCREEN"
+      ],
+      "topic": "Projection",
+      "observation": "One viewer asks to stop the current subject and find another.",
+      "decision": "Allow a demonstration to be taken off the screen while a new source is selected. Show restores a paused image. Play can restart it.",
+      "limit": "The choice of a blank wall, a latched switch and a retained playhead is original. The text gives no control design.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ07"
+      ],
+      "range": null
+    },
+    {
+      "id": "T3-COVER",
+      "episode": 3,
+      "lines": [
+        [
+          1280,
+          1357
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Exclusion",
+      "observation": "An outsider is offered another explanation of the work.",
+      "decision": "Keep weather dashboards out of the lab.",
+      "limit": "Context gives good reason to doubt the literal description.",
+      "status": "inferred",
+      "confidence": "medium",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T3-CLASS",
+      "episode": 3,
+      "lines": [
+        [
+          1358,
+          1383
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Exclusion",
+      "observation": "Members of another team discuss a class of computation.",
+      "decision": "Do not make it the subject of every workstation.",
+      "limit": "Employment at the same company is insufficient evidence of location.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T3-PATTERN",
+      "episode": 3,
+      "lines": [
+        [
+          1558,
+          1565
+        ]
+      ],
+      "objects": [
+        "SCANNER",
+        "CUBE"
+      ],
+      "topic": "Exclusion",
+      "observation": "Shell segments occur as an example of a numerical pattern in nature.",
+      "decision": "Keep this example distinct from both the structural shell in episode 1 and the physical sample in episode 5.",
+      "limit": "There is no reason to give any layer of the facility a Fibonacci count.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T3-LEDGE",
+      "episode": 3,
+      "lines": [
+        [
+          1616,
+          1616
+        ],
+        [
+          1654,
+          1655
+        ]
+      ],
+      "objects": [
+        "CUBE",
+        "LAB"
+      ],
+      "topic": "Exclusion",
+      "observation": "The ledge and walkway belong to an office episode elsewhere.",
+      "decision": "Do not put a balcony, exposed walkway or third public floor in the cube.",
+      "limit": "Compare the later identification at E4 2034–2036.",
+      "status": "inferred",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T3-RECORD",
+      "episode": 3,
+      "lines": [
+        [
+          1778,
+          1797
+        ]
+      ],
+      "objects": [
+        "GROVE"
+      ],
+      "topic": "Exclusion",
+      "observation": "The recording itself is called into question.",
+      "decision": "Exclude it as a survey clock and independent path reference.",
+      "limit": "The challenge is corroborated later. It does not supply a replacement measurement.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T4-TREMOR",
+      "episode": 4,
+      "lines": [
+        [
+          1832,
+          1841
+        ],
+        [
+          1848,
+          1853
+        ]
+      ],
+      "objects": [
+        "LAB",
+        "CUBE",
+        "CHAMBER"
+      ],
+      "topic": "Structure",
+      "observation": "An external tremor prompts an alarm and discussion of a fault line, glass, field support, tolerances and backup power.",
+      "decision": "Keep the glazed partitions and sense of separation. Reserve unusual sound for an actual event.",
+      "limit": "There is no placement for power equipment. A hypothetical failure gives no normal movement amplitude or recurring alarm.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "C07",
+        "DESK22"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-TIME",
+      "episode": 4,
+      "lines": [
+        [
+          1856,
+          1859
+        ]
+      ],
+      "objects": [
+        "LAB",
+        "DESKS"
+      ],
+      "topic": "Occupation",
+      "observation": "A worker loses track of whether it is morning.",
+      "decision": "Keep the lighting enclosed and avoid a prominent clock or daylight simulation inside.",
+      "limit": "This is a subjective impression. It cannot establish time policy or prove no clock exists.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "LIGHT"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-MINUTE",
+      "episode": 4,
+      "lines": [
+        [
+          1880,
+          1889
+        ],
+        [
+          1903,
+          1918
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "Looking forward is discussed despite the rule, including a short hypothetical interval.",
+      "decision": "Allow an explicitly fictional future mode.",
+      "limit": "The minute is an example, not an equipment limit.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T4-AUDIENCE",
+      "episode": 4,
+      "lines": [
+        [
+          1883,
+          1888
+        ],
+        [
+          2219,
+          2222
+        ],
+        [
+          2229,
+          2229
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "SCREEN"
+      ],
+      "topic": "Occupation",
+      "observation": "The possibility of people walking in matters. A later demonstration draws responses from multiple listeners.",
+      "decision": "Keep the chamber connected to circulation and preserve a standing view behind and beside the two chairs.",
+      "limit": "No proof that both conversations occur in the same room. The number of listeners cannot fix the chair count, width or door location.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ00",
+        "PROJ07",
+        "MODEL10"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-FLOOR",
+      "episode": 4,
+      "lines": [
+        [
+          2034,
+          2036
+        ]
+      ],
+      "objects": [
+        "CUBE"
+      ],
+      "topic": "Exclusion",
+      "observation": "The third-story ledge belongs to the separate office context.",
+      "decision": "Use this to disambiguate the third episode.",
+      "limit": "There is no floor count here for the suspended structure.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T4-NOISE",
+      "episode": 4,
+      "lines": [
+        [
+          2169,
+          2196
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "DESKS"
+      ],
+      "topic": "Sound",
+      "observation": "Sound suffers dropouts that are described as worsening exponentially deeper in the past.",
+      "decision": "Make lookback affect the early signal at a fixed frame. Keep a separate optional reveal over playback time.",
+      "limit": "Neither the exponent nor a visual transfer function is given. The graphic and audio curves are authored.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ00",
+        "PROJ01"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-CONTROL",
+      "episode": 4,
+      "lines": [
+        [
+          2191,
+          2192
+        ],
+        [
+          2209,
+          2212
+        ]
+      ],
+      "objects": [
+        "DESKS",
+        "PROJECTOR"
+      ],
+      "topic": "Sound",
+      "observation": "The interrupted example stops. The clearer one has click cues on either side of the excerpt and also stops.",
+      "decision": "Let either desk audition end on its own or stop midway. In the chamber, blank the screen and silence the demonstration together.",
+      "limit": "There is no reliable beat interval, clip duration or description of the switch. The five-second excerpt is authored.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "DESK10",
+        "FXU10"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-PHONES",
+      "episode": 4,
+      "lines": [
+        [
+          2197,
+          2202
+        ]
+      ],
+      "objects": [
+        "DESKS",
+        "WELL"
+      ],
+      "topic": "Occupation",
+      "observation": "A researcher describes listening through headphones, getting up for a break and finding himself by the core computer.",
+      "decision": "Give the desks a listening comparison. Place an original headset at R2. Retain a walkable connection to the core glass.",
+      "limit": "The route, headphone design and station are unspecified. Listening does not establish an adjacent sound booth.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "DESK10",
+        "ART15"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-RECOVERY",
+      "episode": 4,
+      "lines": [
+        [
+          2203,
+          2215
+        ],
+        [
+          2223,
+          2225
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Sound",
+      "observation": "Speech becomes intelligible after a researcher changes the underlying interpretation.",
+      "decision": "Recover the audible beats without changing the picture or seeking to a later frame.",
+      "limit": "The program uses synthesized impacts. No speech or production recording is included.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-BRANCH",
+      "episode": 4,
+      "lines": [
+        [
+          2243,
+          2254
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "A clear result is contested because another run could concern a different history.",
+      "decision": "Separate image quality from which initial condition runs. Keep trials repeatable for comparison.",
+      "limit": "The dispute is narrative. The application demonstrates sensitivity to initial conditions, not quantum physics.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T4-BELONGINGS",
+      "episode": 4,
+      "lines": [
+        [
+          2275,
+          2275
+        ]
+      ],
+      "objects": [
+        "DESKS"
+      ],
+      "topic": "Occupation",
+      "observation": "Someone leaving is told to gather their belongings.",
+      "decision": "Keep the earlier rule as the stated practice.",
+      "limit": "This does not identify the possessions, their origin or where they are stored. It qualifies a reading in which every surface is empty.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T4-SEAT",
+      "episode": 4,
+      "lines": [
+        [
+          2278,
+          2282
+        ]
+      ],
+      "objects": [
+        "DESKS",
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "A brief request to sit occurs while someone waits for an invoice after a consultation.",
+      "decision": "Keep the waiting area separate from the workplace and the viewing room.",
+      "limit": "The adjacent workplace exchange and this request cannot be joined into a single room.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T4-LIGHT",
+      "episode": 4,
+      "lines": [
+        [
+          2378,
+          2383
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "An approach used for audio is subsequently extended to light.",
+      "decision": "Offer a resolved image after a distinct sound-only restoration stage.",
+      "limit": "The experiment gives no grain size, contrast response, frame rate or prescribed duration.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ01",
+        "PROJ07"
+      ],
+      "range": null
+    },
+    {
+      "id": "T5-LECTURE",
+      "episode": 5,
+      "lines": [
+        [
+          2699,
+          2792
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "An academic dispute is recalled before the early experiments.",
+      "decision": "Exclude the lecture venue when fitting the viewing chamber.",
+      "limit": "Edited chronology is not proof of adjacent rooms.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T5-SUGAR",
+      "episode": 5,
+      "lines": [
+        [
+          2793,
+          2795
+        ],
+        [
+          2804,
+          2805
+        ]
+      ],
+      "objects": [
+        "SCANNER"
+      ],
+      "topic": "Occupation",
+      "observation": "The sugar cube is reported free of detected error packages. Sucrose is discussed.",
+      "decision": "Use a sugar specimen on the existing table as a historical study with explicit geometric units.",
+      "limit": "The scene does not prove the sugar stayed there or that it was observed in this particular room.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "SET-ROOMS"
+      ],
+      "range": null
+    },
+    {
+      "id": "T5-SHELL",
+      "episode": 5,
+      "lines": [
+        [
+          2796,
+          2800
+        ]
+      ],
+      "objects": [
+        "SCANNER"
+      ],
+      "topic": "Projection",
+      "observation": "A second named subject is a shell. Some apparent errors might be real voids.",
+      "decision": "Let visitors check predictions against an actual cut. Keep modeled pores separate from numerical disagreement.",
+      "limit": "Mention order need not be sampling order. The voiced question concerns the shell. Pores in the digital sugar cube are an invented teaching example.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "SET-ROOMS"
+      ],
+      "range": null
+    },
+    {
+      "id": "T5-COUNT",
+      "episode": 5,
+      "lines": [
+        [
+          2801,
+          2809
+        ]
+      ],
+      "objects": [
+        "SCANNER",
+        "INSTRUMENT"
+      ],
+      "topic": "Exclusion",
+      "observation": "Other subjects are named. A large number is mentioned without clear units.",
+      "decision": "Do not attach it to the qubit count, geometry, magnification or scan speed.",
+      "limit": "No calibrated scale or material analysis can be derived.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T5-INOUT",
+      "episode": 5,
+      "lines": [
+        [
+          2810,
+          2827
+        ]
+      ],
+      "objects": [
+        "SCANNER"
+      ],
+      "topic": "Projection",
+      "observation": "The team reports success inward. They agree to try going outward and anticipate pressure on memory.",
+      "decision": "Keep the measured sections visible. Mark inferred areas, support a finite outside range and allow a check.",
+      "limit": "An outward result and memory exhaustion are both unconfirmed. The app uses a bounded planar approximation. No algorithm or machine specification is given.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "SET-ROOMS"
+      ],
+      "range": null
+    },
+    {
+      "id": "T6-CLOTHES",
+      "episode": 6,
+      "lines": [
+        [
+          3100,
+          3100
+        ]
+      ],
+      "objects": [
+        "VISITOR"
+      ],
+      "topic": "Occupation",
+      "observation": "A change of clothes has been brought for someone.",
+      "decision": "Keep an original visitor design and look to visible clothing references for silhouette.",
+      "limit": "No cut, fabric, color or lab dress code can be extracted from this line.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T6-HOUSE",
+      "episode": 6,
+      "lines": [
+        [
+          3157,
+          3182
+        ]
+      ],
+      "objects": [
+        "PANTRY"
+      ],
+      "topic": "Exclusion",
+      "observation": "An offer of a drink occurs at a private location.",
+      "decision": "Keep the break area grounded in the set account.",
+      "limit": "This dialogue gives no appliance layout or stocking list.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [
+        "SET-ROOMS"
+      ],
+      "range": null
+    },
+    {
+      "id": "T6-DESIGN",
+      "episode": 6,
+      "lines": [
+        [
+          3208,
+          3212
+        ],
+        [
+          3602,
+          3608
+        ]
+      ],
+      "objects": [
+        "LAB"
+      ],
+      "topic": "Context",
+      "observation": "The person explaining the system identifies herself as its chief designer.",
+      "decision": "Give the later description of the system considerable weight.",
+      "limit": "A later exchange confirms that some information was omitted. The explanation has weight as dialogue but supplies no measured drawings.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T6-EARLIER",
+      "episode": 6,
+      "lines": [
+        [
+          3235,
+          3256
+        ]
+      ],
+      "objects": [
+        "GROVE"
+      ],
+      "topic": "Exclusion",
+      "observation": "A later account undermines the earlier explanation of departure.",
+      "decision": "Do not reverse-engineer walking times from the earlier recorded story.",
+      "limit": "No replacement route length is provided.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T6-PEN",
+      "episode": 6,
+      "lines": [
+        [
+          3295,
+          3388
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "A pen illustrates the relationship between an initial state and a later or earlier event.",
+      "decision": "Use two repeatable releases of an original pendulum and allow seeking in either direction.",
+      "limit": "The analogy is given elsewhere. It does not identify a laboratory prop.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T6-WHEN",
+      "episode": 6,
+      "lines": [
+        [
+          3445,
+          3458
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "A recent refinement is reported. There is more blur further back in time. A selected date and adjusted GPS position yield image and sound.",
+      "decision": "Keep the clock independent of the viewpoint. Use bounded local camera coordinates.",
+      "limit": "No specific control layout follows. The local time and viewpoint controls are an analogy. There is no geographical service or arbitrary date reconstruction.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ07"
+      ],
+      "range": null
+    },
+    {
+      "id": "T6-BOTH",
+      "episode": 6,
+      "lines": [
+        [
+          3459,
+          3472
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "Both directions in time are possible. The future is described as problematic.",
+      "decision": "Keep the future explicitly hypothetical and the default study retrospective.",
+      "limit": "The authored trials cannot make real predictions.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T6-LIMIT",
+      "episode": 6,
+      "lines": [
+        [
+          3481,
+          3498
+        ],
+        [
+          3685,
+          3690
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "A fixed instant interrupts the picture with total static. The lead time shrinks from months to 21 hours in this account and continues to close.",
+      "decision": "Mask the alternative after a fixed sample time. Keep early partial degradation and the full loss distinct.",
+      "limit": "The demonstration uses an invented boundary 12 seconds into one short reel. In the story the end does not reset when an observer returns.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T6-CLOCK",
+      "episode": 6,
+      "lines": [
+        [
+          3499,
+          3503
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "A particular night and time are mentioned.",
+      "decision": "No universal one-in-the-morning event or appointment.",
+      "limit": "The timing is relative to this scene.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T6-PRESENCE",
+      "episode": 6,
+      "lines": [
+        [
+          3508,
+          3523
+        ],
+        [
+          3537,
+          3550
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "LAB"
+      ],
+      "topic": "Projection",
+      "observation": "The speakers identify Amaya and the lab as the proposed location of a later event. They disagree over what the machine can establish.",
+      "decision": "Separate any proposed future position from the actual visitor. Do not take over movement for a scripted destination.",
+      "limit": "The projected presence does not identify a door, direction of travel or physical movement within the building.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T7-AGE",
+      "episode": 7,
+      "lines": [
+        [
+          3804,
+          3807
+        ],
+        [
+          3808,
+          3817
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "About a billion years is discussed as a successful lookback. Going further is proposed. The distinction between observer and simulation is questioned.",
+      "decision": "Let the final clarity mode work at any modeled depth.",
+      "limit": "This applies to a later state. It does not invalidate earlier loss.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ01"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-SECOND",
+      "episode": 7,
+      "lines": [
+        [
+          3818,
+          3833
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "POD"
+      ],
+      "topic": "Projection",
+      "observation": "A one-second demonstration produces repeated responses and an observation about nested views.",
+      "decision": "Offer a synchronized one-second comparison inside an existing recording or authored sequence.",
+      "limit": "The line does not give a sign. The +1 s convention is ours. Do not generate live predictions or recursive camera captures.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-OFF",
+      "episode": 7,
+      "lines": [
+        [
+          3819,
+          3827
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "SCREEN"
+      ],
+      "topic": "Projection",
+      "observation": "The responses during the one-second test include a repeated request to stop.",
+      "decision": "Make the off control available even with the display offset. A repeat must return to the same chosen frame.",
+      "limit": "A second request can be part of the sampled image. It does not establish two operators or two machines.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ00"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-AWAY",
+      "episode": 7,
+      "lines": [
+        [
+          3859,
+          3863
+        ],
+        [
+          3948,
+          3953
+        ]
+      ],
+      "objects": [
+        "CHAMBER",
+        "GROVE"
+      ],
+      "topic": "Exclusion",
+      "observation": "A proposed stop on the way to work and the later description identify a separate site at a dam.",
+      "decision": "Do not import its railing pattern or drop into the isolation chamber.",
+      "limit": "Chronological proximity does not establish a physical link.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T7-TUNNEL",
+      "episode": 7,
+      "lines": [
+        [
+          4006,
+          4058
+        ],
+        [
+          4228,
+          4233
+        ]
+      ],
+      "objects": [
+        "THRESHOLD"
+      ],
+      "topic": "Sound",
+      "observation": "An appreciative comment on the acoustics and a later recollection of the recitation place a distinctive tunnel on the way in.",
+      "decision": "Give the existing approach a short, bright response and an audible transition at the cabin.",
+      "limit": "Identifying the decorated passage as the tunnel is an inference. Text does not give its length or reverberation time.",
+      "status": "inferred",
+      "confidence": "medium",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FX33",
+        "FX35",
+        "VIS03"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-CLEAR",
+      "episode": 7,
+      "lines": [
+        [
+          4060,
+          4077
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "The later system is said to work without distortion or dropout.",
+      "decision": "Offer a resolved study with intact impacts and stable picture irrespective of depth.",
+      "limit": "The claim concerns the fidelity of the signal. It cannot guarantee the uniqueness of its contents.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ01"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-PLACE",
+      "episode": 7,
+      "lines": [
+        [
+          4224,
+          4227
+        ],
+        [
+          4248,
+          4255
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "A view reaches over 30,000 years back. Similar paintings at one site are discussed as being 5,000 years apart.",
+      "decision": "Let a viewer hold one camera still and move time, or hold time and change the camera.",
+      "limit": "Returning to a place does not require a fixed lens. These controls present original examples without cave imagery.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-SUBJECT",
+      "episode": 7,
+      "lines": [
+        [
+          4266,
+          4272
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "A change of subject is anticipated.",
+      "decision": "Keep user media controls outside the fictional studies.",
+      "limit": "A completed change on the screen and an upload facility are unconfirmed.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": false,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T7-GREEN",
+      "episode": 7,
+      "lines": [
+        [
+          4283,
+          4288
+        ]
+      ],
+      "objects": [
+        "THRESHOLD"
+      ],
+      "topic": "Route",
+      "observation": "An exceptional green status is reported on a system. A visitor is let through.",
+      "decision": "Provide a visible green confirmation for a granted entry and keep the resting light distinct.",
+      "limit": "A status on a system does not specify a physical lamp. The light, text and normal entry interaction are inferred.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FX27"
+      ],
+      "range": null
+    },
+    {
+      "id": "T7-IN",
+      "episode": 7,
+      "lines": [
+        [
+          4291,
+          4308
+        ]
+      ],
+      "objects": [
+        "THRESHOLD",
+        "POD"
+      ],
+      "topic": "Route",
+      "observation": "A newcomer receives directions on the way into the facility.",
+      "decision": "Emphasize a readable route from entrance to central lab.",
+      "limit": "No capsule is explicitly named in these lines. They give no compass direction, turn angle or exact number of steps.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "VIS03",
+        "POD-A"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-PRESENCE",
+      "episode": 8,
+      "lines": [
+        [
+          4330,
+          4334
+        ]
+      ],
+      "objects": [
+        "LAB"
+      ],
+      "topic": "Route",
+      "observation": "A second person is said to be somewhere in the labs.",
+      "decision": "Retain the connected working area without adding a named private office.",
+      "limit": "The exchange gives no room, distance or travel time.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T8-REPEAT",
+      "episode": 8,
+      "lines": [
+        [
+          4341,
+          4347
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "A speaker describes watching the same exchange many times.",
+      "decision": "Let viewers pause and repeat the same local sample at will.",
+      "limit": "Repeated viewing is distinct from a live camera or continuous recording of the player.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T8-STATE",
+      "episode": 8,
+      "lines": [
+        [
+          4357,
+          4396
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Projection",
+      "observation": "The demonstration is discussed in terms of what it means to be inside an evolving simulation.",
+      "decision": "Keep separate state for the moving image, screen viewer and observer camera.",
+      "limit": "An original isolated scene can illustrate this distinction without emulating a world.",
+      "status": "inferred",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "FICTION"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-SEAT",
+      "episode": 8,
+      "lines": [
+        [
+          4418,
+          4424
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Occupation",
+      "observation": "A viewer is asked to sit for the demonstration.",
+      "decision": "Support seated controls with a clear sightline from each chair as well as standing viewing.",
+      "limit": "Count, spacing and upholstery are visual inferences, not consequences of this instruction.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ07",
+        "DIM-SCR"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-TWICE",
+      "episode": 8,
+      "lines": [
+        [
+          4425,
+          4474
+        ],
+        [
+          4497,
+          4536
+        ]
+      ],
+      "objects": [
+        "PROJECTOR",
+        "POD"
+      ],
+      "topic": "Route",
+      "observation": "A projected route and the later passage echo one another with an important divergence.",
+      "decision": "Track projected and live state independently. Reuse the same physical crossing.",
+      "limit": "Alarm cues belong to exceptional events. A repeated sequence is not proof of two capsules or a second exit.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [
+        "POD-A",
+        "POD-D"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-BOARD",
+      "episode": 8,
+      "lines": [
+        [
+          4428,
+          4443
+        ],
+        [
+          4500,
+          4515
+        ]
+      ],
+      "objects": [
+        "POD",
+        "CUBE"
+      ],
+      "topic": "Route",
+      "observation": "In both versions of the exchange there is a request to open something and a delay before an invitation to board.",
+      "decision": "Keep the visitor free to wait at either berth. The cabin stays docked until deliberately sent.",
+      "limit": "The referent of the request, control location and duration are uncertain. No separate manual unlock on each doorway is established.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [
+        "POD-A",
+        "POD-D"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-STATUE",
+      "episode": 8,
+      "lines": [
+        [
+          4444,
+          4446
+        ]
+      ],
+      "objects": [
+        "GROVE"
+      ],
+      "topic": "Route",
+      "observation": "The statue is named as an intended destination in the projected sequence.",
+      "decision": "Treat it as a wider campus clue.",
+      "limit": "An intention to travel there establishes no line of sight from the approach or outer door.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T8-NAME",
+      "episode": 8,
+      "lines": [
+        [
+          4486,
+          4493
+        ]
+      ],
+      "objects": [
+        "BUNKER"
+      ],
+      "topic": "Exclusion",
+      "observation": "The Roman letter in the name yields a private second reading, Deus.",
+      "decision": "Keep the familiar title. Do not paint an alternate entrance sign.",
+      "limit": "Private wordplay cannot establish visible typography.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [
+        "GR02"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-CARRIER",
+      "episode": 8,
+      "lines": [
+        [
+          4521,
+          4536
+        ]
+      ],
+      "objects": [
+        "POD",
+        "CHAMBER"
+      ],
+      "topic": "Structure",
+      "observation": "In addition to earlier statements about the whole structure, the dialogue now associates field support specifically with the capsule.",
+      "decision": "Retain a freely moving cabin with an unobstructed gap. Keep the local walk on its ordinary route.",
+      "limit": "The episode supplies no dimensions, acceleration curve or ordinary arrival sounds. Exceptional events cannot establish routine operation.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T8-ROOM",
+      "episode": 8,
+      "lines": [
+        [
+          4543,
+          4549
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Structure",
+      "observation": "A speaker names the visualization chamber as her location and distinguishes it from the position of someone on its screen.",
+      "decision": "Use Visualization chamber in the map and visitor interface. Keep the separate room, screen and observer.",
+      "limit": "The operator role is inferred. Naming the room does not locate it relative to the scanner or core and gives no dimensions.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": true,
+      "spoiler": false,
+      "compare": [
+        "PROJ07",
+        "DIM-SCR"
+      ],
+      "range": null
+    },
+    {
+      "id": "T8-WORLD",
+      "episode": 8,
+      "lines": [
+        [
+          4550,
+          4579
+        ],
+        [
+          4580,
+          4640
+        ],
+        [
+          4654,
+          4659
+        ],
+        [
+          4674,
+          4679
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "An exchange with an apparent participant on the screen precedes a return to familiar surroundings.",
+      "decision": "Keep the projected scene distinct from the room containing its viewer. The demonstrations support selecting and replaying a scene, without a conversational participant.",
+      "limit": "No new interior rooms can be surveyed from the apparent return.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T8-MEMORY",
+      "episode": 8,
+      "lines": [
+        [
+          4641,
+          4699
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Context",
+      "observation": "In the alternative, knowledge can carry across the change of setting.",
+      "decision": "A saved experiment can preserve viewpoint and time in the study. Avoid implying recreated consciousness.",
+      "limit": "Narrative continuity does not define a save file or replay architecture.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    },
+    {
+      "id": "T8-END",
+      "episode": 8,
+      "lines": [
+        [
+          4700,
+          4713
+        ]
+      ],
+      "objects": [
+        "PROJECTOR"
+      ],
+      "topic": "Exclusion",
+      "observation": "The ending raises the question of whether the computation can be sustained.",
+      "decision": "Treat it as a question of persistence, not a physical storage wing.",
+      "limit": "No hardware dimensions, actual resource budget or implied server location.",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "includeInApp": false,
+      "spoiler": true,
+      "compare": [],
+      "range": null
+    }
+  ]
+}

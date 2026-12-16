@@ -1,0 +1,2523 @@
+{
+  "flank": {
+    "ref": "GR10",
+    "frame": [
+      2492,
+      1246
+    ],
+    "pos": [
+      -57.8263,
+      28.4088,
+      -76
+    ],
+    "at": [
+      -53.2457,
+      27.6481,
+      -69.4855
+    ],
+    "fov": 32.138,
+    "points": [
+      [
+        356.0,
+        575.0,
+        399.781,
+        565.436
+      ],
+      [
+        1203.0,
+        620.0,
+        1202.566,
+        618.758
+      ],
+      [
+        994.0,
+        528.0,
+        1034.131,
+        525.612
+      ],
+      [
+        1726.0,
+        554.0,
+        1722.865,
+        551.746
+      ],
+      [
+        472.0,
+        493.0,
+        474.148,
+        485.928
+      ],
+      [
+        680.0,
+        500.0,
+        665.311,
+        491.662
+      ],
+      [
+        231.0,
+        1140.0,
+        213.751,
+        1136.502
+      ],
+      [
+        504.0,
+        1190.0,
+        467.894,
+        1225.44
+      ],
+      [
+        1217.0,
+        468.0,
+        1241.066,
+        471.111
+      ],
+      [
+        780.0,
+        528.0,
+        782.823,
+        523.043
+      ],
+      [
+        1870.0,
+        564.0,
+        1840.742,
+        568.694
+      ],
+      [
+        1926.0,
+        984.0,
+        1896.501,
+        986.388
+      ],
+      [
+        1328.0,
+        689.0,
+        1340.455,
+        693.134
+      ],
+      [
+        1420.0,
+        673.0,
+        1434.513,
+        674.974
+      ],
+      [
+        1503.0,
+        659.0,
+        1516.985,
+        659.05
+      ],
+      [
+        1579.0,
+        646.0,
+        1589.889,
+        644.974
+      ],
+      [
+        1650.0,
+        634.0,
+        1654.798,
+        632.441
+      ]
+    ],
+    "checkCount": 5,
+    "labels": [
+      "Left rear roof corner",
+      "Right rear roof corner",
+      "Left forward roof corner",
+      "Right forward roof corner",
+      "Left top of return",
+      "Right top of return",
+      "Left foot of return",
+      "Right foot of return",
+      "Cantilever tip",
+      "Underside of cantilever",
+      "Front cheek top",
+      "Front cheek toe",
+      "Inner fin head 1",
+      "Inner fin head 2",
+      "Inner fin head 3",
+      "Inner fin head 4",
+      "Inner fin head 5"
+    ],
+    "fitRms": 27.73,
+    "checkRms": 12.06
+  },
+  "rear": {
+    "ref": "GR07",
+    "frame": [
+      1382,
+      691
+    ],
+    "pos": [
+      3.7496,
+      40.9573,
+      -96
+    ],
+    "at": [
+      3.6121,
+      39.1913,
+      -88.1985
+    ],
+    "fov": 53.6387,
+    "points": [
+      [
+        530.0,
+        372.0,
+        527.916,
+        367.319
+      ],
+      [
+        898.0,
+        371.0,
+        898.405,
+        365.681
+      ],
+      [
+        544.0,
+        306.0,
+        579.301,
+        307.153
+      ],
+      [
+        845.0,
+        305.0,
+        823.952,
+        306.44
+      ],
+      [
+        502.0,
+        520.0,
+        509.617,
+        515.561
+      ],
+      [
+        922.0,
+        524.0,
+        912.944,
+        512.282
+      ],
+      [
+        666.0,
+        352.0,
+        668.381,
+        348.639
+      ],
+      [
+        767.0,
+        351.0,
+        767.629,
+        348.245
+      ],
+      [
+        655.0,
+        574.0,
+        649.683,
+        588.804
+      ],
+      [
+        788.0,
+        575.0,
+        793.503,
+        587.366
+      ],
+      [
+        601.0,
+        396.0,
+        601.731,
+        393.574
+      ],
+      [
+        821.0,
+        397.0,
+        825.282,
+        392.436
+      ],
+      [
+        544.5,
+        533.0,
+        541.885,
+        535.616
+      ],
+      [
+        600.0,
+        523.0,
+        602.756,
+        529.219
+      ],
+      [
+        821.0,
+        523.0,
+        824.878,
+        527.332
+      ],
+      [
+        885.0,
+        532.0,
+        886.362,
+        532.64
+      ]
+    ],
+    "checkCount": 4,
+    "labels": [
+      "Left rear roof corner",
+      "Right rear roof corner",
+      "Left forward roof corner",
+      "Right forward roof corner",
+      "Left flank at grade",
+      "Right flank at grade",
+      "Left top of return",
+      "Right top of return",
+      "Left foot of return",
+      "Right foot of return",
+      "Left rear fin head",
+      "Right rear fin head",
+      "Left outer toe",
+      "Left inner toe",
+      "Right inner toe",
+      "Right outer toe"
+    ],
+    "fitRms": 14.56,
+    "checkRms": 4.9
+  },
+  "meadow": {
+    "ref": "GR02",
+    "selected": {
+      "position": [
+        9.2519,
+        31.0,
+        118.0
+      ],
+      "lookAt": [
+        8.4522,
+        28.946,
+        110.3096
+      ],
+      "verticalFov": 39.0097,
+      "points": 16,
+      "medianPx": 6.96,
+      "rmsPx": 9.46,
+      "maximumPx": 15.88,
+      "tips": {
+        "points": 27,
+        "medianPx": 32.78,
+        "rmsPx": 38.77,
+        "maximumPx": 73.09,
+        "observedToNearestRmsPx": 25.56,
+        "modelToNearestRmsPx": 36.38
+      }
+    },
+    "clearing": {
+      "tipAndLowerTargets": 27,
+      "facadeTargets": 42,
+      "shaftTargetsPerCamera": 2835,
+      "trimBaseline": {
+        "source": "54 m after trim · research/meadow-check.md",
+        "startFromLipM": 54,
+        "startWorldZ": 83.5,
+        "clearTips": 23,
+        "clearLower": 19,
+        "clearFacade": 41,
+        "clearShaftSamples": {
+          "meadow": 2412,
+          "bunker": 1745
+        },
+        "pairedRmsPx": 38.5,
+        "clearTipRmsPx": 32.85
+      },
+      "installed": {
+        "startFromLipM": 74,
+        "startWorldZ": 103.5,
+        "clearTips": 27,
+        "clearLower": 26,
+        "clearFacade": 42,
+        "clearShaftSamples": {
+          "meadow": 2835,
+          "bunker": 2835
+        },
+        "pairedRmsPx": 38.77,
+        "clearTipRmsPx": 38.77
+      }
+    },
+    "sightlines": {
+      "camera": "meadow",
+      "indexedFrom": 1,
+      "method": "Whole foliage cards and other posts. Fit includes all tips.",
+      "blockedTips": [],
+      "blockedLower": [
+        8
+      ],
+      "lowerOverlaps": [
+        {
+          "target": 8,
+          "nearerPost": 13
+        }
+      ],
+      "clearTipsOnly": {
+        "points": 27,
+        "medianPx": 32.78,
+        "rmsPx": 38.77,
+        "maximumPx": 73.09
+      }
+    },
+    "fit": {
+      "origin": "upper left, full 2:1 frames",
+      "structureFrame": [
+        1170,
+        585
+      ],
+      "tipsFrame": [
+        2500,
+        1250
+      ],
+      "structureCount": 16,
+      "tipCount": 27,
+      "mask": "All structural points and tips included, even behind foliage.",
+      "note": "GR02H is the larger copy of GR02. Tip positions informed the model."
+    },
+    "guide": {
+      "ref": "GR02",
+      "frame": [
+        1170,
+        585
+      ],
+      "pos": [
+        9.2519,
+        31,
+        118
+      ],
+      "at": [
+        8.4522,
+        28.946,
+        110.3096
+      ],
+      "fov": 39.0097,
+      "checkCount": 0,
+      "points": [
+        [
+          375.0,
+          357.0,
+          384.499,
+          348.165
+        ],
+        [
+          803.0,
+          359.0,
+          794.886,
+          362.245
+        ],
+        [
+          398.0,
+          184.0,
+          402.913,
+          169.117
+        ],
+        [
+          772.0,
+          178.0,
+          774.579,
+          173.557
+        ],
+        [
+          428.0,
+          154.0,
+          439.533,
+          143.079
+        ],
+        [
+          770.0,
+          149.0,
+          760.924,
+          145.864
+        ],
+        [
+          491.0,
+          132.0,
+          501.348,
+          124.626
+        ],
+        [
+          753.0,
+          127.0,
+          737.286,
+          126.119
+        ],
+        [
+          570.0,
+          111.0,
+          573.188,
+          108.911
+        ],
+        [
+          637.0,
+          110.0,
+          641.035,
+          109.207
+        ],
+        [
+          595.0,
+          100.0,
+          593.489,
+          101.695
+        ],
+        [
+          655.0,
+          99.0,
+          647.697,
+          101.883
+        ],
+        [
+          536.0,
+          306.0,
+          535.199,
+          309.184
+        ],
+        [
+          635.0,
+          306.0,
+          634.531,
+          312.055
+        ],
+        [
+          536.0,
+          357.0,
+          535.911,
+          353.36
+        ],
+        [
+          635.0,
+          357.0,
+          633.815,
+          356.719
+        ]
+      ],
+      "labels": [
+        "Left outer toe",
+        "Right outer toe",
+        "Left cheek",
+        "Right cheek",
+        "Left near roof",
+        "Right near roof",
+        "Left far roof",
+        "Right far roof",
+        "Left spine tip",
+        "Right spine tip",
+        "Left crown",
+        "Right crown",
+        "Left portico head",
+        "Right portico head",
+        "Left portico base",
+        "Right portico base"
+      ],
+      "fitRms": 9.46
+    },
+    "postsGuide": {
+      "ref": "GR02H",
+      "frame": [
+        2500,
+        1250
+      ],
+      "pos": [
+        9.2519,
+        31,
+        118
+      ],
+      "at": [
+        8.4522,
+        28.946,
+        110.3096
+      ],
+      "fov": 39.0097,
+      "checkCount": 0,
+      "points": [
+        [
+          1093.0,
+          740.0,
+          1092.287,
+          737.697
+        ],
+        [
+          1388.0,
+          744.0,
+          1389.021,
+          744.352
+        ],
+        [
+          965.0,
+          763.0,
+          962.853,
+          770.506
+        ],
+        [
+          1154.0,
+          761.0,
+          1153.095,
+          766.494
+        ],
+        [
+          1306.0,
+          763.0,
+          1308.32,
+          770.18
+        ],
+        [
+          1501.0,
+          768.0,
+          1502.772,
+          778.266
+        ],
+        [
+          924.0,
+          799.0,
+          910.677,
+          823.034
+        ],
+        [
+          1068.0,
+          786.0,
+          1058.195,
+          804.024
+        ],
+        [
+          1184.0,
+          787.0,
+          1179.409,
+          804.586
+        ],
+        [
+          1263.0,
+          788.0,
+          1261.981,
+          805.598
+        ],
+        [
+          1377.0,
+          788.0,
+          1378.16,
+          806.0
+        ],
+        [
+          1034.0,
+          817.0,
+          1019.771,
+          849.109
+        ],
+        [
+          1074.0,
+          818.0,
+          1060.224,
+          850.829
+        ],
+        [
+          1137.0,
+          813.0,
+          1128.182,
+          844.453
+        ],
+        [
+          1289.0,
+          816.0,
+          1291.498,
+          848.682
+        ],
+        [
+          1349.0,
+          815.0,
+          1350.779,
+          846.578
+        ],
+        [
+          1409.0,
+          818.0,
+          1415.323,
+          851.224
+        ],
+        [
+          1502.0,
+          827.0,
+          1517.708,
+          866.686
+        ],
+        [
+          1023.0,
+          837.0,
+          1006.103,
+          881.912
+        ],
+        [
+          1105.0,
+          838.0,
+          1092.146,
+          883.001
+        ],
+        [
+          1159.0,
+          835.0,
+          1149.895,
+          877.954
+        ],
+        [
+          1251.0,
+          838.0,
+          1247.24,
+          881.994
+        ],
+        [
+          1380.0,
+          849.0,
+          1388.215,
+          900.557
+        ],
+        [
+          911.0,
+          872.0,
+          876.658,
+          932.506
+        ],
+        [
+          1087.0,
+          871.0,
+          1067.129,
+          935.298
+        ],
+        [
+          1290.0,
+          864.0,
+          1288.164,
+          925.366
+        ],
+        [
+          1478.0,
+          876.0,
+          1499.475,
+          945.86
+        ]
+      ],
+      "labels": [
+        "GROVE/PILLAR/001",
+        "GROVE/PILLAR/002",
+        "GROVE/PILLAR/003",
+        "GROVE/PILLAR/004",
+        "GROVE/PILLAR/005",
+        "GROVE/PILLAR/006",
+        "GROVE/PILLAR/007",
+        "GROVE/PILLAR/008",
+        "GROVE/PILLAR/009",
+        "GROVE/PILLAR/010",
+        "GROVE/PILLAR/011",
+        "GROVE/PILLAR/012",
+        "GROVE/PILLAR/013",
+        "GROVE/PILLAR/014",
+        "GROVE/PILLAR/015",
+        "GROVE/PILLAR/016",
+        "GROVE/PILLAR/017",
+        "GROVE/PILLAR/018",
+        "GROVE/PILLAR/019",
+        "GROVE/PILLAR/020",
+        "GROVE/PILLAR/021",
+        "GROVE/PILLAR/022",
+        "GROVE/PILLAR/023",
+        "GROVE/PILLAR/024",
+        "GROVE/PILLAR/025",
+        "GROVE/PILLAR/026",
+        "GROVE/PILLAR/027"
+      ],
+      "fitRms": 38.77
+    },
+    "candidates": [
+      {
+        "position": [
+          5.3122,
+          28.0882,
+          77.0
+        ],
+        "lookAt": [
+          4.5099,
+          25.0283,
+          69.652
+        ],
+        "verticalFov": 63.3904,
+        "points": 16,
+        "medianPx": 13.75,
+        "rmsPx": 16.96,
+        "maximumPx": 38.59,
+        "tips": {
+          "points": 27,
+          "medianPx": 156.49,
+          "rmsPx": 187.91,
+          "maximumPx": 357.85,
+          "observedToNearestRmsPx": 44.98,
+          "modelToNearestRmsPx": 165.49
+        }
+      },
+      {
+        "position": [
+          6.0857,
+          28.5933,
+          84.0
+        ],
+        "lookAt": [
+          5.275,
+          25.8021,
+          76.5467
+        ],
+        "verticalFov": 57.2074,
+        "points": 16,
+        "medianPx": 13.1,
+        "rmsPx": 14.75,
+        "maximumPx": 33.11,
+        "tips": {
+          "points": 27,
+          "medianPx": 126.66,
+          "rmsPx": 149.18,
+          "maximumPx": 276.15,
+          "observedToNearestRmsPx": 40.44,
+          "modelToNearestRmsPx": 128.84
+        }
+      },
+      {
+        "position": [
+          6.8306,
+          29.049,
+          91.0
+        ],
+        "lookAt": [
+          6.016,
+          26.482,
+          83.467
+        ],
+        "verticalFov": 52.015,
+        "points": 16,
+        "medianPx": 12.01,
+        "rmsPx": 12.93,
+        "maximumPx": 28.16,
+        "tips": {
+          "points": 27,
+          "medianPx": 103.16,
+          "rmsPx": 119.81,
+          "maximumPx": 216.58,
+          "observedToNearestRmsPx": 36.64,
+          "modelToNearestRmsPx": 102.06
+        }
+      },
+      {
+        "position": [
+          7.5448,
+          29.4688,
+          98.0
+        ],
+        "lookAt": [
+          6.7296,
+          27.0906,
+          90.4053
+        ],
+        "verticalFov": 47.6213,
+        "points": 16,
+        "medianPx": 9.68,
+        "rmsPx": 11.43,
+        "maximumPx": 23.7,
+        "tips": {
+          "points": 27,
+          "medianPx": 84.4,
+          "rmsPx": 96.78,
+          "maximumPx": 171.4,
+          "observedToNearestRmsPx": 33.23,
+          "modelToNearestRmsPx": 81.98
+        }
+      },
+      {
+        "position": [
+          9.1781,
+          30.4031,
+          115.0
+        ],
+        "lookAt": [
+          8.369,
+          28.3762,
+          107.3034
+        ],
+        "verticalFov": 39.4019,
+        "points": 16,
+        "medianPx": 7.77,
+        "rmsPx": 8.78,
+        "maximumPx": 14.59,
+        "tips": {
+          "points": 27,
+          "medianPx": 51.66,
+          "rmsPx": 57.14,
+          "maximumPx": 98.33,
+          "observedToNearestRmsPx": 28.6,
+          "modelToNearestRmsPx": 49.87
+        }
+      },
+      {
+        "position": [
+          10.3801,
+          31.104,
+          128.0
+        ],
+        "lookAt": [
+          9.5772,
+          29.2719,
+          120.2541
+        ],
+        "verticalFov": 34.7815,
+        "points": 16,
+        "medianPx": 6.14,
+        "rmsPx": 7.5,
+        "maximumPx": 13.32,
+        "tips": {
+          "points": 27,
+          "medianPx": 32.69,
+          "rmsPx": 36.19,
+          "maximumPx": 60.65,
+          "observedToNearestRmsPx": 26.08,
+          "modelToNearestRmsPx": 33.7
+        }
+      },
+      {
+        "position": [
+          11.6788,
+          31.9925,
+          143.0
+        ],
+        "lookAt": [
+          10.8871,
+          30.3279,
+          135.2152
+        ],
+        "verticalFov": 30.6752,
+        "points": 16,
+        "medianPx": 4.91,
+        "rmsPx": 6.63,
+        "maximumPx": 13.47,
+        "tips": {
+          "points": 27,
+          "medianPx": 16.46,
+          "rmsPx": 17.76,
+          "maximumPx": 28.56,
+          "observedToNearestRmsPx": 16.71,
+          "modelToNearestRmsPx": 17.22
+        }
+      },
+      {
+        "position": [
+          13.0576,
+          33.2932,
+          162.0
+        ],
+        "lookAt": [
+          12.2918,
+          31.7791,
+          154.182
+        ],
+        "verticalFov": 26.7449,
+        "points": 16,
+        "medianPx": 4.34,
+        "rmsPx": 6.21,
+        "maximumPx": 13.66,
+        "tips": {
+          "points": 27,
+          "medianPx": 1.54,
+          "rmsPx": 1.67,
+          "maximumPx": 3.59,
+          "observedToNearestRmsPx": 1.67,
+          "modelToNearestRmsPx": 1.67
+        }
+      },
+      {
+        "id": "118h",
+        "tipWeight": 0.3,
+        "fixedY": 31.0,
+        "position": [
+          9.2531,
+          31.0,
+          118.0
+        ],
+        "lookAt": [
+          8.4533,
+          28.9459,
+          110.3097
+        ],
+        "verticalFov": 39.0124,
+        "points": 16,
+        "medianPx": 6.96,
+        "rmsPx": 9.46,
+        "maximumPx": 15.89,
+        "tips": {
+          "points": 27,
+          "medianPx": 32.74,
+          "rmsPx": 38.74,
+          "maximumPx": 73.03,
+          "observedToNearestRmsPx": 25.55,
+          "modelToNearestRmsPx": 36.35
+        }
+      }
+    ],
+    "trials": [
+      {
+        "id": "106w",
+        "tipWeight": 0.25,
+        "fixedY": null,
+        "position": [
+          8.1755,
+          27.1427,
+          106.0
+        ],
+        "lookAt": [
+          7.3607,
+          25.1245,
+          98.3018
+        ],
+        "verticalFov": 43.7971,
+        "points": 16,
+        "medianPx": 9.31,
+        "rmsPx": 11.43,
+        "maximumPx": 20.4,
+        "tips": {
+          "points": 27,
+          "medianPx": 41.18,
+          "rmsPx": 50.59,
+          "maximumPx": 102.45,
+          "observedToNearestRmsPx": 28.74,
+          "modelToNearestRmsPx": 46.9
+        }
+      },
+      {
+        "id": "118",
+        "tipWeight": 0.0,
+        "fixedY": null,
+        "position": [
+          9.458,
+          30.563,
+          118.0
+        ],
+        "lookAt": [
+          8.6503,
+          28.5859,
+          110.2904
+        ],
+        "verticalFov": 38.2294,
+        "points": 16,
+        "medianPx": 7.35,
+        "rmsPx": 8.43,
+        "maximumPx": 13.21,
+        "tips": {
+          "points": 27,
+          "medianPx": 46.92,
+          "rmsPx": 51.76,
+          "maximumPx": 88.6,
+          "observedToNearestRmsPx": 27.78,
+          "modelToNearestRmsPx": 45.82
+        }
+      },
+      {
+        "id": "118w",
+        "tipWeight": 0.25,
+        "fixedY": null,
+        "position": [
+          9.2668,
+          28.4938,
+          118.0
+        ],
+        "lookAt": [
+          8.4629,
+          26.6363,
+          110.2603
+        ],
+        "verticalFov": 38.4842,
+        "points": 16,
+        "medianPx": 7.3,
+        "rmsPx": 9.19,
+        "maximumPx": 18.41,
+        "tips": {
+          "points": 27,
+          "medianPx": 27.91,
+          "rmsPx": 33.98,
+          "maximumPx": 67.07,
+          "observedToNearestRmsPx": 25.65,
+          "modelToNearestRmsPx": 32.25
+        }
+      },
+      {
+        "id": "118h",
+        "tipWeight": 0.3,
+        "fixedY": 31.0,
+        "position": [
+          9.2531,
+          31.0,
+          118.0
+        ],
+        "lookAt": [
+          8.4533,
+          28.9459,
+          110.3097
+        ],
+        "verticalFov": 39.0124,
+        "points": 16,
+        "medianPx": 6.96,
+        "rmsPx": 9.46,
+        "maximumPx": 15.89,
+        "tips": {
+          "points": 27,
+          "medianPx": 32.74,
+          "rmsPx": 38.74,
+          "maximumPx": 73.03,
+          "observedToNearestRmsPx": 25.55,
+          "modelToNearestRmsPx": 36.35
+        }
+      }
+    ]
+  },
+  "nominalGrade": {
+    "risePerMetre": 0.085,
+    "atRearWallM": 4.59,
+    "atRearFootM": 5.967
+  },
+  "cameras": {
+    "GR10": {
+      "previous": {
+        "position": [
+          -61.0,
+          25.0,
+          -60.0
+        ],
+        "lookAt": [
+          -55.1767,
+          23.9412,
+          -54.6178
+        ],
+        "verticalFov": 37.7,
+        "points": 12,
+        "medianPx": 183.58,
+        "rmsPx": 229.21,
+        "maximumPx": 392.04,
+        "openings": {
+          "bore": {
+            "pick": [
+              355,
+              870,
+              528,
+              1111
+            ],
+            "projected": [
+              562.92,
+              789.21,
+              670.22,
+              1034.04
+            ],
+            "edgeRmsPx": 137.75
+          },
+          "slot": {
+            "pick": [
+              483,
+              565,
+              593,
+              797
+            ],
+            "projected": [
+              642.15,
+              467.84,
+              705.42,
+              713.74
+            ],
+            "edgeRmsPx": 116.55
+          }
+        }
+      },
+      "previousRefit": {
+        "position": [
+          -56.7363,
+          25.5851,
+          -76.0
+        ],
+        "lookAt": [
+          -52.3857,
+          25.0455,
+          -69.3082
+        ],
+        "verticalFov": 33.2428,
+        "points": 12,
+        "medianPx": 51.4,
+        "rmsPx": 84.72,
+        "maximumPx": 165.5,
+        "openings": {
+          "bore": {
+            "pick": [
+              355,
+              870,
+              528,
+              1111
+            ],
+            "projected": [
+              400.43,
+              944.42,
+              570.11,
+              1215.94
+            ],
+            "edgeRmsPx": 71.39
+          },
+          "slot": {
+            "pick": [
+              483,
+              565,
+              593,
+              797
+            ],
+            "projected": [
+              504.94,
+              593.95,
+              584.45,
+              860.31
+            ],
+            "edgeRmsPx": 36.74
+          }
+        }
+      },
+      "previousFree": {
+        "position": [
+          -108.015,
+          29.0549,
+          -147.0974
+        ],
+        "lookAt": [
+          -103.5689,
+          28.6185,
+          -140.461
+        ],
+        "verticalFov": 16.9032,
+        "points": 12,
+        "medianPx": 46.68,
+        "rmsPx": 67.82,
+        "maximumPx": 114.48,
+        "openings": {
+          "bore": {
+            "pick": [
+              355,
+              870,
+              528,
+              1111
+            ],
+            "projected": [
+              449.83,
+              890.03,
+              616.97,
+              1118.82
+            ],
+            "edgeRmsPx": 65.9
+          },
+          "slot": {
+            "pick": [
+              483,
+              565,
+              593,
+              797
+            ],
+            "projected": [
+              544.29,
+              585.48,
+              615.26,
+              817.09
+            ],
+            "edgeRmsPx": 35.62
+          }
+        }
+      },
+      "active": {
+        "position": [
+          -57.8263,
+          28.4088,
+          -76.0
+        ],
+        "lookAt": [
+          -53.2457,
+          27.6481,
+          -69.4855
+        ],
+        "verticalFov": 32.138,
+        "points": 12,
+        "medianPx": 20.93,
+        "rmsPx": 27.73,
+        "maximumPx": 50.59,
+        "openings": {
+          "bore": {
+            "pick": [
+              355,
+              870,
+              528,
+              1111
+            ],
+            "projected": [
+              345.68,
+              869.18,
+              513.93,
+              1115.29
+            ],
+            "edgeRmsPx": 8.72
+          },
+          "slot": {
+            "pick": [
+              483,
+              565,
+              593,
+              797
+            ],
+            "projected": [
+              479.56,
+              561.96,
+              586.52,
+              796.99
+            ],
+            "edgeRmsPx": 3.97
+          }
+        }
+      },
+      "activeRefit": {
+        "position": [
+          -57.4598,
+          28.6796,
+          -76.0
+        ],
+        "lookAt": [
+          -52.8968,
+          27.8962,
+          -69.4758
+        ],
+        "verticalFov": 32.1037,
+        "points": 12,
+        "medianPx": 21.73,
+        "rmsPx": 27.67,
+        "maximumPx": 54.35,
+        "openings": {
+          "bore": {
+            "pick": [
+              355,
+              870,
+              528,
+              1111
+            ],
+            "projected": [
+              346.01,
+              873.78,
+              515.39,
+              1121.3
+            ],
+            "edgeRmsPx": 9.49
+          },
+          "slot": {
+            "pick": [
+              483,
+              565,
+              593,
+              797
+            ],
+            "projected": [
+              480.18,
+              564.82,
+              587.44,
+              801.23
+            ],
+            "edgeRmsPx": 3.77
+          }
+        }
+      },
+      "activeFree": {
+        "position": [
+          -69.847,
+          30.5024,
+          -95.5561
+        ],
+        "lookAt": [
+          -65.3834,
+          29.7585,
+          -88.9589
+        ],
+        "verticalFov": 24.9734,
+        "points": 12,
+        "medianPx": 6.79,
+        "rmsPx": 10.74,
+        "maximumPx": 30.28,
+        "openings": {
+          "bore": {
+            "pick": [
+              355,
+              870,
+              528,
+              1111
+            ],
+            "projected": [
+              365.15,
+              866.44,
+              539.98,
+              1101.19
+            ],
+            "edgeRmsPx": 9.43
+          },
+          "slot": {
+            "pick": [
+              483,
+              565,
+              593,
+              797
+            ],
+            "projected": [
+              493.11,
+              567.43,
+              596.45,
+              796.4
+            ],
+            "edgeRmsPx": 5.48
+          }
+        }
+      }
+    },
+    "GR07": {
+      "previous": {
+        "position": [
+          0.0,
+          36.0,
+          -95.0
+        ],
+        "lookAt": [
+          0.0,
+          34.1372,
+          -87.2199
+        ],
+        "verticalFov": 47.6,
+        "points": 12,
+        "medianPx": 60.62,
+        "rmsPx": 58.11,
+        "maximumPx": 84.61,
+        "openings": {
+          "bore": {
+            "pick": [
+              694,
+              476,
+              769,
+              553
+            ],
+            "projected": [
+              650.67,
+              470.14,
+              749.33,
+              571.67
+            ],
+            "edgeRmsPx": 25.72
+          },
+          "slot": {
+            "pick": [
+              718,
+              375,
+              741,
+              453
+            ],
+            "projected": [
+              687.01,
+              332.04,
+              712.99,
+              437.21
+            ],
+            "edgeRmsPx": 30.98
+          }
+        }
+      },
+      "previousRefit": {
+        "position": [
+          4.0048,
+          38.7036,
+          -96.0
+        ],
+        "lookAt": [
+          3.8499,
+          37.1423,
+          -88.1554
+        ],
+        "verticalFov": 55.0634,
+        "points": 12,
+        "medianPx": 16.99,
+        "rmsPx": 26.22,
+        "maximumPx": 47.15,
+        "openings": {
+          "bore": {
+            "pick": [
+              694,
+              476,
+              769,
+              553
+            ],
+            "projected": [
+              686.97,
+              498.66,
+              769.14,
+              584.23
+            ],
+            "edgeRmsPx": 19.61
+          },
+          "slot": {
+            "pick": [
+              718,
+              375,
+              741,
+              453
+            ],
+            "projected": [
+              716.45,
+              383.63,
+              738.36,
+              471.1
+            ],
+            "edgeRmsPx": 10.14
+          }
+        }
+      },
+      "previousFree": {
+        "position": [
+          14.2558,
+          67.4518,
+          -305.3787
+        ],
+        "lookAt": [
+          13.928,
+          66.2491,
+          -297.4764
+        ],
+        "verticalFov": 15.6019,
+        "points": 12,
+        "medianPx": 9.71,
+        "rmsPx": 16.77,
+        "maximumPx": 40.29,
+        "openings": {
+          "bore": {
+            "pick": [
+              694,
+              476,
+              769,
+              553
+            ],
+            "projected": [
+              690.39,
+              483.93,
+              765.03,
+              560.99
+            ],
+            "edgeRmsPx": 6.24
+          },
+          "slot": {
+            "pick": [
+              718,
+              375,
+              741,
+              453
+            ],
+            "projected": [
+              716.53,
+              379.71,
+              736.75,
+              459.03
+            ],
+            "edgeRmsPx": 4.43
+          }
+        }
+      },
+      "active": {
+        "position": [
+          3.7496,
+          40.9573,
+          -96.0
+        ],
+        "lookAt": [
+          3.6121,
+          39.1913,
+          -88.1986
+        ],
+        "verticalFov": 53.6387,
+        "points": 12,
+        "medianPx": 7.54,
+        "rmsPx": 14.56,
+        "maximumPx": 35.32,
+        "openings": {
+          "bore": {
+            "pick": [
+              694,
+              476,
+              769,
+              553
+            ],
+            "projected": [
+              689.05,
+              481.75,
+              770.35,
+              565.69
+            ],
+            "edgeRmsPx": 7.43
+          },
+          "slot": {
+            "pick": [
+              718,
+              375,
+              741,
+              453
+            ],
+            "projected": [
+              715.62,
+              374.22,
+              740.74,
+              456.29
+            ],
+            "edgeRmsPx": 2.07
+          }
+        }
+      },
+      "activeRefit": {
+        "position": [
+          3.3214,
+          41.6239,
+          -96.0
+        ],
+        "lookAt": [
+          3.2254,
+          39.807,
+          -88.2096
+        ],
+        "verticalFov": 53.3134,
+        "points": 12,
+        "medianPx": 6.4,
+        "rmsPx": 14.62,
+        "maximumPx": 35.67,
+        "openings": {
+          "bore": {
+            "pick": [
+              694,
+              476,
+              769,
+              553
+            ],
+            "projected": [
+              687.67,
+              484.84,
+              769.27,
+              569.07
+            ],
+            "edgeRmsPx": 9.7
+          },
+          "slot": {
+            "pick": [
+              718,
+              375,
+              741,
+              453
+            ],
+            "projected": [
+              714.69,
+              376.72,
+              739.77,
+              459.26
+            ],
+            "edgeRmsPx": 3.69
+          }
+        }
+      },
+      "activeFree": {
+        "position": [
+          8.6441,
+          56.8979,
+          -171.2524
+        ],
+        "lookAt": [
+          8.3103,
+          55.2143,
+          -163.4387
+        ],
+        "verticalFov": 27.6102,
+        "points": 12,
+        "medianPx": 3.2,
+        "rmsPx": 4.14,
+        "maximumPx": 9.3,
+        "openings": {
+          "bore": {
+            "pick": [
+              694,
+              476,
+              769,
+              553
+            ],
+            "projected": [
+              692.23,
+              476.07,
+              767.37,
+              551.55
+            ],
+            "edgeRmsPx": 1.41
+          },
+          "slot": {
+            "pick": [
+              718,
+              375,
+              741,
+              453
+            ],
+            "projected": [
+              715.76,
+              376.59,
+              739.69,
+              452.8
+            ],
+            "edgeRmsPx": 1.52
+          }
+        }
+      }
+    },
+    "GR02": {
+      "previous": {
+        "position": [
+          0.24,
+          34.93,
+          151.77
+        ],
+        "lookAt": [
+          0.217,
+          33.1845,
+          143.9628
+        ],
+        "verticalFov": 28.88,
+        "points": 16,
+        "medianPx": 9.43,
+        "rmsPx": 21.02,
+        "maximumPx": 39.7
+      },
+      "previousRefit": {
+        "position": [
+          13.0142,
+          34.027,
+          160.5667
+        ],
+        "lookAt": [
+          12.2351,
+          32.4347,
+          152.7656
+        ],
+        "verticalFov": 27.202,
+        "points": 16,
+        "medianPx": 5.87,
+        "rmsPx": 7.83,
+        "maximumPx": 16.81
+      },
+      "previousFree": {
+        "position": [
+          13.0142,
+          34.027,
+          160.5667
+        ],
+        "lookAt": [
+          12.2351,
+          32.4347,
+          152.7656
+        ],
+        "verticalFov": 27.202,
+        "points": 16,
+        "medianPx": 5.87,
+        "rmsPx": 7.83,
+        "maximumPx": 16.81
+      },
+      "active": {
+        "position": [
+          0.24,
+          34.93,
+          151.77
+        ],
+        "lookAt": [
+          0.217,
+          33.1845,
+          143.9628
+        ],
+        "verticalFov": 28.88,
+        "points": 16,
+        "medianPx": 11.88,
+        "rmsPx": 20.82,
+        "maximumPx": 38.52
+      },
+      "activeRefit": {
+        "position": [
+          13.0857,
+          33.324,
+          162.4307
+        ],
+        "lookAt": [
+          12.3206,
+          31.8128,
+          154.6121
+        ],
+        "verticalFov": 26.6677,
+        "points": 16,
+        "medianPx": 4.33,
+        "rmsPx": 6.21,
+        "maximumPx": 13.67
+      },
+      "activeFree": {
+        "position": [
+          13.0857,
+          33.324,
+          162.4307
+        ],
+        "lookAt": [
+          12.3206,
+          31.8128,
+          154.6121
+        ],
+        "verticalFov": 26.6677,
+        "points": 16,
+        "medianPx": 4.33,
+        "rmsPx": 6.21,
+        "maximumPx": 13.67
+      }
+    }
+  },
+  "roofOnly": {
+    "depth": 41.353,
+    "verticalFov": 22.701,
+    "1px": {
+      "total": 1200,
+      "valid": 1200,
+      "depthP05P50P95": [
+        39.738,
+        41.355,
+        43.311
+      ],
+      "verticalFovP05P50P95": [
+        20.484,
+        22.721,
+        24.948
+      ]
+    },
+    "2px": {
+      "total": 1200,
+      "valid": 1200,
+      "depthP05P50P95": [
+        38.44,
+        41.316,
+        46.285
+      ],
+      "verticalFovP05P50P95": [
+        17.794,
+        22.721,
+        27.262
+      ]
+    },
+    "4px": {
+      "total": 1200,
+      "valid": 1200,
+      "depthP05P50P95": [
+        36.212,
+        41.272,
+        53.887
+      ],
+      "verticalFovP05P50P95": [
+        13.705,
+        22.708,
+        31.824
+      ]
+    }
+  },
+  "features": {
+    "allHeads": {
+      "points": 7,
+      "medianPx": 10.94,
+      "rmsPx": 10.9,
+      "maximumPx": 14.65,
+      "world": [
+        [
+          -20.19,
+          19.45,
+          -23.2
+        ],
+        [
+          -20.19,
+          19.45,
+          -17.133
+        ],
+        [
+          -20.19,
+          19.45,
+          -11.067
+        ],
+        [
+          -20.19,
+          19.45,
+          -5.0
+        ],
+        [
+          -20.19,
+          19.45,
+          1.067
+        ],
+        [
+          -20.19,
+          19.45,
+          7.133
+        ],
+        [
+          -20.19,
+          19.45,
+          13.2
+        ]
+      ],
+      "picks": [
+        [
+          1259,
+          705
+        ],
+        [
+          1359,
+          689
+        ],
+        [
+          1451,
+          673
+        ],
+        [
+          1534,
+          659
+        ],
+        [
+          1610,
+          646
+        ],
+        [
+          1681,
+          634
+        ],
+        [
+          1746,
+          622
+        ]
+      ],
+      "projected": [
+        [
+          1263.19,
+          714.04
+        ],
+        [
+          1371.46,
+          693.13
+        ],
+        [
+          1465.51,
+          674.97
+        ],
+        [
+          1547.99,
+          659.05
+        ],
+        [
+          1620.89,
+          644.97
+        ],
+        [
+          1685.8,
+          632.44
+        ],
+        [
+          1743.96,
+          621.21
+        ]
+      ]
+    },
+    "allToes": {
+      "points": 7,
+      "medianPx": 22.78,
+      "rmsPx": 25.69,
+      "maximumPx": 46.79,
+      "world": [
+        [
+          -23.302,
+          4.48,
+          -23.2
+        ],
+        [
+          -20.956,
+          3.964,
+          -17.133
+        ],
+        [
+          -20.957,
+          3.448,
+          -11.067
+        ],
+        [
+          -20.957,
+          2.932,
+          -5.0
+        ],
+        [
+          -20.958,
+          2.417,
+          1.067
+        ],
+        [
+          -20.958,
+          1.901,
+          7.133
+        ],
+        [
+          -23.312,
+          1.386,
+          13.2
+        ]
+      ],
+      "picks": [
+        [
+          1349,
+          1169
+        ],
+        [
+          1378,
+          1130
+        ],
+        [
+          1469,
+          1107
+        ],
+        [
+          1551,
+          1087
+        ],
+        [
+          1624,
+          1066
+        ],
+        [
+          1695,
+          1048
+        ],
+        [
+          1825,
+          1043
+        ]
+      ],
+      "projected": [
+        [
+          1347.77,
+          1215.78
+        ],
+        [
+          1389.08,
+          1160.55
+        ],
+        [
+          1480.61,
+          1126.61
+        ],
+        [
+          1560.9,
+          1096.82
+        ],
+        [
+          1631.92,
+          1070.48
+        ],
+        [
+          1695.17,
+          1047.02
+        ],
+        [
+          1802.46,
+          1034.64
+        ]
+      ]
+    },
+    "canopy": {
+      "points": 6,
+      "medianPx": 15.29,
+      "rmsPx": 18.1,
+      "maximumPx": 27.66,
+      "world": [
+        [
+          -20.04,
+          21.417,
+          16.545
+        ],
+        [
+          -20.04,
+          21.305,
+          19.045
+        ],
+        [
+          -20.04,
+          21.193,
+          21.545
+        ],
+        [
+          -20.04,
+          21.081,
+          24.045
+        ],
+        [
+          -20.04,
+          20.969,
+          26.545
+        ],
+        [
+          -20.04,
+          20.857,
+          29.045
+        ]
+      ],
+      "picks": [
+        [
+          1779,
+          576
+        ],
+        [
+          1804,
+          575
+        ],
+        [
+          1826,
+          572
+        ],
+        [
+          1849,
+          570
+        ],
+        [
+          1873,
+          568
+        ],
+        [
+          1896,
+          565
+        ]
+      ],
+      "projected": [
+        [
+          1771.31,
+          571.95
+        ],
+        [
+          1792.36,
+          571.2
+        ],
+        [
+          1812.56,
+          570.48
+        ],
+        [
+          1831.96,
+          569.78
+        ],
+        [
+          1850.61,
+          569.12
+        ],
+        [
+          1868.56,
+          568.48
+        ]
+      ]
+    }
+  },
+  "free": {
+    "dimensions": {
+      "roofLength": 39.64446,
+      "taper": 17.38883,
+      "crown": 7.82523,
+      "bridge": 31.01982,
+      "ridge": 26.24436,
+      "reveal": 3.01108,
+      "grade": 0.08156
+    },
+    "views": {
+      "GR10": {
+        "used": true,
+        "position": [
+          -75.0689,
+          31.4915,
+          -104.3323
+        ],
+        "lookAt": [
+          -70.6421,
+          30.7475,
+          -97.7104
+        ],
+        "verticalFov": 23.0573,
+        "points": 12,
+        "medianPx": 4.61,
+        "rmsPx": 10.98,
+        "maximumPx": 33.02
+      },
+      "GR07": {
+        "used": true,
+        "position": [
+          9.032,
+          58.5,
+          -182.5382
+        ],
+        "lookAt": [
+          8.7025,
+          56.8545,
+          -174.7162
+        ],
+        "verticalFov": 25.9148,
+        "points": 12,
+        "medianPx": 2.76,
+        "rmsPx": 3.91,
+        "maximumPx": 9.87
+      },
+      "GR02": {
+        "used": true,
+        "position": [
+          13.0102,
+          33.1206,
+          161.7631
+        ],
+        "lookAt": [
+          12.2452,
+          31.6134,
+          153.9437
+        ],
+        "verticalFov": 26.8183,
+        "points": 16,
+        "medianPx": 4.22,
+        "rmsPx": 6.08,
+        "maximumPx": 13.69
+      }
+    }
+  },
+  "level": {
+    "dimensions": {
+      "roofLength": 43.10014,
+      "taper": 24.0,
+      "crown": 11.78163,
+      "bridge": 37.60409,
+      "ridge": 26.02286,
+      "reveal": 4.84253,
+      "grade": 0.0
+    },
+    "views": {
+      "GR10": {
+        "used": true,
+        "position": [
+          -204.7418,
+          39.8385,
+          -292.5937
+        ],
+        "lookAt": [
+          -200.2722,
+          39.3814,
+          -285.9745
+        ],
+        "verticalFov": 8.504,
+        "points": 12,
+        "medianPx": 13.75,
+        "rmsPx": 27.8,
+        "maximumPx": 62.94
+      },
+      "GR07": {
+        "used": true,
+        "position": [
+          19.624,
+          90.9511,
+          -426.2507
+        ],
+        "lookAt": [
+          19.2862,
+          89.6466,
+          -418.365
+        ],
+        "verticalFov": 11.3502,
+        "points": 12,
+        "medianPx": 12.51,
+        "rmsPx": 17.71,
+        "maximumPx": 31.27
+      },
+      "GR02": {
+        "used": true,
+        "position": [
+          12.6875,
+          33.2167,
+          158.2979
+        ],
+        "lookAt": [
+          11.918,
+          31.6593,
+          150.4888
+        ],
+        "verticalFov": 27.5775,
+        "points": 16,
+        "medianPx": 4.35,
+        "rmsPx": 5.81,
+        "maximumPx": 14.6
+      }
+    }
+  },
+  "planted": {
+    "dimensions": {
+      "roofLength": 37.07782,
+      "taper": 13.87902,
+      "crown": 5.73146,
+      "bridge": 27.77823,
+      "ridge": 25.9516,
+      "reveal": 1.59887,
+      "grade": 0.10324
+    },
+    "views": {
+      "GR10": {
+        "used": true,
+        "position": [
+          -57.3006,
+          28.8384,
+          -76.0
+        ],
+        "lookAt": [
+          -52.7568,
+          28.0488,
+          -69.4632
+        ],
+        "verticalFov": 30.8004,
+        "points": 12,
+        "medianPx": 5.45,
+        "rmsPx": 10.67,
+        "maximumPx": 23.88
+      },
+      "GR07": {
+        "used": true,
+        "position": [
+          3.8751,
+          42.8765,
+          -96.0
+        ],
+        "lookAt": [
+          3.7143,
+          40.9593,
+          -88.2348
+        ],
+        "verticalFov": 51.93,
+        "points": 12,
+        "medianPx": 6.27,
+        "rmsPx": 11.0,
+        "maximumPx": 28.23
+      },
+      "GR02": {
+        "used": true,
+        "position": [
+          13.2278,
+          33.6362,
+          165.4084
+        ],
+        "lookAt": [
+          12.4717,
+          32.1407,
+          157.5858
+        ],
+        "verticalFov": 26.0975,
+        "points": 16,
+        "medianPx": 5.39,
+        "rmsPx": 6.69,
+        "maximumPx": 13.44
+      }
+    }
+  },
+  "leaveOneOut": {
+    "GR10": {
+      "dimensions": {
+        "roofLength": 42.9998,
+        "taper": 22.77325,
+        "crown": 10.54242,
+        "bridge": 39.41934,
+        "ridge": 26.59018,
+        "reveal": 4.96119,
+        "grade": 0.09185
+      },
+      "views": {
+        "GR10": {
+          "used": false,
+          "position": [
+            -100.1714,
+            36.6916,
+            -153.4717
+          ],
+          "lookAt": [
+            -96.0158,
+            35.9509,
+            -146.6759
+          ],
+          "verticalFov": 16.2744,
+          "points": 12,
+          "medianPx": 16.73,
+          "rmsPx": 33.54,
+          "maximumPx": 57.55
+        },
+        "GR07": {
+          "used": true,
+          "position": [
+            8.8615,
+            59.5469,
+            -203.4051
+          ],
+          "lookAt": [
+            8.5734,
+            58.0413,
+            -195.5533
+          ],
+          "verticalFov": 23.1437,
+          "points": 12,
+          "medianPx": 2.86,
+          "rmsPx": 3.15,
+          "maximumPx": 6.0
+        },
+        "GR02": {
+          "used": true,
+          "position": [
+            12.8351,
+            32.6894,
+            158.3524
+          ],
+          "lookAt": [
+            12.0559,
+            31.1648,
+            150.5378
+          ],
+          "verticalFov": 27.6031,
+          "points": 16,
+          "medianPx": 3.92,
+          "rmsPx": 5.7,
+          "maximumPx": 14.5
+        }
+      }
+    },
+    "GR07": {
+      "dimensions": {
+        "roofLength": 39.68681,
+        "taper": 17.32929,
+        "crown": 7.79017,
+        "bridge": 31.00503,
+        "ridge": 26.23046,
+        "reveal": 2.98065,
+        "grade": 0.08104
+      },
+      "views": {
+        "GR10": {
+          "used": true,
+          "position": [
+            -75.0051,
+            31.4194,
+            -104.1648
+          ],
+          "lookAt": [
+            -70.5766,
+            30.6787,
+            -97.5436
+          ],
+          "verticalFov": 23.0888,
+          "points": 12,
+          "medianPx": 5.11,
+          "rmsPx": 10.97,
+          "maximumPx": 33.12
+        },
+        "GR07": {
+          "used": false,
+          "position": [
+            9.0579,
+            58.516,
+            -182.8821
+          ],
+          "lookAt": [
+            8.7279,
+            56.8729,
+            -175.0596
+          ],
+          "verticalFov": 25.8672,
+          "points": 12,
+          "medianPx": 2.72,
+          "rmsPx": 3.95,
+          "maximumPx": 10.06
+        },
+        "GR02": {
+          "used": true,
+          "position": [
+            13.008,
+            33.1353,
+            161.7041
+          ],
+          "lookAt": [
+            12.2427,
+            31.6266,
+            153.885
+          ],
+          "verticalFov": 26.8291,
+          "points": 16,
+          "medianPx": 4.25,
+          "rmsPx": 6.08,
+          "maximumPx": 13.7
+        }
+      }
+    },
+    "GR02": {
+      "dimensions": {
+        "roofLength": 38.84004,
+        "taper": 16.82885,
+        "crown": 7.50115,
+        "bridge": 30.35979,
+        "ridge": 26.16181,
+        "reveal": 2.8126,
+        "grade": 0.08397
+      },
+      "views": {
+        "GR10": {
+          "used": true,
+          "position": [
+            -71.8161,
+            30.9469,
+            -98.7408
+          ],
+          "lookAt": [
+            -67.3576,
+            30.1967,
+            -92.1409
+          ],
+          "verticalFov": 24.2335,
+          "points": 12,
+          "medianPx": 4.44,
+          "rmsPx": 10.35,
+          "maximumPx": 30.64
+        },
+        "GR07": {
+          "used": true,
+          "position": [
+            8.7785,
+            57.5769,
+            -174.8192
+          ],
+          "lookAt": [
+            8.4454,
+            55.8967,
+            -167.0047
+          ],
+          "verticalFov": 27.0653,
+          "points": 12,
+          "medianPx": 3.01,
+          "rmsPx": 3.89,
+          "maximumPx": 9.08
+        },
+        "GR02": {
+          "used": false,
+          "position": [
+            13.0707,
+            33.2587,
+            162.8309
+          ],
+          "lookAt": [
+            12.3086,
+            31.7559,
+            155.0104
+          ],
+          "verticalFov": 26.5988,
+          "points": 16,
+          "medianPx": 4.43,
+          "rmsPx": 6.23,
+          "maximumPx": 13.59
+        }
+      }
+    }
+  }
+}

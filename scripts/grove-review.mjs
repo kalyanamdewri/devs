@@ -1,5 +1,6 @@
 // With npm run dev on port 5178, run node scripts/grove-review.mjs.
 // The page contains only the optical fixture. No live external requests.
+import {devOrigin} from './ports.mjs'
 import {chromium} from '@playwright/test'
 import {launchOptions} from './renderer.mjs'
 import {mkdirSync,writeFileSync} from 'node:fs'
@@ -18,7 +19,7 @@ try{
       if((event.type()==='error'&&!message.includes('Failed to load resource'))||message.includes('INVALID_OPERATION'))errors.push(message.slice(0,1024))
     })
     await page.route('**/tests/study/slice.html',route=>route.fulfill({contentType:'text/html',body:'<!doctype html><title>Grove verification</title>'}))
-    await page.goto('http://127.0.0.1:5178/tests/study/slice.html')
+    await page.goto(devOrigin+'/tests/study/slice.html')
     if(mode==='unavailable')await page.route('**/grove/*.webp',route=>route.fulfill({contentType:'image/webp',status:404,body:''}))
     const report=await page.evaluate(async()=>{
       const {exerciseGrove}=await import('/tests/grove-browser.ts')

@@ -1,5 +1,6 @@
 import * as T from 'three'
 import {createVisitor} from '../player/visitor'
+import type {Angle} from '../systems/timeline'
 import {Capsule} from '../systems/capsule'
 import type {CrossingSample} from '../systems/crossing-record'
 import {Batch,canvas,disposeTree,flat,group,pi} from '../visual/kit'
@@ -40,11 +41,11 @@ function returns(m:ChamberMaterials){
  const blue=flat(0x8ecfe9,.42)
  for(const {id,x:desk,z,yaw} of stations){
   const side=Math.sin(yaw),seat=desk+side*lab.seatOffset
-  b.box(id+'/top',m.bronze,desk,.744,z,.95,.065,1.63)
-  for(const edge of [-.71,.71])b.box(id+'/leg'+edge,m.dark,desk,.358,z+edge,.82,.72,.049)
-  b.box(id+'/bus',m.dark,desk-side*.065,.866,z,.056,.25,.8)
-  b.box(id+'/display',m.dark,desk-side*.065,1.223,z,.097,.51,.88)
-  b.box(id+'/pane',blue,desk-side*.012,1.223,z,.01,.455,.81)
+  b.box(id+'/top',m.bronze,desk,.744,z,lab.desks.depth,.065,lab.desks.pitch-.01)
+  for(const edge of [-1,1])b.box(id+'/leg'+edge,m.dark,desk,.358,z+edge*(lab.desks.pitch/2-.052),.82,.72,.049)
+  b.box(id+'/bus',m.dark,desk-side*lab.desks.offset,.866,z,.056,.25,.8)
+  b.box(id+'/display',m.dark,desk-side*lab.desks.offset,1.223,z,.097,.51,.88)
+  b.box(id+'/pane',blue,desk-side*(lab.desks.offset-.053),1.223,z,.01,.455,.81)
   b.box(id+'/seat',m.black,seat,.463,z,.52,.123,.52)
   b.box(id+'/back',m.black,seat+side*.254,.688,z,.104,.45,.52)
   b.cyl(id+'/pivot',m.steel,seat,.21,z,.043,.42)
@@ -121,7 +122,7 @@ export class CrossingFilm{
   return {z:this.transit.cabin.position.z,phase:this.pod.phase,gap:this.pod.aperture,
    x:a.position.x,riderZ:a.position.z,yaw:a.rotation.y}
  }
- set(frame:CrossingSample,elapsed:number){
+ set(frame:CrossingSample,elapsed:number,view:Angle='track'){
   const {pos,yaw,pose,transit}=frame
   if(!this.pod.restore(transit))throw new Error('Invalid ride frame')
   const z=this.pod.z,mid=(berth[0]+berth[1])*.5
@@ -135,6 +136,14 @@ export class CrossingFilm{
   this.transit.update(this.pod)
   this.facade.signal(Math.abs(berth[0]-z),Math.abs(z-berth[1]))
   this.key.position.set(1,2.86,z-.58)
+  if(view!=='track'){
+   // Stay on the side with fully modeled returns. Both cameras are fixed
+   // in world space for repeatable screen comparisons.
+   const high=view==='high'
+   this.camera.position.set(high?8.0:8.68,high?6.37:1.61,mid+(high?1.23:0))
+   this.camera.lookAt(0,1.53,mid)
+   return
+  }
   // A slow track across the line of travel. Bias the aim toward the
   // passenger, leaving both ends of the vehicle in the frame.
   const u=T.MathUtils.smoothstep(elapsed,0,1)

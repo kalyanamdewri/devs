@@ -1,0 +1,590 @@
+{
+  "areas": [
+    {
+      "id": "approach",
+      "title": "Redwood approach",
+      "view": "forest",
+      "grade": "Profile supported",
+      "refs": [
+        "GR08",
+        "GR09",
+        "GR11",
+        "FX30"
+      ],
+      "cues": [
+        "T1-GUESSES",
+        "T1-OFFICE",
+        "T1-CRICKETS",
+        "T7-IN"
+      ],
+      "known": "A wooded walk separates the company campus from the facility. The entrance appears in a clearing between tall trunks. Night and day are both playable.",
+      "gap": "Moving the grove 20 m farther from the entrance reveals the grass below the posts in GR02H. The 74 m walk is an estimate. The dialogue gives no length or travel time.",
+      "action": "Walk back from the bunker at dusk. Listen for the difference between the path and the interior.",
+      "point": null
+    },
+    {
+      "id": "shell",
+      "title": "Bunker and entry",
+      "view": "bunker",
+      "grade": "Outline supported",
+      "refs": [
+        "GR01",
+        "GR02",
+        "GR07",
+        "FX27"
+      ],
+      "cues": [
+        "T1-LAYERS",
+        "T7-GREEN"
+      ],
+      "known": "The recessed entrance, fins, tapered rear and roof spine follow the photographed elevation. The entrance frame gives an independent scale check. An approved entry registers green.",
+      "gap": "A continuous 13-yard shell overflows this roof and both sides. The metal gauges and precise rear geometry are unknown. The access interaction is fictional.",
+      "action": "From the clearing, open the map and choose Section. Overlay the concrete to see where the envelope exceeds the roof.",
+      "point": null
+    },
+    {
+      "id": "front",
+      "title": "Over the clearing",
+      "view": "meadow",
+      "grade": "Count remains uncertain",
+      "refs": [
+        "GR02",
+        "GR02H",
+        "GR01",
+        "FX30",
+        "GR06"
+      ],
+      "cues": [
+        "T1-LAYERS"
+      ],
+      "known": "At Z 118 m, 16 points across the building fit within 9.46 px RMS on the 1,170 px image. A larger copy reveals 25 distinct upright traces and two plausible overlaps among them.",
+      "gap": "Twenty-seven posts form six loose groups. The two splits, their distances and the length of metal hidden in grass remain uncertain. Both views use the same grove.",
+      "action": "Enlarge the view and isolate the roofline or the posts. In the walk, look back from the portico to see how posts hide each other.",
+      "point": null
+    },
+    {
+      "id": "side",
+      "title": "Side ribs and canopy",
+      "view": "flank",
+      "grade": "Side rhythm supported",
+      "refs": [
+        "GR10",
+        "GR07",
+        "GR02"
+      ],
+      "cues": [
+        "T1-LAYERS"
+      ],
+      "known": "Seven fin heads mark six bays along the main block. At the front the long rhythm gives way to a tighter run of blades. The reflective part of the roof stops short of the entrance.",
+      "gap": "The five interior fin heads agree more closely than the far edge of the roof. The rear slope and the length of the cap trade off against the camera position.",
+      "action": "Follow the roof edge from left to right. The change of rhythm is easier to see from this angle than from the path.",
+      "point": null
+    },
+    {
+      "id": "back",
+      "title": "Rear openings",
+      "view": "rear",
+      "grade": "Silhouette supported",
+      "refs": [
+        "GR07",
+        "GR10",
+        "GR02"
+      ],
+      "cues": [
+        "T1-LAYERS"
+      ],
+      "known": "The high spine turns down towards rising ground. A long round-ended slot sits above a much larger circular opening in the casting. The same inclined surface carries both apertures.",
+      "gap": "The dark recesses have opaque backs in the walk. Their depth, purpose and any construction behind them remain unknown. They give no evidence of another entrance.",
+      "action": "Follow the slope at the foot of the buttresses. Compare the four reserved ground contacts with the side view.",
+      "point": null
+    },
+    {
+      "id": "tunnel",
+      "title": "Entrance tunnel",
+      "view": "threshold",
+      "grade": "Sequence supported",
+      "refs": [
+        "C09",
+        "FX33",
+        "DOCK15",
+        "VIS03"
+      ],
+      "cues": [
+        "T7-TUNNEL",
+        "T1-LAYERS"
+      ],
+      "known": "Episode 7 calls attention to the sound of the tunnel. DOCK15 shows its two circular panels, red illumination, two blue displays and a pair of lamps in a recess above the car doors.",
+      "gap": "The fitted length is 7.43 m. The near lines are about 1.50 m apart on this scale. They might mark narrower doors. A closed view cannot establish the travel. The trigger for the red state is unknown.",
+      "action": "Use Red lighting in the inspection view to change the lamps. During the walk listen to how the footsteps reflect between the doors.",
+      "point": null
+    },
+    {
+      "id": "returns",
+      "title": "Looking back through glass",
+      "view": "entry",
+      "grade": "Light pattern supported",
+      "refs": [
+        "VIS03",
+        "C09",
+        "DOCK15"
+      ],
+      "cues": [
+        "T7-TUNNEL",
+        "T7-GREEN"
+      ],
+      "known": "The wall lights alternate between two radii. Beyond them several rectangular openings decrease in height and width. Five stepped reveals carry that transition into the 2 m doorway.",
+      "gap": "The low band ends about 69 px above the predicted floor in a 512 px crop. One reading puts the band near the lip of the path. The reverse view places it earlier, inside the passage. A shadow or reflection is possible.",
+      "action": "Use Show landmarks. Compare the two squares low in the opening with the small errors at the top.",
+      "point": null
+    },
+    {
+      "id": "relief",
+      "title": "Circular light panels",
+      "view": "rosette",
+      "grade": "Profile inferred",
+      "refs": [
+        "DOCK15",
+        "VIS03",
+        "C09"
+      ],
+      "cues": [
+        "T7-TUNNEL"
+      ],
+      "known": "At least 27 consecutive centres can be picked on one side and nine on the other. Alternating 16 small and 16 large sockets per side fits their spacing better than one common radius.",
+      "gap": "The carving, centre band, flower tracery and fasteners are drawn by hand in code. The text gives the acoustic setting. It supplies no fixture count.",
+      "action": "Stand in the tunnel facing either wall. Trace the two tracks around the plate, then listen to the footstep decay as you leave.",
+      "point": null
+    },
+    {
+      "id": "gap",
+      "title": "Isolation chamber",
+      "view": "diagonal",
+      "grade": "Form well supported",
+      "refs": [
+        "C02",
+        "C07",
+        "C08",
+        "MODEL11",
+        "FXU07"
+      ],
+      "cues": [
+        "T1-GAP",
+        "T1-FLOAT",
+        "T4-TREMOR"
+      ],
+      "known": "The square void wraps around a separate volume. Four visible half-runs of nine lights inform the repeated belts. The relief on the outer wall is distinct from the inner shell.",
+      "gap": "The exact gap endpoints remain uncertain. Mirroring the count onto hidden faces and centring the cube are estimates. The camera studies do not agree on every seam.",
+      "action": "In the inspector compare The two belts, Transit axis and Levitation array. Count individual lights before judging the depth.",
+      "point": null
+    },
+    {
+      "id": "span",
+      "title": "Braced crossing",
+      "view": "span",
+      "grade": "One documented view",
+      "refs": [
+        "C02",
+        "C07",
+        "POD-B",
+        "POD-D"
+      ],
+      "cues": [
+        "T1-GAP",
+        "T1-FLOAT"
+      ],
+      "known": "The C02 image shows two sets of diagonal braces, a bowed translucent covering and a continuous lower edge. Several other views show open space around a short glass car. The same docks can accommodate both profiles.",
+      "gap": "No line in the text names the long span or says why it appears. Its width, depth, covering and far face are inferred. The short car remains the only means of travel.",
+      "action": "In G, open The two belts and switch Braced crossing on and off. The camera stays in place. Try Transit axis for the side view.",
+      "point": null
+    },
+    {
+      "id": "crossing",
+      "title": "Capsule and landings",
+      "view": "passenger",
+      "grade": "Route well supported",
+      "refs": [
+        "C07",
+        "C09",
+        "POD-A",
+        "POD-B",
+        "POD-D",
+        "DIM-POD"
+      ],
+      "cues": [
+        "T1-GAP",
+        "T7-IN",
+        "T1-CARRY"
+      ],
+      "known": "A clear horizontal car moves between facing doors. The nominal 12 ft car and two short returns use 3.90 m of the 8.36 m between faces. The car’s centre travels 4.47 m.",
+      "gap": "The set dimension anchors the model. Door timing, empty dispatch, exact fittings and who operates a leaf are estimates. Eight yards cannot be applied to the centre travel as well.",
+      "action": "Call or send the car from either dock. Board, step back from the doors and use the side camera during the crossing.",
+      "point": [
+        0,
+        9.25
+      ]
+    },
+    {
+      "id": "cabin",
+      "title": "Inside the crossing",
+      "view": "capsule",
+      "grade": "Layering partly resolved",
+      "refs": [
+        "C09",
+        "DOCK15",
+        "VIS03",
+        "POD-B",
+        "VP02"
+      ],
+      "cues": [
+        "T1-GAP",
+        "T7-IN"
+      ],
+      "known": "From just beyond the lab gate, the near frame surrounds the louvres at the far end of the car. Beyond those, the lit gate and two circular panels lead back to the forest.",
+      "gap": "This lens brings the lit dock from 53 to 9 px RMS. The four distant corners worsen from 21 to 35 px. Near glass lines look too far apart, and the left control is misplaced. The set may differ between views.",
+      "action": "Enlarge this view. Select reserved points to see where the fit breaks down. In the app compare Through the cabin and Threshold reverse.",
+      "point": null
+    },
+    {
+      "id": "berth",
+      "title": "Inside the corner windows",
+      "view": "registration",
+      "grade": "Front fits better than depth",
+      "refs": [
+        "C08",
+        "C02",
+        "C07",
+        "POD-D"
+      ],
+      "cues": [
+        "T1-GAP",
+        "T1-LAYERS",
+        "T1-CORE"
+      ],
+      "known": "The centre seam, collar and two sizes of flanking openings agree closely in a frontal view. Look at the bright patch far to the left. The ray passes through the front wall, around the corner and out through a second window.",
+      "gap": "At 1,330 px the lit part spans about 66 px in the walk and 121 px in the source. A longer lens brings the two closer but puts the eye inside the parked car. Its frame then blocks part of the view.",
+      "action": "Use G and select Inner portal. Move sideways to separate the two reveals, then check the seam against the computer.",
+      "point": [
+        0,
+        9.68
+      ]
+    },
+    {
+      "id": "floor",
+      "title": "Main floor",
+      "view": "corner",
+      "grade": "Layout supported",
+      "refs": [
+        "MODEL10",
+        "ART13",
+        "ART14",
+        "ART15",
+        "DESK22"
+      ],
+      "cues": [
+        "T1-OPEN",
+        "T4-TIME",
+        "T4-PHONES"
+      ],
+      "known": "A grating around the machine occupies about one third of the floor width. Passages on both sides connect the work areas. Both glass entrances now sit toward the same end of the core.",
+      "gap": "The plan uses one 19.60 m clear level. The model rim is taller than the occupied room. Framed openings do not prove precise door widths, movements or lock states.",
+      "action": "Approach either side of the square toward the rear aisle. Cross behind the inner glass sleeve to reach the opposite side.",
+      "point": [
+        -3.375,
+        -1.63
+      ]
+    },
+    {
+      "id": "well",
+      "title": "Central computer",
+      "view": "instrument",
+      "grade": "Fabrication documented",
+      "refs": [
+        "ART-FAB",
+        "ART11",
+        "ART13",
+        "ART15",
+        "CORE14"
+      ],
+      "cues": [
+        "T1-CORE",
+        "T4-PHONES"
+      ],
+      "known": "The prop maker gives a height near 4.5 m, eleven 15 mm gold-plated aluminium discs, about 3,000 connectors and 40 lit panels. The text places more machinery above and below.",
+      "gap": "The lit column is one visible part. End fittings, hidden cable routes, the sleeve width and off-level terminations are estimated. Extra occupied floors would need separate evidence.",
+      "action": "Look up and down from the grating, then try Above the central unit and Below the central unit. Trace the separate glass boundaries.",
+      "point": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "row",
+      "title": "Workstations",
+      "view": "workstations",
+      "grade": "Count partly inferred",
+      "refs": [
+        "DESK22",
+        "MODEL10",
+        "ART15",
+        "DESK10",
+        "FXU10"
+      ],
+      "cues": [
+        "T1-OPEN",
+        "T1-READ",
+        "T1-HOURS",
+        "T4-PHONES",
+        "T4-CONTROL"
+      ],
+      "known": "The near row has five frame boundaries and four alternating housings. Four uprights in the miniature support a matching far row. One shared program is accessible at all eight desks.",
+      "gap": "Two middle screens overlap in the far bank. The six sloping cases beyond the well face a different direction from the desks. Use the marker groups to inspect both.",
+      "action": "Sit on either side of a bank. Hold a trace, check the computation and compare the same five seconds with missing and restored sounds.",
+      "point": [
+        -6.7,
+        4.5
+      ]
+    },
+    {
+      "id": "cases",
+      "title": "Equipment in the east bay",
+      "view": "gallery",
+      "grade": "Placement estimated",
+      "refs": [
+        "DESK22",
+        "ART14",
+        "MODEL10"
+      ],
+      "cues": [
+        "T1-CORE"
+      ],
+      "known": "Six sloping cases line the far window in the desk photograph. Near the centre of the east bay their silhouettes are within 4.03 px RMS horizontally at 2,500 px. At this angle the well glass can also reflect two of them.",
+      "gap": "This is an indirect view through the core. A reflection is a possible explanation for the shapes on the left. Depth, functions and the angle of the casings remain uncertain. The miniature is less furnished.",
+      "action": "Walk through either side door and around the well. Look through the east glazing. Check the six profiles in the Workstations overlay.",
+      "point": [
+        7.34,
+        0
+      ]
+    },
+    {
+      "id": "bench",
+      "title": "The window bench",
+      "view": "seatline",
+      "grade": "Strong view, inferred bay",
+      "refs": [
+        "BENCH",
+        "MODEL10",
+        "DESK22",
+        "ART13"
+      ],
+      "cues": [
+        "T1-OPEN",
+        "T1-HOURS"
+      ],
+      "known": "BENCH shows a low red pad and a metal base against two different openings. A view across the lab towards the southeast fits the windows and brings the centre of the base within 2.5 px of its observed position.",
+      "gap": "The room and the hidden length of the pad remain uncertain. Rotating the arrangement could give the same picture but narrows the aisle. A dark upright in the photograph does not align with either visible support.",
+      "action": "Compare Along the bench and Window seat in G. In the walk, enter from the central aisle and use either end of the cushion.",
+      "point": [
+        7.153,
+        6.75
+      ]
+    },
+    {
+      "id": "scan",
+      "title": "Scanning table",
+      "view": "sugar",
+      "grade": "Purpose supported",
+      "refs": [
+        "SET-ROOMS",
+        "MODEL10"
+      ],
+      "cues": [
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-INOUT"
+      ],
+      "known": "A set visit identifies an inlaid table. Episode 5 discusses samples and missed detail. The walkthrough uses a modeled sugar specimen to compare observed and inferred sections.",
+      "gap": "The dialogue does not put this specimen on that table. The model keeps the table behind the bench. Both the placement and the method for estimating detail are interpretations.",
+      "action": "Walk around the short end of the bench. Run a sweep, step beyond a measured slice and compare errors on either side of a cavity.",
+      "point": [
+        5.55,
+        8.76
+      ]
+    },
+    {
+      "id": "service",
+      "title": "Washroom and refreshments",
+      "view": "pantry",
+      "grade": "Placement inferred",
+      "refs": [
+        "SET-ROOMS",
+        "MODEL10"
+      ],
+      "cues": [
+        "T1-FLUSH",
+        "T1-CARRY"
+      ],
+      "known": "Set reporting supports a washroom and refrigerated food. An early sound cue justifies a working fixture. The washroom and break bay share the rear aisle.",
+      "gap": "Which side has which function, the partition shape and all appliance positions are conjectural. A domestic conversation cannot tell us how many coolers were in the lab.",
+      "action": "Walk around the well along the rear aisle. Try the tap and side fixture separately, then open the three adjacent cabinets.",
+      "point": [
+        0,
+        -8.1
+      ]
+    },
+    {
+      "id": "screen",
+      "title": "Visualization chamber",
+      "view": "projection",
+      "grade": "Screen documented",
+      "refs": [
+        "DIM-SCR",
+        "PROJ00",
+        "PROJ07",
+        "MODEL10"
+      ],
+      "cues": [
+        "T2-PRIVATE",
+        "T3-STOP",
+        "T4-AUDIENCE",
+        "T8-SEAT",
+        "T8-ROOM"
+      ],
+      "known": "The practical screen was 16 × 8 ft. In the rear view the two silhouettes are about 832 pixels apart. The model seat axes project 838 pixels apart with a 1.18 m pitch. Their previous interval would give 1,919 pixels at this lens.",
+      "gap": "Total capacity is unknown. The northeast corner and aligned doors are estimates. An image of the car on the screen gives no direct sightline to the dock. The demos replay original scenes without a conversational participant.",
+      "action": "Walk along the east aisle to the chamber. Switch between a seated view and standing behind the chairs.",
+      "point": [
+        6.58,
+        -6.14
+      ]
+    },
+    {
+      "id": "sightline",
+      "title": "Screen from the aisle",
+      "view": "oblique",
+      "grade": "Second angle supported",
+      "refs": [
+        "PROJ00",
+        "PROJ07",
+        "DIM-SCR"
+      ],
+      "cues": [
+        "T8-ROOM",
+        "T8-SEAT"
+      ],
+      "known": "An oblique photograph shows the screen just above a dark base. Its upper and lower edges constrain the angle independently of the frontal photograph and chair positions.",
+      "gap": "The apparent bow might come from the physical surface, the lens or the image glow. A close edge fit leaves the width of the room, the entry opening and the seating count unresolved.",
+      "action": "Walk along the outside armrest towards the screen. The same surface seen head-on now recedes across the room.",
+      "point": [
+        4.02,
+        -6.06
+      ]
+    },
+    {
+      "id": "signal",
+      "title": "Reconstruction and sound",
+      "view": "seated",
+      "grade": "Behaviour interpreted",
+      "refs": [
+        "PROJ00",
+        "PROJ01",
+        "FICTION"
+      ],
+      "cues": [
+        "T3-EAR",
+        "T4-RECOVERY",
+        "T4-LIGHT",
+        "T6-WHEN",
+        "T7-SECOND",
+        "T7-OFF"
+      ],
+      "known": "A clearer sound can precede a clearer image. Selection of place, time and signal quality are separate. The player can stop the image without losing the chosen sample.",
+      "gap": "The pendulum, alternative, distortion law, timing and colour of the off screen are original. A replay can revisit an earlier journey. It cannot infer a visitor’s future.",
+      "action": "Compare early and restored sound at the same playhead, fix the camera, move the sample forward one second and blank the screen.",
+      "point": [
+        6.58,
+        -9.1
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "text": "Read the admission sequence in order. Guesses during the approach give way to two measurements, an account of suspension and a description of how people work. Each kind of statement has a different use.",
+      "choice": "Separate the shell thickness, free space and travel of the cabin. Carry the computation across all desks and continue the machine through the floor and ceiling.",
+      "cues": [
+        "T1-LAYERS",
+        "T1-GAP",
+        "T1-CORE",
+        "T1-OPEN"
+      ]
+    },
+    {
+      "text": "A distant reconstruction has an error problem. Shortly afterward one person asks the others to leave. This gives evidence about how an image is viewed and how the same place may be shared.",
+      "choice": "Keep a degraded signal available. Make room for solitary and group use without deriving a floor area or a private theatre from the exchange.",
+      "cues": [
+        "T2-GROUP",
+        "T2-DISTANCE",
+        "T2-PRIVATE"
+      ]
+    },
+    {
+      "text": "An imperfect sound is important before the sharper demonstrations arrive. Requests to stop and change subject imply a controllable session. Later references to a ledge belong to a different location.",
+      "choice": "Open on a past experiment. Let a viewer blank the output and select another subject while the screen stays dark. Keep the separate office ledge out of this building.",
+      "cues": [
+        "T3-EAR",
+        "T3-RULES",
+        "T3-STOP",
+        "T3-LEDGE"
+      ]
+    },
+    {
+      "text": "The tremor and loss of time awareness reinforce the separation from outside. A listener describes getting up from work, moving toward the machine and returning to the problem of intelligibility.",
+      "choice": "Keep the walk from a desk to the central well credible. Compare sound alone before restoring the image. Treat the alert as exceptional.",
+      "cues": [
+        "T4-TREMOR",
+        "T4-TIME",
+        "T4-PHONES",
+        "T4-RECOVERY",
+        "T4-LIGHT"
+      ]
+    },
+    {
+      "text": "The team distinguishes a clean sugar result from a possible gap in a shell. It reports success working inward and proposes extending the experiment outward. The outcome of that step is unknown.",
+      "choice": "Use a single original specimen and compare the estimate to its actual hidden sections. Avoid assigning the unexplained number a unit or treating it as a room dimension.",
+      "cues": [
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-COUNT",
+        "T5-INOUT"
+      ]
+    },
+    {
+      "text": "An everyday example explains why a repeated motion matters. A later account separates choosing the place, selecting the time and seeing or hearing the result. Most of this is explanation outside the lab.",
+      "choice": "Offer reproducible alternatives at fixed camera positions and make seeking deterministic. Exclude domestic room details from the service bays.",
+      "cues": [
+        "T6-PEN",
+        "T6-WHEN",
+        "T6-BOTH",
+        "T6-HOUSE"
+      ]
+    },
+    {
+      "text": "A short offset produces paired responses. Elsewhere a voice draws attention to a tunnel, and an account of a fixed location suggests changing time with a stable viewpoint. A landscape on the way to work is a separate site.",
+      "choice": "Advance the source sample by one second without moving the playhead. Give the passage a short acoustic return. The sign of the offset and response time are design choices.",
+      "cues": [
+        "T7-SECOND",
+        "T7-TUNNEL",
+        "T7-PLACE",
+        "T7-AWAY"
+      ]
+    },
+    {
+      "text": "Pay attention to the distinction between a person in the room, where they sit and what they see. The later name for the chamber is unusually direct evidence. The text cannot specify the seats or door layout on its own.",
+      "choice": "Keep the observer, screen and reconstruction camera independent. Use the room name in the map and leave the exact off-axis route marked as inferred.",
+      "cues": [
+        "T8-STATE",
+        "T8-SEAT",
+        "T8-ROOM"
+      ]
+    }
+  ]
+}

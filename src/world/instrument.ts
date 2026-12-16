@@ -239,7 +239,7 @@ function finishes() {
   })
   const fins = new MeshStandardMaterial({
     name:'INSTRUMENT · smoked vanes', vertexColors:true, metalness:.38,
-    color:0x7e6b55, roughness:.165, opacity:.575, transparent:true, depthWrite:false,
+    color:0x7e6b55, roughness:.194, opacity:.36, transparent:true, depthWrite:false,
     side:DoubleSide, forceSinglePass:true,
   })
   applyInstrumentOptics([metal,brushed],fins,stations)
@@ -454,28 +454,38 @@ class Workshop {
     const { fine,far,m,b } = this
     const y = stations[5][0]
     const ribs = [5,10,instrumentSpec.archesPerPetal][this.q]
-    around(instrumentSpec.petalFrames,(a)=>{
-      a+=tau/16
-      const edge=(u:number,s:number)=>at(a,.365+.349*u,y-.005-.051*u,
-        s*(.122-.089*u+.012*sin(u*Math.PI)))
+    around(instrumentSpec.petalFrames,axis=>{
+      const a=axis+tau/(2*instrumentSpec.petalFrames)
+      // ART06 has two narrow drilled strips, converging before the small
+      // return. Keep the same outside radius and mounting points at P06.
+      const toe=.737,bend=.016,width=.005,depth=.009
+      const edge=(u:number,s:number)=>at(a,.365+(toe-.365)*u,y-.005-.051*u,
+        s*(.122*(1-u)+bend*u+.017*sin(u*Math.PI)))
       const rim=[
-        ...arc(far?3:fine?6:4,u=>edge(u,1)),
-        ...arc(far?4:fine?8:6,u=>at(a,.714+.036*sin(Math.PI*u),y-.056,.033*cos(Math.PI*u))).slice(1,-1),
-        ...arc(far?3:fine?6:4,u=>edge(1-u,-1)),
+        ...arc(far?3:fine?8:4,u=>edge(u,1)),
+        ...arc(far?4:fine?8:6,u=>at(a,toe+bend*sin(Math.PI*u),y-.056,bend*cos(Math.PI*u))).slice(1,-1),
+        ...arc(far?3:fine?8:4,u=>edge(1-u,-1)),
       ]
       const strip=rim.map((p,i)=>{
         const dir=rim[Math.min(i+1,rim.length-1)].clone().sub(rim[Math.max(i-1,0)])
         const normal=new Vector3().crossVectors(up,dir).normalize()
-        const outer=p.clone().addScaledVector(normal,.008),inner=p.clone().addScaledVector(normal,-.008)
-        return {outer,inner,bottom:outer.clone().addScaledVector(down,.014),
-          lining:inner.clone().addScaledVector(down,.014)}
+        const outer=p.clone().addScaledVector(normal,width),inner=p.clone().addScaledVector(normal,-width)
+        const bevel=fine?.0014:0
+        return {outer,inner,bottom:outer.clone().addScaledVector(down,depth).addScaledVector(normal,-bevel),
+          lining:inner.clone().addScaledVector(down,depth).addScaledVector(normal,bevel),
+          outerLip:outer.clone().addScaledVector(down,depth-bevel),
+          innerLip:inner.clone().addScaledVector(down,depth-bevel)}
       })
       for(let j=1;j<strip.length;j++){
         const s=strip[j-1],t=strip[j]
         m.face(s.outer,s.inner,t.inner,t.outer,gold)
-        b.face(s.bottom,t.bottom,t.lining,s.lining,brass)
-        m.face(s.bottom,s.outer,t.outer,t.bottom,nickel)
-        b.face(s.inner,s.lining,t.lining,t.inner,nickel)
+        b.face(s.bottom,t.bottom,t.lining,s.lining,iron)
+        m.face(s.outerLip,s.outer,t.outer,t.outerLip,brass)
+        b.face(s.inner,s.innerLip,t.innerLip,t.inner,brass)
+        if(fine){
+          m.face(s.bottom,s.outerLip,t.outerLip,t.bottom,tin)
+          m.face(s.innerLip,s.lining,t.lining,t.innerLip,shell)
+        }
       }
       if(!far){
         b.box(a,.379,y-.018,0,.289,.017,.025,iron)
@@ -485,27 +495,38 @@ class Workshop {
         }
       }
       for(let j=0;j<ribs;j++){
-        const u=j/(ribs-1),p=edge(u,1),q=edge(u,-1)
-        const length=.367-.229*u**1.34
+        // Alternate holes are visible in ART06. Fit one return per two
+        // pitches, staggering the opposite bed by half a wire spacing.
+        const u=j/(ribs-1),pitch=1/(2*ribs-1)
+        const p=edge(2*j*pitch,1),q=edge((2*j+1)*pitch,-1)
+        const length=.346-.208*u**1.85
         // Long near-vertical legs, then a gentle return between the rails.
         const points=arc([6,8,12][this.q],t=>{
-          const bend=Math.PI*t
-          return p.clone().lerp(q,.5-.5*cos(bend))
-            .addScaledVector(down,length*sin(bend)**.84)
-            .addScaledVector(at(a,1,0),.016*sin(bend))
+          const turn=Math.PI*t
+          return p.clone().lerp(q,.5-.5*cos(turn))
+            .addScaledVector(down,length*sin(turn)**.88)
+            .addScaledVector(at(a,1,0),(.004-.039*u)*sin(turn)**1.6)
         })
-        m.wire(points,fine?.00125:far?.0036:.0021,j%4?nickel:shell,3)
+        m.wire(points,fine?.00148:far?.0036:.0021,j%4?nickel:shell,3)
         if(fine){
-          b.cylinder(p,.0037,.007,5,iron,false)
-          b.cylinder(q,.0037,.007,5,iron,false)
+          for(const pin of [p,q]){
+            // Dark ferrules just proud of the underside. The short upper
+            // end of the wire is buried inside the gold rail.
+            m.cylinder(pin.clone().addScaledVector(down,depth),.0032,.004,5,iron,false)
+          }
         }
       }
-      // The inverted fan passes in front of the vertical leads. It is
-      // attached to the hub and ends beneath the carrier shoulder.
-      if(!far)for(let k=-3;k<=3;k++){
-        m.wire(arc(fine?7:4,t=>at(a,.103+.284*t,
-          y+.169*(1-t)**2-.004*t,k*(.003+.019*t))),
-          fine?.00162:.0025,k%2?iron:nickel,3)
+      // ART13/14 show a slim clamp with bowed returns in front of the
+      // vertical bank. Its position on the outer flange is inferred.
+      if(!far){
+        const clamp=at(axis,.416,y+.134)
+        m.wire([at(axis,.390,y+.006),at(axis,.416,y+.037),clamp],.0045,nickel,5)
+        b.box(axis,.416,clamp.y,0,.048,.012,.014,brass)
+        for(const s of [-1,1])for(let k=0;k<(fine?4:3);k++){
+          m.wire(arc(fine?7:4,t=>at(axis,.416-.05*t+.014*sin(Math.PI*t),
+            y+.006+.128*(1-t)**2,s*(.007+.004*k+t*(.053+.016*k)))),
+            fine?.00162:.0025,k%2?iron:nickel,3)
+        }
       }
     })
   }
@@ -521,19 +542,26 @@ class Workshop {
     const step=tau/count
     around(count,(a,i)=>{
       const root=at(a,.416,y+.013)
-      const middle=at(a,.485,y+.09),end=at(a,.687,y-.017)
       const shoulder=at(a,.455,y+.081)
+      // Use the same curve for the folded steel and the blade seats.
+      // Its outer end levels out as in the loose brackets in ART03.
+      const arm=(u:number)=>at(a,.492+.218*u,y+.082-.099*u*(1.55-.55*u))
+      const end=arm(1)
       if(far)b.wire([root,shoulder,end],.009,nickel,3)
       else{
-        // Thin folded metal instead of square wire supports on the hem.
-        const side=at(a,0,0,.0085)
-        const p=[root,shoulder,middle,end]
+        const side=at(a,0,0,.0043)
+        // Leave a short steel nose through the final slot, so the outer
+        // blade seats over the width of the tang rather than its end line.
+        const p=[root,shoulder,...arc(bladeCount,u=>arm(u===1?1.028:u))]
+        const low=(v:V)=>v.clone().addScaledVector(down,.008)
         for(let k=1;k<p.length;k++){
           const s=p[k-1],e=p[k],l=s.clone().sub(side),r=s.clone().add(side)
           const l1=e.clone().sub(side),r1=e.clone().add(side)
           m.face(l,l1,r1,r,nickel)
-          b.face(l,l.clone().addScaledVector(down,.012),l1.clone().addScaledVector(down,.012),l1,iron)
-          b.face(r1,r1.clone().addScaledVector(down,.012),r.clone().addScaledVector(down,.012),r,nickel)
+          b.face(l,low(l),low(l1),l1,iron)
+          b.face(r1,low(r1),low(r),r,nickel)
+          b.face(low(l),low(r),low(r1),low(l1),iron)
+          if(k===p.length-1)b.face(l1,low(l1),low(r1),r1,nickel)
         }
       }
       if(fine){
@@ -542,10 +570,14 @@ class Workshop {
       }
       for(let j=0;j<bladeCount;j++){
         const u=far?1:(j+1)/bladeCount
-        const p=middle.clone().lerp(end,u)
+        const p=arm(u)
         const front=p.y+.061,r=Math.hypot(p.x,p.z)
-        const dr=.026+.041*u
-        const v=(x:number,t:number,d=0)=>at(a,r+dr*t+d,front-(.155+.046*u)*t,x*r*step*.446)
+        // Inferred opposed slots let the inner sheets overlap in oblique
+        // views. Every sheet passes through its seat. The end tab faces out.
+        const outer=j===bladeCount-1
+        const dr=outer?.063:.043,h=.155+.046*u,seat=.061/h
+        const cant=outer?0:j%2?.016:-.016
+        const v=(x:number,t:number,d=0)=>at(a,r+dr*(t-seat)+x*cant+d,front-h*t,x*r*step*.477)
         if(far){
           glass.face(at(a,.512,y+.077,-.037),v(-1,1),v(1,1),at(a,.512,y+.077,.037),iron)
           continue
@@ -554,23 +586,27 @@ class Workshop {
         const ink=(x0:number,y0:number,x1:number,y1:number,col:Color)=>{
           b.face(v(x0,y0,.00065),v(x0,y1,.00065),v(x1,y1,.00065),v(x1,y0,.00065),col)
         }
-        ink(-1,.984,1,1,polymer)
-        ink(-1,0,-.935,.984,polymer)
+        ink(-1,.989,1,1,polymer)
+        if(!fine)ink(-1,0,-.95,.989,polymer)
         if(fine){
-          ink(.935,0,1,.984,polymer)
-          ink(-.935,0,.935,.018,brass)
-          b.wire([p,v(0,.49,.002),v(0,.79,.002)],.00135,nickel,3)
+          ink(-.95,0,.95,.011,iron)
+          // Dark cut edges remain visible edge-on through the adjacent
+          // smoked blades. The two narrow returns face opposite ways.
+          for(const side of [-1,1]){
+            const d=side*.00145
+            b.face(v(side,0,d),v(side,1,d),v(side,1,-d),v(side,0,-d),polymer)
+          }
         }
-        if(j===bladeCount-1){
+        if(outer){
           const mark=(x:number,t:number)=>v(x,t,.0011)
-          m.face(mark(-.30,.257),mark(-.30,.439),mark(.30,.439),mark(.30,.257),i%3?nickel:tin)
-          if(fine)b.face(v(-.15,.302,.0016),v(-.15,.328,.0016),
-            v(.15,.328,.0016),v(.15,.302,.0016),iron)
+          m.face(mark(-.29,.252),mark(-.29,.408),mark(.29,.408),mark(.29,.252),i%3?shell:gold)
+          if(fine)for(const t of [.302,.339])
+            b.face(v(-.17,t,.0016),v(-.17,t+.013,.0016),v(.17,t+.013,.0016),v(.17,t,.0016),iron)
         }
       }
       if(fine){
-        b.wire([at(a,.416,y+.027),at(a,.475,y+.111),at(a,.591,y+.108),
-          at(a,.685,y+.014)],.00173,polymer,3)
+        b.wire([at(a,.416,y+.023),at(a,.475,y+.111),at(a,.591,y+.108),
+          at(a,.676,y+.073),end],.00173,polymer,3)
       }
     })
     if(!far)for(let j=0;j<3;j++)

@@ -1,6 +1,9 @@
 /** Optional one-take presentation from a fresh production journey. The
  * recorder's only sources are this canvas and the synthesized game mix.
  * No input media, world writes, diagnostic cameras or cuts during travel. */
+import {previewOrigin} from './ports.mjs'
+import {seats} from '../src/world/layout'
+import {berth,plan,startZ} from '../src/world/plan'
 import {chromium,type Page} from '@playwright/test'
 import {appendFileSync,mkdirSync,readFileSync,writeFileSync,renameSync} from 'node:fs'
 import {execFileSync,spawnSync} from 'node:child_process'
@@ -11,7 +14,7 @@ import {state,ready,rendered} from '../tests/e2e/driver'
 
 const work='output/playwright/scratch/film'
 const out=process.env.FILM_DIR??'release'
-const film='devs-v2-walkthrough'
+const film='devs-v3-walkthrough'
 const raw=work+'/recording.webm'
 mkdirSync(work,{recursive:true});mkdirSync(out,{recursive:true})
 const signature=buildId()
@@ -22,17 +25,17 @@ const digest=(path:string)=>createHash('sha256').update(readFileSync(path)).dige
 for(const tool of ['ffmpeg','ffprobe'])execFileSync(tool,['-version'])
 const fresh=await chromium.launch(launchOptions)
 const errors:string[]=[]
-const page=await fresh.newPage({viewport,deviceScaleFactor:1,baseURL:'http://127.0.0.1:4178'})
+const page=await fresh.newPage({viewport,deviceScaleFactor:1,baseURL:previewOrigin})
 page.on('pageerror',e=>errors.push(e.message))
 page.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
 const key=(s:string)=>page.keyboard.press(s)
 const pause=(ms:number)=>page.waitForTimeout(ms)
 const mark=async(name:string)=>{
  const at=await page.evaluate(()=>Reflect.get(window,'filmTime')())
- const {area,pos,step,yaw,pitch,seconds,distance,side,pod,seat,third,rescues,timeline}=await state(page)
+ const {area,pos,step,yaw,pitch,seconds,distance,side,pod,seat,third,rescues,timeline,scans,audition}=await state(page)
  console.log(at,name,area,pos.x.toFixed(2),pos.z.toFixed(2))
  assert(rescues===0&&errors.length===0,JSON.stringify({rescues,errors}))
- marks.push({name,at,area,pos,step,yaw,pitch,seconds,distance,side,pod,seat,third,rescues,reel:timeline.reel,reelTime:timeline.time})
+ marks.push({name,at,area,pos,step,yaw,pitch,seconds,distance,side,pod,seat,third,rescues,scans,audition,reel:timeline.reel,reelTime:timeline.time})
 }
 
 // Move a real pointer in a smooth arc. Use the current view angles only to
@@ -90,7 +93,7 @@ async function move(axis:'x'|'z',target:number,brisk=false,action?:()=>Promise<v
 async function journey(){
  await mark('Redwoods')
  await pause(620)
- await move('z',59,true,async()=>{
+ await move('z',startZ-24.5,true,async()=>{
   await pause(930)
   await page.keyboard.down('q')
   await drag(page,374,-114,1470)
@@ -114,7 +117,7 @@ async function journey(){
  await aim(.91,.05,1170)
  await pause(330)
  await aim(0,0,1310)
- await move('z',16.45)
+ await move('z',berth[0])
  await mark('Glass cabin')
  assert((await state(page)).action==='ride','Missed cabin')
  await pause(430)
@@ -145,18 +148,41 @@ async function journey(){
  await pause(750)
  await aim(0,-.617,790)
  await mark('At the touchpad')
- await pause(640)
+ await key('p')
+ await page.locator('#channel').selectOption('B')
+ await page.waitForFunction(()=>window.studyState.tap>.1)
+ await page.waitForFunction(()=>window.studyState.tap===0)
+ await page.locator('#hold').click()
+ await page.waitForFunction(()=>window.studyState.tap>.45)
+ await pause(540)
+ await key('Escape')
  await aim(0,-.062,880)
- await pause(500)
+ await key('p')
+ await page.locator('#listen-toggle').click()
+ for(const [name,signal,contacts] of [['Partial sound','early',3],['Recovered sound','sound',5]] as const){
+  await page.locator('#listen-'+signal).click()
+  await mark(name)
+  await page.waitForFunction(()=>window.studyState.audition.progress===1)
+  assert(await page.locator('#beats-'+signal+' [data-hit=yes]').count()===contacts,'Audition was interrupted')
+  await pause(510)
+ }
+ await page.locator('#listen-toggle').click()
+ await page.locator('#hold').click()
+ await key('Escape')
+ await pause(650)
  await key('e')
  await page.waitForFunction(()=>!window.studyState.seat&&!window.studyState.transfer)
  await aim(0,-.082,785)
  await move('z',8.08)
  await aim(-Math.PI/2,.025,1740)
  await move('x',-4.52)
- await move('z',1.63)
+ await aim(0,-.033,1450)
+ await move('z',plan.lab.coreDoor.z)
+ await aim(-Math.PI/2,.025,1400)
  await mark('West door')
  await move('x',-1.72)
+ // Strafe along the well with the column in view.
+ await move('z',1.63)
  await aim(-.796,.46,1530)
  await mark('Upper instrument')
  await pause(390)
@@ -165,11 +191,32 @@ async function journey(){
  await aim(0,.08,1930)
  await move('x',2.26)
  await mark('Glass well')
- await move('z',-1.63)
+ await move('z',plan.lab.coreDoor.z)
  await aim(-Math.PI/2,0,1550)
  await move('x',5.11)
+ await mark('East aisle')
+ await aim(-Math.PI,-.056,1330)
+ await move('z',5.54)
+ await aim(-Math.PI/2,-.31,1280)
+ await mark('Window seat')
+ await pause(410)
+ await move('x',4.65,false)
+ await aim(-Math.PI,-.15,1090)
+ await move('z',7.5,false)
+ await aim(-2.52,-.405,1370)
+ assert((await state(page)).action==='scan','Missed scanner')
+ await key('e')
+ await pause(640)
+ await page.locator('#scan-start').click()
+ await mark('Sugar sample')
+ await page.waitForFunction(()=>document.querySelector('#scan-status')?.textContent?.includes('complete'))
+ await pause(830)
+ await key('Escape')
+ await pause(420)
  await aim(0,0,1610)
- await move('z',-4.5)
+ await move('z',5.5,false)
+ await move('x',5.11,false)
+ await move('z',-5.12)
  await mark('Theatre')
  assert((await state(page)).action==='seat','Missed left seat')
  await key('v')
@@ -209,7 +256,8 @@ async function capture(){
  await key('v')
  await page.waitForFunction(()=>window.studyState.avatar)
  const {graphics,settings}=await state(page)
- const source=await page.evaluate(()=>Reflect.get(window,'startFilm')())
+ const anchors=Object.fromEntries(seats.map(({id,x,z})=>[id,{x,z}]))
+ const source=await page.evaluate(s=>Reflect.get(window,'startFilm')(s),anchors)
  assert(source.width===viewport.width&&source.height===viewport.height&&settings.quality==='High','Unexpected output size or quality')
  // Skip recorder startup only. There is no movement during this lead-in.
  await pause(970)
@@ -222,8 +270,11 @@ async function capture(){
   appendFileSync(raw,Buffer.from(chunk,'base64'))
  }
  assert(errors.length===0&&signature===buildId(),JSON.stringify(errors))
+ const route=await page.evaluate(()=>Reflect.get(window,'filmRoute')()) as [number,number,number,number,number|null,string][]
+ assert(route.length>600&&route.some(p=>p[4]!==null),'Recording is missing positions or replay')
  const data={signature,renderer:graphics,browser:'Chromium '+fresh.version(),source,quality:settings.quality,
-  method:'Single continuous take. Keyboard, mouse and menu controls only. Original game canvas and stereo mix. The HTML overlay is separate from the canvas. No imported media. Real-time capture can drop frames.',marks}
+  method:'Single continuous take. Keyboard, mouse and menu controls only. Original game canvas and stereo mix. The HTML overlay is separate from the canvas. No imported media. Real-time capture can drop frames.',marks,
+  routeKeys:['recorder time ms','visitor X m','visitor Z m','live car Z m','projected car Z m or null','room'],route}
  writeFileSync(work+'/log.json',JSON.stringify(data,null,2)+'\n')
  return data
 }

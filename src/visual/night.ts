@@ -1,10 +1,11 @@
 import * as T from 'three'
-import {plan} from '../world/plan'
+import {plan,startZ} from '../world/plan'
 
 /** The table stores the nearest four ring indices in each ground cell.
  * It is derived from the transforms of the very same diffuser instances.
  * No textures of the lit scene or camera-relative light placement. */
-const minZ=49,x0=-22,width=44,depth=64,cols=132,rows=192
+export const ringGrid={x0:-22,minZ:Math.floor(startZ-34),width:44,depth:64,cols:132,rows:192}
+const {minZ,x0,width,depth,cols,rows}=ringGrid
 const entries=4
 const maxLamps=24
 
@@ -62,7 +63,7 @@ export const diffuserHaze=lookup+`
    if(float(i)>=count)break;
    float t=(float(i)+jitter)*limit/count;
    vec3 p=start+march*t;
-   if(p.z>49.&&p.z<113.&&abs(p.x)<22.&&p.y<4.3){
+   if(p.z>${minZ}.&&p.z<${minZ+depth}.&&abs(p.x)<22.&&p.y<4.3){
     vec4 source=rings[lampsNear(p.xz).x];
     float h=source.y-p.y;
     float gap=abs(length(p.xz-source.xz)-source.w);
@@ -76,7 +77,7 @@ const field=lookup+`
  uniform float nightAmount;
  vec3 ringExposure(vec3 p,vec3 n){
   vec3 sum=vec3(0.);
-  if(p.y<4.16 && abs(p.x)<22. && p.z>49. && p.z<113.){
+  if(p.y<4.16 && abs(p.x)<22. && p.z>${minZ}. && p.z<${minZ+depth}.){
    ivec4 index=lampsNear(p.xz);
    for(int i=0;i<4;i++){
     vec4 lamp=rings[index[i]];
@@ -149,7 +150,7 @@ export class RingLight{
      vec3 v=cameraPosition-(vec4(vViewPosition,0.)*viewMatrix).xyz;
      vec3 nw=normalize((vec4(normal,0.)*viewMatrix).xyz);
      vec3 pool=ringExposure(v,nw)*${gain};
-     float clearing=1.-smoothstep(55.,68.,v.z);
+     float clearing=1.-smoothstep(${minZ+6}.,${minZ+19}.,v.z);
      float skyView=.68+.32*nw.y;
      vec3 bounce=mix(vec3(.031,.043,.066),vec3(.061,.086,.145),clearing)*skyView;
      ${actor?'bounce+=vec3(.039,.048,.064);':''}

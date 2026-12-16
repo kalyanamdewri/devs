@@ -1,0 +1,1132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Devs · Reading the facility</title>
+<style>
+:root{--bg:#121513;--box:#191d1a;--fg:#efede3;--line:#373e37;--warm:#e3b677;--ink:#0b100e;--silver:#b9bdb6;--teal:#9ccabd;--bright:#fff8da;--serif:"Iowan Old Style","Baskerville","Georgia",serif;--mono:"SFMono-Regular","Menlo","Consolas",monospace}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:75px}
+body{margin:0;background:var(--bg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--fg);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure,dl,dd{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.024em;text-wrap:balance}
+h1{font-size:clamp(52px,5.45vw,96px);margin:20px 0 24px}
+h2{font-size:clamp(34px,3.5vw,60px);margin:6px 0 14px}
+h3{font-size:clamp(28px,2.3vw,39px);margin:6px 0 16px}p{max-width:74ch;text-wrap:pretty}
+a{color:inherit;text-decoration-color:#827158;text-underline-offset:4px}a:hover,button:hover{color:var(--bright)}
+button,input,select{font:inherit;color:inherit;max-width:100%;accent-color:var(--warm)}
+input,select,button{min-width:0}
+button,select,summary,a[href],input[type=range],input[type=checkbox]{cursor:pointer}
+button{padding:0;background:transparent;border:0;line-height:1.32}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+figure,img,svg{display:block;width:100%;min-width:0}svg text{font:13px var(--mono)}
+.top{position:sticky;top:0;background:#121513;z-index:10;border-bottom:1px solid var(--line)}
+.wrap{width:min(91%,1510px);margin:auto}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;gap:13px;align-items:center;letter-spacing:.35em;font-size:16px;font-weight:600;text-decoration:none}
+.brand svg{width:26px}
+.top .row{height:62px}nav{display:flex;align-items:center;gap:clamp(16px,2vw,48px);font-size:14px;color:var(--silver)}
+nav a{text-decoration:none}nav a[aria-current=true]{color:var(--warm)}
+.tag,.prefix,dt,small,th,.fig{color:var(--warm);font:11px/1.45 var(--mono);letter-spacing:.13em;text-transform:uppercase}
+small{display:block;letter-spacing:.045em;color:var(--silver)}
+.dim,.lead,.note,.caption,figcaption{color:var(--silver)}
+.note,figcaption{font-size:13px;line-height:1.55}
+.lead{font-size:clamp(17px,1.36vw,21px);line-height:1.53;max-width:52ch}
+.hero,.measure,.guide,.location{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.45fr);gap:clamp(28px,4.1vw,74px);align-items:center}
+.hero{padding:clamp(38px,5.2vw,94px) 0 38px}
+.hero h1 em{color:var(--warm);font-weight:400}
+.hero img{object-fit:cover;aspect-ratio:1.74}
+figure{margin:0}figcaption{margin:10px 0 0;display:flex;justify-content:space-between;gap:15px;align-items:baseline;flex-wrap:wrap}
+.fig{color:var(--teal);letter-spacing:.08em}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;padding:24px 0 34px;border-top:1px solid var(--line)}
+.meta dl{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:15px}
+.meta dt{font:36px/1 var(--serif);color:var(--fg);letter-spacing:-.02em}
+.meta dd{font-size:14px;color:var(--silver)}
+section.block{padding:clamp(46px,5vw,86px) 0;border-top:1px solid #5a6057}
+.prefix{display:flex;align-items:center;gap:13px;margin-bottom:14px}
+.prefix::before{content:"";display:inline-block;width:25px;height:1px;background:currentColor}
+.picker{display:flex;gap:6px;flex-wrap:wrap}
+.picker button,.switch,.pill{padding:10px 14px;border:1px solid #485048;font-size:14px;border-radius:3px;min-height:39px}
+button[aria-pressed=true],a.chip.chosen{background:var(--warm);color:var(--ink);border-color:var(--warm)}
+.measure{grid-template-columns:1.23fr 1fr;margin-top:35px;align-items:start}
+.measure figure,.map{background:#191e1a;border:1px solid var(--line)}
+.measure figure{padding:16px clamp(10px,2vw,34px) 20px}
+#cut{aspect-ratio:520/427}
+.diagram-control{padding:10px 10px 2px;border-top:1px solid var(--line)}
+.diagram-control label,.legend{display:flex;justify-content:space-between;gap:10px;align-items:center}
+input[type=range]{display:block;width:100%;margin:8px 0;height:28px;padding:0}
+.switch,.pill{display:inline-flex;gap:8px;align-items:center}
+.switch{justify-content:center;background:#171d19}
+.switch input{width:16px;height:16px;flex-shrink:0;margin:0}
+.number{font:15px var(--mono);color:var(--teal)}
+#shell-key{margin-top:10px;color:var(--teal);width:100%}
+#case-heading{margin:23px 0 10px;font-size:27px}
+#case-explain{min-height:5em}
+.measure-list{margin:15px 0}
+.measure-list div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.measure-list dt{text-transform:none;letter-spacing:0;color:var(--silver);font:inherit;font-size:15px}
+.measure-list dd{font:15px/1.45 var(--mono);white-space:nowrap}
+.smallprint{font-size:14px;color:var(--silver);margin-top:18px}
+.conclusion{border-left:2px solid var(--teal);padding-left:17px;margin:19px 0 13px}
+details{margin-top:24px;border-block:1px solid var(--line);padding:0 0 16px}
+details:not([open]){padding:0}summary{padding:15px 0;color:var(--warm)}
+details p+p{margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}th{letter-spacing:.06em}
+tr.current{color:var(--teal);background:#202923}
+.summary-text{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:20px 0;font-size:15px}
+.summary-text strong{color:var(--teal)}
+.study-head+.dim{margin-top:9px}.study-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:17px}
+select,input[type=search],input[type=number]{min-height:42px;background:#20261f;border:1px solid #535d51;padding:0 10px;border-radius:3px;font-size:15px}
+#zone{max-width:clamp(175px,32vw,330px)}
+.round{display:inline-grid;place-content:center;border:1px solid #535d51;border-radius:100%;height:42px;width:42px;font-size:19px}
+.location{grid-template-columns:1.35fr 1fr;align-items:start;margin:28px 0 12px;gap:clamp(23px,3.5vw,52px)}
+#enlarge,.inspection{position:relative;margin:0 auto;background:#0d100e;display:block;border:none;width:100%;padding:0}
+#room-frame{width:100%;height:auto}
+.inspection{width:min(100%,calc(71dvh * var(--image-ratio,1.5)))}
+#point-pick{max-width:min(100%,370px);font:13px var(--mono);min-height:37px}
+#point-info{padding:7px 8px 0;font:13px/1.7 var(--mono);color:var(--teal);overflow-wrap:anywhere}
+#detail-body>.note{padding:5px 8px}
+#over-key .legend{flex-wrap:wrap}
+.marks{pointer-events:none;position:absolute;inset:0;width:100%;height:100%}
+#align,#over-key{margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#align button,#over-key button{padding:7px 12px;font-size:13px;color:var(--warm);border:1px solid #786849;border-radius:4px}
+#align button[aria-pressed=true],#over-key button[aria-pressed=true]{background:#e8c186;color:#151916}
+.legend{font:12px/1.5 var(--mono);color:var(--silver)}
+.legend em{color:#ffcc6c;font-style:normal}.legend b{color:#72eed9;font-weight:500}
+#measure-note{margin-top:9px}#over-key{padding:0 8px}
+#sharing{font:12px/1.5 var(--mono);color:var(--warm)}
+
+#room img{cursor:zoom-in}
+#room .tag{color:var(--teal)}#room-text{margin-top:2px}
+#room-text h3{margin-bottom:12px}
+#room-gap{margin:12px 0;color:var(--silver)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:baseline}
+.chip,.code{font:12px/1.5 var(--mono);text-decoration:none;padding:5px 8px;border:1px solid #524b3e;border-radius:3px;color:var(--warm);min-height:28px;overflow-wrap:anywhere}
+.chip.visual{color:var(--teal);border-color:#3f514b}
+.chip:hover,.pill:hover,.round:hover{background:#2a312b}
+.chips+.chips{margin-top:8px}
+#room-tip{padding:15px 0;color:var(--fg);margin-top:13px;border-top:1px solid var(--line);font-size:14px}
+.walk{display:grid;gap:clamp(20px,3vw,55px);grid-template-columns:minmax(240px,420px) 1fr;align-items:center;padding:28px 0 0}
+.map{padding:10px}
+#plan{aspect-ratio:372/325}
+.walk dl{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.walk dt{margin-bottom:4px}.walk dd{font-size:15px;color:var(--silver)}
+#episodes .picker{margin:28px 0 27px;gap:8px}
+#episode-tabs button{flex:1;font:16px var(--mono)}
+.guide{align-items:start;grid-template-columns:1fr 1.35fr}
+.guide h3{margin-top:11px}.guide .conclusion{margin-top:16px;color:var(--silver)}
+#intervals{display:flex;flex-direction:column}
+.interval{display:grid;grid-template-columns:112px 1fr;text-align:left;align-items:baseline;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.interval .number{font-size:13px}
+.interval span:last-child{color:var(--silver)}
+.interval:hover span:last-child{color:var(--bright)}
+.interval.current span{color:var(--warm)}
+#episodes .pill{font-size:13px;color:var(--teal);margin-top:23px}
+#find{display:grid;grid-template-columns:minmax(140px,1.4fr) 1fr 1fr 1fr .73fr auto;gap:12px;align-items:end;margin:28px 0 16px}
+#find label{display:flex;flex-direction:column;gap:5px;min-width:0;color:var(--silver);font-size:13px}
+#find .pill{min-height:42px}
+input::-webkit-search-cancel-button{cursor:pointer}
+#window{margin:18px 0;border-left:1px solid var(--warm);padding:6px 15px;background:var(--box)}
+#window p,#window h3{margin:9px 0}#window h3{font-size:24px}
+#window details{margin-top:12px;padding-bottom:0}
+#window details summary{color:var(--teal);padding:11px 0}
+#window details div{padding:0 0 6px;max-width:72ch}
+#window details div+div{padding-top:9px;border-top:1px solid var(--line)}
+#window details small{white-space:normal;line-height:1.6;color:var(--silver)}
+.context-samples{display:flex;gap:7px;align-items:center;flex-wrap:wrap;padding-top:12px}
+#count{padding:13px 0 24px;color:var(--teal)}
+#records{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 34px}
+.record{padding-top:19px;border-top:1px solid var(--line);min-width:0}
+.record h3{font:15px/1.35 var(--mono);letter-spacing:0;color:var(--warm);margin:0 0 16px}
+.record h3 a{text-decoration:none}
+.record .row{align-items:baseline;flex-wrap:wrap;gap:7px}
+.record p{margin:10px 0}
+.record i{font-style:normal;color:var(--teal);font-size:13px;font-weight:600}
+.record .limit{color:var(--silver)}
+.record .chips{margin-top:16px}
+.record .note{margin-top:14px}
+.record:target{border-top:2px solid var(--warm)}
+.lock{grid-column:1/-1;max-width:760px}
+.record .status{font:11px/1.4 var(--mono);color:var(--silver);letter-spacing:.04em;text-transform:uppercase}
+#reader{width:min(94vw,1080px);max-height:93dvh;overscroll-behavior:contain;border-radius:4px;padding:0;background:var(--bg)}
+#reader header{position:sticky;top:0;padding:12px 20px;border-bottom:1px solid var(--line);z-index:1;background:var(--bg)}
+#reader header .tag{font-size:12px;letter-spacing:.09em;overflow-wrap:anywhere}
+#reader h3{font-size:clamp(20px,2.1vw,28px);margin:8px 0 14px}
+#reader article{min-width:0}
+#reader .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:28px;padding:24px}
+#reader.solo{max-width:640px}
+#reader.solo .pair{grid-template-columns:1fr}
+#reader .picker{margin:4px 0 14px}
+#reader .picker button{min-height:33px;line-height:1.3;font-size:13px;padding:6px 8px}
+#reader img{display:block;width:100%;max-height:36dvh;object-fit:contain;background:#0a0e0b;box-shadow:none}
+#reader figcaption{margin-top:6px}
+#reader .answer{border-left:1px solid var(--teal);padding-left:14px;color:#dbe3d8}
+#reader .chip{font-size:13px;padding:7px 11px}
+#selection{padding:12px 14px;background:var(--box);border-left:1px solid var(--warm)}
+#selection p{margin:4px 0 10px}
+#selection #pair-state{margin:8px 0 0}
+#reader-prelude{font:12px/1.5 var(--mono);color:var(--warm);overflow-wrap:anywhere}
+#private-lines{overflow-y:auto;max-height:42dvh;scroll-padding:20px;overscroll-behavior:contain}
+#private-lines>div{display:grid;grid-template-columns:46px 1fr;padding:5px 6px 5px 0;gap:10px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--silver)}
+#private-lines>div.hit{background:#30291f;color:#fae7c0}
+#private-lines i{text-align:right;line-height:1.95;font-style:normal;font-size:11px;font-family:var(--mono)}
+#private-lines>small{display:block;margin:4px 0;border-top:1px dashed #64685e}
+#private-actions{margin:12px 0}
+#reader nav{flex-wrap:wrap;gap:6px;display:flex;overflow:visible}
+#reader-status{color:var(--teal);font-size:14px;align-items:center;padding-top:12px;gap:12px;display:flex;flex-wrap:wrap}
+.record footer{padding:12px 0 0;border:0}
+@media (max-width:760px){#reader .pair{grid-template-columns:1fr;gap:22px;padding:16px}#reader header{padding:8px 12px}#reader img{max-height:44dvh}#reader h3{margin:5px 0}#reader p{font-size:15px}}
+@media print{#reader,#reader-status{display:none!important}}
+#metadata{margin-top:44px}
+#metadata code{font-size:12px;word-break:break-all}
+#metadata p{max-width:96ch}
+footer{border-top:1px solid var(--line);padding:28px 0 36px}
+dialog{width:min(92vw,600px);background:#1e241f;color:inherit;border:1px solid #626b60;padding:24px}
+dialog::backdrop{background:#070907c9}
+dialog h3{margin:14px 0}
+dialog p{margin:12px 0}
+dialog a{color:var(--warm)}
+dialog.photo{padding:8px;width:min(96vw,1320px);max-height:96dvh}
+dialog.photo img{object-fit:contain;max-height:82dvh}
+dialog.photo .row{padding:2px 12px 10px}
+#depth-study{margin-top:13px;color:var(--warm)}
+.depth-study{display:grid;grid-template-columns:minmax(0,1fr) minmax(286px,29%);gap:20px;padding:10px}
+.depth-study>div{min-width:0}
+.depth-study .inspection{max-width:100%;position:relative}
+.depth-study .picker{margin:0 0 12px;align-items:center}
+.depth-study .picker button{font-size:14px;min-height:40px}
+.depth-study .legend{margin:0 6px}
+#lens-image{width:100%;aspect-ratio:2;display:block}
+#lens-result h3{margin:5px 0 9px;font-size:23px}
+#lens-result table{font:14px/1.4 var(--mono)}
+#lens-result th,#lens-result td{padding:8px 3px;letter-spacing:0;font-weight:400;white-space:normal}
+#lens-result th:nth-child(2),#lens-result td:nth-child(2){color:var(--warm)}
+#lens-result th:nth-child(3),#lens-result td:nth-child(3){color:var(--teal)}
+#lens-result p{font-size:15px}
+@media(max-width:885px){.depth-study{grid-template-columns:minmax(0,1fr);gap:4px;padding:4px}.depth-study .picker button{min-height:44px;padding:8px 10px}}
+@media(max-width:1010px){.hero,.measure,.location,.guide{gap:25px} .hero{grid-template-columns:1fr 1.25fr}.hero img{aspect-ratio:1.25}.measure{grid-template-columns:1.13fr 1fr}.location{grid-template-columns:1.07fr 1fr}#find{grid-template-columns:repeat(3,1fr)}.meta dl{gap:10px}.meta dt{font-size:30px}.walk dl{grid-template-columns:1fr;gap:10px}.walk dd{font-size:14px}}
+@media(max-width:820px){.location,.measure,.guide,.hero{grid-template-columns:1fr}.hero{padding:34px 0 25px}.hero img{aspect-ratio:2}.hero h1{font-size:clamp(46px,8.2vw,68px);max-width:16ch;margin:10px 0 16px}.meta dl{display:block}.meta dd{margin-top:10px}.walk{grid-template-columns:1fr}.map{max-width:440px;margin:0 auto}.walk dl{grid-template-columns:1fr 1fr;margin-top:25px}#case-explain{min-height:0}.walk{gap:0}.measure figure{max-width:580px}.summary-text,#records{grid-template-columns:1fr}.location{margin-top:18px}#records{gap:30px}#episodes .picker{gap:5px}#episode-tabs button{padding:9px 5px;font-size:14px}section.block{padding:38px 0}}
+@media(max-width:560px){body{font-size:15px}.wrap{width:91%}.brand{gap:6px;letter-spacing:.23em;font-size:14px}.brand svg{width:20px}nav{font-size:13px;gap:12px}.top .row{height:54px;gap:10px}.hero{gap:17px}.lead{font-size:16px}.meta{gap:9px;padding:18px 0 24px}.meta dt{font-size:26px}.meta dd{font-size:12px}.picker button{font-size:13px;padding:9px 11px}.legend small,.fig,th,.tag,.status{font-size:10px}.row{gap:8px}.walk dl{grid-template-columns:1fr}.interval{grid-template-columns:93px 1fr;gap:8px}.interval .number{font-size:12px}.interval span:last-child{font-size:14px}.diagram-control{padding:5px 0}.summary-text{gap:14px}th,td{padding:8px 4px}td{font-size:13px}#records{gap:23px}.study-head{align-items:start}.study-head .row{flex-wrap:wrap}.measure-list dt,.measure-list dd{font-size:14px}.note,figcaption{font-size:12px}figcaption{gap:3px 9px}#find{grid-template-columns:1fr 1fr}.switch{padding:10px}footer .row{flex-wrap:wrap}}
+@media(max-width:400px){.brand svg{display:none}nav{gap:9px;font-size:12px}.wrap{width:92%}.picker button{padding:9px 8px}.hero h1{font-size:41px}.measure-list dt,.measure-list dd{font-size:13px}.interval{grid-template-columns:88px 1fr}#episode-tabs button{font-size:12px;padding:6px 3px}.walk dd{font-size:14px}th{letter-spacing:0;font-size:9px}td{font-size:11px}}
+@media print{body{background:white;color:black}nav,.switch,.round,.picker,#find{display:none!important}.wrap{width:96%}h1{font-size:42px}h2{font-size:30px}svg{background:#19221d}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.note,.dim,.lead,.record i,.record .limit,.tag,.prefix,small,.meta dt,.fig,.record h3,.record .status,.walk dd,.chips .chip,figcaption{color:#373a37}.top{position:static;background:white}.interval,.record{break-inside:avoid}#records{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap row"><a href="#start" class="brand" aria-label="Devs, back to top"><svg viewBox="0 0 28 31" fill="none" stroke="#dcb279" stroke-width="1.3" aria-hidden="true"><path d="M14 1L27 8.5V22L14 29.5L1 22V8.5ZM1 8.5L14 16L27 8.5M14 29V16M8 5L21 12V19L14 23L7 19V12L20 5"/></svg>DEVS</a>
+<nav aria-label="Reading"><a href="#section">Section</a><a href="#room">Rooms</a><a href="#episodes">Episodes</a><a href="#index">Index</a></nav></div></header>
+<main id="start" class="wrap">
+<div class="hero">
+ <div><div class="tag">Amaya &nbsp; / &nbsp; Architectural study 03</div>
+ <h1>Inside the<br><em>suspended lab</em></h1>
+ <p class="lead">The crossing and the central machine are the strongest matches. The floor plan is plausible. The biggest conflict is outside. Applying the concrete thickness in episode 1 uniformly would push the chamber through the roof.</p></div>
+ <figure><img id="hero" alt="Browser view across the gold isolation chamber, showing two faces of the suspended laboratory"><figcaption><span class="fig">01 &nbsp; / &nbsp; The two belts</span><span>WebGL reconstruction · original geometry</span></figcaption></figure>
+</div>
+<div class="meta" aria-label="Evidence covered">
+ <dl><dt id="line-total"></dt><dd>numbered lines read<br>across eight episodes</dd></dl>
+ <dl><dt id="view-total"></dt><dd>distinct production views<br>and sampled frames</dd></dl>
+ <dl><dt id="finding-total"></dt><dd>findings tied to lines<br>and design choices</dd></dl>
+</div>
+<section id="section" class="block" aria-labelledby="section-title">
+ <div class="prefix">01 &nbsp; / &nbsp; The section</div>
+ <h2 id="section-title">Where do the eight yards start?</h2>
+ <p class="lead">Episode 1 gives a distance through vacuum. It never says which surfaces to measure between. Try the two readings below, then compare the previous build.</p>
+ <div class="measure">
+  <figure><svg viewBox="0 0 520 427" role="img" id="cut" aria-label="Section through the cube, chamber and outer roof. Eight yards is measured below the central fittings."></svg>
+   <div class="diagram-control">
+    <label for="ride">Capsule position<output id="travel" class="number" for="ride"></output></label>
+    <input id="ride" type="range" min="0" max="100" step=".5" value="50">
+    <div class="legend"><small>Laboratory</small><small>Entrance</small></div>
+    <label class="switch" id="shell-key"><input type="checkbox" id="shell" checked>Overlay 13 yards of concrete</label>
+   </div>
+  </figure>
+  <div>
+   <div class="picker" id="models" role="group" aria-label="Vacuum measurement">
+    <button aria-pressed="true">Between caps</button><button aria-pressed="false">Flat faces</button><button aria-pressed="false">V2</button>
+   </div>
+   <div aria-live="polite"><h3 id="case-heading"></h3><p class="dim" id="case-explain"></p></div>
+   <dl class="measure-list" id="measures"></dl>
+   <p id="conflict" class="conclusion"></p>
+   <p class="smallprint">The model keeps the photographed outline. A 13-yard layer adds 11.8872 m on every side before either metal layer. Precision in the arithmetic does not imply a survey.</p>
+   <div class="chips" id="section-notes" style="margin-top:15px"></div>
+  </div>
+ </div>
+ <details id="fit-audit"><summary>How the camera checks distinguish these readings</summary>
+ <div class="summary-text"><p>For the side view C07, a fitted camera projects 15 model landmarks onto a 1,330 × 665 image. Six additional points were reserved as checks. The car can move along its real axis in every fit.</p><p>Numbers below are median distances in pixels. <strong>Smaller is closer.</strong> These are different lens fits on one image. A residual is local to the selected points. It cannot give a percentage for the whole building.</p></div>
+ <table><thead><tr><th>Reading</th><th>Face gap</th><th>Fit · 15</th><th>Check · 6</th></tr></thead><tbody id="scores"></tbody></table>
+ <div class="summary-text"><p><strong>Second view</strong> &nbsp; On C02 the reserved lamps miss by 10.5 px RMS between caps, 22.2 px between faces and 11.5 px in V2. A free solve prefers a larger gap and still misses a wall seam. The 9 cm difference from V2 is below a convincing visual distinction.</p>
+ <p><strong>Conflicting account</strong> &nbsp; A set visit describes 12 feet of concrete. The dialogue gives 13 yards. The study shows the dialogue version separately. Neither reading yields a measured construction drawing.</p></div>
+ <p class="note">These figures are tied to fixed inspection points. A camera in the walkthrough can use a different position for a clear sightline. The section is schematic at the metal edges and shows only the axial cut.</p>
+ </details>
+</section>
+<section id="room" class="block" aria-labelledby="room-title">
+ <div class="prefix">02 &nbsp; / &nbsp; Room by room</div>
+ <div class="study-head"><div><h2 id="room-title">How close is each space?</h2><p class="dim">Choose a study to compare the walk with the visual sources and line notes. Enlarge a measured view to inspect each landmark.</p></div>
+ <div class="row"><button id="prev" class="round" aria-label="Previous room">←</button><select aria-label="Choose a room or study" id="zone"></select><button class="round" id="next" aria-label="Next room">→</button></div></div>
+ <div class="location">
+  <figure><button id="enlarge" style="display:block;width:100%" aria-label="Enlarge browser render"><img id="room-frame" alt=""><svg id="landmarks" class="marks" preserveAspectRatio="none" aria-hidden="true" hidden></svg></button>
+   <figcaption><span id="frame-title" class="fig"></span><span id="frame-limit"></span><a id="sharing">Link to study</a></figcaption>
+   <div id="align" hidden><button id="alignment" aria-pressed="false" aria-controls="landmarks">Show landmarks</button><span class="legend" id="key"></span></div>
+   <p id="measure-note" class="note" hidden></p>
+   <button type="button" class="pill" id="depth-study" aria-haspopup="dialog" hidden>Compare four camera positions →</button>
+  </figure>
+  <div id="room-text" aria-live="polite">
+   <div class="tag" id="grade"></div><h3 id="room-name"></h3>
+   <p id="known"></p><p id="room-gap"></p>
+   <div class="chips" id="visual-refs"></div>
+   <div class="chips" id="cue-refs"></div>
+   <p id="room-tip"></p>
+  </div>
+ </div>
+ <div class="walk">
+  <figure class="map"><svg viewBox="0 0 372 325" role="img" id="plan" aria-label="Occupied floor with its two rows of desks, glass well and inferred service rooms"></svg></figure>
+  <div><h3>One continuous floor</h3>
+   <dl>
+    <div><dt>Eight desks</dt><dd>Four near modules are visible. The opposite run is inferred from the model and reverse view. A 1.32 m pitch leaves a 3.56 m cross aisle.</dd></div>
+    <div><dt>Two glass boundaries</dt><dd>Both side entrances are toward the rear. The 6.75 m enclosure surrounds a separate 2.12 m sleeve. You can pass behind the computer.</dd></div>
+    <div><dt>One east aisle</dt><dd>The scanner and viewing chamber have separate doors. The doorway centres are 6.75 m apart in this model. Their alignment is inferred.</dd></div>
+    <div><dt>Partial evidence</dt><dd>Blue outlines indicate estimated room assignments. A set visit identifies the facilities. The roofless model does not label their functions.</dd></div>
+   </dl>
+   <p id="plan-location" class="smallprint"></p>
+  </div>
+ </div>
+</section>
+<section id="episodes" class="block" aria-labelledby="episodes-title">
+ <div class="prefix">03 &nbsp; / &nbsp; Reading order</div>
+ <h2 id="episodes-title">Eight episodes, line by line</h2>
+ <p class="lead">The intervals cover every line, including headings, blanks and sound cues. These divisions mark changes in the text. No timestamps or camera cuts have been inferred.</p>
+ <div class="picker" id="episode-tabs" role="group" aria-label="Episode"></div>
+ <div class="guide">
+  <div id="chapter"><small id="chapter-lines"></small><h3 id="chapter-title"></h3>
+   <p id="chapter-text"></p><p id="chapter-choice" class="conclusion"></p>
+   <div id="chapter-refs" class="chips"></div>
+   <button id="all-notes" class="pill">Read the findings</button>
+  </div>
+  <div><small style="margin-bottom:10px">Choose a passage to see the reading notes</small><div id="intervals"></div></div>
+ </div>
+</section>
+<section id="index" class="block" aria-labelledby="index-title">
+ <div class="prefix">04 &nbsp; / &nbsp; Evidence index</div>
+ <div class="study-head"><h2 id="index-title">What the words establish</h2>
+  <label class="switch"><input id="spoiler" type="checkbox">Include plot-sensitive notes</label>
+ </div>
+ <p class="dim">Search the paraphrases and design notes. Line numbers refer to the episode index. Confidence applies to the reading. The design is a separate judgement.</p>
+ <div class="context-samples note"><span>Why some clues were set aside</span>
+  <a class="chip visual" href="#L1844">A lift?</a><a class="chip visual" href="#L2367">One inch</a><a class="chip visual" href="#L4221">Which door?</a>
+ </div>
+ <div id="reader-status" hidden><span>Local text paired · This tab only</span><button id="forget-local" class="chip">Remove text</button></div>
+ <div id="find" role="search">
+  <label>Search<input type="search" id="search" placeholder="Tunnel, lamp, code…"></label>
+  <label>Episode<select id="episode"><option value="">All eight</option></select></label>
+  <label>Subject<select id="subject"><option value="">All subjects</option></select></label>
+  <label>Place or object<select id="object"><option value="">All places</option></select></label>
+  <label>Line number<input type="number" min="1" max="4713" step="1" id="line" placeholder="1–4713"></label>
+  <button class="pill" id="reset">Reset</button>
+ </div>
+ <div class="picker" id="mode" role="group" aria-label="Evidence selection"><button aria-pressed="true">All notes</button><button aria-pressed="false">In the walk</button><button aria-pressed="false">Research only</button></div>
+ <div id="window" hidden></div>
+ <div id="count" role="status" class="note"></div>
+ <div id="records"></div>
+ <details id="metadata"><summary>Source, method and limits</summary>
+  <p id="method"></p>
+  <p id="digest"></p>
+  <p>Choose <b>Read with room views</b> on a finding to see the model alongside the interpretation. <b>Inspect cited lines</b> opens a finding with no direct view. You can pair a local text with matching line numbers. The guide checks the eight episode headings and 644 keyword positions. It cannot verify every word. The file stays in memory and is removed on leaving the guide. Use <b>Remove text</b> to clear it sooner.</p>
+  <p>A second pass checked 644 lines for words about the building, movement, work and perception. The primary notes already cite 307. Enter a line number or select a passage to read 72 contextual notes on the other 337. These notes explain why a word alone can suggest the wrong room or scale. Only the 80 primary findings are counted in search results.</p>
+  <p>The episode index has no timecodes. These notes contain paraphrases and independently authored images from the browser build. Visual observations refer to previously inspected production material. A source link opens the publisher’s page when available.</p>
+  <p>No unseen room has been treated as confirmed. The code, visitor, sound, section fittings, signal controls and demonstration scenes are original interpretations. This report contains no captured episode video or source photographs.</p>
+  <small id="hashes" style="overflow-wrap:anywhere;margin-top:15px"></small>
+ </details>
+</section>
+</main>
+<footer><div class="wrap row"><span class="fig">Devs &nbsp; / &nbsp; Independent architectural study</span><a href="#start">Back to the top ↑</a></div></footer>
+<dialog id="reader" aria-labelledby="pair-title">
+ <header class="row"><span class="tag" id="pair-title"></span><button id="pair-close" class="round" aria-label="Close line study">×</button></header>
+ <div class="pair">
+  <article>
+   <div id="reader-prelude"></div>
+   <h3 id="pair-name"></h3>
+   <p id="pair-note"></p>
+   <div id="selection">
+    <p id="pair-privacy" class="note">Optional · Select your copy of the eight-episode text. The guide checks the line layout on this device. It keeps the words in this tab until you remove them or leave. Original wording may reveal the plot.</p>
+    <input hidden id="pair-file" type="file" accept=".txt,text/plain" aria-label="Choose local text to align with the episode index">
+    <div class="chips">
+     <button id="pair-pick" class="chip visual" type="button">Choose local text</button>
+     <button hidden id="drop-text" type="button" class="chip">Remove text</button>
+    </div>
+    <p id="pair-state" class="note" role="status"></p>
+   </div>
+   <div class="chips" id="private-actions"></div>
+   <div id="private-lines" tabindex="0" role="region" aria-label="Local text with line numbers" translate="no" spellcheck="false" hidden></div>
+   <p id="pair-decision" class="answer"></p>
+   <p id="pair-limit" class="dim"></p>
+  </article>
+  <article id="pair-visual">
+   <small>Related views in the walk</small>
+   <div id="pair-choice" class="picker" role="group" aria-label="Related camera"></div>
+   <figure><img id="pair-frame" alt=""><figcaption id="pair-caption"></figcaption></figure>
+   <p id="pair-evidence"></p>
+   <p id="pair-unknown" class="dim"></p>
+   <button id="pair-visit" class="pill">Open room study →</button>
+  </article>
+ </div>
+</dialog>
+<dialog id="detail" aria-label="Source record or browser render"><div class="row"><span class="tag" id="detail-title"></span><button id="close" class="round" aria-label="Close">×</button></div><div id="detail-body"></div></dialog>
+<script>
+'use strict'
+const data=/*ATLAS*/null
+const $=id=>document.getElementById(id)
+const node=(kind,text='',css='')=>{
+ const n=document.createElement(kind)
+ if(text!=='')n.textContent=text
+ if(css)n.className=css
+ return n
+}
+const write=(id,s)=>$(id).textContent=s
+const range=([a,b])=>a===b?String(a):a+'–'+b
+const n2=i=>String(i).padStart(2,'0')
+const met=(n,d=2)=>n.toFixed(d)+' m'
+const tap=(parent,text,fn,style='')=>{
+ const button=node('button',text,style)
+ button.onclick=fn;parent.appendChild(button)
+ return button
+}
+const cue=id=>data.cues.find(c=>c.id===id)
+const active=(id,k)=>[...$(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i===k)))
+const place=(id,s)=>$(id).setAttribute('src',s)
+const wanted=()=>location.hash.slice(1)
+const go=id=>{
+ if(wanted()===id)jump()
+ else location.hash=id
+}
+const modal=$('detail')
+const detail=(title,photo=false)=>{
+ write('detail-title',title)
+ const body=$('detail-body')
+ body.replaceChildren()
+ modal.classList.toggle('photo',photo);modal.showModal();modal.scrollTop=0
+ return body
+}
+$('close').onclick=()=>modal.close()
+function source(id){
+ const r=data.links[id]
+ const b=detail(id+'  /  '+r.sourceId)
+ b.append(node('h3',r.creator),node('p',[r.type,r.image,r.timecode].filter(Boolean).join(' · '),'note'),
+ node('p',r.observation),node('p',r.status+' · '+r.confidence+' confidence','fig'))
+ if(r.interpretation)b.append(node('p','Model study · '+r.interpretation,'dim'))
+ for(const text of r.conflicts??[])b.append(node('p',text,'dim'))
+ if(r.url){
+  const a=node('a','Open publisher’s page ↗')
+  a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';b.append(a)
+ }
+}
+function chips(refs,element){
+ element.replaceChildren()
+ for(const k of refs){
+  if(data.links[k])tap(element,k,()=>source(k),'chip visual').setAttribute('aria-label','Read reference '+k)
+  else{
+   const c=cue(k)
+   const link=node('a','E'+c.episode+' · L'+range(c.lines[0]),'chip')
+   link.href='#'+k;link.title=c.id+' · '+c.topic
+   element.append(link)
+  }
+ }
+}
+place('hero',data.images.diagonal)
+write('line-total',data.counts.lines.toLocaleString('en-US'))
+write('finding-total',data.counts.cues)
+write('view-total',data.viewCount)
+write('method',data.method)
+write('digest',data.source.title+' · '+data.source.lines.toLocaleString('en-US')+' lines. '+data.source.observation)
+write('hashes','App signature · '+data.signature)
+const D=data.dimensions,B=D.bunker,C=D.cube,H=D.chamber
+const outline='#a9b5aa',gold='#e8bb7a',muted='#9ca79c',white='#f6f1df',teal='#a1d1c2',dark='#121613',paper='#212921'
+const txt=(x,y,v,fill=white,anchor='middle',size=13)=>'<text x="'+x+'" y="'+y+'" fill="'+fill+'" style="font-size:'+size+'px" text-anchor="'+anchor+'">'+v+'</text>'
+const path=(d,color,w=1,dash='',fill='none')=>'<path d="'+d+'" stroke="'+color+'" stroke-width="'+w+'" stroke-dasharray="'+(dash||'none')+'" fill="'+fill+'"/>'
+const line=(x1,y1,x2,y2,color=outline,w=1,dash='')=>path('M'+x1+' '+y1+' L'+x2+' '+y2,color,w,dash)
+const rect=(x,y,w,h,fill,stroke='none',weight=1,dash='')=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+weight+'" stroke-dasharray="'+(dash||'none')+'"/>'
+const circle=(x,y,r,fill,stroke='none',weight=1)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+weight+'"/>'
+let variant=0
+const options=[
+ ['Between caps','The working interpretation','Leave eight yards of clear space between the two central fittings under the lab. This matches the stated distance and fits both visual checks better than measuring between flat faces.'],
+ ['Flat faces','A stricter face measurement','Put eight yards between the flat walls. Both fittings now project into that interval. The car still travels, but the six reserved landmarks are farther from the side view.'],
+ ['V2','The earlier walkthrough','The earlier gap was estimated from pictures. The existing fittings leave about 9 cm less than eight yards clear. The images alone cannot distinguish that small difference reliably.']
+]
+function cut(){
+ const m=data.cases[variant],fraction=Number($('ride').value)/100
+ const s=5.25,X=v=>245+v*s,Y=v=>211-v*s
+ const x0=245,y0=211,A=m.width/2,Q=C.radius,y=H.centreY
+ const car=Q+m.returns/2+D.pod.side*.5+fraction*m.stroke
+ const cap1=H.fieldCap.centre+.5*H.fieldCap.thickness,cap2=H.cubeCap.centre+.5*H.cubeCap.thickness
+ const top=y+A,low=y-A,near=y-Q-cap2,far=low+cap1
+ const block=(u,v,a,b,col,stroke,w,dash)=>rect(X(u),Y(b),(v-u)*s,(b-a)*s,col,stroke,w,dash)
+ const p=data.profile,r=m.concrete/2
+ let out=''
+ for(let i=-40;i<41;i+=5){
+  out+=line(X(i),Y(-31.5),X(i),Y(34),'#273029',.9)
+  if(i!==0)out+=line(X(-41),Y(i),X(41),Y(i),'#252c26',.9)
+ }
+ const shape=(points,fill)=>path('M'+points.map(([z,v])=>[X(z),Y(v)].join(' ')).join(' L')+' Z',outline,1,'',fill)
+ out+=shape(p.shell,'#45443a')+shape(p.spine,'#37392f')
+ out+=block(...p.bridge,'#4f5045',outline,1)
+ for(const bore of p.bores)out+=shape(bore,dark)
+ out+=line(X(-42),y0,X(44),y0,outline,1,'3 4')
+ out+=block(-A,A,low,top,'#393125',gold,1.25)
+ out+=block(-Q,Q,y-Q,y+Q,'#181916',outline,1.2)
+ out+=block(-Q,Q,0,D.lab.ceiling,'#6f5d3c',gold,.7)
+ out+=block(-1,1,D.lab.base,D.lab.base+4.5,gold)
+ const z=A-m.returns/2
+ out+=shape([[z,0],[z,D.entry.height],[D.entry.returns[0].z,D.entry.height],...p.tunnel,[D.entry.door,0]],dark)
+ out+=block(D.entry.door,B.face,0,p.mouth,dark,outline,.9)
+ out+=block(car-D.pod.side/2,car+D.pod.side/2,-.13,D.pod.head,'#86a598',white,1.25)
+ out+=line(X(car),Y(D.pod.head+.6),X(car),Y(10),gold)
+ out+=line(X(car),Y(10),424,Y(10),gold)
+ out+=txt(427,Y(10)+4,'Car',gold,'start',14)
+ out+=txt(421,232,'Entry',white,'start',14)
+ out+=line(420,207,462,207,outline)
+ out+=path('M426 203L420 207L426 211',outline,1.3)
+ out+=txt(x0,Y(15.55),'Vacuum',gold,'middle',14)
+ out+=txt(x0,Y(6.1),'Lab',white,'middle',16)+txt(x0,Y(-5.55),met(Q*2),muted)
+ out+=block(-1.48,1.48,near,y-Q,outline)+block(-9.16,9.16,low,far,muted)
+ const clear=variant!==1,topDim=clear?near:y-Q,bottomDim=clear?far:low
+ out+=line(x0,Y(topDim),x0,Y(bottomDim),gold,1.5)
+ for(const high of [topDim,bottomDim])out+=line(x0-7,Y(high),x0+7,Y(high),gold,1.5)
+ const mid=Y((topDim+bottomDim)/2)
+ out+=line(x0,mid,112,mid,gold,1.1)
+ out+=line(X(-A),Y(low)-13,X(A),Y(low)-13,outline)
+ for(const v of [-A,A])out+=line(X(v),Y(low)-5,X(v),Y(low)-19,outline)
+ out+=txt(x0,Y(low)+33,met(m.width)+' chamber',white)
+ out+=line(X(p.back+7),Y(B.ridge)-1,X(p.back+7),Y(B.ridge)-8,outline)
+ out+=txt(X(p.back+7),Y(B.ridge)-12,'Roof spine',outline,'middle',12)
+ if($('shell').checked){
+  out+=block(-r,r,y-r,y+r,'none',teal,1.6,'6 4')
+  out+=txt(x0,22,'Concrete envelope  ·  '+met(m.concrete),teal,'middle',15)
+ }
+ // Keep the measurement legible even when overlaid on the dashed shell.
+ out+=rect(0,mid-24,111,48,'#191e1a')
+ out+=txt(102,mid-4,met(topDim-bottomDim,4),gold,'end',17)+txt(102,mid+16,clear?'Clear span':'Face gap',muted,'end',15)
+ out+=line(60,390,60+10*s,390,white,2)
+ for(let i=0;i<=2;i++)out+=line(60+i*5*s,386,60+i*5*s,394,white)
+ out+=txt(60,409,'0',muted)+txt(60+10*s,409,'10 m',muted)+txt(445,406,'Axial section',muted,'end',12)
+ $('cut').innerHTML=out
+ $('cut').setAttribute('aria-label',options[variant][0]+'. '+met(m.clear,4)+' between opposing fittings. Car '+met(fraction*m.stroke)+' from inner berth.'+($('shell').checked?' Dashed concrete width '+met(m.concrete)+'.':''))
+ write('travel',met(fraction*m.stroke)+' from lab')
+ $('ride').setAttribute('aria-valuetext',$('travel').textContent)
+}
+function model(i){
+ variant=i
+ active('models',i)
+ const m=data.cases[i]
+ write('case-heading',options[i][1]);write('case-explain',options[i][2])
+ const measures=$('measures')
+ measures.replaceChildren()
+ for(const [k,v,d] of [['Between flat faces',m.gap,4],['Between fittings below',m.clear,4],['Cabin length',D.pod.side,4],['Two dock returns',m.returns,2],['Actual travel of car centre',m.stroke,4],['Width with concrete',m.concrete,2]]){
+  const row=node('div')
+  row.append(node('dt',k),node('dd',met(v,d)));measures.append(row)
+ }
+ const roof=H.centreY+m.concrete*.5-B.height
+ write('conflict','A uniform shell would rise '+met(roof)+' above the broad roof and extend '+met((m.concrete-2*B.shell)/2)+' beyond each straight side wall. The outside width including fins is '+met(B.width,1)+'.')
+ for(const [j,r] of [...$('scores').children].entries())r.classList.toggle('current',j===i)
+ cut()
+}
+for(const [i,m] of data.cases.entries()){
+ const row=node('tr')
+ for(const cell of [options[i][0],met(m.gap,4),m.fit.toFixed(2),m.check.toFixed(2)])row.append(node('td',cell))
+ $('scores').append(row)
+}
+;[...$('models').children].forEach((b,i)=>b.onclick=()=>model(i))
+$('ride').oninput=cut;$('shell').onchange=cut
+chips(['T1-LAYERS','T1-GAP','C07','C02','DIM-POD'],$('section-notes'))
+model(0)
+let area=0
+function plan(a){
+ const w=D.lab.wall,cell=D.lab.cell
+ const s=13.55,X=x=>182+x*s,Y=z=>149+z*s
+ const box=(x,z,dx,dz,fill,pen='none',stroke=1,dash='')=>rect(X(x-dx/2),Y(z-dz/2),dx*s,dz*s,fill,pen,stroke,dash)
+ let g=box(0,0,2*w,2*w,'#222922',outline,1.6)
+ for(const [x,z,dx,dz] of [[6.59,-6.57,w-cell,w-cell],[6.59,6.57,w-cell,w-cell],[0,-8.135,cell*2,3.33]]){
+  g+=box(x,z,dx-.2,dz-.2,'#243534','#6c9589',.85,'3 3')
+ }
+ g+=box(0,0,cell*2,cell*2,'#44382b')
+ for(const v of data.partitions)g+=box(v.x,v.z,v.axis==='x'?v.length:.085,v.axis==='z'?v.length:.085,v.kind==='glass'?'#e4cc9f':'#87968a')
+ g+=box(0,0,D.lab.well*2,D.lab.well*2,'#292922',gold)
+ g+=circle(X(0),Y(0),8,gold)
+ for(const f of data.furniture){
+  if(f.id.startsWith('STOOL'))g+=circle(X(f.x),Y(f.z),4.4,'#b0b6a8')
+  else g+=box(f.x,f.z,f.w,f.d,f.id==='SCREEN'?teal:'#455047','#83907f',.9)
+ }
+ for(const d of data.doors.filter(d=>Math.abs(d.z)<10)){
+  const dx=d.axis==='x'?d.width*.5:0,dz=d.axis==='z'?d.width*.5:0
+  g+=line(X(d.x-dx),Y(d.z-dz),X(d.x+dx),Y(d.z+dz),gold,1.7,'2 3')
+ }
+ g+=box(0,10.44,3.7,1.35,'#33362c',gold)
+ g+=box(0,9.8,1.9,.17,'#33362c')
+ for(const [v,x,z]of [['Desks',-6.69,.26],['Core',0,2.46],['Wash',-1.68,-7.14],['Food',1.68,-7.14],['Screen',6.58,-7.5],['Scan',6.58,5],['Arrival',0,8.56]])
+  g+=txt(X(x),Y(z),v,white,'middle',v.length<5?11:12)
+ g+=path('M25 62V33L20 42M25 33L30 42',muted,1.3)+txt(25,24,'N',muted)
+ g+=line(53,303,X(-w+5),303,muted,1.4)+txt(X(-w+5)+8,307,'5 m',muted,'start',11)
+ g+=txt(X(0)+47,304,'↑  From capsule',gold,'start',12)
+ if(a.point){
+  const [x,z]=a.point
+  g+=circle(X(x),Y(z),10,'#231a1299',gold,1.7)+circle(X(x),Y(z),3.5,gold)
+ }
+ $('plan').innerHTML=g
+ write('plan-location',a.point?'Gold dot · '+a.title+'. The marker locates the subject in the walk.':'This view is outside the occupied floor. The arrival is at the foot of the plan.')
+}
+let marksOn=false
+function overlay(m,target,filter='all'){
+ target.innerHTML=''
+ if(!m||!marksOn){target.setAttribute('hidden','');return}
+ target.removeAttribute('hidden')
+ target.setAttribute('viewBox','0 0 '+m.w+' '+m.h)
+ const unit=m.w/1000,source='#ffcc6c',walk='#70ffef',shade='#171610'
+ let g=''
+ const stroke=(x,y,u,v,color,t=2.3,dash='')=>line(x,y,u,v,shade,(t+2.1)*unit,dash)+line(x,y,u,v,color,t*unit,dash)
+ const ring=(x,y,color,r=5.8)=>circle(x,y,r*unit,'none',shade,4.4*unit)+circle(x,y,r*unit,'none',color,2.2*unit)
+ for(const [i,p] of m.points.entries()){
+  const [x,y,u,v]=p,held=i>=m.points.length-m.checkCount
+  const group=filter.startsWith('set-')&&m.groups?.[Number(filter.slice(4))]
+  if(filter!=='all'&&!(filter==='checks'&&held)&&filter!==String(i)&&!(group&&i>=group[1]&&i<group[2]))continue
+  if(filter===String(i))g+=circle(x,y,16*unit,'none','#f8f6ed',1.1*unit)
+  g+=stroke(x,y,u,v,'#f6ecdc',1.4)
+  if(held)g+=rect(x-5.8*unit,y-5.8*unit,11.6*unit,11.6*unit,'none',shade,4.5*unit)+rect(x-5.8*unit,y-5.8*unit,11.6*unit,11.6*unit,'none',source,2.4*unit)
+  else g+=ring(x,y,source)
+  g+=circle(u,v,3.38*unit,walk,shade,1.72*unit)
+ }
+ if(filter==='all')for(const [ref,model] of m.spans){
+  for(const [side,p] of [ref,model].entries()){
+   const color=side?walk:source,k=m.ref==='C08'?(side?8:-8)*unit:0
+   g+=stroke(p[0],p[1]+k,p[2],p[3]+k,color,3.2)
+   for(const i of [0,2])g+=stroke(p[i],p[i+1]+k-5.3*unit,p[i],p[i+1]+k+5.3*unit,color,2.3)
+  }
+ }
+ target.innerHTML=g
+}
+function measure(){
+ const a=data.areas[area],m=data.comparisons[a.view]
+ $('align').hidden=$('measure-note').hidden=!m
+ const svg=$('landmarks')
+ overlay(m,svg)
+ if(!m)return
+ $('alignment').setAttribute('aria-pressed',String(marksOn))
+ write('alignment',marksOn?'Hide landmarks':'Show landmarks')
+ $('key').innerHTML='<em>○ Source'+(m.checkCount?' &nbsp; □ Reserved':'')+'</em> &nbsp; <b>● Model</b>'
+ write('measure-note',m.ref+' · '+m.w.toLocaleString('en-US')+' × '+m.h+' px. '+m.text+
+  (marksOn?' Marks use hand picks and projected geometry. Enlarge the view to inspect.':''))
+}
+$('alignment').onclick=()=>{marksOn=!marksOn;measure()}
+function openRoom(i){
+ const all=data.areas
+ area=(i+all.length)%all.length
+ const a=all[area]
+ $('zone').value=a.id
+ write('room-name',a.title);write('grade',a.grade)
+ write('known',a.known);write('room-gap',a.gap);write('room-tip',a.action)
+ place('room-frame',data.images[a.view])
+ $('room-frame').alt='Browser reconstruction of '+a.title
+ $('depth-study').hidden=a.id!=='berth'
+ write('frame-title',n2(area+1)+' / '+data.names[a.view])
+ write('frame-limit',data.limits[a.view].indirect?'Indirect study · browser':'Reference study · browser')
+ chips(a.refs,$('visual-refs'));chips(a.cues,$('cue-refs'));plan(a)
+ $('sharing').href='#view-'+a.id
+ measure()
+}
+data.areas.forEach((a,i)=>$('zone').add(new Option(n2(i+1)+'  '+a.title,a.id)))
+$('zone').onchange=()=>openRoom($('zone').selectedIndex)
+$('next').onclick=()=>openRoom(area+1)
+$('prev').onclick=()=>openRoom(area-1)
+// This is a controlled camera experiment, separate from the game camera list.
+function portalCheck(){
+ const b=detail('C08  /  Looking through two windows',true)
+ const group=node('div','','depth-study'),left=node('div'),aside=node('div')
+ const tab=node('div','','picker'),caption=node('p','','note'),readout=node('p','','note'),explain=node('p','','dim')
+ const model=data.portal,frames=model.trials,[width,height]=model.frame
+ tab.id='lens-choices';tab.setAttribute('role','group');tab.setAttribute('aria-label','Position and lens')
+ const area=node('div','','inspection')
+ area.style.setProperty('--image-ratio',2)
+ const picture=node('img')
+ picture.id='lens-image'
+ const marks=document.createElementNS('http://www.w3.org/2000/svg','svg')
+ marks.setAttribute('viewBox','0 0 '+width+' '+height)
+ marks.setAttribute('class','marks');marks.setAttribute('aria-hidden','true')
+ const notes=node('div')
+ notes.id='lens-result';notes.setAttribute('aria-live','polite')
+ const title=node('h3'),switcher=node('div','','picker')
+ const show=tap(switcher,'Show dimensions',()=>{shown=!shown;paint()})
+ show.id='depth-dimensions'
+ const key=node('p','','legend')
+ key.innerHTML='<em>Dashed · still</em> &nbsp; <b>Solid · projected</b>'
+ const numbers=node('div','','depth-spans')
+ const desc=[
+  'The lens sits in the open gap, 13 cm ahead of the car. Check the bright trapezoid at each edge. The model shows much less of the far window.',
+  'The camera is just inside the cabin. The joins are out of frame and the windows widen. The close glass adds its own reflection and a second line beside the centre seam.',
+  'Fit only the two heights and one width around the machine. The side windows now fit more closely too. But the closed cabin contributes two uprights and part of a control box.',
+  'Fit only the two bright patches. The camera ends up near the result from the core. There are opaque fittings in this view that do not appear in C08.'
+ ]
+ let chosen=0,shown=false
+ function paint(){
+  const t=frames[chosen],walk='#70ffef',still='#ffcc6c'
+  key.hidden=!shown
+  show.setAttribute('aria-pressed',String(shown))
+  show.textContent=shown?'Hide dimensions':'Show dimensions'
+  let g=''
+  function mark(x,y,u,v,source){
+   const k=source?still:walk,d=source?'16 10':''
+   const ex=y===v?0:11,ey=x===u?0:11
+   g+=line(x,y,u,v,'#171610',10,d)+line(x,y,u,v,k,5,d)
+   for(const [a,b] of [[x,y],[u,v]])g+=line(a-ex,b-ey,a+ex,b+ey,'#171610',10)+line(a-ex,b-ey,a+ex,b+ey,k,5)
+  }
+  // Spans, not registered pixel-identical contours. Keep lines separate
+  // so that coincident lengths and their differences remain readable.
+  for(let side=0;side<2;side++){
+   const [a,,c]=data.comparisons.registration.spans[side][0]
+   const [l,r]=t.windows.limits[side]
+   const k=width/data.comparisons.registration.w
+   mark(a*k,608,c*k,608,true);mark(l,642,r,642,false)
+  }
+  const values=[]
+  model.marks.forEach(({feature,start,end,axis,span},i)=>{
+   const size=t.spans[i],mid=(start+end)/2
+   if(axis==='horizontal'){
+    mark(start,804,end,804,true);mark(mid-size/2,838,mid+size/2,838,false)
+   }else{
+    const x=i?1390:1074
+    mark(x,start,x,end,true);mark(x+33,mid-size/2,x+33,mid+size/2,false)
+   }
+   values.push([['Outer height','Inner height','Inner width'][i],span,size])
+  })
+  marks.innerHTML=shown?g:''
+  const labels=['Left window','Right window']
+  values.unshift(...t.windows.widths.map((v,i)=>{
+   const [a,,c]=data.comparisons.registration.spans[i][0]
+   return [labels[i],(c-a)*width/data.comparisons.registration.w,v]
+  }))
+  const table=node('table')
+  table.setAttribute('aria-label','Apparent lengths in pixels at 2500 by 1250')
+  for(const [j,row] of [['At 2,500 px','Still','Model'],...values].entries()){
+   const tr=table.insertRow()
+   row.forEach((val,i)=>{
+    const cell=node(i&&j?'td':'th',i&&j?String(Math.round(val)):val)
+    if(cell.tagName==='TH')cell.scope=j?'row':'col'
+    tr.appendChild(cell)
+   })
+  }
+  numbers.replaceChildren(table)
+ }
+ function select(i){
+  chosen=i
+  const t=frames[i]
+  active('lens-choices',i)
+  picture.alt='Original WebGL study through the fixed inner portal. '+desc[i]
+  picture.src=t.image
+  caption.textContent='Lens at Z '+met(t.z,3)+'  ·  '+t.fov.toFixed(2)+'° vertical  ·  closed car at the entrance'
+  title.textContent=['Ahead of the cabin','Through the front glass','Fit to the enclosure','Fit to the corners'][i]
+  explain.textContent=desc[i]
+  readout.textContent='Window edge error '+t.windows.rms.toFixed(1)+' px RMS. Enclosure size error '+t.spanRms.toFixed(1)+' px RMS.'
+  paint()
+ }
+ ;['In the gap','In the car','Core fit','Window fit'].forEach((name,i)=>tap(tab,name,()=>select(i)))
+ area.append(picture,marks)
+ switcher.append(key)
+ left.append(tab,area,caption,switcher)
+ notes.append(title,explain,numbers,readout)
+ aside.append(notes)
+ group.append(left,aside)
+ b.append(group,node('p','Four additional browser renders from one scene. The camera moves along the axis and holds the front pattern at the same size. The bars compare lengths. Window widths are geometric limits before the cabin frame blocks the view. The three core spans assume that the outlines belong to the partition and the glass around the computer.','note'),
+  node('p','Both fits use the same photograph. With a 3.46 m ceiling, the enclosure suggests Z '+met(frames[2].z,2)+'. Changing that assumption to 3.20 or 3.90 m shifts the estimate to '+met(model.sensitivity.ceilingOnly[0][1])+' or '+met(model.sensitivity.ceilingOnly.at(-1)[1])+'. The outline could include reflections. Keep the result provisional.','note'))
+ select(0)
+}
+$('depth-study').onclick=portalCheck
+
+$('enlarge').onclick=()=>{
+ const a=data.areas[area]
+ const body=detail('Browser render · '+data.names[a.view],true)
+ const img=node('img')
+ img.alt=$('room-frame').alt;img.src=data.images[a.view]
+ const imageArea=node('div','','inspection')
+ const m=data.comparisons[a.view]
+ imageArea.style.setProperty('--image-ratio',m?m.w/m.h:2)
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+ svg.setAttribute('class','marks');svg.setAttribute('aria-hidden','true');svg.setAttribute('preserveAspectRatio','none')
+ imageArea.append(img,svg)
+ body.append(imageArea)
+ if(m){
+  const key=node('div'),label=node('span','','legend')
+  key.id='over-key'
+  const select=node('select'),info=node('div')
+  info.id='point-info';info.setAttribute('role','status')
+  select.id='point-pick';select.setAttribute('aria-label','Inspect a landmark, largest error first')
+  const count=m.points.length,checks=count-m.checkCount
+  select.add(new Option('All '+count+' points','all'))
+  if(m.checkCount)select.add(new Option('Only the '+m.checkCount+' reserved points','checks'))
+  for(const [i,[name,start,end]] of (m.groups??[]).entries())select.add(new Option(name+' · '+(end-start)+' points','set-'+i))
+  const ordered=m.points.map(([x,y,u,v],i)=>({i,error:Math.hypot(u-x,v-y)})).sort((a,b)=>b.error-a.error)
+  for(const {i,error} of ordered){
+   const title=n2(i+1)+' · '+error.toFixed(1)+' px · '+(m.labels[i]||'Point')
+   select.add(new Option(title,String(i)))
+  }
+  const reset=()=>{
+   const filter=select.value
+   overlay(m,svg,filter)
+   select.hidden=info.hidden=!marksOn
+   if(filter==='all')info.textContent='Select one point to isolate it. Distances use the source crop, largest first.'
+   else if(filter.startsWith('set-')){
+    const [name,start,end]=m.groups[Number(filter.slice(4))]
+    const rms=Math.sqrt(m.points.slice(start,end).reduce((sum,[x,y,u,v])=>sum+(x-u)**2+(y-v)**2,0)/(end-start))
+    info.textContent=name+' · '+(end-start)+' points · '+rms.toFixed(2)+' px RMS at '+m.w.toLocaleString('en-US')+' px wide'
+   }
+   else if(filter==='checks')info.textContent='Squares mark source points excluded from the lens fit. Dots mark their positions in the model.'
+   else {
+    const i=Number(filter),[x,y,u,v]=m.points[i]
+    const pair=(a,b)=>'('+a.toFixed(1)+', '+b.toFixed(1)+')'
+    info.textContent=(i<checks?'Fit':'Reserved')+' · '+(m.labels[i]||n2(i+1))+' · source '+pair(x,y)+'  →  model '+pair(u,v)+' · '+Math.hypot(x-u,y-v).toFixed(2)+' px'
+   }
+   button.textContent=$('alignment').textContent
+   button.setAttribute('aria-pressed',String(marksOn))
+   label.innerHTML=$('key').innerHTML
+  }
+  const button=tap(key,'',()=>{marksOn=!marksOn;measure();reset()})
+  select.onchange=reset
+  key.append(label,select);reset();body.append(key,info)
+  body.append(node('p',m.text,'note'))
+ }
+ body.append(node('p',data.limits[a.view].note,'note'))
+}
+openRoom(data.areas.findIndex(a=>a.id==='floor'))
+let episode=1,windowPick=null,mode=0,focusId=''
+const next=(c,w)=>c.lines.some(([a,b])=>a<=w.lines[1]&&b>=w.lines[0])
+const guarded=w=>data.cues.some(c=>c.spoiler&&next(c,w))
+const hidden=c=>c.spoiler&&!$('spoiler').checked
+const tabName=w=>!$('spoiler').checked&&guarded(w)?'Plot-sensitive passage':w.topic
+function chapter(n){
+ episode=n;active('episode-tabs',n-1)
+ const e=data.episodes[n-1],g=data.guide[n-1]
+ write('chapter-lines','Episode '+n2(n)+'   /   L'+range(e.lines))
+ write('chapter-title',e.title)
+ write('chapter-text',g.text);write('chapter-choice',g.choice)
+ chips(g.cues,$('chapter-refs'))
+ const box=$('intervals')
+ box.replaceChildren()
+ for(const w of e.windows){
+  const b=tap(box,'',()=>{
+   clear();$('episode').value=String(n)
+   windowPick=w;chapter(n);filter()
+   viewIndex()
+  },'interval'+(windowPick===w?' current':''))
+  b.append(node('span','L'+range(w.lines),'number'),node('span',tabName(w)))
+ }
+ write('all-notes','All episode '+n+' findings  ↓')
+}
+function viewIndex(){
+ // Clear a previous note permalink without requesting any resource.
+ if(wanted()!=='index')location.hash='index'
+ else $('index').scrollIntoView()
+}
+$('all-notes').onclick=()=>{
+ clear();$('episode').value=String(episode)
+ chapter(episode);filter();viewIndex()
+}
+for(const e of data.episodes){
+ const n=e.episode
+ tap($('episode-tabs'),n2(n),()=>chapter(n)).setAttribute('aria-label','Episode '+n)
+ $('episode').add(new Option('Episode '+n,n))
+}
+for(const [id,values] of [['subject',data.cues.map(c=>c.topic)],['object',data.cues.flatMap(c=>c.objects)]])
+ for(const s of [...new Set(values)].sort())$(id).add(new Option(id==='object'?s.replaceAll('-',' '):s,s))
+function clear(){
+ for(const id of ['search','episode','subject','object','line'])$(id).value=''
+ windowPick=null;mode=0;focusId=''
+ active('mode',mode)
+}
+/*MATCH_LAYOUT*/
+// The selected file is read in the current tab and discarded on exit.
+const pairing=(()=>{
+ const dialog=$('reader'),chooser=$('pair-file'),field=$('private-lines'),actions=$('private-actions')
+ let local=null,serial=0,study=null,padding=0,status=''
+ function renderText(){
+  const loaded=!!local
+  $('reader-status').hidden=!loaded
+  $('pair-privacy').hidden=loaded
+  $('drop-text').hidden=!loaded
+  $('pair-pick').hidden=loaded
+  write('pair-state',status)
+  field.replaceChildren()
+  actions.replaceChildren()
+  field.hidden=true
+  if(!loaded||!study)return
+  const ep=data.episodes[study.episode-1],[first,last]=ep.lines
+  const selected=i=>study.lines.some(([a,b])=>i>=a&&i<=b)
+  const numbers=new Set()
+  for(const [a,b] of study.lines)for(let i=Math.max(first,a-padding);i<=Math.min(last,b+padding);i++)numbers.add(i)
+  const entries=[...numbers].sort((x,y)=>x-y)
+  const sensitive=ep.windows.some(w=>guarded(w)&&entries.some(i=>i>=w.lines[0]&&i<=w.lines[1]))
+    ||data.context.some(n=>n.spoiler&&n.lines.some(i=>numbers.has(i)))
+  if(sensitive&&!$('spoiler').checked){
+   tap(actions,'Show plot-sensitive notes and text',()=>{
+    $('spoiler').checked=true;visibility();renderText()
+   },'chip')
+   return
+  }
+  tap(actions,padding?'Cited lines only':'Include two lines on each side',()=>{
+   padding=padding?0:2
+   renderText()
+   actions.querySelector('button').focus({preventScroll:true})
+  },'chip visual').setAttribute('aria-pressed',String(!!padding))
+  let previous=0
+  for(const n of entries){
+   if(previous&&previous+1!==n)field.append(node('small','…'))
+   const row=node('div','',selected(n)?'hit':'')
+   row.dataset.n=n
+   row.append(node('i',String(n)),node('span',local[n-1]))
+   field.append(row)
+   previous=n
+  }
+  field.hidden=false
+  field.scrollTop=0
+ }
+ function forget(){
+  ++serial
+  local=null;chooser.value='';status=''
+  renderText()
+ }
+ $('drop-text').onclick=()=>{
+  forget()
+  $('pair-pick').focus()
+ }
+ $('forget-local').onclick=()=>{
+  forget()
+  $('line').focus()
+ }
+ $('pair-pick').onclick=()=>chooser.click()
+ chooser.onchange=async()=>{
+  const file=chooser.files[0]
+  chooser.value=''
+  if(!file||!study)return
+  const ticket=++serial
+  const mismatch='This file does not match the episode index. Choose an eight-episode text with the same headings and line numbers.'
+  status='Checking the file on this device…'
+  renderText()
+  try{
+   if(file.size>2097152)throw Error(mismatch)
+   const bytes=await file.arrayBuffer()
+   if(ticket!==serial||!study)return
+   const rows=new TextDecoder('utf-8',{fatal:true}).decode(bytes).replace(/\r?\n$/,'').split(/\r?\n/)
+   if(!matchesLayout(rows,data.episodes,data.source.lines,data.terms,data.hits))throw Error(mismatch)
+   local=rows
+   status='Line layout matched · 4,713 lines in this tab only'
+  }catch(error){
+   if(ticket!==serial)return
+   status=error.message===mismatch?mismatch:'Could not read that file. Try the original .txt file again.'
+  }
+  renderText()
+ }
+ $('pair-close').onclick=()=>dialog.close()
+ dialog.addEventListener('close',()=>{
+  if(dialog.open)return
+  ++serial;study=null;padding=0
+  if(!local)status=''
+  renderText()
+  $('pair-frame').removeAttribute('src')
+ })
+ window.addEventListener('pagehide',()=>{
+  if(dialog.open)dialog.close()
+  forget()
+ })
+ function open(c){
+  study=c;padding=0
+  if(!local)status=''
+  const views=data.areas.filter(a=>a.cues.includes(c.id))
+  write('pair-title','Episode '+n2(c.episode)+'   /   '+(c.id||'Local line'))
+  write('reader-prelude',c.lines.map(p=>'L'+range(p)).join(' · '))
+  write('pair-name',c.topic)
+  write('pair-note',c.observation)
+  write('pair-decision',c.decision||'')
+  write('pair-limit',c.limit||'')
+  $('pair-decision').hidden=!c.decision
+  $('pair-limit').hidden=!c.limit
+  $('pair-visual').hidden=!views.length
+  dialog.classList.toggle('solo',!views.length)
+  const pick=$('pair-choice')
+  pick.replaceChildren()
+  function select(i){
+   const a=views[i]
+   active('pair-choice',i)
+   $('pair-frame').alt='Browser study · '+a.title
+   place('pair-frame',data.images[a.view])
+   write('pair-caption','Browser render  /  '+data.names[a.view])
+   write('pair-evidence',a.known)
+   write('pair-unknown',a.gap)
+   $('pair-visit').onclick=()=>{
+    dialog.close()
+    go('view-'+a.id)
+   }
+  }
+  views.forEach((a,i)=>tap(pick,a.title,()=>select(i)))
+  if(views.length)select(0)
+  renderText()
+  dialog.showModal()
+  dialog.scrollTop=0
+ }
+ function atLine(k,w){
+  const ep=data.episodes.find(e=>e.windows.includes(w))
+  const context=data.context.find(n=>n.lines.includes(k))
+  const notes=data.cues.filter(n=>!hidden(n)&&n.lines.some(([a,b])=>a<=k&&k<=b))
+  if(notes.length===1&&notes[0].lines.length===1&&notes[0].lines[0][0]===k&&notes[0].lines[0][1]===k)return open(notes[0])
+  const show=$('spoiler').checked||(!guarded(w)&&!context?.spoiler)
+  open({episode:ep.episode,topic:tabName(w),lines:[[k,k]],
+   observation:show?(context?.note||w.assessment):'This line is in a plot-sensitive passage.',
+   decision:notes.length?'See the indexed findings under this line for their full ranges.':''})
+ }
+ return {open,atLine}
+})()
+function askReveal(n){
+ const b=node('div','','record lock')
+ b.append(node('h3',n),node('p','This note covers plot developments. Its line numbers are safe to inspect.'))
+ tap(b,'Show plot-sensitive notes',()=>{$('spoiler').checked=true;visibility()},'pill')
+ return b
+}
+function card(c){
+ if(hidden(c))return askReveal('E'+c.episode+' · L'+c.lines.map(range).join(', '))
+ const art=node('article','','record')
+ art.id=c.id
+ const heading=node('div','','row'),h=node('h3'),link=node('a',c.id+'  ↗')
+ link.href='#'+c.id;h.append(link)
+ heading.append(h,node('span','E'+c.episode+' · '+c.lines.map(p=>'L'+range(p)).join(', '),'status'))
+ art.append(heading,node('small',c.topic+'  /  '+c.objects.join(' · ')))
+ art.append(node('p',c.observation))
+ for(const [name,part,style]of [['Design',c.decision,'choice'],['Limit',c.limit,'limit']]){
+  const p=node('p','',style)
+  p.append(node('i',name+'  '),document.createTextNode(part))
+  art.append(p)
+ }
+ art.append(node('small',c.status+' · '+c.confidence+' confidence'))
+ if(c.compare.length){const refs=node('div','','chips');chips(c.compare,refs);art.append(refs)}
+ art.append(node('p',c.includeInApp?'Inspector · '+data.matches[c.id].join(' / '):'Research only'+(c.spoiler?' · Plot-sensitive note':''),'note'))
+ const foot=node('footer')
+ const related=data.areas.some(a=>a.cues.includes(c.id))
+ tap(foot,related?'Read with room views':'Inspect cited lines',()=>pairing.open(c),'chip visual')
+ art.append(foot)
+ return art
+}
+function contextFor(message,w,line){
+ const within=i=>line?line===i:i>=w.lines[0]&&i<=w.lines[1]
+ const notes=data.context.filter(n=>n.lines.some(within))
+ if(!notes.length)return false
+ const detail=node('details')
+ detail.id='context'
+ detail.open=!!line
+ detail.append(node('summary',line?'Why this line was set aside':'Other clues in this passage'))
+ const safe=$('spoiler').checked
+ const shown=notes.filter(n=>safe||!guarded(w)&&!n.spoiler)
+ for(const n of shown){
+  const group=node('div')
+  const label=n.lines.filter(within).map(i=>'L'+i).join(', ')
+  group.append(node('small',n.category+'   /   '+label),node('p',n.note))
+  detail.append(group)
+ }
+ if(notes.length>shown.length){
+  detail.append(node('p','Some context is plot-sensitive.','note'))
+  tap(detail,'Show plot-sensitive notes',()=>{$('spoiler').checked=true;visibility()},'chip')
+ }
+ message.append(detail)
+ return true
+}
+function filter(){
+ const e=$('episode').value,topic=$('subject').value,object=$('object').value
+ const q=$('search').value.trim().toLowerCase(),k=Number($('line').value)
+ const exact=$('line').value!==''
+ const finder=data.episodes.flatMap(e=>e.windows)
+ const w=exact?finder.find(w=>Number.isInteger(k)&&w.lines[0]<=k&&w.lines[1]>=k):windowPick
+ let setAside=false
+ const message=$('window')
+ message.hidden=!w&&!exact;message.replaceChildren()
+ if(w){
+  const h=node('h3',tabName(w))
+  message.append(node('small','L'+range(w.lines)+(exact?'   /   Reading around line '+k:'')),h)
+  if(!guarded(w)||$('spoiler').checked)message.append(node('p',w.assessment,'dim'))
+  else message.append(node('p','Enable plot-sensitive notes to read the interpretation of this passage.','note'))
+  if(exact)tap(message,'All findings in this passage',()=>{
+   clear();windowPick=w;filter()
+  },'chip')
+  else tap(message,'Clear passage',()=>{windowPick=null;chapter(episode);filter()},'chip')
+  if(exact)tap(message,'Read local line',()=>pairing.atLine(k,w),'chip visual')
+  setAside=contextFor(message,w,exact?k:0)
+ }else if(exact)message.append(node('p','Enter a whole line number from 1 to 4,713.'))
+ const list=$('records')
+ list.replaceChildren()
+ let protectedCount=0,visible=0
+ for(const c of data.cues){
+  if(focusId&&focusId!==c.id)continue
+  if(!focusId){
+   if((e&&c.episode!==+e)||(topic&&topic!==c.topic)||(object&&!c.objects.includes(object)))continue
+   if((mode===1&&!c.includeInApp)||(mode===2&&c.includeInApp))continue
+   if(exact&&(!Number.isInteger(k)||!c.lines.some(([a,b])=>a<=k&&k<=b)))continue
+   if(!exact&&windowPick&&!next(c,windowPick))continue
+   if(hidden(c)){if(!q)protectedCount++;continue}
+   if(q&&![c.id,c.topic,c.observation,c.limit,c.decision,...c.compare,...c.objects].join(' ').toLowerCase().includes(q))continue
+  }
+  if(hidden(c))protectedCount++
+  else visible++
+  list.append(card(c))
+ }
+ let s=visible+' '+(visible===1?'finding':'findings')
+ if(protectedCount)s+=' · '+protectedCount+' hidden'
+ if(focusId)s+=' · linked note'
+ else if(!visible&&!protectedCount&&exact&&setAside)s='Context only · This line adds no independent finding.'
+ else if(!visible&&!protectedCount)s+=exact?'. No indexed claim uses this exact line. Try the surrounding passage.':'. Clear a filter or try a shorter search.'
+ write('count',s)
+}
+function visibility(){
+ chapter(episode);filter()
+}
+$('spoiler').onchange=visibility
+for(const id of ['episode','subject','object','search','line']){
+ $(id).oninput=()=>{
+  focusId=''
+  if(id==='line'||id==='episode'){
+   windowPick=null
+   if(id==='line')$('episode').value=''
+   else $('line').value=''
+   chapter(+$('episode').value||episode)
+  }
+  filter()
+ }
+}
+;[...$('mode').children].forEach((b,i)=>b.onclick=()=>{focusId='';mode=i;active('mode',i);filter()})
+$('reset').onclick=()=>{clear();chapter(episode);filter()}
+function jump(){
+ const id=wanted()
+ const c=cue(id)
+ const line=/^L[1-9]\d*$/.test(id)?Number(id.slice(1)):0
+ const ep=data.episodes.find(e=>line>=e.lines[0]&&line<=e.lines[1])
+ const focus=data.areas.findIndex(a=>'view-'+a.id===id)
+ if(focus>=0){
+  openRoom(focus)
+  $('room').scrollIntoView()
+ }
+ if(ep){
+  clear();$('line').value=line;chapter(ep.episode);filter()
+  $('window').scrollIntoView({block:'center'})
+ }else if(c){
+  clear();focusId=id;chapter(c.episode);filter()
+  $('index').scrollIntoView()
+ }else if(focusId){
+  clear();chapter(episode);filter()
+ }
+ for(const link of document.querySelectorAll('nav a'))link.setAttribute('aria-current',String(link.hash===location.hash||(!!c||!!ep)&&link.hash==='#index'))
+}
+if('IntersectionObserver' in window){
+ const obs=new IntersectionObserver(entries=>{
+  for(const e of entries)if(e.isIntersecting)for(const a of document.querySelectorAll('nav a'))a.setAttribute('aria-current',String(a.hash==='#'+e.target.id))
+ },{rootMargin:'0px 0px -45% 0px'})
+ document.querySelectorAll('section.block').forEach(s=>obs.observe(s))
+}
+document.querySelectorAll('.context-samples a').forEach(a=>a.onclick=ev=>{
+ if(!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&!ev.altKey){ev.preventDefault();go(a.hash.slice(1))}
+})
+chapter(1);clear();filter();jump()
+addEventListener('hashchange',jump)
+</script></body></html>

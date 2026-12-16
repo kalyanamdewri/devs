@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {berth} from '../world/plan'
 import {cameras,placeCamera,type CameraFit} from '../visual/cameras'
 import {type Stage} from '../visual/stage'
 import type {Motion} from '../systems/journey'
@@ -9,7 +10,7 @@ import {el,input,label,level,listen,select,show,toast} from './dom'
 
 
 export const previews:CameraFit[]=[
- {id:'frontispiece',title:'Isolation chamber',pos:[-16.6,2.22,15.63],at:[-6.6,1.71,11.19],fov:50,refs:['C07','VP02'],fit:'Oblique preview across the travelling capsule.',aspect:1.7,pod:14.26,visitor:true},
+ {id:'frontispiece',title:'Isolation chamber',pos:[-16.6,2.22,15.63],at:[-6.6,1.71,11.19],fov:50,refs:['C07','VP02'],fit:'Oblique preview across the travelling capsule.',aspect:1.7,pod:(berth[0]+berth[1])*.5,visitor:true},
  ...['forest','office','instrument','projection'].map(id=>cameras.find(c=>c.id===id)!)
 ]
 export function drawPreview(index:number,stage:Stage){
@@ -29,7 +30,7 @@ export function drawPreview(index:number,stage:Stage){
 }
 export interface Registry {
  study:string;views:number
- records:Record<string,{observation:string;source:string;creator?:string;timecode?:string;conflicts?:string[];status:string;confidence:string}>
+ records:Record<string,{observation:string;source:string;creator?:string;timecode?:string;conflicts?:string[];interpretation?:string;status:string;confidence:string}>
  limits?:Record<string,{note:string;indirect?:boolean}>
 }
 export class Inspector{
@@ -48,6 +49,7 @@ export class Inspector{
  private move=new T.Vector3()
  private probe=document.createElement('div')
  private annotationsOpen?:boolean
+ private selectedSource?:string
  private indexData?:Registry
  set registry(data:Registry){
   this.indexData=data
@@ -84,7 +86,7 @@ export class Inspector{
   }
  }
  hide(){show('inspection',!!el('inspection').hidden)}
- start(photo:boolean,id?:string){
+ start(photo:boolean,id?:string,source?:string){
   this.photo=photo;this.fit=undefined;this.showAvatar=this.stage.visitor.root.visible
   label('mode-name',photo?'Photo mode':'Inspector')
   show('inspection')
@@ -92,7 +94,7 @@ export class Inspector{
   this.aperture.value='0'
   this.settle=0
   for(const id of ['notes','cameras','camera-prev','camera-next'])show(id,!photo)
-  if(!photo)this.switch(Math.max(0,cameras.findIndex(c=>c.id===id)))
+  if(!photo)this.switch(Math.max(0,cameras.findIndex(c=>c.id===id)),source)
   else{
    this.facing.setFromQuaternion(this.stage.camera.quaternion)
    this.updateFov()
@@ -110,10 +112,11 @@ export class Inspector{
   this.stage.finish.neutral=input('neutral').checked=false
   show('inspection',false)
  }
- switch(index:number){
+ switch(index:number,source?:string){
+  this.selectedSource=source
   if(this.photo)return
   this.index=(index+cameras.length)%cameras.length
-  this.fit=cameras[this.index];this.camera.selectedIndex=this.index
+  this.fit={...cameras[this.index]};this.camera.selectedIndex=this.index
   const cam=this.stage.camera,shot=this.fit
   placeCamera(cam,shot,cam.aspect)
   this.facing.setFromQuaternion(cam.quaternion)
@@ -140,24 +143,82 @@ export class Inspector{
    notes.scrollTop=0
   }
   toggle.onclick=()=>expand(this.annotationsOpen=textBody.hidden===true)
-  expand(this.annotationsOpen??!matchMedia('(max-width:740px), (max-height:480px)').matches)
+  expand(!!this.selectedSource||(this.annotationsOpen??!matchMedia('(max-width:740px), (max-height:480px)').matches))
   notes.append(toggle,this.probe,textBody)
+  if(['threshold','entry','rosette','capsule','departure'].includes(shot.id)){
+   const toggle=document.createElement('button')
+   toggle.id='red-study'
+   toggle.setAttribute('aria-pressed',String(!!shot.redStudy))
+   toggle.textContent='Red lighting · DOCK15'
+   toggle.onclick=()=>{
+    shot.redStudy=!shot.redStudy
+    toggle.setAttribute('aria-pressed',String(shot.redStudy))
+    this.dirty=true
+   }
+   textBody.append(toggle)
+   line('Compare the photographed red lighting with the ordinary warm light. The cause of the change is unknown.')
+  }
+  if(['diagonal','span','traverse','suspension','landing','departure','below'].includes(shot.id)){
+   const alternate=document.createElement('button')
+   alternate.id='span-study';alternate.type='button'
+   alternate.textContent='Braced crossing · C02'
+   alternate.setAttribute('aria-pressed',String(!!shot.spanStudy))
+   alternate.onclick=()=>{
+    shot.spanStudy=!shot.spanStudy
+    alternate.setAttribute('aria-pressed',String(shot.spanStudy))
+    this.clearSample();this.dirty=true
+   }
+   textBody.append(alternate)
+   if(shot.id!=='span'&&shot.id!=='diagonal')
+    line('Inspect the structure visible in C02. The live ride stays paused.')
+  }
   if(scope?.note)line(scope.note)
   const first=source?.records[shot.refs[0]]
   if(first){
    const detail=document.createElement('details')
    const label=document.createElement('summary')
-   label.textContent=shot.refs.join('  /  ')
-   detail.append(label)
+   const picker=document.createElement('select')
+   picker.id='evidence-list'
+   picker.setAttribute('aria-label','Select an evidence record')
+   const text=document.createElement('div')
+   text.id='source-note'
+   text.setAttribute('aria-live','polite')
+   const group=(name:string)=>{
+    const g=document.createElement('optgroup')
+    g.label=name
+    return g
+   }
+   const research=group('Production and visual sources'),episodes=group('Episode notes')
    for(const id of shot.refs){
     const r=source?.records[id]
     if(!r)continue
-    line([id,r.source,r.timecode].filter(Boolean).join(' · '),'caps',detail)
-    if(r.creator)line(r.creator,'note',detail)
-    line(r.observation,'',detail)
-    line(r.status+' · '+r.confidence+' confidence','note',detail)
-    if(Array.isArray(r.conflicts))for(const gap of r.conflicts)line(gap,'note',detail)
+    const transcript=r.source==='SUB'
+    const caption=transcript?r.observation.split(' · ').slice(0,2).join(' · '):r.source
+    const parent=transcript?episodes:research
+    parent.append(new Option(id+' · '+caption,id))
    }
+   picker.append(research)
+   if(episodes.children.length)picker.append(episodes)
+   const count=episodes.children.length
+   label.textContent='Sources · '+picker.length+(count?' / '+count+(count===1?' episode note':' episode notes'):'')
+   detail.append(label,picker,text)
+   if(this.selectedSource&&shot.refs.includes(this.selectedSource)){
+    detail.open=true
+    picker.value=this.selectedSource
+   }
+   const read=()=>{
+    text.replaceChildren()
+    const id=picker.value,r=source?.records[id]
+    if(!r)return
+    line([id,r.source==='SUB'?'Episode notes':r.source,r.timecode].filter(Boolean).join(' · '),'caps',text)
+    if(r.creator)line(r.creator,'note',text)
+    line(r.observation,'',text)
+    line(r.status+' · '+r.confidence+' confidence'+(r.source==='SUB'?' in the text':''),'note',text)
+    if(r.interpretation)line('In the model · '+r.interpretation,'',text)
+    if(Array.isArray(r.conflicts))for(const gap of r.conflicts)line(gap,'note',text)
+   }
+   picker.onchange=()=>{this.selectedSource=picker.value;read()}
+   read()
    textBody.appendChild(detail)
   }else{
    line(shot.refs.join('  /  '),'caps')

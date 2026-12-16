@@ -1,5 +1,6 @@
 // Start npm run dev on 5178 first. Requires FFmpeg with libvpx-vp9.
 // PREFIX=review node scripts/projection-check.mjs
+import {devOrigin} from './ports.mjs'
 import {chromium} from '@playwright/test'
 import fs from 'node:fs'
 import {execFileSync} from 'node:child_process'
@@ -25,7 +26,7 @@ const cases=[['normal',320,240],['wide',1080,360],['portrait',480,720],['screen'
 // Tolerances in 8-bit digital counts. The video encodes restricted-range
 // YUV. Quantization can be amplified by the slope of the display curve.
 const tolerance={edgePixels:1,decodedPeak:3,displayPeak:6,displayMean:2.5}
-const issues=[],rows=[],origin='http://127.0.0.1:5178'
+const issues=[],rows=[],origin=devOrigin
 const ffmpeg=args=>execFileSync('ffmpeg',args,{encoding:'utf8'})
 const encoders=ffmpeg(['-hide_banner','-encoders'])
 if(!encoders.includes('libvpx-vp9'))throw Error('This test requires FFmpeg with libvpx-vp9.')

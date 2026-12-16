@@ -1,0 +1,715 @@
+{
+  "source": "BENCH",
+  "originalPixels": [
+    1600,
+    900
+  ],
+  "frame": [
+    0,
+    50,
+    1600,
+    800
+  ],
+  "method": "Centred pinhole. Picks in original file coordinates. Opening corners, left jamb midpoint, near metal top corners and two approximate cushion shoulders.",
+  "picks": [
+    [
+      615,
+      87
+    ],
+    [
+      811,
+      85
+    ],
+    [
+      810,
+      295
+    ],
+    [
+      1025,
+      509
+    ],
+    [
+      1027,
+      192
+    ],
+    [
+      1004,
+      748
+    ],
+    [
+      1371,
+      774
+    ],
+    [
+      1017,
+      687
+    ],
+    [
+      1353,
+      700
+    ]
+  ],
+  "seamVector": [
+    73,
+    -103
+  ],
+  "farCushionY": 562,
+  "measuredNearBaseCenterPx": 1187.5,
+  "measuredNearBaseWidthPx": 367.0,
+  "bottomEdgeY": [
+    816,
+    839
+  ],
+  "originalSolve": {
+    "localEye": [
+      0.83408,
+      1.38852,
+      12.83
+    ],
+    "yawPitchFov": [
+      -2.32327,
+      -2.74781,
+      13.05999
+    ],
+    "baseHeight": 0.083,
+    "bottomEdgeY": [
+      787.5,
+      789.73
+    ],
+    "projectedRisePx": 37.18,
+    "u": -0.25,
+    "nearDistance": 5.153,
+    "wallDistance": 12.83,
+    "projected": [
+      [
+        612.47,
+        89.49
+      ],
+      [
+        816.78,
+        89.03
+      ],
+      [
+        816.73,
+        294.15
+      ],
+      [
+        1020.81,
+        498.65
+      ],
+      [
+        1021.75,
+        191.52
+      ],
+      [
+        263.36,
+        750.4
+      ],
+      [
+        641.8,
+        752.47
+      ],
+      [
+        277.3,
+        702.36
+      ],
+      [
+        627.28,
+        704.08
+      ]
+    ],
+    "apertureRmsPx": 7.22,
+    "projectedBaseWidthPx": 378.44,
+    "projectedBaseCenterPx": 452.58,
+    "baseCenterErrorPx": -734.92,
+    "pos": [
+      3.025,
+      1.3885,
+      8.1659
+    ],
+    "at": [
+      -4.9592,
+      1.005,
+      8.4899
+    ],
+    "fov": 13.06,
+    "aspect": 2
+  },
+  "seatline": {
+    "localEye": [
+      0.8341,
+      1.3886,
+      12.83
+    ],
+    "yawPitchFov": [
+      -2.32308,
+      -2.7484,
+      13.0601
+    ],
+    "baseHeight": 0.132,
+    "bottomEdgeY": [
+      820.54,
+      822.91
+    ],
+    "projectedRisePx": 59.09,
+    "u": -0.25,
+    "nearDistance": 5.153,
+    "wallDistance": 12.83,
+    "projected": [
+      [
+        612.45,
+        89.47
+      ],
+      [
+        816.76,
+        89.01
+      ],
+      [
+        816.71,
+        294.14
+      ],
+      [
+        1020.79,
+        498.63
+      ],
+      [
+        1021.73,
+        191.51
+      ],
+      [
+        263.43,
+        761.57
+      ],
+      [
+        641.81,
+        763.69
+      ],
+      [
+        277.29,
+        702.36
+      ],
+      [
+        627.26,
+        704.07
+      ]
+    ],
+    "apertureRmsPx": 7.22,
+    "projectedBaseWidthPx": 378.38,
+    "projectedBaseCenterPx": 452.62,
+    "baseCenterErrorPx": -734.88,
+    "pos": [
+      3.025,
+      1.3886,
+      8.1659
+    ],
+    "at": [
+      -4.9592,
+      1.005,
+      8.4898
+    ],
+    "fov": 13.0601,
+    "aspect": 2
+  },
+  "priorSection": {
+    "localEye": [
+      0.8341,
+      1.3886,
+      12.83
+    ],
+    "yawPitchFov": [
+      -2.32308,
+      -2.7484,
+      13.0601
+    ],
+    "baseHeight": 0.083,
+    "bottomEdgeY": [
+      787.49,
+      789.72
+    ],
+    "projectedRisePx": 37.18,
+    "u": -0.25,
+    "nearDistance": 5.153,
+    "wallDistance": 12.83,
+    "projected": [
+      [
+        612.45,
+        89.47
+      ],
+      [
+        816.76,
+        89.01
+      ],
+      [
+        816.71,
+        294.14
+      ],
+      [
+        1020.79,
+        498.63
+      ],
+      [
+        1021.73,
+        191.51
+      ],
+      [
+        263.35,
+        750.39
+      ],
+      [
+        641.78,
+        752.46
+      ],
+      [
+        277.29,
+        702.36
+      ],
+      [
+        627.26,
+        704.07
+      ]
+    ],
+    "apertureRmsPx": 7.22,
+    "projectedBaseWidthPx": 378.44,
+    "projectedBaseCenterPx": 452.56,
+    "baseCenterErrorPx": -734.94,
+    "pos": [
+      3.025,
+      1.3886,
+      8.1659
+    ],
+    "at": [
+      -4.9592,
+      1.005,
+      8.4898
+    ],
+    "fov": 13.0601,
+    "aspect": 2
+  },
+  "lateralFit": {
+    "localEye": [
+      3.38689,
+      1.44401,
+      14.36974
+    ],
+    "yawPitchFov": [
+      -12.06326,
+      -2.60758,
+      11.27952
+    ],
+    "baseHeight": 0.132,
+    "bottomEdgeY": [
+      807.41,
+      817.79
+    ],
+    "projectedRisePx": 57.34,
+    "u": 2.3176,
+    "nearDistance": 5.153,
+    "wallDistance": 14.3697,
+    "projected": [
+      [
+        615.0,
+        87.1
+      ],
+      [
+        815.99,
+        85.19
+      ],
+      [
+        815.95,
+        292.89
+      ],
+      [
+        1020.29,
+        502.15
+      ],
+      [
+        1021.06,
+        188.34
+      ],
+      [
+        1002.34,
+        750.61
+      ],
+      [
+        1370.0,
+        759.91
+      ],
+      [
+        1016.16,
+        693.83
+      ],
+      [
+        1356.17,
+        701.42
+      ]
+    ],
+    "apertureRmsPx": 6.04,
+    "projectedBaseWidthPx": 367.67,
+    "projectedBaseCenterPx": 1186.17,
+    "baseCenterErrorPx": -1.33
+  },
+  "depths": [
+    {
+      "localEye": [
+        3.314,
+        1.43276,
+        11.44359
+      ],
+      "yawPitchFov": [
+        -14.66275,
+        -3.08516,
+        13.75373
+      ],
+      "baseHeight": 0.132,
+      "bottomEdgeY": [
+        805.73,
+        820.93
+      ],
+      "projectedRisePx": 57.2,
+      "u": 2.2531,
+      "nearDistance": 3.916,
+      "wallDistance": 11.4436,
+      "projected": [
+        [
+          613.47,
+          87.2
+        ],
+        [
+          815.06,
+          84.23
+        ],
+        [
+          815.01,
+          295.94
+        ],
+        [
+          1021.71,
+          510.02
+        ],
+        [
+          1022.87,
+          188.94
+        ],
+        [
+          1002.65,
+          749.33
+        ],
+        [
+          1369.83,
+          762.94
+        ],
+        [
+          1016.4,
+          693.05
+        ],
+        [
+          1356.06,
+          704.15
+        ]
+      ],
+      "apertureRmsPx": 4.09,
+      "projectedBaseWidthPx": 367.18,
+      "projectedBaseCenterPx": 1186.24,
+      "baseCenterErrorPx": -1.26
+    },
+    {
+      "localEye": [
+        3.35266,
+        1.44072,
+        12.8307
+      ],
+      "yawPitchFov": [
+        -13.30789,
+        -2.84911,
+        12.45944
+      ],
+      "baseHeight": 0.132,
+      "bottomEdgeY": [
+        806.77,
+        819.36
+      ],
+      "projectedRisePx": 57.25,
+      "u": 2.2866,
+      "nearDistance": 4.5,
+      "wallDistance": 12.8307,
+      "projected": [
+        [
+          614.19,
+          87.08
+        ],
+        [
+          815.56,
+          84.71
+        ],
+        [
+          815.51,
+          294.32
+        ],
+        [
+          1021.01,
+          505.86
+        ],
+        [
+          1021.96,
+          188.63
+        ],
+        [
+          1002.54,
+          750.17
+        ],
+        [
+          1369.86,
+          761.45
+        ],
+        [
+          1016.32,
+          693.64
+        ],
+        [
+          1356.06,
+          702.84
+        ]
+      ],
+      "apertureRmsPx": 4.79,
+      "projectedBaseWidthPx": 367.32,
+      "projectedBaseCenterPx": 1186.2,
+      "baseCenterErrorPx": -1.3
+    },
+    {
+      "localEye": [
+        3.42067,
+        1.44293,
+        16.35727
+      ],
+      "yawPitchFov": [
+        -10.75365,
+        -2.33191,
+        10.04613
+      ],
+      "baseHeight": 0.132,
+      "bottomEdgeY": [
+        807.72,
+        815.98
+      ],
+      "projectedRisePx": 57.46,
+      "u": 2.3496,
+      "nearDistance": 6.0,
+      "wallDistance": 16.3573,
+      "projected": [
+        [
+          615.94,
+          87.24
+        ],
+        [
+          816.41,
+          85.74
+        ],
+        [
+          816.38,
+          291.5
+        ],
+        [
+          1019.48,
+          498.47
+        ],
+        [
+          1020.09,
+          188.07
+        ],
+        [
+          1002.03,
+          750.69
+        ],
+        [
+          1370.28,
+          758.09
+        ],
+        [
+          1015.9,
+          693.63
+        ],
+        [
+          1356.4,
+          699.66
+        ]
+      ],
+      "apertureRmsPx": 7.59,
+      "projectedBaseWidthPx": 368.25,
+      "projectedBaseCenterPx": 1186.15,
+      "baseCenterErrorPx": -1.35
+    }
+  ],
+  "placementTests": [
+    {
+      "wall": "west",
+      "centerXZ": [
+        -6.56,
+        6.6824
+      ],
+      "conflicts": [
+        "DESK-R3",
+        "STOOL-DESK-R3"
+      ]
+    },
+    {
+      "wall": "west",
+      "centerXZ": [
+        -6.56,
+        -6.8176
+      ],
+      "conflicts": [
+        "DESK-L4",
+        "STOOL-DESK-L4"
+      ]
+    },
+    {
+      "wall": "east",
+      "centerXZ": [
+        6.56,
+        -6.6824
+      ],
+      "conflicts": []
+    },
+    {
+      "wall": "east",
+      "centerXZ": [
+        6.56,
+        6.8176
+      ],
+      "conflicts": [
+        "SCANNER"
+      ]
+    },
+    {
+      "wall": "north",
+      "centerXZ": [
+        -6.6824,
+        -6.56
+      ],
+      "conflicts": [
+        "DESK-L3",
+        "STOOL-DESK-L3",
+        "DESK-L4",
+        "STOOL-DESK-L4"
+      ]
+    },
+    {
+      "wall": "north",
+      "centerXZ": [
+        6.8176,
+        -6.56
+      ],
+      "conflicts": [
+        "SOFA-R"
+      ]
+    },
+    {
+      "wall": "south",
+      "centerXZ": [
+        6.6824,
+        6.56
+      ],
+      "conflicts": [
+        "SCANNER"
+      ]
+    },
+    {
+      "wall": "south",
+      "centerXZ": [
+        -6.8176,
+        6.56
+      ],
+      "conflicts": [
+        "DESK-R2",
+        "STOOL-DESK-R2",
+        "DESK-R3",
+        "STOOL-DESK-R3"
+      ]
+    }
+  ],
+  "nearWallTests": [
+    {
+      "wall": "west",
+      "centerXZ": [
+        -7.797,
+        6.7469
+      ],
+      "conflicts": [
+        "DESK-R3",
+        "STOOL-DESK-R3"
+      ]
+    },
+    {
+      "wall": "west",
+      "centerXZ": [
+        -7.797,
+        -6.7531
+      ],
+      "conflicts": [
+        "DESK-L4",
+        "STOOL-DESK-L4"
+      ]
+    },
+    {
+      "wall": "east",
+      "centerXZ": [
+        7.797,
+        -6.7469
+      ],
+      "conflicts": []
+    },
+    {
+      "wall": "east",
+      "centerXZ": [
+        7.797,
+        6.7531
+      ],
+      "conflicts": [
+        "SCANNER"
+      ]
+    },
+    {
+      "wall": "north",
+      "centerXZ": [
+        -6.7469,
+        -7.797
+      ],
+      "conflicts": [
+        "DESK-L4",
+        "STOOL-DESK-L4"
+      ]
+    },
+    {
+      "wall": "north",
+      "centerXZ": [
+        6.7531,
+        -7.797
+      ],
+      "conflicts": [
+        "SCREEN",
+        "SOFA-R"
+      ]
+    },
+    {
+      "wall": "south",
+      "centerXZ": [
+        6.7469,
+        7.797
+      ],
+      "conflicts": [
+        "SCANNER"
+      ]
+    },
+    {
+      "wall": "south",
+      "centerXZ": [
+        -6.7531,
+        7.797
+      ],
+      "conflicts": [
+        "DESK-R3",
+        "STOOL-DESK-R3"
+      ]
+    }
+  ]
+}

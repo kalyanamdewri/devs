@@ -10,16 +10,16 @@
     "note": "The visitor is original. This frame checks clearance and scale inside the cabin. No photographed character is used."
   },
   "registration": {
-    "note": "The glass collar and three opening sizes follow the frontal view. Hidden machinery and access lights are authored."
+    "note": "The collar and front openings fit. The light through the next wall remains narrow. Moving the table clears both trial lenses. The closer lens would enter the parked car."
   },
   "departure": {
-    "note": "The car keeps its raked outer cheek in both directions. Signal timing and rail hardware are estimates."
+    "note": "The outer end of the car has raked cheeks, a hood and a recessed shutter. Thickness, controls and opening mechanism are estimates."
   },
   "landing": {
     "note": "The opening faces the laboratory across a continuous gap. The door track and light response are estimated."
   },
   "capsule": {
-    "note": "The framed passage is visible. The far recess and fittings are inferred from the other end of the trip."
+    "note": "The amber vent, glass and outer rim guide the view. The innermost seams appear too far apart. The return lighting and depth of the doorway are less certain."
   },
   "below": {
     "indirect": true,
@@ -32,7 +32,7 @@
     "note": "The near glass corner is west of the well. The wall openings and desk locations stay fixed between this crossing angle and the view along the tables."
   },
   "gallery": {
-    "note": "DESK22 shows six angled housings. Their spacing, function, colour and relation to the repeated silhouettes in ART14 are uncertain."
+    "note": "Six cases in DESK22 could explain the silhouettes here. Their purpose is unknown. The amber line at right is too close to be the bench. A low light and its reflection both fit."
   },
   "instrument": {
     "note": "Fabrication anchors constrain the stack. Artem describes the 4.5 m prop, eleven 15 mm discs, about 3,000 connectors and 40 illuminated panels."
@@ -48,21 +48,21 @@
     "note": "Rear sightlines use the same docking axis. The reverse lens, concealed mullions and service walls are inferred."
   },
   "workstations": {
-    "note": "The middle monitor reverses on each shared bench. The floor contacts and cable channels are estimates."
+    "note": "Four housings alternate on the near bank. A matching far bank is inferred from the miniature and a reverse view. Cable paths and furniture spacing remain estimates."
   },
   "terminal": {
     "note": "The housing follows the reference. The traces, controls, measurements and type are fictional."
   },
   "bench": {
     "indirect": true,
-    "note": "The middle of the west window is clear behind the machine in ART13. The angle is retained from the first edition."
+    "note": "The middle of the west window is clear behind the computer in ART13. The bench study now looks across the aisle into the opposite corner."
   },
   "alcove": {
-    "note": "The low red seat is visible in part. Its southwest location, length, brackets and two seating places are inferred."
+    "note": "The red seat sits in the southeast bay. Its long axis fits the small and large openings seen in BENCH. Another orientation also fits. Length, supports, two sitting places and room identity are inferred."
   },
   "scanner": {
     "indirect": true,
-    "note": "The scanning table is documented. Its corner, test object, section display and partitions are authored."
+    "note": "A set visit documents a table. The east bay and its use for sugar are inferred. Moving it toward the aisle keeps the gold visible through two openings in C08."
   },
   "pantry": {
     "indirect": true,
@@ -73,38 +73,43 @@
     "note": "A washroom is documented. Its position, size, mirror, fixtures and timed flow are interpretations."
   },
   "projection": {
-    "note": "The screen follows the reported 2:1 format. Both reels use an original scripted cradle. Grain and clarity are simulated."
+    "note": "The screen follows the reported 2:1 format. Two silhouettes constrain the apparent seating interval. Seat design, capacity, picture and grain are interpretive."
+  },
+  "rosette": {
+    "indirect": true,
+    "note": "The two rings are reconstructed from oblique views. The engraved pattern, lighting, relief and fastener positions are estimates."
+  },
+  "oblique": {
+    "note": "The standing side lens follows PROJ00. The upper and lower edges constrain the angle. Picture glow and camera distortion can mimic curvature."
   },
   "seated": {
     "indirect": true,
-    "note": "Seated sightlines and spacing are estimates. The two reels are fictional, with no prediction or episode footage."
+    "note": "The 1.18 m pitch matches the apparent separation of the two viewers in PROJ07. Eye height, chair construction, controls and live room sightlines remain estimates. All demonstration content is original."
   },
   "threshold": {
-    "indirect": true,
-    "note": "The pair of circular lamps is visible. Their tracery, door travel and simulated terminal are original."
+    "note": "Two visible glass lines inform the fitted 1.50 m spacing. The 1.94 m travel opening and 0.51 m lamp recess remain estimates. Compare the two light states. The photograph does not specify why the light changes."
   },
   "entry": {
-    "indirect": true,
-    "note": "The reversed corridor follows the cabin axis. The depth of the vestibule and off-camera lighting are inferred."
+    "note": "VIS03 constrains the alternating lights and stepped heads. The dark rectangle’s lower edge falls about 69 px above the inferred floor at 1,024 × 512. The depths remain estimates."
   },
   "bunker": {
     "note": "The final composite constrains the opening and mass. The height, roof depth, planting and grade are estimates."
   },
   "meadow": {
-    "note": "Second fit to GR02. The marker count, lower flight and depth of the clearing are inferred. Both aerial lenses use the same trees."
+    "note": "The lens at Z 118 m fits 16 building marks. A larger copy shows 25 traces and two possible overlaps. The post count, distance to the trees, far slope and shadow are estimates."
   },
   "rear": {
-    "note": "Rear bores and spine follow the exterior imagery. The construction beyond the shadow line is uncertain."
+    "note": "GR07 and GR10 show the upper slot and lower opening. The wall slope and positions fit both views approximately. The dark backs are inferred."
   },
   "flank": {
-    "note": "The angled returns are visible. The bay count, footprint, roof slope and daylight are estimates."
+    "note": "Seven fin heads and six canopy edges follow GR10. Width, ground slope, opening depths and the division of the roof remain estimates."
   },
   "access": {
     "indirect": true,
     "note": "The reader is visible, but the text is unreadable. The interface and local clearance sequence are original."
   },
   "forest": {
-    "note": "The rings and forest floor follow visible motifs. Planting, understory species and the join to the meadow are inferred."
+    "note": "The lamp stand and starting point now sit 20 m farther from the bunker. The 74 m walk fits the clearing. No length or time is given for this segment."
   },
   "rings": {
     "note": "The reverse walk uses the same trees. Lamp supports, branch positions and ground grade are estimated."
@@ -116,7 +121,7 @@
     "note": "The reference has a steeper bank than this walkable edge. Trunk locations, the number of lit trees and brightness falloff remain uncertain."
   },
   "posts": {
-    "note": "Reflected meadow tones are approximate. The post locations and hidden faces are inferred."
+    "note": "GR06 suggests a near-overlap on the left. Three post centres inform this lens. Distances, reflections, vegetation and hidden faces remain estimates."
   },
   "clearing": {
     "indirect": true,
@@ -125,5 +130,32 @@
   "visitor": {
     "indirect": true,
     "note": "The zip front and hood reference practical clothing. Face, hair, proportions and colors belong to an original visitor."
+  },
+  "diagonal": {
+    "indirect": false,
+    "note": "Compare the four complete runs and the two vertical corners of C02. Starts with the short car. Switch to the braced span to compare the two structures."
+  },
+  "span": {
+    "indirect": false,
+    "note": "Two braced lengths meet between the same docks. Compare C02 to the short car. Membrane profile, width and fittings are inferred. The purpose and duration are unknown."
+  },
+  "crown": {
+    "indirect": true,
+    "note": "Raking check from outside the glass. The sleeve passes into a recessed return. Connections past the visible column are inferred."
+  },
+  "foot": {
+    "indirect": true,
+    "note": "Look through the lower glass corner. This checks the well and carrier rather than a known below-floor layout."
+  },
+  "phones": {
+    "indirect": true,
+    "note": "Test headband, twin ear pads, socket and slack on the R2 desk. Headphones are mentioned. Their form and exact location are original."
+  },
+  "seatline": {
+    "note": "Four cushion-edge marks outside the fit give 5.1 px RMS at 1,600 px wide. They are on the same photograph. The opposite corner and a shorter seat remain possible. One dark upright does not register."
+  },
+  "sugar": {
+    "indirect": true,
+    "note": "The dialogue motivates the sugar test. Specimen, scale, light and inlaid mount are authored. Only the presence of a scanning table is documented."
   }
 }

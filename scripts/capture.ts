@@ -1,4 +1,5 @@
 /** Capture the actual production renderer. The walking route lives in tests/e2e. */
+import {previewOrigin} from './ports.mjs'
 import {chromium} from '@playwright/test'
 import {mkdirSync,readFileSync,writeFileSync,existsSync} from 'node:fs'
 import {createHash} from 'node:crypto'
@@ -9,7 +10,7 @@ import {cameras} from '../src/visual/cameras'
 import {rendered} from '../tests/e2e/driver'
 
 const out=process.env.OUT??'output/playwright/views'
-const base=process.env.BASE_URL??'http://127.0.0.1:4178/'
+const base=process.env.BASE_URL??previewOrigin+'/'
 const maxWidth=Number(process.env.W??1440)
 const params=process.argv.slice(2)
 const chosen=params.length?cameras.filter(a=>params.includes(a.id)):cameras
@@ -22,7 +23,6 @@ if(prior&&(!signature||prior.signature!==signature))throw Error('Run a full capt
 const prev:Record<string,unknown>=prior?.views??{}
 mkdirSync(out,{recursive:true})
 const browser=await chromium.launch(launchOptions)
-const date=new Date().toISOString()
 try{
  const page=await browser.newPage({deviceScaleFactor:1})
  const errors:string[]=[]
@@ -33,7 +33,7 @@ try{
  for(const shot of chosen){
   const width=Math.min(maxWidth,Math.round(1600*shot.aspect))
   const height=Math.round(width/shot.aspect)
-  const time=shot.id==='seated'?13.91:shot.id==='projection'?6.47:0
+  const time=shot.id==='seated'?13.91:shot.id==='projection'?6.47:shot.id==='oblique'?8.75:0
   const url=new URL(base)
   url.search=new URLSearchParams({shot:shot.id,time:String(time),preset:'High',exposure:'1.03'}).toString()
   // Go blank before resizing. Do not allocate the next frame's image in the old scene.
@@ -49,7 +49,7 @@ try{
   prev[shot.id]={...shot,width,height,buffer:d.buffer,time,quality:'High',exposure:1.03,simulation:d.seconds,frame:d.timeline.frame,
    image:file,sha256:digest(bytes),bytes:bytes.length,calls:d.render.calls,triangles:d.render.triangles,startup:d.startup}
   const sorted=Object.fromEntries(cameras.flatMap(c=>prev[c.id]?[[c.id,prev[c.id]]]:[]))
-  const result={date,signature,browser:'Chromium '+browser.version(),renderer,pixelRatio:1,
+  const result={signature,browser:'Chromium '+browser.version(),renderer,pixelRatio:1,
    method:'Static camera on the shipped WebGL renderer. Animation is held at simulation time 0. No UI or external images.',views:sorted}
   writeFileSync(manifest,JSON.stringify(result,null,2)+'\n')
   console.log(shot.id,width+' × '+height,'frame',d.timeline.frame,d.render.calls+' draws',d.render.triangles+' triangles')

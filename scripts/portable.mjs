@@ -105,11 +105,11 @@ html=once(html,caption,caption+'\n    '+disclosures)
 html=once(html,bootstrap[0],inline)
 assert.doesNotMatch(html,/<(?:script|img|link)\b[^>]*\b(?:src|href)="(?!data:)/i)
 const bytes=Buffer.from(html)
-const path='release/devs-v2-play.html'
+const path='release/devs-v3-play.html'
 mkdirSync('release',{recursive:true})
 writeFileSync(path,bytes)
 const manifest={path,sha256:digest(bytes),bytes:bytes.length,staticBuild:signature,
  note:'Separate single-file bundle from the same checkout. Static timings cover the HTTP build.',
  includes:files.filter(f=>!f.path.startsWith('assets/')||f.type==='font/woff2').filter(f=>f.path!=='index.html').map(f=>({path:f.path,sha256:f.sha256}))}
-writeFileSync('release/devs-v2-play.json',JSON.stringify(manifest,null,2)+'\n')
+writeFileSync('release/devs-v3-play.json',JSON.stringify(manifest,null,2)+'\n')
 console.log(path,(bytes.length/MiB).toFixed(2)+' MiB',manifest.sha256)

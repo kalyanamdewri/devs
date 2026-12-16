@@ -171,8 +171,8 @@ export function validatePublic(files){
  assert.deepEqual(ledger.limits,read('research/view-limits.json'),'Camera scope notes')
  // Rebuild the data-only portion of the evidence ledger. File paths and
  // source media are deliberately excluded by the public record projection.
- const records=Object.fromEntries(shots.map(({id,observation,sourceId,status,confidence,creator,timecode,conflicts})=>
-  [id,{observation,source:sourceId,status,confidence,creator,timecode,conflicts}]))
+ const records=Object.fromEntries(shots.map(({id,observation,sourceId,status,confidence,creator,timecode,conflicts,interpretation})=>
+  [id,{observation,source:sourceId,status,confidence,creator,timecode,conflicts,interpretation}]))
  assert.deepEqual(ledger.records,JSON.parse(JSON.stringify(records)),'Public evidence records differ')
  assert.deepEqual(Object.keys(ledger).sort(),['limits','records','study','views'])
  const restricted=new Set(shots.map(s=>s.sha256).filter(Boolean))

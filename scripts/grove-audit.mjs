@@ -2,6 +2,7 @@
 // deterministic planting, surface and sightline checks from GPU rendering.
 import * as T from 'three'
 import {createHash} from 'node:crypto'
+import {fileURLToPath} from 'node:url'
 import {mkdirSync,writeFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 import {buildGrove} from '../src/world/grove.ts'
@@ -41,6 +42,140 @@ function inventory(root) {
   return {meshes,triangles,geometryBytes,textureBytes,sha256:hash.digest('hex')}
 }
 
+// Cast to actual instances in world space. Conservatively count foliage
+// cards as opaque even at their transparent corners. Other gold posts can
+// also mask the lower part of a shaft. A half-metre stop excludes its own
+// volume. This checks geometry only and does not simulate wind or shading.
+export function meadowClearance(root) {
+  const shot=cameras.find(c=>c.id==='meadow')
+  const eye=new T.Vector3(...shot.pos)
+  const blockers=[]
+  const pillars=root.getObjectByName('GROVE/MEADOW/PILLARS')
+  root.traverseVisible(o=>{
+    if(o.isMesh&&(o===pillars||/^GROVE\/(CROWN|TRUNKS|HALO)\//.test(o.name)))blockers.push(o)
+  })
+  const camera=new T.PerspectiveCamera(shot.fov,shot.aspect,.036,370)
+  camera.position.copy(eye)
+  camera.lookAt(...shot.at)
+  camera.updateMatrixWorld()
+  const ray=new T.Raycaster()
+  function blocked(goal) {
+    const screen=goal.clone().project(camera)
+    assert.ok(Math.max(Math.abs(screen.x),Math.abs(screen.y),Math.abs(screen.z))<1,'target outside meadow frame')
+    ray.far=eye.distanceTo(goal)-.5
+    ray.set(eye,goal.clone().sub(eye).normalize())
+    return ray.intersectObjects(blockers,false).length>0
+  }
+  const matrix=new T.Matrix4(),target=new T.Vector3()
+  const p=plan.path.posts
+  const tips=[],lower=[],facade=[]
+  for(let i=0;i<pillars.count;i++){
+    pillars.getMatrixAt(i,matrix)
+    target.setFromMatrixPosition(matrix).applyMatrix4(pillars.matrixWorld)
+    target.y+=(p.height+p.burial)/2
+    if(blocked(target))tips.push(i+1)
+    target.y+=.25-p.height
+    if(blocked(target))lower.push(i+1)
+  }
+  // Seven columns by six rows spanning the main front elevation. Index
+  // from 1, running from left to right and then from base to roof.
+  for(let i=0;i<42;i++){
+    target.set((i%7-3)*6.6,1+Math.floor(i/7)*4,plan.bunker.face)
+    if(blocked(target))facade.push(i+1)
+  }
+  return {eye:shot.pos,postCount:pillars.count,facadeCount:42,blocked:{tips,lower,facade}}
+}
+
+// Count rays to each post through the grove. This second test accounts
+// for transparent cutouts at full resolution. Exclude neighbouring posts,
+// emitter spill and grass to isolate the effect of the canopy and trunks.
+export function shaftCoverage(root) {
+  const p=plan.path.posts, pillars=root.getObjectByName('GROVE/MEADOW/PILLARS')
+  const matrix=new T.Matrix4(), targets=[]
+  for(let i=0;i<pillars.count;i++){
+    pillars.getMatrixAt(i,matrix)
+    const foot=new T.Vector3().setFromMatrixPosition(matrix).applyMatrix4(pillars.matrixWorld)
+    foot.y+=(p.burial-p.height)*.5
+    targets.push(foot)
+  }
+  const frames=['meadow','bunker'].map(id=>cameras.find(c=>c.id===id))
+  // Build the small set of world-space objects intersecting the ray volume
+  // only once. All potential sample locations lie inside this envelope.
+  const volume=new T.Box3().setFromPoints(targets)
+  volume.max.y+=p.height
+  volume.expandByScalar(p.width)
+  for(const frame of frames)volume.expandByPoint(new T.Vector3(...frame.pos))
+  const {blockers,opaque}=landscapeOccluders(root,volume)
+  const ray=new T.Raycaster(), target=new T.Vector3()
+  const offsets=[-.128,-.064,0,.064,.128], levels=21, above=.15
+  const perPost=levels*offsets.length
+  const results={levels,offsets,above,perPost,total:targets.length*perPost}
+  for(const frame of frames){
+    const eye=new T.Vector3(...frame.pos)
+    const right=new T.Vector3().subVectors(new T.Vector3(...frame.at),eye)
+      .cross(new T.Vector3(0,1,0)).normalize()
+    ray.ray.origin.copy(eye)
+    const clear=targets.map(foot=>{
+      // Each sample ray lies within half the shaft diagonal of the
+      // centreline segment from the eye to the middle of this post.
+      target.copy(foot)
+      target.y+=p.height*.5
+      ray.ray.direction.subVectors(target,eye).normalize()
+      const near=blockers.filter(({bounds})=>
+        ray.ray.distanceToPoint(bounds.center)<=bounds.radius+Math.hypot(p.height,p.width)*.5)
+      let count=0
+      for(let j=0;j<levels;j++)for(const dx of offsets){
+        target.copy(foot).addScaledVector(right,dx)
+        target.y+=above+(p.height-above)*(j+.5)/levels
+        ray.far=eye.distanceTo(target)-.5
+        ray.ray.direction.subVectors(target,eye).normalize()
+        const hidden=near.some(({bounds,mesh})=>ray.ray.intersectsSphere(bounds)&&
+          ray.intersectObject(mesh,false).some(opaque))
+        if(!hidden)count++
+      }
+      return count
+    })
+    results[frame.id]={eye:frame.pos,clearByPost:clear,clear:clear.reduce((a,b)=>a+b,0)}
+  }
+  return results
+}
+
+/** Enumerate transformed, opaque planting within a world-space extent.
+ * Used both for individual post tests and for the field outside them. */
+export function landscapeOccluders(root,volume){
+  const matrix=new T.Matrix4()
+  const blockers=[]
+  root.traverseVisible(batch=>{
+    if(!batch.isInstancedMesh||!/^GROVE\/(CROWN|TRUNKS|HALO)\//.test(batch.name))return
+    if(batch.name==='GROVE/HALO/SPILL')return
+    const {geometry,material}=batch
+    if(!geometry.boundingSphere)geometry.computeBoundingSphere()
+    if(material.map?.matrixAutoUpdate)material.map.updateMatrix()
+    for(let i=0;i<batch.count;i++){
+      batch.getMatrixAt(i,matrix)
+      matrix.premultiply(batch.matrixWorld)
+      const bounds=geometry.boundingSphere.clone().applyMatrix4(matrix)
+      if(!volume.intersectsSphere(bounds))continue
+      const mesh=new T.Mesh(geometry,material)
+      mesh.name=batch.name
+      mesh.matrixAutoUpdate=false
+      mesh.matrixWorld.copy(matrix)
+      blockers.push({bounds,mesh})
+    }
+  })
+  function opaque(hit){
+    const {alphaTest,map}=hit.object.material
+    if(!alphaTest||!map||!hit.uv)return true
+    const {width,height,data}=map.image
+    assert.equal(data.length,width*height*4)
+    const uv=map.transformUv(hit.uv.clone())
+    const x=T.MathUtils.clamp(Math.floor(uv.x*width),0,width-1)
+    const y=T.MathUtils.clamp(Math.floor(uv.y*height),0,height-1)
+    return data[(y*width+x)*4+3]>255*alphaTest
+  }
+  return {blockers,opaque}
+}
+
 function inspect(site){
   const {root,obstacles,setLow}=site
   const high=inventory(root)
@@ -63,7 +198,7 @@ function inspect(site){
     return ray.intersectObject(ground,false)[0]?.point.y
   }
   const heights=[]
-  for(let i=0;i<160;i++)for(let j=-4;j<=4;j++)heights.push(down(1.5*j,68*i/160))
+  for(let i=0;i<160;i++)for(let j=-4;j<=4;j++)heights.push(down(1.5*j,plan.path.end*i/160))
   assert.ok(heights.every(y=>Number.isFinite(y)&&Math.abs(y)<.014))
   let cutout=0
   for(let i=0;i<12;i++)for(let j=-8;j<=8;j++){
@@ -83,8 +218,8 @@ function inspect(site){
   }
   assert.ok(separation>.5)
   assert.equal(rings.count,24)
-  assert.equal(obstacles.length,37)
-  assert.equal(root.userData.planting.clumps,7069)
+  assert.equal(obstacles.length,45)
+  assert.equal(root.userData.planting.clumps,7509)
 
   // The far terrain is deliberately coarse. These rays sample the same
   // mesh the user sees and must still find the buried end of each plant.
@@ -101,7 +236,7 @@ function inspect(site){
       batch.getMatrixAt(n,transform)
       assert.ok(transform.determinant()>0,'inverted plant '+batch.name)
       origin.setFromMatrixPosition(transform)
-      if(origin.z>0&&origin.z<103&&Math.abs(origin.x)<22)continue
+      if(origin.z>0&&origin.z<plan.path.spawn+49&&Math.abs(origin.x)<22)continue
       ray.ray.origin.set(origin.x,96,origin.z)
       const hit=ray.intersectObject(ground,false)[0]
       const burial=hit?.point.y-origin.y
@@ -109,14 +244,14 @@ function inspect(site){
       rooted++
       // Sample through the actual hit UV. Bare soil must remain free of
       // the static contact mask along the full walking strip.
-      if(Math.abs(origin.x)>100||origin.z< -135||origin.z>48||origin.z> -9&&Math.abs(origin.x)<31)continue
+      if(Math.abs(origin.x)>100||origin.z< -135||origin.z>plan.path.spawn-6||origin.z> -9&&Math.abs(origin.x)<31)continue
       const p=2*(Math.floor(hit.uv1.y*height)*width+Math.floor(hit.uv1.x*width))
       assert.ok(data[p]<176&&data[p+1]<218,'missing root shade '+batch.name+' '+n)
       shaded++
     }
   }
   assert.ok(rooted>120&&shaded>45)
-  for(let z=0;z<=68;z+=4){
+  for(let z=0;z<=plan.path.end;z+=4){
     ray.ray.origin.set(0,3,z)
     const {uv1}=ray.intersectObject(ground,false)[0]
     const p=2*(Math.floor(uv1.y*height)*width+Math.floor(uv1.x*width))
@@ -172,7 +307,13 @@ function inspect(site){
     assert.ok(!hit,'foreground branches obscure meadow '+hit?.object.name)
     meadowRays++
   }
-  return {high,low,planting:root.userData.planting,centre,separation,
+  const meadowTargets=meadowClearance(root)
+  const shafts=shaftCoverage(root)
+  const {tips,lower,facade}=meadowTargets.blocked
+  assert.ok(meadowTargets.postCount-tips.length>=21,'meadow post tops hidden')
+  assert.ok(meadowTargets.postCount-lower.length>=16,'meadow post feet hidden')
+  assert.ok(facade.length<=2,'meadow facade hidden')
+  return {high,low,planting:root.userData.planting,centre,separation,meadowTargets,shafts,
     floor:{count:heights.length,min:Math.min(...heights),max:Math.max(...heights),cutout,rooted,shaded},
     clearRays,rearRays,meadowRays}
 }
@@ -182,10 +323,12 @@ function run(){
   try{return inspect(site)}
   finally{site.dispose();disposeTree(site.root)}
 }
-const sample=run()
-assert.deepEqual(run(),sample)
-const dir='output/playwright/scratch'
-mkdirSync(dir,{recursive:true})
-const data=JSON.stringify(sample,null,2)
-writeFileSync(dir+'/grove2-geometry.json',data+'\n')
-console.log(data)
+if(process.argv[1]===fileURLToPath(import.meta.url)){
+  const sample=run()
+  assert.deepEqual(run(),sample)
+  const dir='output/playwright/scratch'
+  mkdirSync(dir,{recursive:true})
+  const data=JSON.stringify(sample,null,2)
+  writeFileSync(dir+'/grove2-geometry.json',data+'\n')
+  console.log(data)
+}

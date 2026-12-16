@@ -165,8 +165,8 @@ export const print=header+space+`
   if(chamber>.001){
    vec3 shoulder=texture2D(glare,coord).rgb;
    float rise=dot(shoulder,vec3(.24,.68,.08));
-   vec3 halo=soft*vec3(.145,.134,.054)+shoulder*vec3(.144,.113,.065);
-   float scatterEnergy=.0093*rise/(.087+rise);
+   vec3 halo=soft*vec3(.156,.139,.068)+shoulder*vec3(.193,.133,.067);
+   float scatterEnergy=.0137*rise/(.075+rise);
    float returnLight=.0024+.0016*smoothstep(4.2,24.,z);
    vec3 veil=vec3(.98,.67,.30)*(scatterEnergy+returnLight)*(1.-smoothstep(.064,.65,power));
    graded+=chamber*(halo+veil);

@@ -1,6 +1,7 @@
 // Local isolated projection study. Start npm run dev on 5178 first.
 // PREFIX=table-direct- node scripts/tabletop-study.mjs
 // INTEGRATED=1 PREFIX=table-film- node scripts/tabletop-study.mjs
+import {devOrigin} from './ports.mjs'
 import {chromium} from '@playwright/test'
 import fs from 'node:fs'
 import {launchOptions} from './renderer.mjs'
@@ -26,7 +27,7 @@ try{
  // An empty HTML document at the same origin as the local Vite modules.
  await page.route('**/tabletop-study.html',route=>route.fulfill({contentType:'text/html',body:
   '<!doctype html><body style="margin:0;background:black"></body>'}))
- await page.goto('http://127.0.0.1:5178/tabletop-study.html')
+ await page.goto(devOrigin+'/tabletop-study.html')
  const prep=await page.evaluate(async integrated=>{
   const {buildTabletop}=await import('/src/world/tabletop.ts')
   const {pendulum}=await import('/src/systems/timeline.ts')

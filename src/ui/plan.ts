@@ -1,3 +1,4 @@
+import {sectionView} from './section'
 import {parkedShift,blocks,doors,sections,seats} from '../world/layout'
 import {innerDock,outerDock,plan} from '../world/plan'
 import type {Journey} from '../systems/journey'
@@ -5,21 +6,36 @@ import {el,label} from './dom'
 
 const routes:Record<string,string>={
  GROVE:'Follow the lit trees into the clearing. Walk between the gold posts to the recessed entrance.',
- BUNKER:'Use the reader beside the sliding doors. Follow the circular lights into the control gallery.',
+ BUNKER:'Use the reader beside the sliding doors. Follow the circular lights into the entrance tunnel.',
  THRESHOLD:'Walk between the two circular lights. Board at the far end or use the dock to call the capsule.',
  POD:'Stand clear of the doors. Travel to the opposite dock with E, then step out once the doors open.',
- LAB:'Enter the computer enclosure from either side. To reach the projector from the dock, take the right aisle past the scanner.',
+ LAB:'Enter the computer enclosure from either side. To reach the visualization chamber from the dock, take the right aisle past the scanner.',
  PROJECTOR:'Use a chair to sit or press P to watch standing. Leave through the opening near the left seat.',
  WELL:'Both glass side doors lead to the aisles. The capsule is on the side marked below.',
- SCANNER:'Continue past the scanning table to the projection room, or turn toward the computer for the return dock.',
- DESKS:'Use a seat to review a channel. The central aisle leads back to the capsule.',
+ SCANNER:'The table is behind the low bench. The screen is through the door facing the bench. Exit to the side for the return dock.',
+ DESKS:'At any desk, hold a result, read the code or compare sounds. The central aisle leads back to the capsule.',
  WASHROOM:'Leave through the sliding partition and follow either side of the computer to the dock.',
- PANTRY:'Step out to the rear aisle. The projector entrance is on the right side of the plan.'
+ PANTRY:'Step out to the rear aisle. The visualization chamber is on the right side of the plan.'
+}
+// Map to a fixed study of the nearest subject. Keep the traveler's
+// physical position and the door and capsule state entirely separate.
+const study:Record<string,[string,string]>={
+ GROVE:['forest','T1-GUESSES'],BUNKER:['bunker','T1-LAYERS'],THRESHOLD:['threshold','T7-TUNNEL'],
+ POD:['traverse','T1-GAP'],LAB:['office','T1-OPEN'],PROJECTOR:['projection','T8-ROOM'],
+ WELL:['instrument','T1-CORE'],SCANNER:['scanner','T5-SUGAR'],DESKS:['workstations','T1-READ'],
+ WASHROOM:['wash','T1-FLUSH'],PANTRY:['pantry','SET-ROOMS']
+}
+export function localStudy(j:Journey){
+ if(j.area==='DESKS'&&j.seated?.id==='STOOL-DESK-R2')return ['phones','T4-PHONES'] as const
+ if(j.seated?.kind==='bench')return ['seatline','BENCH'] as const
+ if(j.area==='PROJECTOR'&&j.seated)return ['seated','T8-SEAT'] as const
+ return study[j.area]??study.LAB
 }
 const outline='#a69981',highlight='#f3c278',gray='#635d50',white='#f4ecda'
 /** Read-only orientation aid. Negative Z points up the page. The approach
  * outside the chamber is an explicit off-sheet distance, never a scaled room. */
 export function mapPage(j:Journey,camera:import('three').PerspectiveCamera){
+ sectionView(j.pod.z)
  const svg=el('lab-plan')
  svg.replaceChildren()
  const add=(tag:string,attrs:Record<string,string|number>,s?:string)=>{
@@ -56,8 +72,8 @@ export function mapPage(j:Journey,camera:import('three').PerspectiveCamera){
  }
  text('Wash',-1.63,-7.33,white,9)
  text('Break',1.63,-7.33,white,9)
- text('Projection',6.53,-7.25)
- text('Desks',-6.51,.25)
+ text('Visualization',6.53,-7.25,white,10)
+ text('Desks',plan.lab.desks.x,.25)
  text('Computer',0,2.41)
  text('Scanner',6.73,5.0)
  text('Laboratory',0,7.14)
@@ -68,7 +84,7 @@ export function mapPage(j:Journey,camera:import('three').PerspectiveCamera){
  box(0,outerDock+.68,entry.width,1.4,'#393428')
  for(const d of [innerDock,outerDock])box(0,d,pod.aperture,.16,highlight)
  text('Capsule',4.68,j.pod.z+.25,highlight)
- text('Gallery',-4.88,18.73)
+ text('Tunnel',-4.88,outerDock+.45)
  const {x:u,z:v}=j.eye
  const outdoors=v>outerDock+.77
  const a=outdoors?170:x(u),b=outdoors?402:y(v)

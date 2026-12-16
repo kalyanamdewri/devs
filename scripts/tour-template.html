@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Devs · A walk through the facility</title>
+<style>
+:root{--fg:#eaece4;--bg:#111411;--muted:#b5beb4;--gold:#f4ca8c;--line:#343b34;--teal:#a3d6c9;--mono:'SFMono-Regular',Consolas,monospace;--serif:'Iowan Old Style',Baskerville,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.52 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button,a,input{color:inherit;font:inherit;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--gold);outline-offset:-3px}
+button{cursor:pointer;border:0;background:transparent;padding:0}
+button:disabled{opacity:.37;cursor:default}
+button:not(:disabled):hover{background:#262f28}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#508d7d}
+a:hover{color:var(--gold)}
+[hidden]{display:none!important}
+.wrap{width:min(92%,1490px);margin:0 auto}
+header{border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header .row{min-height:68px}
+.motif{display:flex;align-items:center;gap:12px;letter-spacing:.32em;font-size:14px;font-weight:650;color:var(--gold)}
+.motif svg{width:23px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:22px;font-size:14px}
+nav a{color:var(--muted);text-decoration:none}
+nav .enter{color:var(--gold)}
+.intro{padding:30px 0 24px}
+h1,h2,p{margin:0;font-weight:400}
+h1,h2{font-family:var(--serif);line-height:1.05;letter-spacing:-.026em;text-wrap:balance}
+h1{font-size:clamp(32px,4.2vw,67px)}
+h2{font-size:clamp(25px,2.45vw,38px)}
+.intro p{margin-top:9px;color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(275px,24%);gap:clamp(22px,3vw,48px);align-items:start}
+.video{width:100%;display:grid;position:relative;aspect-ratio:16/9;background:#050706;place-items:center}
+video{display:block;width:100%;max-height:65vh;aspect-ratio:16/9}
+#error{position:absolute;inset:0;display:grid;place-content:center;color:var(--gold);padding:6%;background:#1f251f;font-size:clamp(12px,2.4vw,15px);overflow:auto}
+.controls{border-bottom:1px solid var(--line);min-height:60px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.controls button,.controls label{border:1px solid #475347;border-radius:4px;padding:7px 11px;font-size:14px}
+.controls label{display:flex;align-items:center;gap:8px;cursor:pointer}
+.controls input{accent-color:var(--gold);height:15px;width:15px;margin:0}
+#timer{margin-left:auto;color:var(--muted);font:13px/1.4 var(--mono)}
+.kicker{font:12px/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+#status{margin:23px 0 9px;color:var(--gold)}
+#description{max-width:78ch;font-size:16px;margin:11px 0 15px;color:#c5cfc5}
+#links{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 21px;font-size:14px;margin-bottom:19px}
+#links a{padding:4px 0}
+aside .row{border-top:1px solid #677467;padding:13px 5px;color:var(--muted)}
+#list{margin:0;padding:0;list-style:none;max-height:min(77vh,790px);overflow:auto;scrollbar-color:#465144 transparent;overscroll-behavior:contain}
+#list button{display:grid;grid-template-columns:25px 1fr auto;align-items:baseline;gap:9px;padding:12px 7px;text-align:left;width:100%;border-top:1px solid var(--line);color:#d3ded3;font-size:15px;line-height:1.35}
+#list span,#list time{font:12px/1.5 var(--mono);color:var(--muted)}
+#list button[aria-current]{background:#332c20;color:var(--gold);box-shadow:inset 2px 0 var(--gold)}
+#list button[aria-current] span,#list button[aria-current] time{color:var(--gold)}
+footer{border-top:1px solid var(--line);margin-top:18px;padding:21px 0 33px;font-size:13px;color:var(--muted)}
+footer p{max-width:88ch}
+footer a{white-space:nowrap}
+@media(min-aspect-ratio:2/1) and (min-width:881px){.video{aspect-ratio:auto}}
+@media(max-width:880px){.grid{grid-template-columns:1fr;gap:12px}#list{max-height:43vh}nav{gap:13px}footer .row{align-items:start;flex-direction:column}.intro{padding:22px 0}.video{aspect-ratio:auto}video{max-height:70dvh}}
+@media(max-width:590px){.wrap{width:93%}header .row{min-height:56px}nav{font-size:13px;gap:8px 15px}.motif{letter-spacing:.16em;font-size:12px;gap:6px}.motif svg{width:18px}nav a:last-child{display:none}.controls{padding:10px 0;gap:7px}.controls button,.controls label{font-size:13px;padding:9px 8px}.intro p{font-size:14px}#timer{font-size:12px}#description{font-size:15px}}
+@media(max-width:399px){#timer{width:100%;margin-top:2px}nav{font-size:12px}.controls{justify-content:space-between}.controls button,.controls label{padding:7px;font-size:12px}}
+#trace[aria-pressed=true]{border-color:var(--gold);background:#332c20;color:var(--gold)}
+#floor{border-top:1px solid #677467}
+#floor .spread{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px;font-size:13px;line-height:1.32}
+#floor .spread.endline{padding-block:12px}
+#where{font-weight:500;color:var(--gold)}
+#coords,#physical,#recorded{white-space:pre;font:12px/1.5 var(--mono)}
+#floor .spacer{border-top:1px solid var(--line);margin-top:9px;padding-top:12px}
+#floor p{font-size:13px;color:var(--muted);margin:14px 0}
+#floor #recordline{color:#f1e4ff;padding-top:4px}
+#floor #carline{color:var(--teal)}
+#scheme{display:block;max-width:100%;margin:auto;width:100%;height:auto;background:#0b100f}
+@media(max-width:880px){#floor:not([hidden]){display:flex;flex-direction:column;margin:13px auto 8px;max-width:340px}#scheme{max-width:310px}}
+@media(max-width:399px){.controls button,.controls label{font-size:12px;padding:8px 6px}#timer{width:auto;margin:0 0 0 auto}.controls{justify-content:flex-start}.controls label{order:4}#timer{order:5}}
+</style>
+</head>
+<body>
+<header><div class="row wrap">
+ <div class="motif"><!--ICON-->DEVS</div>
+ <nav aria-label="Local edition">
+  <a class="enter" href="devs-v3-play.html" target="_blank" rel="noopener">Enter facility ↗</a>
+  <a href="devs-v3-reading.html" target="_blank" rel="noopener">Room guide ↗</a>
+  <a href="devs-v3-comparison.html" target="_blank" rel="noopener">Compare versions ↗</a>
+ </nav>
+</div></header>
+<main class="wrap">
+ <div class="intro"><h1>From the grove to the screen</h1>
+  <p>One continuous walk through the browser model. Choose a stop to see how the evidence shaped the room.</p>
+ </div>
+ <div class="grid">
+  <div id="main">
+   <div class="video">
+    <video controls playsinline preload="metadata" aria-label="Recorded walk with original stereo sound" id="movie" poster="data:image/jpeg;base64,<!--POSTER-->" src="devs-v3-walkthrough.mp4"></video>
+    <div id="error" role="alert" hidden><p>Keep <b>devs-v3-walkthrough.mp4</b> beside this page. Playback needs H.264 and AAC. You can still explore the notes below.</p></div>
+   </div>
+   <div class="controls">
+    <button type="button" id="prev" aria-label="Previous stop">← Previous</button>
+    <button type="button" id="next" aria-label="Next stop">Next →</button>
+    <button type="button" id="trace" aria-controls="floor" aria-pressed="false">Plan</button>
+    <label><input type="checkbox" id="overlay">On-screen notes</label>
+    <span id="timer"></span>
+   </div>
+   <section id="annotation" aria-labelledby="caption">
+    <div class="kicker" id="status"></div>
+    <h2 id="caption"></h2>
+    <p id="description"></p>
+    <div id="links">
+     <a id="evidence" href="devs-v3-reading.html" target="_blank" rel="noopener"></a>
+     <a id="place" href="devs-v3-reading.html" target="_blank" rel="noopener"></a>
+    </div>
+   </section>
+  </div>
+  <aside aria-label="Route">
+   <div class="row" id="steps"><span class="kicker">Route</span><span class="kicker" id="number"></span></div>
+   <ol id="list"></ol>
+   <section id="floor" aria-label="Recorded path" hidden>
+    <div class="spread endline"><strong id="where"></strong><span id="coords"></span></div>
+    <canvas id="scheme" width="900" height="1332" role="img" aria-label="Route on a plan"></canvas>
+    <div class="spread spacer" id="carline"><span>□  Live car</span><span id="physical"></span></div>
+    <div class="spread" id="recordline" hidden><span>┄  Car on screen</span><span id="recorded"></span></div>
+    <p>The gold trail follows the visitor. Scale changes at the entrance and lab. The computer is at zero. The open aisle faces the dock.</p>
+   </section>
+  </aside>
+ </div>
+ <footer><div class="row">
+  <p>Independent architectural study · V3. This is the game canvas with its synthesized sound. The interface sits outside the recording. The demonstrations are original. The links cite lines in one untimed compilation.</p>
+  <a href="devs-v3-walkthrough.mp4">Video only ↗</a>
+ </div></footer>
+</main>
+<script>
+'use strict'
+const stops=/*GUIDE*/null
+const $=id=>document.getElementById(id)
+const video=$('movie'),list=$('list')
+const clock=ms=>Math.floor(ms/60000)+':'+String(Math.floor(ms/1000%60)).padStart(2,'0')
+const total=stops.at(-1).end
+const num=i=>String(i+1).padStart(2,'0')
+let current=-1
+const items=stops.map((s,i)=>{
+ const row=document.createElement('li')
+ const btn=document.createElement('button')
+ btn.type='button'
+ const index=document.createElement('span'),stamp=document.createElement('time')
+ index.textContent=num(i);stamp.textContent=clock(s.start)
+ stamp.dateTime='PT'+(s.start/1000)+'S'
+ btn.append(index,document.createTextNode(s.name),stamp)
+ btn.onclick=()=>seek(i,true)
+ row.append(btn);list.append(row)
+ return btn
+})
+function select(i){
+ if(current===i)return
+ if(current>=0)items[current].removeAttribute('aria-current')
+ current=i
+ const el=items[i],s=stops[i]
+ el.setAttribute('aria-current','step')
+ const {top,bottom}=el.getBoundingClientRect(),bounds=list.getBoundingClientRect()
+ if(top<bounds.top||bottom>bounds.bottom)list.scrollTop+=top-bounds.top-list.clientHeight/2+el.offsetHeight/2
+ $('prev').disabled=i===0
+ $('next').disabled=i===stops.length-1
+ $('status').textContent=s.number+'   /   '+s.name
+ $('number').textContent=s.number+'   /   '+stops.length
+ $('caption').textContent=s.line
+ $('description').textContent=s.body
+ $('evidence').href='devs-v3-reading.html#'+s.cue
+ $('evidence').textContent='Episode '+s.episode+' · L'+s.cited+' ↗'
+ $('place').href='devs-v3-reading.html#view-'+s.area
+ $('place').textContent=s.room+' ↗'
+}
+function sync(){
+ if(video.error)return
+ const time=Math.round(video.currentTime*1000)
+ const index=stops.findIndex(s=>s.end>time)
+ select(index<0?stops.length-1:index)
+ $('timer').textContent=clock(time)+'  /  '+clock(total)
+}
+function seek(i,reveal=false){
+ i=Math.max(0,Math.min(stops.length-1,i))
+ if(!video.error)video.currentTime=stops[i].start/1000
+ select(i)
+ if(reveal&&matchMedia('(max-width:880px)').matches)$('main').scrollIntoView({block:'start'})
+}
+function initial(){
+ const n=Number(location.hash.match(/^#stop-([0-9]{1,2})$/)?.[1])
+ if(n>0&&n<=stops.length)seek(n-1)
+ else sync()
+}
+function failed(){
+ if(!video.error)return
+ $('error').hidden=false
+ $('timer').textContent='Video unavailable'
+ $('overlay').disabled=true
+}
+$('prev').onclick=()=>seek(current-1)
+$('next').onclick=()=>seek(current+1)
+for(const link of document.querySelectorAll('a'))link.addEventListener('click',()=>video.pause())
+for(const key of ['timeupdate','seeked','pause','ended','playing'])video.addEventListener(key,sync)
+video.addEventListener('error',failed)
+video.addEventListener('loadedmetadata',initial)
+addEventListener('hashchange',initial)
+if(typeof VTTCue==='function'&&video.addTextTrack){
+ const track=video.addTextTrack('subtitles','Design notes','en')
+ track.mode='hidden'
+ for(const s of stops)track.addCue(new VTTCue(s.start/1000,Math.min(s.start+6200,s.end-1)/1000,s.line))
+ track.mode='disabled'
+ $('overlay').onchange=()=>{track.mode=$('overlay').checked?'showing':'disabled'}
+ video.textTracks.onchange=()=>{$('overlay').checked=track.mode==='showing'}
+}else $('overlay').parentElement.hidden=true
+/*LOCATION*/
+installPlan(/*PLAN*/null,video)
+select(0)
+if(video.readyState>0)initial()
+else sync()
+failed()
+</script>
+</body>
+</html>

@@ -31,9 +31,9 @@ test('all offered seats have clear approaches from the surrounding floor sample'
 })
 
 for(const [id,x,z,yaw] of [
- ['SEAT-L',5.11,-4.51,0],['SEAT-R',7.64,-4.48,0],
- ['BENCH-L',-7.5,8.34,0],['STOOL-DESK-L1',-8.37,-3.12,-Math.PI/2],
- ['STOOL-DESK-R2',-4.56,4.76,Math.PI/2]
+ ['SEAT-L',5.11,-5.12,0],['SEAT-R',7.64,-5.12,0],
+ ['BENCH-L',6.28,5.48,0],['BENCH-R',8.02,5.48,0],['STOOL-DESK-L1',-8.37,-2.44,-Math.PI/2],
+ ['STOOL-DESK-R2',-4.56,5.08,Math.PI/2]
 ] as const)test('walk, turn, sit and reverse from '+id,t=>{
  const j=new Journey()
  t.after(()=>j.dispose())
@@ -82,7 +82,7 @@ for(const [id,x,z,yaw] of [
 test('a weight shift can reverse twice, reset or respect reduced motion',t=>{
  const j=new Journey()
  t.after(()=>j.dispose())
- j.walker.place({x:5.1,y:0,z:-4.51});j.step()
+ j.walker.place({x:5.1,y:0,z:-5.12});j.step()
  j.interact()
  for(let i=0;i<104;i++)j.step()
  assert.ok(j.transfer)

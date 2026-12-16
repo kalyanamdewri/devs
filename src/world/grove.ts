@@ -6,9 +6,9 @@
  */
 import * as T from 'three'
 import { solarVector } from '../visual/daylight'
+import { plan } from './plan'
 import { GroveMaterials } from './grove-materials'
 import { MeadowProbe } from './grove-probe'
-import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js'
 
 export interface GroveOptions {
   start: number
@@ -570,16 +570,16 @@ function markerMaterial() {
   }
   const waves = new Paint(w,h).fill((u,v) => {
     const i=Math.round(u*w),j=Math.round(v*h)
-    const x=(foil[j*w+(i+w-1)%w]-foil[j*w+(i+1)%w])*(w/(2*.284))
-    const y=(foil[(j+h-1)%h*w+i]-foil[(j+1)%h*w+i])*(h/(2*3.02))
+    const x=(foil[j*w+(i+w-1)%w]-foil[j*w+(i+1)%w])*(w/(2*plan.path.posts.width))
+    const y=(foil[(j+h-1)%h*w+i]-foil[(j+1)%h*w+i])*(h/(2*(plan.path.posts.height+plan.path.posts.burial)))
     return [127.5+x*127.5,127.5+y*127.5,255]
   }).map('foil-undulation','normal')
   waves.anisotropy=4
   // Three's derivative tangent frame is scaled by the taller UV gradient.
   // Account for the aspect ratio of the extruded side faces.
   return new T.MeshStandardMaterial({
-    color:0xffdf91,metalness:.994,roughness:.046,envMap:env,envMapIntensity:1.42,
-    normalMap:waves,normalScale:new T.Vector2(.81,8.57)
+    color:0xffd889,metalness:.994,roughness:.041,envMap:env,envMapIntensity:1.98,
+    normalMap:waves,normalScale:new T.Vector2(.91,.91*(plan.path.posts.height+plan.path.posts.burial)/plan.path.posts.width)
   })
 }
 
@@ -602,6 +602,33 @@ class Surface {
     g.computeVertexNormals()
     return g
   }
+}
+
+// Each reflective face needs a flat normal. Four 4 mm folded corners
+// and two closed end plates take 44 triangles per post. UVs preserve
+// the measured width across the panels, including the narrow folds.
+function markerGeometry(){
+  const {width,height,burial}=plan.path.posts
+  const b=width*.5,t=(height+burial)*.5,s=b-.004,h=t-.004
+  const g=new Surface(),white=new T.Color(0xffffff)
+  for(let k=0;k<4;k++){
+    const c=[1,0,-1,0][k],d=[0,1,0,-1][k]
+    const p=(x:number,y:number,z:number,u:number,v:number)=>g.point(c*x+d*z,y,c*z-d*x,u,v,white)
+    const v=s/width+.5,r=.004/(height+burial)
+    g.quad(p(-s,-h,b,1-v,r),p(s,-h,b,v,r),p(s,h,b,v,1-r),p(-s,h,b,1-v,1-r))
+    g.quad(p(s,-h,b,v,r),p(b,-h,s,1,r),p(b,h,s,1,1-r),p(s,h,b,v,1-r))
+    for(const sign of [-1,1]){
+      const a=p(-s*sign,h*sign,b,1-v,1-r),o=p(s*sign,h*sign,b,v,1-r)
+      const u=p(s*sign,t*sign,s,v,1),w=p(-s*sign,t*sign,s,1-v,1)
+      g.quad(a,o,u,w)
+      g.faces.push(o,p(b*sign,h*sign,s,1,1-r),u)
+    }
+  }
+  for(const side of [-1,1]){
+    const p=(x:number,z:number)=>g.point(s*x,t*side,-s*z*side,(x+1)*.5,(z+1)*.5,white)
+    g.quad(p(-1,-1),p(1,-1),p(1,1),p(-1,1))
+  }
+  return g.finish()
 }
 
 interface Stand extends GroveObstacle { h: number; ring: number; angle: number; moss: number }
@@ -651,7 +678,7 @@ function stemGeometry(phase:number, ring:boolean, top:number) {
       const radius = rad*(1+ridges + .37*flare)
       const x = radius*Math.cos(a) + .22*ease(1,24,y)*Math.sin(y*.25 + phase)
       const z = radius*Math.sin(a) + .49*ease(1,33,y)*Math.cos(phase)
-      const m = (.28+.48*ease(0,1.2,y))*(1.0+2.3*ridges)*(1-.56*ease(3.2,7,y))
+      const m = (.29+.48*ease(0,1.2,y))*(1.0+2.3*ridges)*(1-.56*ease(3.2,7,y))
       tint.setRGB(m + glow*.91+spill*.46,m + glow*.73+spill*.22,m + glow*.48+spill*.061)
       const i = s.point(x,y,z,j/count*2+.024*Math.sin(y*.73+phase),y/2.22 + phase,tint)
       if (j && k) s.quad(i-count-2,i-1,i,i-count-1)
@@ -805,57 +832,95 @@ function fern() {
 
 function layout({start,halfWidth,depth}:GroveOptions) {
   const trees:Stand[] = [], markers:GroveObstacle[] = [], lamps:Lamp[] = []
-  const edge = start*.53
+  // Keep the bends, anchor trees and grove edge at a fixed distance
+  // from the walker while testing longer clearings.
+  const edge = start - 25.38
   const rng = randomStream(1701)
-  // The approach is kept free over its centre. Planted spacing is intentionally
-  // asymmetrical, especially the nearest pair in the view from the start.
+  // Trunk X, distance along the approach from the start, radius and
+  // diffuser height over the local soil, in metres. A lower collar
+  // catches the adjacent thicket while the opposite one clears it.
   const anchors = [
-    [-2.56,-4.9,.53],[3.5,-4.86,.64],[-6.36,-7.6,.42],
-    [-4.58,-10.8,.51],[5.64,-10.68,.46],[3.13,-14.7,.346],
-    [-1.93,-12.75,.363],[6.46,-15.66,.5],[-8.48,-18.11,.48],
-    [9.57,-18.1,.44],[-11.17,-23,.46],[13.33,-22.12,.50],
-    [5.79,-.12,.50],[-5.07,2.59,.50],[2.65,4.1,.61],
-    [-2.52,7.11,.54],[5.38,9.44,.57],[-4.6,12.5,.67],
-    [2.3,14.2,.52],[-1.83,18.8,.66],[-8.31,7.43,.65],
-    [8.70,-7.20,.41],[-8.84,-2.68,.57],[9.89,3.10,.59]
+    [-2.56,-4.9,.53,3.36],[3.5,-4.86,.64,2.76],[-6.36,-7.6,.42,3.09],
+    [-4.58,-10.8,.51,3.45],[5.64,-10.68,.46,3.26],[3.13,-14.7,.346,2.87],
+    [-1.93,-12.75,.363,3.05],[6.46,-15.66,.5,2.83],[-8.48,-18.11,.48,3.07],
+    [9.57,-18.1,.44,2.78],[-11.17,-23,.46,2.94],[13.33,-22.12,.50,2.82],
+    [5.79,-.12,.50,3.43],[-5.07,2.59,.50,2.83],[2.65,4.1,.61,3.44],
+    [-2.52,7.11,.54,3.26],[5.38,9.44,.57,3.19],[-4.6,12.5,.67,3.5],
+    [2.3,14.2,.52,2.86],[-1.83,18.8,.66,2.93],[-8.31,7.43,.65,2.93],
+    [8.70,-7.20,.41,3.04],[-8.84,-2.68,.57,3.13],[9.89,3.10,.59,2.73]
   ]
-  function addTree(x:number,z:number,r:number,lit:boolean) {
-    const h = .91 + .21*rng(), ring = lit ? Math.min(1.8, .64+r*1.64) : 0
+  function addTree(x:number,z:number,r:number,mount?:number) {
+    // Keep each tree's seed allocation and original exclusion radius
+    // independent of the collar height and final rim diameter.
+    const natural=.91+.21*rng()
+    const h=mount ? mount/3.09 : natural, ring=mount ? Math.min(1.8,.64+r*1.64) : 0
     const id='GROVE/TRUNK/'+pad(trees.length)
     trees.push({id, x,z,r,h,ring,angle:rng()*TAU,moss:rng()})
-    if (lit) lamps.push({x,z,r:ring,h:h*3.09,stem:r})
+    if (mount) lamps.push({x,z,r:ring,h:mount,stem:r})
   }
-  for (const [x,d,r] of anchors) addTree(x,start+d,r,true)
+  for (const [x,d,r,h] of anchors) addTree(x,start+d,r,h)
   for (let i=0; i<445; i++) {
     const x = (rng()-.5)*54, z = edge - 3 + rng()*(start-edge+35)
     const r = .21 + rng()**1.33*.66
     if (Math.abs(x) < 1.56+r && z < start+16) continue
     if (z < edge+9 && Math.abs(x) < 9+(edge+9-z)*.82) continue
     if (trees.some(t => (t.x-x)**2+(t.z-z)**2 < (Math.max(t.r,t.ring)+r+1.39)**2)) continue
-    addTree(x,z,r,false)
+    addTree(x,z,r)
   }
-  const pattern = [
-    [-7.1,4.05],[5.93,4.71],[-1.94,6.5],[-4.94,8.34],[1.67,8.72],
-    [9.1,9.93],[-9.76,10.12],[4.60,10.63],[-2.54,11.88],
-    [7.36,13.26],[-5.94,13.94],[1.71,14.39],[-9.13,16.56],
-    [4.12,16.91],[-3.67,17.61],[7.52,18.84],[-1.61,19.97],
-    [-6.62,21.22],[2.57,21.83]
-  ]
-  pattern.forEach(([x,z],i) => markers.push({id:'GROVE/PILLAR/'+pad(i),x,z:z*edge/28.62,r:.184}))
+  // Carry the western fringe farther round the clearing. The halo
+  // stand keeps its measured relative spacing along the footpath.
+  for(const t of trees){
+    if(t.ring||t.x>=-11||t.z>=edge+9)continue
+    const margin=ease(11,19,-t.x)*(1-ease(edge,edge+9,t.z))
+    t.x-=9*margin
+    t.z+=8*margin
+  }
+  // Narrow a few collars after spacing the stand so their ellipses
+  // remain distinct even where the lamps overlap in perspective.
+  lamps.forEach((lamp,i)=>{
+    const tree=trees[i]
+    tree.ring*=.90+.10*tree.moss
+    lamp.r=tree.ring
+  })
+  const {XZ,collision}=plan.path.posts
+  XZ.forEach(([x,z],i) => markers.push({id:'GROVE/PILLAR/'+pad(i),x,z,r:collision}))
 
   // Leave the promenade flat. Its shoulders rise into a leaf-covered bank.
   const radius = halfWidth + 32
+  // A tongue of open grass reaches back along the west bank in GR02H.
+  // The opposite side is steeper, with a mature stand closer to the trail.
+  const westOpening=(x:number,z:number)=>ease(6,22,-x)*(1-ease(32,53,-x))*ease(-11,23,z)*(1-ease(edge+6,edge+24,z))
+  // A shallow clearing rises again behind the bunker. Leave the
+  // near grade and all casting contacts fixed at their shared datum.
+  const rearMeadow=(x:number,z:number)=>ease(depth+15,depth+53,-z)*(1-ease(depth+66,depth+101,-z))*(1-ease(71,121,Math.abs(x)))
   const forest = (x:number,z:number) => {
     const rear = z < -depth*.5
-    const d = Math.sqrt((x/(radius+(rear?20:0)))**2 + ((z+depth*.5)/(rear ? 100 : edge+depth*.5))**2)
-    return ease(.92,1.16,d+.16*(field(x*.067,z*.082)-.5))
+    const wide=22*ease(-74,-28,z)*(1-ease(18,42,z))
+    const d = Math.sqrt((x/(radius+(rear?20:0)+wide))**2 + ((z+depth*.5)/(rear ? 100 : edge+depth*.5))**2)
+    return ease(.92,1.16,d+.16*(field(x*.067,z*.082)-.5)-.21*westOpening(x,z)-.55*rearMeadow(x,z))
   }
-  const path = (z:number) => .258*Math.sin(z*.34) + .23*Math.sin(z*.171)
+  // The bends, litter drift and clustered tree coordinates are a
+  // local planting plan, originally drawn with the walker at metre 54.
+  const toStand=(z:number)=>z+54-start
+  const path = (z:number) => .258*Math.sin(toStand(z)*.34) + .23*Math.sin(toStand(z)*.171)
+  // The tread wanders inside the clear strip. This describes wear in the
+  // soil. Planting density and body clearance still follow the wider path.
+  const tread = (z:number) => path(z) + ease(edge,edge+10,z)*
+    (.64*Math.sin((toStand(z)-47)*.246)+.33*Math.sin((toStand(z)-42)*.48))
   const height = (x:number,z:number) => {
     const slope = ease(6.25,15,Math.abs(x)), beyond=ease(start+14,start+28,z)
     const bump = (field(x*.65,z*.67)-.5)*.044 + (field(x*2.1,z*1.8)-.5)*.018
     const rise = forest(x,z)*(.52+field(x*.081,z*.063)*2.24 + field(x*.23,z*.22)*.61)
     const bank = Math.max(slope,beyond)
+    // A shoulder on one side and a much lower fold on the other carry
+    // the growth on either side of the walk. Begin outside the full 12 m
+    // level envelope, including interpolation across the coarse cell edges.
+    const woods=ease(edge+1,edge+15,z)*(1-ease(start+16,start+39,z))
+    const shelf=ease(6.34,12.7,Math.abs(x))*(1-ease(13,28,Math.abs(x)))
+    const pocket=field(x*.16+.08*z,z*.095)
+    const flank=woods*shelf*(x>0 ? 1.02+1.24*pocket : .24+.49*pocket)
+    const returnBank=ease(start+14.6,start+22.5,z)*(1-ease(start+24,start+42,z))
+      *(1-ease(7,19,Math.abs(x)))*(.68+1.2*field(x*.1,z*.12))
     // A shallow saddle behind the spine, then two forested slopes. Keep
     // the rise clear of the cast plinth. The far bank bends around the
     // meadow and carries several generations of smaller, overlapping trees.
@@ -865,7 +930,12 @@ function layout({start,halfWidth,depth}:GroveOptions) {
     const arc=Math.hypot(.77*x,z+124)
     const farRise=ease(227,293,arc)*ease(2,70,z)
     const shoulder=farRise*(40+8*field(x*.012,z*.018)+6*field(x*.033,z*.019)-13*ease(-24,137,x))
-    return -.005 + bump*(.14+.86*bank) + bank*rise*(x<0 ? 1 : .57) + ridge + shoulder
+    // The rear and side views meet the concrete at different heights.
+    // Rise only behind the lip, returning to the original distant hills
+    // beyond the rear casting. The approach and walking axis stay level.
+    const rearGrade=plan.bunker.grade*Math.max(0,-z)*(1-ease(depth+20,depth+53,-z))
+      *(1-ease(26,63,Math.abs(x)))
+    return -.005 + bump*(.14+.86*bank) + bank*rise*(x<0 ? 1 : .57) + flank + returnBank + ridge + shoulder + rearGrade+(8.15+1.75*field(x*.032,z*.041))*rearMeadow(x,z)
   }
   // Open grassland gives way to saplings, then larger stands deeper in the
   // woods. The side groups retain tall crowns. Every view uses these same trees.
@@ -875,16 +945,25 @@ function layout({start,halfWidth,depth}:GroveOptions) {
     // Young leaders on the central rise. Outside the low swale older
     // stands quickly reach over 30 m. One envelope serves every camera.
     const shoulder=ease(27.8,42,Math.abs(x)+.125*z)
-    const fringe=Math.max(7.36,z*.213+1.18)
-    return Math.min(40,fringe+shoulder*(18+8*field(x*.113,z*.109)))
+    const age=field(x*.113,z*.109)
+    const patch=ease(28,40,z)*(1-ease(57,78,z))
+    const flank=patch*(ease(11,21,x)*(2.34+6.8*age)-1.92*ease(5,17,-x))
+    const ageZ=z-(start-54)*(.712+.25*ease(0,11,-x))*(1-ease(start-7,start+16,z))
+    const fringe=Math.max(6.91,ageZ*(.176+.041*age)+.97+flank)
+    const height=fringe+shoulder*(18+8*age)
+    return Math.min(40,height*(1-.51*westOpening(x,z)))
   }
-  return {trees,markers,lamps,edge,forest,path,height,crownTop}
+  return {trees,markers,lamps,edge,forest,path,tread,height,crownTop}
 }
 type Layout = ReturnType<typeof layout>
 
 /** A light field on the forest floor combines cool canopy cover, warm pools
  * beneath fixtures, contact shadows at planted objects and clear meadow sun.
  * The same field tints blades, cutout clumps, and stones so grass stays grounded. */
+function fieldShadow(x:number,z:number,edge:number,filtered=field((x+.67*z)*.123,z*.041),lace=field(x*.33,z*.41)*.71 + field(x*1.24,z*.86)*.29){
+  const margin=x+.166*Math.min(26,z)+1.06*Math.sin(z*.381)+1.05*Math.sin(z*.837+.4)+8.4*(filtered-.5)+5.86*(lace-.5)
+  return ease(-.8,8.3,margin)*ease(-12,4,z)*(1-ease(edge-7,edge+2,z))
+}
 function lightField({trees,markers,forest,edge}:Layout) {
   const close = trees.filter(t => Math.abs(t.x)<18 && t.z<edge+54)
   return (x:number,z:number) => {
@@ -899,22 +978,36 @@ function lightField({trees,markers,forest,edge}:Layout) {
         if (Math.abs(dx)>4 || Math.abs(dz)>4) continue
         const d=dx*dx+dz*dz
         occlusion *= .31+.69*ease(t.r*t.r,2.4+t.r,d)
-        if (t.ring) pool += .34*(1-ease(t.r*t.r,12,d))
+        if(t.ring){
+          // Circular emitter with a short umbra at the stem. Lower
+          // collars cast a tighter, brighter pool on the surrounding duff.
+          const spread=t.h*t.h
+          const halo=1-ease(.58*t.ring*t.ring,15.6*spread,d)
+          pool+=.59*halo*halo/spread
+        }
       }
     }
-    if (z < edge && z>0 && Math.abs(x)<12) {
+    if (z < edge+1 && z>0 && Math.abs(x)<14) {
       for (const t of markers) occlusion *= .19+.81*ease(.015,.21,(t.x-x)**2+(t.z-z)**2)
     }
     const front = 1-.38*(1-ease(-2,2.6,z+.5*(lace-.5)))
-    const shadowEdge = x+1.86*Math.sin(z*.23)+4.2*(filtered-.5)+1.04*(lace-.5)
-    const east = ease(1,12,shadowEdge) * ease(-27,-10,z)
-    const rear = ease(8,31,Math.abs(x)) * (1-ease(-41,0,z))
-    const grassPatch = field(x*.087,z*.172)
-    const sun = (.66+.48*gap+.12*lace+.21*grassPatch)*(1-.56*east)*(1-.31*rear*(1-gap))*front
-    const shadow = .22 + .24*gap + .14*lace + pool
+    // GR02 has a broad cool patch crossing the field diagonally, with
+    // long, broken margins. Fold its low-frequency extent into the same
+    // illumination field used by stalks and ground. This soft term is
+    // separate from occlusion cast by individual planted trees.
+    const east=fieldShadow(x,z,edge,filtered,lace)
+    const rear=ease(8,31,Math.abs(x))*(1-ease(-41,0,z))*(1-ease(69,95,-z))
+    const grassPatch=field(x*.087,z*.172)
+    const dapple=ease(3,14,-x)*ease(-27,-3,z)*(1-ease(edge-7,edge+7,z))
+    const penumbra=.44+.44*ease(.023,.71,filtered*.72+lace*.28)
+    const rearSun=1+.49*ease(26,77,-z)*ease(8,32,Math.abs(x))*(1-ease(99,142,-z))
+    const sun=rearSun*(.568+.412*gap+.11*lace+.17*grassPatch)*(1-.962*east)
+      *(1-.18*rear*(1-gap))*front*(1-dapple*(1-penumbra*penumbra))
+    const returnShade=1-.59*ease(edge+29,edge+45,z)
+    const shadow=(.23 + .31*gap + .15*lace)*returnShade + pool
     // Contact at the two long walls and the foot of the tapered rear return.
     const walls=Math.max(0,Math.abs(x)-20,-54-z,z)
-    const heel=Math.max(0,Math.abs(x)-6.9,-66.2-z,z+54)
+    const heel=Math.max(0,Math.abs(x)-plan.bunker.footHalf,-plan.bunker.depth-plan.bunker.taper-z,z+plan.bunker.depth)
     const base=.27+.73*ease(0,3.1,Math.min(walls,heel))
     return (sun*(1-f)+shadow*f)*occlusion*(z<0?base:1)
   }
@@ -923,7 +1016,7 @@ function lightField({trees,markers,forest,edge}:Layout) {
 // UV1 spans the clearing and the lower reaches of the tree line. The
 // two channels follow the actual planting, independent of the repeating
 // forest-floor maps on UV0. Shape is in metres before rasterizing.
-const coverSize=256,coverX=128,coverZ=172
+const coverSize=256,coverX=128,coverZ=coverSize-plan.path.end-5
 function canopyOcclusion(groups:Instance[][]) {
   const scale=3,n=coverSize*scale
   const pixels=new Uint8Array(n*n*2).fill(255)
@@ -931,7 +1024,7 @@ function canopyOcclusion(groups:Instance[][]) {
   const dx=-solarVector.x/Math.max(span,1e-6),dz=-solarVector.z/Math.max(span,1e-6)
   const projected=.77*span/Math.max(solarVector.y,.16)
   for(const rows of groups)for(const {x,z,h,w} of rows){
-    if(Math.abs(x)>108||z< -148||z>54||z> -8&&Math.abs(x)<30)continue
+    if(Math.abs(x)>108||z< -148||z>plan.path.spawn||z> -8&&Math.abs(x)<30)continue
     const ox=(x+coverX)*scale-.5,oz=(z+coverZ)*scale-.5
     const radius=scale*Math.min(12,.68*w+.52)
     const length=scale*Math.min(28,projected*h)
@@ -978,17 +1071,18 @@ function terrain({halfWidth,depth,start}:GroveOptions, l:Layout, light:ReturnTyp
     return values
   }
   const e = halfWidth-3.72
-  const X = axis([[-284,-168,24],[-168,-49,9],[-49,-e,2.94],[-e,-8,1.85],[-8,8,.392],[8,e,1.85],[e,49,2.94],[49,168,9],[168,284,24]])
+  const X = axis([[-284,-168,24],[-168,-49,9],[-49,-e,2.94],[-e,-12,2.65],[-12,-8,.83],[-8,8,.392],[8,12,.83],[12,e,2.65],[e,49,2.94],[49,168,9],[168,284,24]])
   const Z = axis([[-297,-162,22],[-162,-depth+.25,5.9],[-depth+.25,-.16,3.8],[-.16,start+18,.57],[start+18,start+36,2.6],[start+36,164,8],[164,264,22]])
   const s = new Surface(), row=X.length, pathData:number[]=[],coverUv:number[]=[]
   const meadow = new T.Color(0xb4aa84), gravel = new T.Color(0xecd4a5)
-  const forest = new T.Color(0x674b33), trodden = new T.Color(0x806042), c=new T.Color(), c2=new T.Color()
+  const forest = new T.Color(0x8a6041), trodden = new T.Color(0xa77b50), c=new T.Color(), c2=new T.Color()
   Z.forEach((z,j) => X.forEach((x,k) => {
-    const f=l.forest(x,z), grime=field(x*2.4,z*1.68), d=Math.abs(x-l.path(z))
-    const track = ease(-1,0,z)*(1-ease(.39+f*.34, .87+f*.9, d+.38*(grime-.5)))
+    const f=l.forest(x,z), grime=field(x*2.4,z*1.68), d=Math.abs(x-l.tread(z))
+    const width=f*(field(z*.26,21)-.5)
+    const track = ease(-1,0,z)*(1-ease(.39+f*.27+.42*width,.87+f*.76+.65*width,d+.38*(grime-.5)))
     pathData.push(f,track,grime)
     coverUv.push((x+coverX)/coverSize,(z+coverZ)/coverSize)
-    const hill=ease(79,121,z)+ease(91,147,-z)
+    const hill=ease(start+9,start+54,z)+ease(116,149,-z)
     const i=s.point(x,l.height(x,z),z,x/2+.076*Math.sin(.89*z),z/2+.058*Math.sin(.74*x),c.copy(meadow).lerp(forest,f)
       .lerp(c2.copy(gravel).lerp(trodden,f),track)
       .multiplyScalar(light(x,z)*(.55+.49*grime+.38*field(x*.53,z*.63))*(1-.73*hill*f)))
@@ -1041,7 +1135,7 @@ function luminousRings(group:T.Group, {lamps,height}:Layout) {
     const torus = new T.TorusGeometry(1,size,4,56).rotateX(Math.PI*.5)
     return instances(target,id,torus,material,all)
   }
-  const filament=new T.MeshBasicMaterial({color:new T.Color().setRGB(6.5,4.3,2.55)})
+  const filament=new T.MeshBasicMaterial({color:new T.Color().setRGB(7.3,4.65,2.31)})
   shell(group,.0095,filament,'HALO/DIFFUSER')
   // A thin solid upper reflector shades the canopy. Its mounting detail is
   // inferred from the exposed diffuser and dark edge in GR08 and GR09.
@@ -1090,7 +1184,7 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
   const euler=new T.Euler(),fork=new T.Vector3()
   for(const t of l.trees){
     const y=l.height(t.x,t.z),bright=.57+t.moss*.57
-    const warm=new T.Color(bright,bright*(1.01+t.moss*.13),bright*(1.04+t.moss*.27))
+    const warm=new T.Color(bright*1.13,bright*(1.08+t.moss*.11),bright*(.94+t.moss*.21))
     let height=Math.max(6.64,l.crownTop(t.x,t.z)*(.93+.07*t.moss)-y*.48)
     const detailed=t.ring>0||Math.abs(t.x)<9&&t.z<opts.start+21
     if(detailed){
@@ -1105,7 +1199,7 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
 
     // The bole stays exposed below the first live whorl. Lower dead
     // branch scars are separate. Older trees concentrate live growth high up.
-    const floor=Math.min(height-2.16,Math.max(4.74,height*(.47+.17*whorl())))
+    const floor=Math.min(height-1.96,Math.max(4.74,height*(.47+.17*whorl())))
     const radius=Math.min(4.9,1.16+.127*height+t.r*.61)
     if(!detailed) {
       const width=radius*(1.41+.31*whorl())
@@ -1113,10 +1207,14 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
         pineColor().multiplyScalar(.72+.63*whorl())))
     }
     const arch=detailed&&Math.abs(t.x)<6.3&&Math.abs(t.z-opts.start)<10
+    // GR02H is open below the approach canopy. Keep the trunks and
+    // light axes, shortening only the cross-path boughs and tips here.
+    const trailArch=detailed&&Math.abs(t.x)<6.4&&t.z>opts.start-16&&t.z<opts.start-7.6
     const count=detailed?21:4
-    const grow=(u:number,angle:number,length:number,bridge:boolean)=>{
+    const grow=(u:number,angle:number,length:number,bridge:boolean,sag=0)=>{
+      if(bridge&&trailArch)length=Math.min(length,3.5)
       const colour=tintDark.clone().lerp(tintLight,.11+.46*u+.22*whorl())
-      const rise=(bridge?-.048:-.23)+.44*u+.24*(whorl()-.44)
+      const rise=(bridge?-.048:-.23)+.44*u+.24*(whorl()-.44)-sag
       const tip=(whorl()-.5)*.74
       const base=y+floor+(height-floor)*u
       const limb=pose(t.x,base,t.z,length,length,length,angle,colour)
@@ -1147,21 +1245,26 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
       grow(u,t.angle+2.39996*j+.39*whorl(),span,false)
     }
     if(arch){
-      const towards=Math.atan2(t.z-opts.start,-t.x)
-      const dist=Math.hypot(t.x,t.z-opts.start)
       for(let j=0;j<4;j++){
+        const opening=opts.start-(j<2&&t.z<opts.start?10.5:0)
+        const towards=Math.atan2(t.z-opening,-t.x)
+        const dist=Math.hypot(t.x,t.z-opening)
         const scope=Math.min(5.85,dist*(.77+.35*whorl()))
-        grow(.11+j*.15+.092*whorl(),towards+.31*(j-1.5)+.14*whorl(),scope,true)
+        grow(.11+j*.15+.092*whorl(),towards+.31*(j-1)+.14*whorl(),scope,true)
       }
     }
-    if(detailed&&Math.abs(t.x)<6.4&&t.z>38&&t.z<46.4){
-      // The younger aisle near the clearing has fewer long branches over
-      // the trail. Preserve visibility beneath it and across the near lip.
-      const towards=Math.atan2(t.z-44.8,-t.x)
-      const dist=Math.hypot(t.x,t.z-44.8)
+    if(trailArch){
+      // Low boughs spill into the opening on the sunny side of the
+      // stand. They shelter the exit above head height without a roof
+      // of evenly spaced horizontal tiers.
+      const opening=t.x<0?36.2:42.9
+      const towards=Math.atan2(t.z-opening,-t.x)
+      const dist=Math.hypot(t.x,t.z-opening)
       for(let j=0;j<4;j++){
         const scope=Math.min(5.7,dist*(.84+.19*whorl())+.62)
-        grow(.11+j*.13+.09*whorl(),towards+.34*(j-1.5)+.19*whorl(),scope,true)
+        const lower=t.x<0 && t.x>-3 && j<2
+        grow((lower ? .018 : .11)+j*.13+.09*whorl(),towards+.23*(j-1.2)+.19*whorl(),scope,true,
+          lower ? .285 : .12)
       }
     }
     if(detailed){
@@ -1171,7 +1274,7 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
       const extent=.72+.51*leader()
       for(let j=0;j<15;j++){
         const u=.47+.51*(j+.71*leader())/15
-        const k=radius*extent*(.31+.68*leader())*(1.58-u)*tip
+        const k=radius*extent*(.31+.68*leader())*(1.58-u)*tip*(trailArch?.82:1)
         const plumage=tintDark.clone().lerp(tintLight,.11+.42*u+.23*leader())
         const tuft=pose(t.x,y+floor+(height-floor)*u,t.z,k,k,k,
           t.angle+2.39996*j+.41*leader(),plumage)
@@ -1487,6 +1590,20 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
   for(const rows of [margins,woods,cedars,oldTrees,broadleaf])for(const row of rows){
     if(row.z>0&&row.z<opts.start+49&&Math.abs(row.x)<22)continue
     westBank(row)
+    // The distant stand curls around the open western meadow. Match
+    // its offset to the low scrub rather than planting on both sides.
+    const opening=ease(10,23,-row.x)*(1-ease(39,57,-row.x))*ease(6,31,row.z)*(1-ease(l.edge+3,l.edge+18,row.z))
+    row.x-=opening*9
+    row.z+=opening*15
+    // The grass continues outside the side ribs. Hold the stands back
+    // on both sides except for a few shorter stools among the shrubs.
+    const border=ease(16,30,Math.abs(row.x))*(1-ease(63,103,Math.abs(row.x)))
+      *ease(-73,-45,row.z)*(1-ease(16,43,row.z))
+    const bank=row.x<0?1:.73
+    row.x+=Math.sign(row.x)*border*bank*(rows===margins?13:23)
+    row.h*=1-border*(rows===margins?.49:.23)
+    const beyond=ease(59,75,-row.z)*(1-ease(74,117,Math.abs(row.x)))
+    row.z-=beyond*Math.max(0,129+row.z)*.89
     // Preserve the taper on the small conifers near the meadow. The
     // shortened western trees formerly inherited full-width branch spans.
     const conifer=rows===oldTrees||rows===cedars
@@ -1510,17 +1627,37 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
   const stands=mats.foliage('ridge',woodlandCrown(),.29)
   instances(group,'CROWN/RIDGE/LEADERS',crossed(2,.15,1.18,.021),stands,slopes)
   instances(group,'CROWN/RIDGE/CREST',crossed(1,.12,1.08,.021),stands,crest)
+  // A stand of older, spreading crowns on the higher bank breaks up the
+  // otherwise continuous band of equally young conifers above the meadow.
+  for(const [x,z,w,h] of [[20,46,12,17],[17.6,40,10,13.8],[23,33,11,15.2],[19.7,36.3,8.5,15.1]]){
+    const tone=new T.Color(0x2d483a).lerp(new T.Color(0x536447),field(x,z))
+    broadleaf.push(pose(x,ground.sample(x,z)-.28,z,w,h,w*.82,x,tone))
+  }
   instances(group,'CROWN/RIDGE/HARDWOODS',crownsG,bush,broadleaf)
   instances(group,'CROWN/MARGINS',crossed(2,.24,.99,.055),scrub,margins).castShadow=true
+  // Groups of spreading broadleaf crowns divide the return and clearing
+  // sightlines. Avoid a second continuous row parallel to the ring trees.
+  // These share the laurel batch and stay beyond the walked shoulders.
+  for(const [x,z,w,h] of [
+    [7.2,34.2,5.2,4.1],[8.6,32.8,6.4,5.3],[6.2,35.6,4.6,3.15],
+    [-7.3,38.2,6.3,4.7],[-9.1,40,6.4,6.6],[-6.7,35.1,4.6,3.9],
+    [-8.1,60.3,4.0,3.2],[-9.8,64.3,6.9,5.2],[9.84,45.27,5.86,2.3],[10.4,42.75,6.17,3.37],
+    [3.6,73.3,5.9,4.5],[2.4,75.2,6.2,4.9],[-2.3,78.8,5.5,4.6]
+  ]){
+    const colour=new T.Color(0x243d32).lerp(new T.Color(0x68774c),field(x,z))
+    const fieldZ=z+opts.start-54
+    woods.push(pose(x,ground.sample(x,fieldZ)-.1,fieldZ,w,h,w*.86,x,colour))
+  }
   instances(group,'CROWN/GLADES',crossed(2,.31,1.03,.073),bush,woods).castShadow=true
   for(let i=0;i<470;i++){
     const sign=rng()<.5?-1:1
     const x=sign*(3.2+Math.pow(rng(),.91)*41), z=l.edge-16+rng()*68
     if(l.forest(x,z)<.45 || Math.abs(x)<4.3 && z<opts.start+13) continue
     const h=Math.min(l.crownTop(x,z)-.5,1.1+6*rng()), w=h*(.69+rng()*.47)
-    const close = Math.abs(x)<11 && z>33 && z<73
+    const close = Math.abs(x)<11 && z>l.edge+4.38 && z<opts.start+19
     const rows=close?saplings:border
-    rows.push(pose(x,l.height(x,z)-.06,z,w,close?h:h*.72,w,rng()*TAU,
+    const placeZ=Math.max(z,l.edge+1.6*ease(10,4,Math.abs(x)))
+    rows.push(pose(x,l.height(x,placeZ)-.06,placeZ,w,close?h:h*.72,w,rng()*TAU,
       pineColor().lerp(new T.Color(0x849c5b),rng()*.53)))
   }
   // Pioneer groups where the shaded swale meets the sunny edge.
@@ -1540,6 +1677,18 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
     const c=new T.Color(0x505a31).lerp(new T.Color(0xabb05f),groveEdge()*.71)
     border.push(pose(x,l.height(x,z)-.10,z,w,h,w,groveEdge()*TAU,c))
   }
+  // Shelter and leaf litter favour thickets at the rising shoulder.
+  // Break the contour where there is a cut through the bank.
+  const bramble=randomStream(6323)
+  for(let j=0;j<151;j++){
+    const x=(j%2?1:-1)*(6.74+bramble()*7.8)
+    const z=l.edge+4.1+bramble()*(opts.start+23-l.edge)
+    const patch=field(x*.21,z*.31)
+    if(patch<.33||l.trees.some(t=>(t.x-x)**2+(t.z-z)**2<(t.r+.38)**2))continue
+    const w=.89+bramble()*2.73,h=(.28+bramble()**1.2*1.78)*(.54+.69*patch)
+    const c=new T.Color(0x213b31).lerp(new T.Color(0x817f3e),bramble()*.81)
+    border.push(pose(x,ground.sample(x,z)-.14,z,w,h,w*.8,bramble()*TAU,c))
+  }
   instances(group,'CROWN/BORDER',crossed(2,.43,.94,.07),scrub,border)
   for(let i=0;i<53;i++){
     const x=(rng()>.5?1:-1)*(3.08+4.84*rng()), z=l.edge+6+rng()*37
@@ -1550,8 +1699,10 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
   }
   // Open, fernlike saplings use radial branch layers so the eye can see
   // through the stems to the second row of redwoods.
-  for(const [x,z,w,h] of [[-3.51,47.9,3.7,3.48],[2.13,43.8,2.2,2.46],[-2.63,38.1,2.1,2.23]]){
-    saplings.push(pose(x,l.height(x,z)-.02,z,w,h,w,x,new T.Color(0x95a95b)))
+  for(const [x,datum,w,h] of [[-4.08,47.81,3.2,3.58],[2.52,43.8,2.93,3.03],[-3.14,37.31,2.51,2.13],
+    [2.76,33.13,3.02,4.3],[-2.61,56.6,2.97,2.79]]){
+    const z=datum+opts.start-54
+    saplings.push(pose(x,l.height(x,z)-.02,z,w,h,w,x,new T.Color(0x7a8f51)))
   }
   // Leave an air gap around each trunk. A shoot can pass beneath a lamp
   // but should not pierce a stem or send a branch through its reflector.
@@ -1567,8 +1718,19 @@ function redwoods(group:T.Group,fine:T.Group,l:Layout,opts:GroveOptions,mats:Gro
       }
     }
     if(clearance<.44||s.h<.5)return false
-    s.w=s.d=clearance
-    return true
+    // Group juvenile redwoods around the gaps between older trees. Most
+    // are suppressed on the uphill side. A few bend towards open light.
+    const vigour=field(.24*s.x,.31*s.z)
+    const cover=ease(.31,.78,vigour)
+    const exposed=Math.abs(s.x)<3
+    if(!exposed)s.h*=.44+.56*cover
+    s.w=clearance*(exposed?1:.76+.24*cover)
+    s.d=s.w*(.72+.28*field(s.z,s.x))
+    const incline=(exposed ? .068 : .015)+.058*vigour
+    s.lean=Math.sign(s.x)*incline*Math.cos(s.yaw)
+    s.tip=-Math.sign(s.x)*incline*Math.sin(s.yaw)
+    s.color?.multiplyScalar(.62+.41*cover)
+    return exposed||(s.h>.81&&s.w>.66)
   })
   instances(group,'CROWN/SAPLINGS',sapling(),mats.foliage('sapling',spray,.244),saplingRows).castShadow=true
 
@@ -1672,6 +1834,18 @@ function woodlandDetail(fine:T.Group,l:Layout,o:GroveOptions,mats:GroveMaterials
     const h=.42+rand()**1.4*1.53
     bush(x,z,h)
   }
+  // Taller whips grow together in the open breaks between trees. Their
+  // wider upper sprays catch the low light, ahead of the darker needles.
+  // Coordinates keep their canes outside the main walking line.
+  for(const [i,[x,z,w,h]] of [
+    [2.17,42.98,2.03,2.03],[2.68,44.01,2.2,2.09],[2.89,43.72,2.12,1.43],
+    [-2.86,56.16,2.29,2.43],[-2.02,56.81,1.63,1.64],[-3.07,57.1,1.8,1.92],
+    [-2.48,35.66,2.41,2.21],[2.72,34.64,2.53,1.74],[-3.67,35.2,2.31,2.01],
+    [-2.14,35.25,1.72,1.36],[3.61,32.91,2.63,2.82]
+  ].entries()){
+    const tint=new T.Color(0x768a49).lerp(new T.Color(0xaeaa58),field(x,z))
+    glades[i%2].unshift(pose(x,l.height(x,z)-.025,z,w,h,w*.82,z,tint.multiplyScalar(.74+.88*light(x,z))))
+  }
   const leaves=mats.foliage('sapling',leafletSkin(false),.285)
   glades.forEach((rows,i)=>{
     const sap=instances(group,'FLOOR/HAZEL/'+i,hazel(708+i*11),leaves,rows)
@@ -1758,7 +1932,11 @@ function panicles(fine:T.Group,l:Layout,rows:Instance[],mats:GroveMaterials) {
     if(Math.abs(r.x)>7.7||r.z>l.edge||r.h<.155||rand()>.285)continue
     const scale=Math.min(.87+.22*rand(),r.h*(.82+.56*rand()))
     const hue=r.color!.clone().lerp(new T.Color(0xebddc5),rand()*.66)
-    straw.push(pose(r.x,r.y,r.z,scale,scale,scale,rand()*TAU,hue))
+    const yaw=rand()*TAU
+    // Retain the dense individual grains along the walkable strip.
+    // Beyond it the instanced oats and blades still cover the ground.
+    if(Math.abs(r.x)>plan.path.width)continue
+    straw.push(pose(r.x,r.y,r.z,scale,scale,scale,yaw,hue))
   }
   const group=new T.Group()
   instances(group,'MEADOW/SPIKELETS',patch.finish(),mats.foliage('grass'),straw)
@@ -1823,7 +2001,7 @@ function undergrowth(group:T.Group, fine:T.Group, l:Layout, o:GroveOptions, ligh
     const y=l.height(x,z), h=(.36+.57*rng()**1.6)*(.19+.82*border)*(1-.52*f)*(.74+stand*.55)
     const density = (.58+.46*rng())*(1.23-.47*stand)
     const color=direct.clone().lerp(cool,rng()*.84).lerp(shade,f)
-      .multiplyScalar(light(x,z)*density*1.25)
+      .multiplyScalar(light(x,z)*density*1.61)
     const w=Math.min((near?.38+.41*rng():1.18+rng())*(.46+.56*border),h*(near?1.36:2.16))
     if(d<.91+.21*field(x*.7,z*2.45) || h<.162) {
       const span=h*(.64+.46*rng())
@@ -1991,7 +2169,7 @@ function undergrowth(group:T.Group, fine:T.Group, l:Layout, o:GroveOptions, ligh
     litter.quad(j,j+1,j+2,j+3)
   }
   for(const t of l.trees){
-    if(Math.abs(t.x)>9.4 || t.z>72)continue
+    if(Math.abs(t.x)>9.4 || t.z>o.start+18)continue
     skirts.push(pose(t.x,l.height(t.x,t.z),t.z,t.r,t.r,t.r,t.angle))
   }
   instances(fine,'FLOOR/SCATTER',litter.finish(),plant,skirts).receiveShadow=true
@@ -1999,7 +2177,7 @@ function undergrowth(group:T.Group, fine:T.Group, l:Layout, o:GroveOptions, ligh
   // distribution inward without adding any triangles. The raised point
   // moves off-centre on each patch while the edges stay against the soil.
   const scraps=new Surface(), fall=randomStream(42391)
-  const oxide=new T.Color(0xc98753), moss=new T.Color(0xaf9a61)
+  const oxide=new T.Color(0xe49a5f), moss=new T.Color(0xb7a46d)
   for(let i=0;i<1390;i++){
     const raw=(fall()-.5)*14.3,cz=l.edge+1.85+fall()*(o.start+14.6-l.edge)
     const cx=raw*(.19+.81*(Math.abs(raw)/7.15)**1.21)
@@ -2063,10 +2241,25 @@ export function buildGrove(options: GroveOptions) {
   woodlandDetail(medium,l,options,mats,light)
   luminousRings(root,l)
   const clumps=undergrowth(root,fine,l,options,light,mats)
+  const post=plan.path.posts
   const postRows=l.markers.map(({x,z},i) =>
-    pose(x,1.43+l.height(x,z),z,1,1,1,hash(i,79)*.68-.34))
+    pose(x,(post.height-post.burial)/2+l.height(x,z),z,1,1,1,hash(i,79)*.68-.34,
+      new T.Color().setScalar(1-.37*fieldShadow(x,z,l.edge))))
   const pillars=instances(root,'MEADOW/PILLARS',
-    new RoundedBoxGeometry(.284,3.02,.284,1,.004),markerMaterial(),postRows)
+    markerGeometry(),markerMaterial(),postRows)
+  // Independent panels carry slightly different waves, normal tilt
+  // and field return. GR06 distinguishes a creased pair and a smoother,
+  // brighter face. Association with these three posts is an estimate.
+  // Parameters travel with the posts. Angles are in radians.
+  const finish=l.markers.flatMap((_,i)=>{
+    switch(i+1){
+     case 13:return [.0479,.18,.731]
+     case 20:return [-.002,.82,.866]
+     case 25:return [.03,.95,1.08]
+     default:return [(hash(i,80)-.4)*.041,.44+.5*hash(i,82),.68+.33*hash(i,85)]
+    }
+  })
+  pillars.geometry.setAttribute('tension',new T.InstancedBufferAttribute(new Float32Array(finish),3))
   const probe=new MeadowProbe(pillars)
   pillars.castShadow=true
   pillars.receiveShadow=true

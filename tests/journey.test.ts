@@ -41,7 +41,7 @@ test('closed threshold, bore, seated viewing, return trip and a second circuit',
  assert.equal(j.prompt()?.kind,'instrument');j.interact();assert.equal(j.panel,'instrument');j.panel=null
  ticks(j,55,1);assert.ok(j.pos.z>3.6,'Glass protects well')
  walk(j,'z',5.55)
- walk(j,'x',5.1);walk(j,'z',-4.52)
+ walk(j,'x',5.1);walk(j,'z',-5.12)
  assert.equal(j.prompt()?.kind,'seat')
  j.interact();assert.equal(j.panel,'screen');assert.ok(j.seated)
  j.panel=null;j.interact()

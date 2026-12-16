@@ -1,5 +1,18 @@
 # Camera controls
 
+## Checking the space
+
+Use G for the 47 fixed views. The study cameras include high views, narrow crops and virtual viewpoints a walking visitor cannot occupy. [View limits](view-limits.json) record how directly a source constrains each view. M opens the plan and the dimensional section. The [room guide](../reports/reading.html) can show marks measured on the references alongside the corresponding model positions without including the photographs.
+
+For the [two crossings](crossing-variants.md), choose **The two belts**. Toggle **Braced crossing · C02** to exchange the short car for the structure in the other image. Press **E** to sample a part. The special view leaves the walk and the capsule state intact. **Braced crossing** opens at the same lens with the second structure already in place.
+
+Each study records eye, aim, vertical field, aspect and any deliberate staging in [cameras.ts](../src/visual/cameras.ts). The [capture manifest](../output/playwright/views/manifest.json) adds the render size and digest. Report errors on the original picking canvas. A point used to fit the lens is a weaker check than a withheld point, and neither is a reverse view. Never turn a pixel residual into a construction tolerance.
+
+- [C07](clearance-fit.json) and [C02](diagonal.md) test the same gap from different directions. [C08](bench-reverse.md) compares a front opening to the one behind it.
+- [VIS03 and C09](tunnel-fit.md) test the portal. [DOCK15](threshold-check.md) separates glass joints from clear width.
+- [MODEL10 and DESK22](maquette.md) check the occupied floor. [BENCH](bench-alternatives.md) tests couch orientation. [PROJ07 and PROJ00](theatre-fit.md) cross-check the projection.
+- [GR02H and GR06](meadow-check.md) help place the nearer posts. [GR07 and GR10](flank-fit.md) help recover the side profile.
+
 ## Watching the crossing
 
 Press C or choose **Side view** to see the passenger and the space on both sides of the cabin. Use C again to return or V to change the passenger lens. The camera returns inside as the cabin doors start opening. A normal ride needs none of these extra controls.

@@ -1,9 +1,9 @@
 {
-  "signature": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "signature": "744b3be192dc5dd5f4e7cb248386989af2057d12fafef69c7fe807304a7c1e92",
   "browser": "Chromium 160.0.8195.19",
   "graphics": "ANGLE Metal",
   "quality": "High",
-  "bootMs": 4509,
+  "bootMs": 4708,
   "estimate": {
     "quality": "High",
     "buffer": [
@@ -13,40 +13,40 @@
     "msaa": 4,
     "hdr": true,
     "count": {
-      "geometries": 335,
-      "arrays": 1819,
-      "textures": 75,
-      "ids": 21798
+      "geometries": 372,
+      "arrays": 2029,
+      "textures": 80,
+      "ids": 22802
     },
     "startup": [
       {
         "pass": "room probes",
-        "calls": 1547,
-        "triangles": 2226472,
-        "cpuMs": 596.4
+        "calls": 1639,
+        "triangles": 2718720,
+        "cpuMs": 741.7
       },
       {
         "pass": "sun + meadow",
-        "calls": 379,
-        "triangles": 1518052,
-        "cpuMs": 993.3
+        "calls": 346,
+        "triangles": 1317594,
+        "cpuMs": 1004.8
       },
       {
         "pass": "replay warm-up",
-        "calls": 85,
-        "triangles": 127690,
-        "cpuMs": 236.9
+        "calls": 110,
+        "triangles": 128434,
+        "cpuMs": 314.5
       },
       {
         "pass": "shader warm-up",
-        "calls": 782,
-        "triangles": 1174814,
-        "cpuMs": 214.2
+        "calls": 715,
+        "triangles": 1276050,
+        "cpuMs": 292
       }
     ],
     "bytes": {
-      "geometryAndInstances": 31952168,
-      "authoredTextures": 207521110,
+      "geometryAndInstances": 33664908,
+      "authoredTextures": 211955713,
       "drawingBuffer": 24883200,
       "hdrAndBloom": 131319360,
       "replay": 20971520,
@@ -57,7 +57,7 @@
       "sun": 33554432,
       "environmentAllowance": 18874368
     },
-    "estimatedMiB": 512.52
+    "estimatedMiB": 518.38
   },
   "night": true,
   "viewport": {
@@ -69,143 +69,143 @@
     1080
   ],
   "overall": {
-    "frames": 2844,
-    "seconds": 47.39,
-    "meanFps": 60.01,
-    "msP50": 16.6,
-    "msP95": 17.7,
-    "msP99": 18.6,
-    "worstMs": 31.5,
+    "frames": 3081,
+    "seconds": 52.34,
+    "meanFps": 58.87,
+    "msP50": 16.7,
+    "msP95": 19.6,
+    "msP99": 25.7,
+    "worstMs": 31.6,
     "over50ms": 0,
-    "maxDrawCalls": 930,
-    "maxTriangles": 1923484
+    "maxDrawCalls": 885,
+    "maxTriangles": 1953321
   },
   "stages": {
     "GROVE": {
-      "frames": 810,
-      "seconds": 13.49,
-      "meanFps": 60.04,
-      "msP50": 16.6,
-      "msP95": 17.5,
-      "msP99": 18,
-      "worstMs": 31.5,
+      "frames": 1057,
+      "seconds": 18.42,
+      "meanFps": 57.37,
+      "msP50": 16.7,
+      "msP95": 23.3,
+      "msP99": 27.1,
+      "worstMs": 31,
       "over50ms": 0,
-      "maxDrawCalls": 370,
-      "maxTriangles": 1059849
+      "maxDrawCalls": 376,
+      "maxTriangles": 1025854
     },
     "ORBIT": {
-      "frames": 96,
+      "frames": 85,
       "seconds": 1.6,
-      "meanFps": 59.91,
-      "msP50": 16.6,
-      "msP95": 19.5,
-      "msP99": 21,
-      "worstMs": 21.2,
+      "meanFps": 53.17,
+      "msP50": 16.8,
+      "msP95": 26.6,
+      "msP99": 28.7,
+      "worstMs": 31.6,
       "over50ms": 0,
-      "maxDrawCalls": 327,
-      "maxTriangles": 993213
+      "maxDrawCalls": 343,
+      "maxTriangles": 1025856
     },
     "BUNKER": {
-      "frames": 89,
-      "seconds": 1.48,
-      "meanFps": 59.96,
+      "frames": 90,
+      "seconds": 1.5,
+      "meanFps": 60.04,
       "msP50": 16.6,
       "msP95": 17.9,
-      "msP99": 19,
-      "worstMs": 27.2,
+      "msP99": 20.9,
+      "worstMs": 24.8,
       "over50ms": 0,
-      "maxDrawCalls": 418,
-      "maxTriangles": 799123
+      "maxDrawCalls": 388,
+      "maxTriangles": 794774
     },
     "THRESHOLD": {
-      "frames": 111,
-      "seconds": 1.85,
-      "meanFps": 59.93,
+      "frames": 110,
+      "seconds": 1.84,
+      "meanFps": 59.88,
       "msP50": 16.7,
-      "msP95": 17.8,
-      "msP99": 18.1,
-      "worstMs": 19.6,
+      "msP95": 18,
+      "msP99": 18.5,
+      "worstMs": 26.1,
       "over50ms": 0,
-      "maxDrawCalls": 930,
-      "maxTriangles": 1923484
+      "maxDrawCalls": 885,
+      "maxTriangles": 1953321
     },
     "DOCK": {
-      "frames": 236,
-      "seconds": 3.94,
+      "frames": 235,
+      "seconds": 3.92,
       "meanFps": 59.96,
       "msP50": 16.7,
-      "msP95": 18.1,
-      "msP99": 19.5,
-      "worstMs": 20.5,
+      "msP95": 18,
+      "msP99": 19.3,
+      "worstMs": 21.1,
       "over50ms": 0,
-      "maxDrawCalls": 842,
-      "maxTriangles": 1602968
+      "maxDrawCalls": 822,
+      "maxTriangles": 1639484
     },
     "RIDER": {
       "frames": 149,
       "seconds": 2.48,
-      "meanFps": 60.02,
+      "meanFps": 60,
       "msP50": 16.7,
-      "msP95": 17.6,
-      "msP99": 18,
-      "worstMs": 18.6,
+      "msP95": 17.4,
+      "msP99": 17.6,
+      "worstMs": 18,
       "over50ms": 0,
-      "maxDrawCalls": 809,
-      "maxTriangles": 1549542
+      "maxDrawCalls": 773,
+      "maxTriangles": 1557612
     },
     "SIDE": {
       "frames": 284,
       "seconds": 4.73,
-      "meanFps": 60.05,
-      "msP50": 16.6,
-      "msP95": 17.5,
+      "meanFps": 60.03,
+      "msP50": 16.7,
+      "msP95": 17.6,
       "msP99": 17.8,
-      "worstMs": 19.8,
+      "worstMs": 19.1,
       "over50ms": 0,
-      "maxDrawCalls": 354,
-      "maxTriangles": 820376
+      "maxDrawCalls": 343,
+      "maxTriangles": 778108
     },
     "LAB": {
       "frames": 257,
-      "seconds": 4.28,
-      "meanFps": 60.01,
-      "msP50": 16.7,
-      "msP95": 17.8,
-      "msP99": 18,
-      "worstMs": 21.4,
+      "seconds": 4.29,
+      "meanFps": 59.95,
+      "msP50": 16.6,
+      "msP95": 18.2,
+      "msP99": 19,
+      "worstMs": 21.8,
       "over50ms": 0,
-      "maxDrawCalls": 880,
-      "maxTriangles": 1697932
+      "maxDrawCalls": 836,
+      "maxTriangles": 1722810
     },
     "DESKS": {
-      "frames": 257,
-      "seconds": 4.28,
-      "meanFps": 59.99,
+      "frames": 259,
+      "seconds": 4.31,
+      "meanFps": 60.06,
       "msP50": 16.7,
-      "msP95": 17.6,
-      "msP99": 18.4,
-      "worstMs": 19,
+      "msP95": 18,
+      "msP99": 19.2,
+      "worstMs": 20.3,
       "over50ms": 0,
-      "maxDrawCalls": 871,
-      "maxTriangles": 1575636
+      "maxDrawCalls": 836,
+      "maxTriangles": 1722810
     },
     "SEAT": {
       "frames": 555,
       "seconds": 9.25,
       "meanFps": 60,
-      "msP50": 16.6,
-      "msP95": 17.6,
-      "msP99": 18.4,
-      "worstMs": 24.6,
+      "msP50": 16.7,
+      "msP95": 17.8,
+      "msP99": 18.2,
+      "worstMs": 23.6,
       "over50ms": 0,
-      "maxDrawCalls": 856,
-      "maxTriangles": 1829959
+      "maxDrawCalls": 798,
+      "maxTriangles": 1874418
     }
   },
   "rescues": 0,
   "errors": [],
   "method": "Separate High visit. Third person at night with an orbit stop, rider and side views, first-person seat transfer, hand at touchpad, return to the instrument in third person. Callback intervals, no screenshots.",
-  "sha256": "50de5428c28578bcbe1ef5e60ca14b6934dabd539ba4571387feab8c2103b9a9",
-  "driver": "218ee2be8a5842c165760bd590244af4afdcc0fc40e3fbedf594a243971fd097",
+  "sha256": "9619f19f2060f877264607e82d91da2d9b0952c67e9265f586d5959de1fc9d22",
+  "driver": "5a4fd7079a93302275122d21acb7a483e435f1acecd68945d392aae3154d3c0d",
   "meter": "ed2a0076da7c67db371cd4b0e3ffc03562b9ea950f61f6dabbf6d75913bb67ad"
 }

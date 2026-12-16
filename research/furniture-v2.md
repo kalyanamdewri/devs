@@ -1,5 +1,7 @@
 # Furniture detail study
 
+> V2 construction notes. The [occupied floor](maquette.md), [east bench](bench-alternatives.md) and [scanner sightline](bench-reverse.md) studies supersede the placement and counts below. V3 has eight working desks.
+
 The shared [shot ledger](shots.json) links the underlying reference-only material. These models, textures and screen graphics are generated locally from the editable sources in [furniture.ts](../src/world/furniture.ts), [furniture-forms.ts](../src/world/furniture-forms.ts) and [furniture-finishes.ts](../src/world/furniture-finishes.ts). No reference pixels enter the build.
 
 ## Evidence and interpretation
@@ -30,7 +32,7 @@ node --import tsx --test tests/furniture-forms.test.ts tests/components.test.ts 
 
 The combined run passed 17 tests. The [furniture tests](../tests/furniture-forms.test.ts) check the manifold cushion boundaries, face winding, keyboard spacing, caster contact, rays through all ten seat anchors, mirrored mounting, display timing and the size of the full assembly. The Node tests record canvas label calls. The actual appearance was checked independently with the browser study.
 
-| Full assembly before frustum culling | Before detailing | Detail pass |
+| Full assembly before frustum culling | Earlier assembly | Detail pass |
 | --- | ---: | ---: |
 | Unique part IDs | 1,881 | 2,320 |
 | Mesh batches | 64 | 83 |
@@ -40,8 +42,6 @@ The combined run passed 17 tests. The [furniture tests](../tests/furniture-forms
 A direct comparison of the two generated ID sets found zero missing previous IDs. The fine fittings account for 13 batches and 7,800 triangles. The five new procedural finish maps and key legend add 4,423,680 bytes at base level as RGBA8, approximately 5.63 MiB with a full mip chain, excluding canvas and driver overhead. The six live LCDs retain their prior resolution. These are resource counts, separate from measured frame times.
 
 ### Browser studies
-
-Local PNGs are ignored under `output/playwright/scratch/furn2-*`. Pass A captured the original arrangement, B through D tested revisions and E captured the integrated result at 1152 × 768 on High. One D capture timed out waiting for a screenshot. A complete 20-view E run then succeeded. With `npm run dev` on port 5178, the same views can be generated under a new prefix.
 
 ```sh
 PREFIX=furn2-review- W=1152 H=768 node scripts/study.mjs \

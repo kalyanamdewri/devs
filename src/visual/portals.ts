@@ -27,6 +27,7 @@ export class PortalCulling{
  private frustum=new T.Frustum()
  private states:number[]=[]
  private volume:EntryVolume
+ private observer=new T.Vector3()
  private towardLab=false
  private towardGrove=false
  constructor(scene:T.Scene,exterior:T.Group,interior:T.Object3D[]){
@@ -48,7 +49,10 @@ export class PortalCulling{
    // A nested reflection traverses a fresh render list. Never carry the
    // trail camera's mask over to that eye, or onto a later frame.
    if(this.states.length>1)this.volume.end()
-   else if(deep&&this.towardLab)this.volume.start(camera.position)
+   if(deep){
+    const primary=this.states.length===1&&camera.position.equals(this.observer)
+    this.volume.start(camera.position,this.frustum,this.towardLab&&primary)
+   }
   }
   scene.onAfterRender=()=>{
    const state=this.states.pop()
@@ -59,6 +63,7 @@ export class PortalCulling{
   }
  }
  start(eye:T.Vector3,active:boolean){
+  this.observer.copy(eye)
   this.towardLab=active&&eye.z>outerDock+.4
   this.towardGrove=active&&eye.z<door-.2
  }

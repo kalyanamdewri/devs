@@ -3,9 +3,9 @@
     "name": "01-basin",
     "suspended": false,
     "pos": {
-      "x": -1.68740630275272,
+      "x": -1.685438632965088,
       "y": 1.0408340855860843e-17,
-      "z": -8.409752726868447
+      "z": -8.414484977722168
     },
     "yaw": 0,
     "pitch": -0.4370000000000001,
@@ -26,8 +26,11 @@
       "gap": 0,
       "intended": "",
       "water": true,
-      "flow": 1
+      "flow": 1,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -38,11 +41,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 94.71391132346253,
-    "gaitPhase": 41.271791936414765,
+    "distance": 114.49542704227368,
+    "gaitPhase": 49.706790686465,
     "grounded": true,
-    "seconds": 36.19999999999923,
-    "step": 2121,
+    "seconds": 41.14999999999895,
+    "step": 2430,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -55,13 +58,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -81,36 +102,160 @@
       "extra": 0
     },
     "render": {
-      "frame": 29582,
-      "calls": 514,
-      "triangles": 1047980,
+      "frame": 33783,
+      "calls": 479,
+      "triangles": 1044120,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 324,
-      "textures": 104
+      "geometries": 361,
+      "textures": 109
     },
-    "programs": 130,
+    "programs": 152,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      -1.68740630275272,
+      -1.685438632965088,
       1.58,
-      -8.549851377281966
+      -8.554583628135687
+    ]
+  },
+  {
+    "name": "01b-flush",
+    "suspended": false,
+    "pos": {
+      "x": -1.685438632965088,
+      "y": 1.0408340855860843e-17,
+      "z": -8.414484977722168
+    },
+    "yaw": -1.5698,
+    "pitch": -0.4370000000000001,
+    "mode": "walk",
+    "page": "",
+    "area": "WASHROOM",
+    "action": "notice",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 1,
+      "flushing": true
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "WC-KEY",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 114.49542704227368,
+    "gaitPhase": 49.706790686465,
+    "grounded": true,
+    "seconds": 47.86666666666523,
+    "step": 2810,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 38781,
+      "calls": 209,
+      "triangles": 440708,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 361,
+      "textures": 109
+    },
+    "programs": 152,
+    "sound": "running",
+    "restored": false,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -1.5453400520872231,
+      1.58,
+      -8.41462456173841
     ]
   },
   {
     "name": "02-center",
     "suspended": false,
     "pos": {
-      "x": 1.6669633388519287,
+      "x": 1.6689751148223877,
       "y": 1.0408340855860843e-17,
-      "z": -7.959199668219014
+      "z": -7.959016204369256
     },
-    "yaw": 0,
+    "yaw": 1.6653345369377348e-16,
     "pitch": -0.13799999999999998,
     "mode": "walk",
     "page": "",
@@ -129,8 +274,11 @@
       "gap": 1,
       "intended": "COOLER-1",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 2,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -141,11 +289,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 104.01801194220289,
-    "gaitPhase": 45.830924678215865,
+    "distance": 123.80374077417602,
+    "gaitPhase": 54.265536157863984,
     "grounded": true,
-    "seconds": 47.116666666665274,
-    "step": 2776,
+    "seconds": 54.99999999999816,
+    "step": 3238,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -158,13 +306,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -184,36 +350,36 @@
       "extra": 0
     },
     "render": {
-      "frame": 38630,
-      "calls": 574,
-      "triangles": 1157100,
+      "frame": 44977,
+      "calls": 504,
+      "triangles": 1078178,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 324,
-      "textures": 104
+      "geometries": 361,
+      "textures": 109
     },
-    "programs": 130,
+    "programs": 152,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      1.6669633388519287,
+      1.6689751148223877,
       1.58,
-      -8.088199668219014
+      -8.088016204369255
     ]
   },
   {
     "name": "03-left",
     "suspended": false,
     "pos": {
-      "x": 0.693324093023922,
+      "x": 0.6953521370887756,
       "y": 1.0408340855860843e-17,
-      "z": -7.959197043875855
+      "z": -7.959010064898511
     },
-    "yaw": 0,
+    "yaw": 1.6653345369377348e-16,
     "pitch": -0.13799999999999998,
     "mode": "walk",
     "page": "",
@@ -232,8 +398,11 @@
       "gap": 1,
       "intended": "COOLER-0",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 2,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -244,11 +413,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 104.99165603426088,
-    "gaitPhase": 46.423613673457155,
+    "distance": 124.77737195413741,
+    "gaitPhase": 54.858220367722105,
     "grounded": true,
-    "seconds": 49.48333333333181,
-    "step": 2918,
+    "seconds": 57.38333333333136,
+    "step": 3381,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -261,13 +430,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -287,36 +474,36 @@
       "extra": 0
     },
     "render": {
-      "frame": 40760,
-      "calls": 583,
-      "triangles": 1159752,
+      "frame": 47122,
+      "calls": 505,
+      "triangles": 1074512,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 324,
-      "textures": 104
+      "geometries": 361,
+      "textures": 109
     },
-    "programs": 130,
+    "programs": 152,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.693324093023922,
+      0.6953521370887756,
       1.58,
-      -8.088197043875855
+      -8.08801006489851
     ]
   },
   {
     "name": "04-right",
     "suspended": false,
     "pos": {
-      "x": 2.62841844162051,
+      "x": 2.6308321952819824,
       "y": 1.0408340855860843e-17,
-      "z": -7.959157942733924
+      "z": -7.959057390397362
     },
-    "yaw": 0,
+    "yaw": 1.6653345369377348e-16,
     "pitch": -0.13799999999999998,
     "mode": "walk",
     "page": "",
@@ -335,8 +522,11 @@
       "gap": 1,
       "intended": "COOLER-2",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 2,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -347,11 +537,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 106.92675195145603,
-    "gaitPhase": 47.59095535941404,
+    "distance": 126.7128616965456,
+    "gaitPhase": 56.02580095535249,
     "grounded": true,
-    "seconds": 52.249999999998316,
-    "step": 3084,
+    "seconds": 60.199999999997864,
+    "step": 3550,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -364,13 +554,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -390,36 +598,36 @@
       "extra": 0
     },
     "render": {
-      "frame": 43250,
-      "calls": 569,
-      "triangles": 1156834,
+      "frame": 49657,
+      "calls": 500,
+      "triangles": 1077864,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 324,
-      "textures": 104
+      "geometries": 361,
+      "textures": 109
     },
-    "programs": 130,
+    "programs": 152,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      2.62841844162051,
+      2.6308321952819824,
       1.58,
-      -8.088157942733924
+      -8.088057390397362
     ]
   },
   {
     "name": "05-rear-aisle",
     "suspended": false,
     "pos": {
-      "x": 1.6365212182106461,
+      "x": 1.638914942741394,
       "y": 1.0408340855860843e-17,
-      "z": -5.211892009280575
+      "z": -5.1444549560546875
     },
-    "yaw": 0,
+    "yaw": 1.6653345369377348e-16,
     "pitch": -0.13799999999999998,
     "mode": "walk",
     "page": "",
@@ -438,8 +646,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -450,11 +661,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 110.66596286551155,
-    "gaitPhase": 1.6971249220883362,
+    "distance": 130.51937848890887,
+    "gaitPhase": 1.7258358520614432,
     "grounded": true,
-    "seconds": 54.94999999999816,
-    "step": 3252,
+    "seconds": 62.883333333331045,
+    "step": 3711,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -467,13 +678,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -493,25 +722,273 @@
       "extra": 0
     },
     "render": {
-      "frame": 45710,
-      "calls": 631,
-      "triangles": 1174216,
+      "frame": 51997,
+      "calls": 596,
+      "triangles": 1142074,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 324,
-      "textures": 104
+      "geometries": 361,
+      "textures": 109
     },
-    "programs": 130,
+    "programs": 152,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      1.6365212182106461,
+      1.638914942741394,
       1.58,
-      -5.340892009280575
+      -5.273454956054687
+    ]
+  },
+  {
+    "name": "06-west-door",
+    "suspended": false,
+    "pos": {
+      "x": -4.4153804788982765,
+      "y": 1.0408340855860843e-17,
+      "z": -1.6544373035430908
+    },
+    "yaw": -1.5697999999999999,
+    "pitch": -0.13799999999999998,
+    "mode": "walk",
+    "page": "",
+    "area": "DESKS",
+    "action": "instrument",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "COOLER-2",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 140.06307974763502,
+    "gaitPhase": 6.456583201549261,
+    "grounded": true,
+    "seconds": 66.54999999999751,
+    "step": 3915,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "WELL-PANE-3",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 55057,
+      "calls": 473,
+      "triangles": 1046384,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 361,
+      "textures": 109
+    },
+    "programs": 152,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -4.286380542925298,
+      1.58,
+      -1.6545658296783685
+    ]
+  },
+  {
+    "name": "07-cross-aisle",
+    "suspended": false,
+    "pos": {
+      "x": -1.7027398328008723,
+      "y": 1.0408340855860843e-17,
+      "z": -1.6544270555133678
+    },
+    "yaw": -1.5697999999999996,
+    "pitch": -0.13799999999999998,
+    "mode": "walk",
+    "page": "",
+    "area": "WELL",
+    "action": "instrument",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "COOLER-2",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 142.77572318644008,
+    "gaitPhase": 8.088657938948314,
+    "grounded": true,
+    "seconds": 68.38333333333074,
+    "step": 4010,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "WELL-PANE-1",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 56482,
+      "calls": 374,
+      "triangles": 1510796,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 366,
+      "textures": 109
+    },
+    "programs": 152,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      -1.5737398968278937,
+      1.58,
+      -1.6545555816486455
     ]
   }
 ]

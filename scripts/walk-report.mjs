@@ -3,7 +3,12 @@ import {createHash} from 'node:crypto'
 const read=file=>JSON.parse(readFileSync(file,'utf8'))
 const results=read('reports/test-results.json')
 const titles={
+ '09c-section':'A shell with the stated thickness','09d-evidence':'What the episode establishes','01b-flush':'Separate side fixture',
+ '12b-signal':'Recovering the sound','12c-blank':'Projection off and playback held','13b-horizon':'End of the alternative signal',
+ '14c-offset':'One second ahead in the recorded ride','02c-code':'Code and held value',
+ '02d-listen':'The contact comparison','03b-slice':'Checking a missing section','03b-span':'Beyond the sample',
  '01-basin':'Water at the basin','02-center':'Opening the middle bay','03-left':'Left bay after handoff',
+ '06-west-door':'West opening from the desk aisle','07-cross-aisle':'Through the well to the east door',
  '04-right':'Right cooler','05-rear-aisle':'Back in the rear aisle',
  '01-trail':'The redwood path','01b-looking-down':'Looking down in first person',
  '02-visitor':'Third-person approach','03-bunker':'Entrance recess',
@@ -54,7 +59,7 @@ b,small,#route,dt{font:12px/1.5 ui-monospace,monospace;letter-spacing:.12em;text
 #strip{display:flex;overflow-x:auto;gap:8px;min-width:0;padding:8px 0 13px;scrollbar-color:#585147 #141513}#strip button{position:relative;border:1px solid transparent;padding:1px;line-height:0;opacity:.61}#strip img{width:123px;height:70px;object-fit:contain;background:#000}#strip button[aria-current=true],#strip button:hover{opacity:1;border-color:var(--warm)}#strip span{position:absolute;bottom:4px;left:4px;background:#151411da;padding:2px 4px;font:11px monospace}.bar{gap:7px}.bar b{min-width:72px;padding-left:6px}footer{border-top:1px solid var(--line);margin-top:24px;padding-top:17px;color:#a8a498;font-size:13px}
 @media(max-width:950px){main{display:flex;flex-direction:column;align-items:stretch;gap:12px}aside{order:2}h2{font-size:24px;margin:5px 0}dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 17px}header nav{gap:10px}.bar select{max-width:54vw}dd{font-size:12px}}@media(max-width:600px){#full.tall{aspect-ratio:390/844;max-height:52vh}dl{display:block}header{gap:8px}main{margin:14px 0}p{font-size:14px}.bar{gap:5px}.bar select{width:100%;max-width:100%;order:3}}
 </style></head><body><header><b>Amaya &nbsp; / &nbsp; Field record</b><nav><a href="comparison.html">Camera review</a><a href="../research/plan.svg">Floor plan</a><a href="test-results.json">Test results</a></nav></header>
-<h1>Walking the facility</h1><p>Three visits captured with keyboard and pointer input on the production build. The first follows the full route. The second resumes a saved crossing, checks the workstations and service bays, then completes three further crossings. The third follows the west aisle to run the tap and open all three coolers. All three runs kept collision enabled and finished without a rescue reset.</p>
+<h1>Walking the facility</h1><p>Three visits captured with keyboard and pointer input on the production build. The first follows the full route. The second resumes a saved crossing, checks the workstations and service bays, then completes three further crossings. The third follows the west aisle to use the basin and side fixture and open all three coolers. All three runs kept collision enabled and finished without a rescue reset.</p>
 <div class="bar"><button id="prev" aria-label="Previous checkpoint">←</button><button id="next" aria-label="Next checkpoint">→</button><b id="index"></b><select aria-label="Select a checkpoint" id="jump"></select></div>
 <main><figure><a id="full" title="Open original PNG"><img id="frame" alt=""></a><div id="strip" aria-label="Checkpoints"></div></figure>
 <aside><small id="route"></small><h2 id="name" aria-live="polite"></h2><dl id="data"></dl><a id="log">Open position log ↗</a></aside></main>

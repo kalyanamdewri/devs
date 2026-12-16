@@ -5,7 +5,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "design render",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE",
@@ -36,7 +35,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "design render",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE",
@@ -67,7 +65,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "design render",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "POD",
@@ -98,7 +95,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "design render",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "DESKS",
@@ -129,7 +125,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "design render",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "WELL",
@@ -160,7 +155,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "DESKS",
@@ -168,9 +162,9 @@
       "STANDS",
       "WELL"
     ],
-    "observation": "Seamed dark reflective floor, gridded soffit, bolt-down monitor legs, aluminium frames, rows of five-spoke black chairs, low perimeter strip. Red post at glass corner. In the right-hand crop (x 1834–2488, y 517–977), six sloping housings stand above narrow frames, with two groups of three and a lower crossbar. Two separate low rectangular frames are visible under the small openings at the far end of the aisle. Chair bases project beyond the desk edge while the fronts of the seats tuck under.",
+    "observation": "Seamed dark reflective floor, gridded soffit, bolt-down monitor legs, aluminium frames, rows of five-spoke black chairs, low perimeter strip. Red post at glass corner. In the right-hand crop (x 1834–2488, y 517–977), six sloping housings stand above narrow frames, with two groups of three and a lower crossbar. Two separate low rectangular frames are visible under the small openings at the far end of the aisle. Chair bases project beyond the desk edge while the fronts of the seats tuck under. Five near frame boundaries separate four monitor housings. Screens alternate with backs along the near run.",
     "conflicts": [
-      "Desk count obscured by overlap. Facing screens appear to alternate the same way in ART15 despite a change in viewing side. Reflection, dressing or different desks could account for the change."
+      "The far bank overlaps. MODEL10 and ART15 support a second four-place run. The order of screen faces may vary with set dressing or reflections. See maquette.md."
     ],
     "status": "directly observed",
     "confidence": "high",
@@ -184,6 +178,7 @@
       1668
     ],
     "sha256": "ec15616cba715745bfebb278b0d3eb0749b5ca42719d3f8023463efe4e7856a4",
+    "interpretation": "Two four-desk banks on the west. The east equipment cases are a separate group. Their six horizontal centres fit to 4.03 px RMS at 2,500 px. Position in depth and the far desk count are less certain.",
     "variantOf": null,
     "counted": true
   },
@@ -193,7 +188,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -225,7 +219,6 @@
     "url": "https://www.adamsquires.co.uk/drawings",
     "creator": "Adam Squires",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -257,15 +250,14 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / DNEG",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
       "CUBE"
     ],
-    "observation": "Diagonal wide showing belt lights above and below office quarter, glass bands and relief on every surrounding surface.",
+    "observation": "Diagonal wide with upper and lower lights, glass bands and continuous gold relief. A translucent span has two side braces meeting at hubs near (528, 629) and (886, 628) on the 2500 px frame.",
     "conflicts": [
-      "Braced spanning structure belongs to a different transit state. It is not the ordinary travelling pod."
+      "Other views show the short car with open space on either side. This structure has a different profile. No text identifies its function."
     ],
     "status": "directly observed",
     "confidence": "high",
@@ -279,6 +271,7 @@
       1250
     ],
     "sha256": "12a9e7dc6bae766e1eafd0a01660e564c081f3606238bdeb246c8a6334a4f1e6",
+    "interpretation": "The six visible pin centres fit two braced bays with 3.61 px RMS error. The same docks support two visual interpretations. Purpose and construction of the long enclosure remain unknown. G lets you compare them.",
     "variantOf": null,
     "counted": true
   },
@@ -288,7 +281,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / DNEG",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "GROVE",
@@ -319,7 +311,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / DNEG",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -351,7 +342,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / DNEG",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE",
@@ -374,6 +364,7 @@
       1250
     ],
     "sha256": "20621b86ce578fdc1d66b75119b0042e791118542cd5a9c3376e7bf6e3a39d53",
+    "interpretation": "A second square is visible through the right aperture. The east table was shifted 1.41 m towards the aisle to clear the overlapping openings on two trial lenses. Width at the second square remains uncertain. The table location is inferred.",
     "variantOf": null,
     "counted": true
   },
@@ -383,7 +374,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / DNEG",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "POD",
@@ -406,6 +396,7 @@
       1024
     ],
     "sha256": "20337e778159df80cd7d20358b31cb98f9f611db1a956fa2c7d48032ad44abd3",
+    "interpretation": "The louvres, farther glass and dock inform the lens. The nearer vertical lines remain too far apart. Their faint central bond and the depth of both shutters are inferred.",
     "variantOf": null,
     "counted": true
   },
@@ -415,7 +406,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / Miya Mizuno",
     "type": "scale model photograph",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "LAB",
@@ -425,7 +415,7 @@
       "SERVICES",
       "SCANNER"
     ],
-    "observation": "Roofless model. Nine bays, long workstation bank, closed corner, square gridded core, clipped corner and curved partition. A loose capsule form sits to the right.",
+    "observation": "Roofless model. Nine bays, long workstation bank, closed corner, square gridded core, clipped corner and curved partition. A loose capsule form sits to the right. Four upright housings can be distinguished in the exposed bank. Both frames alongside the grating are offset to the same end of the central square.",
     "conflicts": [
       "Model orientation, room use and final interior divisions need interpretation."
     ],
@@ -450,7 +440,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / Miya Mizuno",
     "type": "scale model photograph",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -481,7 +470,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / Miya Mizuno",
     "type": "scale model photograph",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "GROVE"
@@ -511,7 +499,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "FX / Miya Mizuno",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "POD",
@@ -534,6 +521,7 @@
       1334
     ],
     "sha256": "3a2634ba8e7300966a216472a1e7a3442e5841db6a7bb6e917d25eed86455549",
+    "interpretation": "The two glass lines now inform their own fit. At the outer gate their 1.50 m spacing gives 5.37 px RMS in 2,000 px. The pair of lamp centres supports a recess near half a metre. The red state is visible. Its cause is uncertain.",
     "variantOf": null,
     "counted": true
   },
@@ -543,7 +531,6 @@
     "url": "https://www.dneg.com/our-work/devs",
     "creator": "DNEG",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "VISITOR"
@@ -573,7 +560,6 @@
     "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
     "creator": "Ian Failes / Andrew Whitehurst",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -604,7 +590,6 @@
     "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
     "creator": "Ian Failes / Andrew Whitehurst",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -636,7 +621,6 @@
     "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
     "creator": "Adam Rogers / WIRED",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "WELL",
@@ -668,7 +652,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "GROVE"
@@ -691,7 +674,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "BUNKER",
@@ -715,7 +697,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "BUNKER"
@@ -738,7 +719,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "THRESHOLD",
@@ -763,7 +743,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "THRESHOLD"
@@ -786,7 +765,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "LAB",
@@ -810,7 +788,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE"
@@ -833,7 +810,6 @@
     "url": "https://www.youtube.com/watch?v=rpy8eaz23e4",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE",
@@ -857,7 +833,6 @@
     "url": "https://www.youtube.com/watch?v=3nY_4rMBGbU",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -881,7 +856,6 @@
     "url": "https://www.youtube.com/watch?v=3nY_4rMBGbU",
     "creator": "FX Networks",
     "type": "official video",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "DESKS",
@@ -905,7 +879,6 @@
     "url": "https://sony-cinematography.com/articles/alex-garland-s-devs-shot-on-sony-venice-by-rob-hardy-bsc/",
     "creator": "Sony Cine / Rob Hardy BSC",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "LAB",
@@ -927,6 +900,7 @@
       900
     ],
     "sha256": "0254b0983cda67d5088e73c2ada3083350be5a5050faaf8433675ecfcacf3fe3",
+    "interpretation": "The east-facing sightline fits openings and cushions. The base is 2.5 px left of the observed centre in a 1,600 px photograph. Neither the room nor the total length is fixed by this view.",
     "variantOf": null,
     "counted": true
   },
@@ -936,7 +910,6 @@
     "url": "https://tvobsessive.com/2020/03/16/devs-s1e3-is-bookended-by-two-mind-bendingly-great-scenes/",
     "creator": "FX still via tvobsessive.com",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "PROJECTOR"
@@ -957,6 +930,7 @@
       834
     ],
     "sha256": "ab8af4f3a1ab91518e211fce60f0f91458c2817f9041e92ad73ec70bfd26b692",
+    "interpretation": "Checking the tilted picture edges at a second lens gives 1.93 px RMS on reserved points. This does not establish wall positions.",
     "variantOf": null,
     "counted": true
   },
@@ -966,7 +940,6 @@
     "url": "https://www.digitalspy.com/tv/ustv/a32313543/devs-ending-explained-alex-garland/",
     "creator": "FX still via www.digitalspy.com",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "PROJECTOR"
@@ -996,7 +969,6 @@
     "url": "https://ca.news.yahoo.com/devs-rob-hardy-cinematography-brought-175942390.html",
     "creator": "FX still via ca.news.yahoo.com",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CHAMBER",
@@ -1027,7 +999,6 @@
     "url": "https://www.digitalspy.com/tv/ustv/a32313543/devs-ending-explained-alex-garland/",
     "creator": "FX still via www.digitalspy.com",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "PROJECTOR",
@@ -1049,6 +1020,7 @@
       962
     ],
     "sha256": "7a5aee15706e5ed1dee124c0fc2d6c34220001e96931d023297f5ca9addee506",
+    "interpretation": "An estimated 1.18 m seat pitch gives 838 px between the two axes against about 832 px in a 1,880 px frame. Other layouts could produce the same spacing.",
     "variantOf": null,
     "counted": true
   },
@@ -1058,7 +1030,6 @@
     "url": "https://www.quantaneo.fr/Devs--une-mini-serie-qui-tourne-autour-de-l-informatique-quantique_a344.html",
     "creator": "FX still via www.quantaneo.fr",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "DESKS",
@@ -1089,7 +1060,6 @@
     "url": "https://www.domusweb.it/it/notizie/gallery/2020/05/12/devs-racconta-una-silicon-valley-che-si-nasconde-in-pieno-giorno.html",
     "creator": "FX still via www.domusweb.it",
     "type": "published still",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE",
@@ -1120,7 +1090,6 @@
     "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
     "creator": "Mark Digby / Hugh Hart, The Credits",
     "type": "production designer interview",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "POD"
@@ -1145,7 +1114,6 @@
     "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
     "creator": "Ian Failes / Andrew Whitehurst",
     "type": "VFX supervisor interview",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "PROJECTOR"
@@ -1171,7 +1139,6 @@
     "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
     "creator": "Adam Rogers / WIRED",
     "type": "set visit and stills",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "SERVICES",
@@ -1197,7 +1164,6 @@
     "url": "https://pro.sony/ue_US/insight/cinematography-stories/rob-hardy-devs-venice-case-study",
     "creator": "Sony Pro / Rob Hardy BSC",
     "type": "cinematography interview",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "LAB",
@@ -1221,7 +1187,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "Mark Digby / Interiors",
     "type": "interview and scale models",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "CUBE",
@@ -1254,7 +1219,6 @@
     "url": "https://www.intjournal.com/mark-digby",
     "creator": "Mark Digby / Interiors",
     "type": "interview and scale models",
-    "accessed": "2026-12-14",
     "rights": "reference-only",
     "objects": [
       "TERMINAL",
@@ -1278,7 +1242,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "assets/projects/devs/fs-banner_landscape.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvZnMtYmFubmVyX2xhbmRzY2FwZS5qcGc%3D%3Fw%3D1600%26h%3D805%26fit%3Dcrop-50-50&w=3840&q=75",
@@ -1309,7 +1272,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "assets/projects/devs/project_breakdown/devs-ezine-multi-image.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvcHJvamVjdF9icmVha2Rvd24vZGV2cy1lemluZS1tdWx0aS1pbWFnZS5qcGc%3D%3Fw%3D710%26h%3D581%26fit%3Dcrop-50-50&w=3840&q=75",
@@ -1341,7 +1303,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "fabrication photograph",
     "image": "assets/projects/devs/project_breakdown/devs-quantum-computer-build--(87).jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvcHJvamVjdF9icmVha2Rvd24vZGV2cy1xdWFudHVtLWNvbXB1dGVyLWJ1aWxkLS0oODcpLmpwZw%3D%3D%3Fw%3D710%26h%3D581%26fit%3Dcrop-50-50&w=3840&q=75",
@@ -1371,7 +1332,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "fabrication photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(21).jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDIxKS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
@@ -1401,7 +1361,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "fabrication photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build-(47)-portrait.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtKDQ3KS1wb3J0cmFpdC5qcGc%3D%3Fw%3D2051%26h%3D2800&w=3840&q=75",
@@ -1431,7 +1390,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "fabrication photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build--(90).jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtLSg5MCkuanBn%3Fw%3D2800%26h%3D1401&w=3840&q=75",
@@ -1461,7 +1419,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "fabrication photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-quantum-computer-build--(20)-portrait.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLXF1YW50dW0tY29tcHV0ZXItYnVpbGQtLSgyMCktcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
@@ -1491,7 +1448,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "fabrication photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(52).jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDUyKS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
@@ -1521,7 +1477,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(117)-portrait.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDExNyktcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
@@ -1552,7 +1507,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(78)-red-portrait.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDc4KS1yZWQtcG9ydHJhaXQuanBn%3Fw%3D2051%26h%3D2800&w=3840&q=75",
@@ -1583,7 +1537,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(98)-portrait.jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDk4KS1wb3J0cmFpdC5qcGc%3D%3Fw%3D2051%26h%3D2800&w=3840&q=75",
@@ -1614,7 +1567,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem, individual camera credit unspecified",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "assets/projects/devs/horizontal_carousel/devs-instrallation-(85).jpg",
     "imageUrl": "https://www.artem.com/_next/image?url=http%3A%2F%2Fcms.artem.com%2Fimg%2Fasset%2FYXNzZXRzL3Byb2plY3RzL2RldnMvaG9yaXpvbnRhbF9jYXJvdXNlbC9kZXZzLWluc3RyYWxsYXRpb24tKDg1KS5qcGc%3D%3Fw%3D2800%26h%3D1401&w=3840&q=75",
@@ -1644,7 +1596,6 @@
     "sourceId": "S9",
     "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
     "creator": "Miya Mizuno / FX, via The Credits",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "DEVS_SET_012.jpg",
     "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DEVS_SET_012.jpg",
@@ -1675,7 +1626,6 @@
     "sourceId": "S11",
     "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
     "creator": "Miya Mizuno / FX, via KQED",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "DEVS_SET_033.jpg",
     "imageUrl": "https://ww2.kqed.org/app/uploads/sites/2/2020/03/DEVS_SET_033.jpg",
@@ -1708,7 +1658,6 @@
     "sourceId": "S10",
     "url": "https://www.wired.com/story/inside-devs-dreamy-silicon-valley-quantum-thriller/",
     "creator": "FX Networks © 2019, via WIRED",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "Backchannel-DEVS_SET_017.jpg",
     "imageUrl": "https://media.wired.com/photos/5e5edec6a1742600084ae374/master/w_2560%2Cc_limit/Backchannel-DEVS_SET_017.jpg",
@@ -1740,7 +1689,6 @@
     "sourceId": "S1",
     "url": "https://www.artem.com/projects/devs-quantum-computer",
     "creator": "Artem",
-    "accessed": "2026-12-14",
     "type": "fabricator report",
     "image": "Project Breakdown, paragraphs 3 and 4, operation and installation notes",
     "timecode": null,
@@ -1779,7 +1727,6 @@
     "sourceId": "S9",
     "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
     "creator": "Mark Digby interviewed by Hugh Hart for The Credits",
-    "accessed": "2026-12-14",
     "type": "designer interview",
     "image": "Answer on design of the computer",
     "timecode": null,
@@ -1805,7 +1752,6 @@
     "sourceId": "S5",
     "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
     "creator": "FX / DNEG, via Ian Failes",
-    "accessed": "2026-12-14",
     "type": "original photography plate",
     "image": "devs101_016_1025_1scan-copy.jpg",
     "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/devs101_016_1025_1scan-copy.jpg?resize=1170%2C588&ssl=1",
@@ -1836,7 +1782,6 @@
     "sourceId": "S5",
     "url": "https://beforesandafters.com/2020/05/20/behind-the-vfx-of-devs/",
     "creator": "DNEG / FX, via Ian Failes",
-    "accessed": "2026-12-14",
     "type": "finished VFX still",
     "image": "devs101_016_1025_comp-copy.jpg",
     "imageUrl": "https://i0.wp.com/beforesandafters.com/wp-content/uploads/2020/05/devs101_016_1025_comp-copy.jpg?resize=1170%2C585&ssl=1",
@@ -1863,11 +1808,41 @@
     "counted": true
   },
   {
+    "id": "GR02H",
+    "sourceId": "S3",
+    "url": "https://www.intjournal.com/mark-digby",
+    "creator": "FX / DNEG",
+    "type": "published composite",
+    "image": "devs101_016_1025_comp.jpg",
+    "imageUrl": "https://images.squarespace-cdn.com/content/v1/542227c8e4b01cc5399bd3df/1590634407630-9VH4VQGBTX06GLANQXKM/devs101_016_1025_comp.jpg",
+    "timecode": null,
+    "observation": "A larger copy of the final frontal view. Slender gold posts flank an irregular pale track in dry grass. Near x 1290 and 1500 unusually long vertical traces suggest overlapping posts. Shadow crosses the right side of the field.",
+    "objects": [
+      "GROVE",
+      "BUNKER"
+    ],
+    "status": "directly observed",
+    "confidence": "high",
+    "range": null,
+    "conflicts": [
+      "Same view as GR02. Its resolution improves marker placement. Grass, overlap and lens choice prevent an exact count."
+    ],
+    "interpretation": "The same image as GR02 at a higher resolution. Twenty-five distinct traces and two possible overlaps suggest 27 posts. Their depths and split locations are estimates. Setting the grove farther back exposes the grass around them. The 74 m walk is inferred.",
+    "rights": "reference-only",
+    "local": "local-reference/s3-04.img",
+    "size": [
+      2500,
+      1250
+    ],
+    "sha256": "0a3208b6797d2c8f1c0b60a488d11d77763e8ad6a04dec5ae1d4ee5824ffc30a",
+    "variantOf": "GR02",
+    "counted": false
+  },
+  {
     "id": "GR06",
     "sourceId": "GRS1",
     "url": "https://www.inverse.com/entertainment/devs-episode-1-recap-explained-ending-spoilers-computer",
     "creator": "FX, via Inverse",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "b0a7e7ea-270b-432b-9bdd-9fd62ed3d599-devs_101_1233-copy.jpg",
     "imageUrl": "https://imgix.bustle.com/uploads/image/2020/3/5/b0a7e7ea-270b-432b-9bdd-9fd62ed3d599-devs_101_1233-copy.jpg",
@@ -1889,6 +1864,7 @@
       2000
     ],
     "sha256": "e15360a3dc4996831eed798af46ea6a84901e03f7dbbe08cb5c387bd4316c9a8",
+    "interpretation": "The close study uses three centres. Two posts partly overlap and the apparent spacing depends strongly on the viewing angle.",
     "variantOf": null,
     "counted": true
   },
@@ -1897,7 +1873,6 @@
     "sourceId": "GRS2",
     "url": "https://jackbandy.medium.com/to-understand-alex-garlands-devs-you-need-the-both-and-principle-88fc3cf3791a",
     "creator": "FX, reproduced by Jack Bandy",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "image": "1*gHgS1_hGXyavQa417d9j4Q.png",
     "imageUrl": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AgHgS1_hGXyavQa417d9j4Q.png",
@@ -1920,6 +1895,7 @@
       691
     ],
     "sha256": "7bc22eb2ea634199d50a3362be1d2f2b24ac06eda825841c581b1c8cfaa976aa",
+    "interpretation": "The lower opening and slot share a sloping return. Four fin feet held out of the lens fit give 4.90 px RMS across a 1,400 px frame.",
     "variantOf": null,
     "counted": true
   },
@@ -1928,7 +1904,6 @@
     "sourceId": "GRS3",
     "url": "https://aster.hn/side_projects/embedded_eng/mmwave_presence_detection",
     "creator": "FX, screen still via aster.hn",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "image": "devs_lights.jpeg",
     "imageUrl": "https://aster.hn/side_projects/embedded_eng/devs_lights.jpeg",
@@ -1958,7 +1933,6 @@
     "sourceId": "S12",
     "url": "https://www.architecturaldigest.com/story/devs-fx-series-set-design",
     "creator": "Miya Mizuno / FX, via Architectural Digest",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "DEVS_079.jpg",
     "imageUrl": "https://media.architecturaldigest.com/photos/5e46d392952b9f00095593c0/16%3A9/w_1280%2Cc_limit/DEVS_079.jpg",
@@ -1988,7 +1962,6 @@
     "sourceId": "GRS5",
     "url": "https://www.inverse.com/entertainment/devs-theories-title-meaning-deus",
     "creator": "FX, via Inverse",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "image": "6e3936a7-4c79-4c1a-bf99-2cbb9e9ce3e7-screen-shot-2020-03-10-at-10509-pm.png",
     "imageUrl": "https://imgix.bustle.com/uploads/image/2020/3/10/6e3936a7-4c79-4c1a-bf99-2cbb9e9ce3e7-screen-shot-2020-03-10-at-10509-pm.png",
@@ -2011,6 +1984,7 @@
       1246
     ],
     "sha256": "dccc810a31b9b56603a26a132f16a9f9bc67fbfe6537b6928b26a5d1c1784b87",
+    "interpretation": "Seven side fin heads, with five interior heads checked separately at 12.06 px RMS across a 2,554 px frame. The ground rise and roof depth are fitted.",
     "variantOf": null,
     "counted": true
   },
@@ -2019,7 +1993,6 @@
     "sourceId": "GRS6",
     "url": "https://m.imdb.com/title/tt8888568/characters/nm0644406/",
     "creator": "FX, still via IMDb",
-    "accessed": "2026-12-14",
     "type": "published screen still",
     "image": "MV5BOWYyOWViNmEtYTNhYi00ODllLTk1NmMtZWVkZWU3YjFkNzJkXkEyXkFqcGc@._V1_.jpg",
     "imageUrl": "https://m.media-amazon.com/images/M/MV5BOWYyOWViNmEtYTNhYi00ODllLTk1NmMtZWVkZWU3YjFkNzJkXkEyXkFqcGc%40._V1_.jpg",
@@ -2049,7 +2022,6 @@
     "sourceId": "S9",
     "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
     "creator": "Raymond Liu / FX, via The Credits",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "DEVS_254-copy-1024x563.jpg",
     "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DEVS_254-copy-1024x563.jpg",
@@ -2079,7 +2051,6 @@
     "sourceId": "S9",
     "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
     "creator": "Miya Mizuno / FX for episode 8, via The Credits",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "DSC00223.jpg",
     "imageUrl": "https://www.motionpictures.org/wp-content/uploads/2020/05/DSC00223.jpg",
@@ -2110,7 +2081,6 @@
     "sourceId": "S11",
     "url": "https://www.kqed.org/arts/13876658/beautiful-but-oh-so-cold-devs-delivers-arty-take-on-silicon-valley-dystopia",
     "creator": "Miya Mizuno / FX, via KQED",
-    "accessed": "2026-12-14",
     "type": "production photograph",
     "image": "RS42016_DSC00441-qut.jpg",
     "imageUrl": "https://ww2.kqed.org/app/uploads/sites/2/2020/03/RS42016_DSC00441-qut.jpg",
@@ -2140,7 +2110,6 @@
     "sourceId": "SV3",
     "url": "https://gizmodo.com/alex-garlands-tech-horror-series-devs-series-drops-an-e-1840905404",
     "creator": "FX, via Gizmodo",
-    "accessed": "2026-12-14",
     "type": "press still",
     "image": "yupjb7mw9qwtaat9eaqz-1024x516.jpg",
     "imageUrl": "https://gizmodo.com/app/uploads/2020/01/yupjb7mw9qwtaat9eaqz-1024x516.jpg",
@@ -2163,7 +2132,1628 @@
       516
     ],
     "sha256": "3fa0a0534236f7d6a96806f074b3a7a735b6d52d5ab143bb7b332273db032a23",
+    "interpretation": "The spacing of 36 centres favours two alternating radii. A 32-position layout per side gives 2.94 px RMS in a 1,024 px wide still. The inferred bottom of the opening misses by about 69 px.",
     "variantOf": null,
     "counted": true
+  },
+  {
+    "id": "T1-GUESSES",
+    "objects": [
+      "BUNKER",
+      "GROVE"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        235,
+        270
+      ],
+      [
+        285,
+        287
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L235–270, L285–287",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L235–270, L285–287 · The walkers speculate about the project as they approach.",
+    "conflicts": [
+      "No compass, continuous walk time or path dimensions."
+    ],
+    "interpretation": "Retain a gradual reveal and reserve the first clear explanation for the threshold.",
+    "compare": [
+      "GR02",
+      "FX30"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-LAYERS",
+    "objects": [
+      "BUNKER",
+      "CHAMBER",
+      "THRESHOLD"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": {
+      "concreteYards": 13,
+      "concreteM": 11.8872,
+      "leadM": null,
+      "meshM": null
+    },
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        272,
+        279
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L272–279",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L272–279 · The account orders a lead shield, thirteen yards of concrete, gold mesh, a vacuum, the labs and finally the machine.",
+    "conflicts": [
+      "S10 gives 12 feet of concrete in its story summary, conflicting with the dialogue. Neither metal gauge is given. A visible gold relief does not identify the hidden weave."
+    ],
+    "interpretation": "Show the sequence in section. Compare 11.8872 m against the entrance, side walls, roof and rear independently.",
+    "compare": [
+      "GR02",
+      "FX30",
+      "C07",
+      "C08"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-GAP",
+    "objects": [
+      "CHAMBER",
+      "CUBE",
+      "POD"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": {
+      "vacuumYards": 8,
+      "vacuumM": 7.3152
+    },
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        275,
+        283
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L275–283",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L275–283 · The envelope of vacuum around the labs is described as continuous. It is given a measure of eight yards. How to cross it is a separate question.",
+    "conflicts": [
+      "The endpoints are unstated. The model reserves eight yards under the fixed caps, leaving 8.3647 m between faces. That choice fits C07 better."
+    ],
+    "interpretation": "Check the 7.3152 m face reading against a clear span below the fixed caps. Use the latter throughout the shared model.",
+    "compare": [
+      "C07",
+      "C08",
+      "POD-D",
+      "DIM-POD",
+      "SHELL-FIT"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-FLOAT",
+    "objects": [
+      "CHAMBER",
+      "CUBE"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        289,
+        291
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L289–291",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L289–291 · Field support is affirmed for the whole suspended structure.",
+    "conflicts": [
+      "Visible nodes are a scenic reading. Field mechanics, tolerances and counts are unspecified."
+    ],
+    "interpretation": "Keep the separation legible on a full orbit. Preserve the underside and absence of a permanent bridge.",
+    "compare": [
+      "C02",
+      "FXU07"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-CORE",
+    "objects": [
+      "WELL",
+      "INSTRUMENT"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        292,
+        300
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L292–300",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L292–300 · The visible machine is the central unit. More of it exists both above and below. The capacity question goes unanswered.",
+    "conflicts": [
+      "No extra accessible floors, repeat count or hidden topology is established."
+    ],
+    "interpretation": "Keep the 4.5 m prop intact. Continue connections into dark wells at both ends.",
+    "compare": [
+      "ART-FAB",
+      "ART14",
+      "ART15",
+      "CORE14"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-HOURS",
+    "objects": [
+      "DESKS",
+      "LAB"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        301,
+        304
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L301–304",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L301–304 · Schedules are flexible and work at night is common.",
+    "conflicts": [
+      "No scheduled shift change or automated lighting sequence."
+    ],
+    "interpretation": "Permit the full walk in either exterior lighting state. Keep interior lighting stable.",
+    "compare": [
+      "LIGHT",
+      "DESK22"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-CARRY",
+    "objects": [
+      "THRESHOLD",
+      "DESKS",
+      "VISITOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        305,
+        309
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L305–309",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L305–309 · The rule runs in both directions. Nothing comes in or goes out. Examples include bags, laptops and removable storage.",
+    "conflicts": [
+      "The text describes a policy. It does not establish a locker room, search corridor or inspection apparatus."
+    ],
+    "interpretation": "Keep the visitor unencumbered, omit portable deskside electronics and distinguish player tools from workplace props.",
+    "compare": [
+      "FX27",
+      "VIS03"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-OPEN",
+    "objects": [
+      "DESKS",
+      "LAB"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        310,
+        316
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L310–316",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L310–316 · Staff have open access to code without passwords and a choice of stations. There are no closed doors or cleaners. Staff are asked to tidy up.",
+    "conflicts": [
+      "We interpret the door statement as free internal passage. Entry, isolation and privacy still require physical doors. Desk count and orientation are estimates."
+    ],
+    "interpretation": "Give the eight desks one shared experiment. Allow internal passage through automatic doors without passwords.",
+    "compare": [
+      "DESK10",
+      "DESK22",
+      "FXU10",
+      "SET-ROOMS"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-READ",
+    "objects": [
+      "DESKS"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        315,
+        324
+      ],
+      [
+        345,
+        352
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L315–324, L345–352",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L315–324, L345–352 · The first task is seated code reading. The program has produced results.",
+    "conflicts": [
+      "The program and screen copy here are original. No source code is legible in the text."
+    ],
+    "interpretation": "Expose the source that actually generates the traces, plus a live numerical result, at each station.",
+    "compare": [
+      "DESK10",
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-FLUSH",
+    "objects": [
+      "WASHROOM"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        331,
+        335
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L331–335",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L331–335 · A toilet flush is cued around the first period of work.",
+    "conflicts": [
+      "The cut gives no bearing, distance, fixture type or assurance that the basin and WC share a room."
+    ],
+    "interpretation": "Let the existing fixture key operate once per refill. Keep the sound local.",
+    "compare": [
+      "SET-ROOMS"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-CRICKETS",
+    "objects": [
+      "GROVE"
+    ],
+    "confidence": "medium",
+    "status": "inferred",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        363,
+        363
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L363",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L363 · Insects are heard in the transition away from lab activity.",
+    "conflicts": [
+      "Cue timing alone cannot locate a specific tree or prove leakage into the tunnel."
+    ],
+    "interpretation": "Keep the natural bed on the exterior side.",
+    "compare": [
+      "GR07"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T1-OFFICE",
+    "objects": [
+      "BUNKER",
+      "GROVE"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        445,
+        447
+      ]
+    ],
+    "episode": 1,
+    "image": "E1 · L445–447",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E1 · L445–447 · From an office someone can see a person heading from the hub toward Devs.",
+    "conflicts": [
+      "This need not be a view of the bunker itself. The office, distance, direction and extent of clearing are unknown."
+    ],
+    "interpretation": "Leave the grove enclosing the facility. Do not carve an unsupported sightline to a campus tower.",
+    "compare": [
+      "GR02"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T2-DISTANCE",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        989,
+        1016
+      ],
+      [
+        1017,
+        1025
+      ]
+    ],
+    "episode": 2,
+    "image": "E2 · L989–1016, L1017–1025",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E2 · L989–1016, L1017–1025 · Participants describe a fuzzy result from roughly two millennia ago and argue about its reliability.",
+    "conflicts": [
+      "The debate over zero variance, including an extreme analogy about computer size, gives no dimensions or numerical noise level."
+    ],
+    "interpretation": "Keep an early granular mode even after clearer playback becomes possible.",
+    "compare": [
+      "PROJ00",
+      "PROJ01"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T2-PRIVATE",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "medium",
+    "status": "inferred",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1033,
+        1040
+      ]
+    ],
+    "episode": 2,
+    "image": "E2 · L1033–1040",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E2 · L1033–1040 · One participant asks for time alone.",
+    "conflicts": [
+      "A dedicated private screen is unconfirmed. Neither the floor plan nor the seat count follows from a request for solitude."
+    ],
+    "interpretation": "Support one person using either seat and leave space for others to stand. The exchange gives no reason to add a second, private screen.",
+    "compare": [
+      "PROJ07"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T3-EAR",
+    "objects": [
+      "PROJECTOR",
+      "DESKS"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1232,
+        1244
+      ]
+    ],
+    "episode": 3,
+    "image": "E3 · L1232–1244",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E3 · L1232–1244 · Fragments of sound, interference and a short electronic cue accompany reconstruction research.",
+    "conflicts": [
+      "The cues give no waveform, room impulse response or speaker position."
+    ],
+    "interpretation": "Use deterministic missing beats and band-limited audio to make the early state audible.",
+    "compare": [
+      "PROJ00"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T3-RULES",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1256,
+        1258
+      ],
+      [
+        1276,
+        1279
+      ]
+    ],
+    "episode": 3,
+    "image": "E3 · L1256–1258, L1276–1279",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E3 · L1256–1258, L1276–1279 · Two stated norms favor looking backward and respecting privacy.",
+    "conflicts": [
+      "Exceptions occur. Treat this as an ethical practice, not an impossible operation."
+    ],
+    "interpretation": "Lead with a historical-style experiment and keep future studies optional and explicitly fictional.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T3-STOP",
+    "objects": [
+      "PROJECTOR",
+      "SCREEN"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1271,
+        1276
+      ]
+    ],
+    "episode": 3,
+    "image": "E3 · L1271–1276",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E3 · L1271–1276 · One viewer asks to stop the current subject and find another.",
+    "conflicts": [
+      "The choice of a blank wall, a latched switch and a retained playhead is original. The text gives no control design."
+    ],
+    "interpretation": "Allow a demonstration to be taken off the screen while a new source is selected. Show restores a paused image. Play can restart it.",
+    "compare": [
+      "PROJ07"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-TREMOR",
+    "objects": [
+      "LAB",
+      "CUBE",
+      "CHAMBER"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1832,
+        1841
+      ],
+      [
+        1848,
+        1853
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L1832–1841, L1848–1853",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L1832–1841, L1848–1853 · An external tremor prompts an alarm and discussion of a fault line, glass, field support, tolerances and backup power.",
+    "conflicts": [
+      "There is no placement for power equipment. A hypothetical failure gives no normal movement amplitude or recurring alarm."
+    ],
+    "interpretation": "Keep the glazed partitions and sense of separation. Reserve unusual sound for an actual event.",
+    "compare": [
+      "C07",
+      "DESK22"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-TIME",
+    "objects": [
+      "LAB",
+      "DESKS"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1856,
+        1859
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L1856–1859",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L1856–1859 · A worker loses track of whether it is morning.",
+    "conflicts": [
+      "This is a subjective impression. It cannot establish time policy or prove no clock exists."
+    ],
+    "interpretation": "Keep the lighting enclosed and avoid a prominent clock or daylight simulation inside.",
+    "compare": [
+      "LIGHT"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-AUDIENCE",
+    "objects": [
+      "PROJECTOR",
+      "SCREEN"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        1883,
+        1888
+      ],
+      [
+        2219,
+        2222
+      ],
+      [
+        2229,
+        2229
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L1883–1888, L2219–2222, L2229",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L1883–1888, L2219–2222, L2229 · The possibility of people walking in matters. A later demonstration draws responses from multiple listeners.",
+    "conflicts": [
+      "No proof that both conversations occur in the same room. The number of listeners cannot fix the chair count, width or door location."
+    ],
+    "interpretation": "Keep the chamber connected to circulation and preserve a standing view behind and beside the two chairs.",
+    "compare": [
+      "PROJ00",
+      "PROJ07",
+      "MODEL10"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-NOISE",
+    "objects": [
+      "PROJECTOR",
+      "DESKS"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2169,
+        2196
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L2169–2196",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L2169–2196 · Sound suffers dropouts that are described as worsening exponentially deeper in the past.",
+    "conflicts": [
+      "Neither the exponent nor a visual transfer function is given. The graphic and audio curves are authored."
+    ],
+    "interpretation": "Make lookback affect the early signal at a fixed frame. Keep a separate optional reveal over playback time.",
+    "compare": [
+      "PROJ00",
+      "PROJ01"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-CONTROL",
+    "objects": [
+      "DESKS",
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2191,
+        2192
+      ],
+      [
+        2209,
+        2212
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L2191–2192, L2209–2212",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L2191–2192, L2209–2212 · The interrupted example stops. The clearer one has click cues on either side of the excerpt and also stops.",
+    "conflicts": [
+      "There is no reliable beat interval, clip duration or description of the switch. The five-second excerpt is authored."
+    ],
+    "interpretation": "Let either desk audition end on its own or stop midway. In the chamber, blank the screen and silence the demonstration together.",
+    "compare": [
+      "DESK10",
+      "FXU10"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-PHONES",
+    "objects": [
+      "DESKS",
+      "WELL"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2197,
+        2202
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L2197–2202",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L2197–2202 · A researcher describes listening through headphones, getting up for a break and finding himself by the core computer.",
+    "conflicts": [
+      "The route, headphone design and station are unspecified. Listening does not establish an adjacent sound booth."
+    ],
+    "interpretation": "Give the desks a listening comparison. Place an original headset at R2. Retain a walkable connection to the core glass.",
+    "compare": [
+      "DESK10",
+      "ART15"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-RECOVERY",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2203,
+        2215
+      ],
+      [
+        2223,
+        2225
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L2203–2215, L2223–2225",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L2203–2215, L2223–2225 · Speech becomes intelligible after a researcher changes the underlying interpretation.",
+    "conflicts": [
+      "The program uses synthesized impacts. No speech or production recording is included."
+    ],
+    "interpretation": "Recover the audible beats without changing the picture or seeking to a later frame.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-BRANCH",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2243,
+        2254
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L2243–2254",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L2243–2254 · A clear result is contested because another run could concern a different history.",
+    "conflicts": [
+      "The dispute is narrative. The application demonstrates sensitivity to initial conditions, not quantum physics."
+    ],
+    "interpretation": "Separate image quality from which initial condition runs. Keep trials repeatable for comparison.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T4-LIGHT",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2378,
+        2383
+      ]
+    ],
+    "episode": 4,
+    "image": "E4 · L2378–2383",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E4 · L2378–2383 · An approach used for audio is subsequently extended to light.",
+    "conflicts": [
+      "The experiment gives no grain size, contrast response, frame rate or prescribed duration."
+    ],
+    "interpretation": "Offer a resolved image after a distinct sound-only restoration stage.",
+    "compare": [
+      "PROJ01",
+      "PROJ07"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T5-SUGAR",
+    "objects": [
+      "SCANNER"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2793,
+        2795
+      ],
+      [
+        2804,
+        2805
+      ]
+    ],
+    "episode": 5,
+    "image": "E5 · L2793–2795, L2804–2805",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E5 · L2793–2795, L2804–2805 · The sugar cube is reported free of detected error packages. Sucrose is discussed.",
+    "conflicts": [
+      "The scene does not prove the sugar stayed there or that it was observed in this particular room."
+    ],
+    "interpretation": "Use a sugar specimen on the existing table as a historical study with explicit geometric units.",
+    "compare": [
+      "SET-ROOMS"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T5-SHELL",
+    "objects": [
+      "SCANNER"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2796,
+        2800
+      ]
+    ],
+    "episode": 5,
+    "image": "E5 · L2796–2800",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E5 · L2796–2800 · A second named subject is a shell. Some apparent errors might be real voids.",
+    "conflicts": [
+      "Mention order need not be sampling order. The voiced question concerns the shell. Pores in the digital sugar cube are an invented teaching example."
+    ],
+    "interpretation": "Let visitors check predictions against an actual cut. Keep modeled pores separate from numerical disagreement.",
+    "compare": [
+      "SET-ROOMS"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T5-INOUT",
+    "objects": [
+      "SCANNER"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        2810,
+        2827
+      ]
+    ],
+    "episode": 5,
+    "image": "E5 · L2810–2827",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E5 · L2810–2827 · The team reports success inward. They agree to try going outward and anticipate pressure on memory.",
+    "conflicts": [
+      "An outward result and memory exhaustion are both unconfirmed. The app uses a bounded planar approximation. No algorithm or machine specification is given."
+    ],
+    "interpretation": "Keep the measured sections visible. Mark inferred areas, support a finite outside range and allow a check.",
+    "compare": [
+      "SET-ROOMS"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T6-PEN",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        3295,
+        3388
+      ]
+    ],
+    "episode": 6,
+    "image": "E6 · L3295–3388",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E6 · L3295–3388 · A pen illustrates the relationship between an initial state and a later or earlier event.",
+    "conflicts": [
+      "The analogy is given elsewhere. It does not identify a laboratory prop."
+    ],
+    "interpretation": "Use two repeatable releases of an original pendulum and allow seeking in either direction.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T6-WHEN",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        3445,
+        3458
+      ]
+    ],
+    "episode": 6,
+    "image": "E6 · L3445–3458",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E6 · L3445–3458 · A recent refinement is reported. There is more blur further back in time. A selected date and adjusted GPS position yield image and sound.",
+    "conflicts": [
+      "No specific control layout follows. The local time and viewpoint controls are an analogy. There is no geographical service or arbitrary date reconstruction."
+    ],
+    "interpretation": "Keep the clock independent of the viewpoint. Use bounded local camera coordinates.",
+    "compare": [
+      "PROJ07"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T6-BOTH",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        3459,
+        3472
+      ]
+    ],
+    "episode": 6,
+    "image": "E6 · L3459–3472",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E6 · L3459–3472 · Both directions in time are possible. The future is described as problematic.",
+    "conflicts": [
+      "The authored trials cannot make real predictions."
+    ],
+    "interpretation": "Keep the future explicitly hypothetical and the default study retrospective.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-AGE",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        3804,
+        3807
+      ],
+      [
+        3808,
+        3817
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L3804–3807, L3808–3817",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L3804–3807, L3808–3817 · About a billion years is discussed as a successful lookback. Going further is proposed. The distinction between observer and simulation is questioned.",
+    "conflicts": [
+      "This applies to a later state. It does not invalidate earlier loss."
+    ],
+    "interpretation": "Let the final clarity mode work at any modeled depth.",
+    "compare": [
+      "PROJ01"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-SECOND",
+    "objects": [
+      "PROJECTOR",
+      "POD"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        3818,
+        3833
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L3818–3833",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L3818–3833 · A one-second demonstration produces repeated responses and an observation about nested views.",
+    "conflicts": [
+      "The line does not give a sign. The +1 s convention is ours. Do not generate live predictions or recursive camera captures."
+    ],
+    "interpretation": "Offer a synchronized one-second comparison inside an existing recording or authored sequence.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-OFF",
+    "objects": [
+      "PROJECTOR",
+      "SCREEN"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        3819,
+        3827
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L3819–3827",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L3819–3827 · The responses during the one-second test include a repeated request to stop.",
+    "conflicts": [
+      "A second request can be part of the sampled image. It does not establish two operators or two machines."
+    ],
+    "interpretation": "Make the off control available even with the display offset. A repeat must return to the same chosen frame.",
+    "compare": [
+      "PROJ00"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-TUNNEL",
+    "objects": [
+      "THRESHOLD"
+    ],
+    "confidence": "medium",
+    "status": "inferred",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4006,
+        4058
+      ],
+      [
+        4228,
+        4233
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L4006–4058, L4228–4233",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L4006–4058, L4228–4233 · An appreciative comment on the acoustics and a later recollection of the recitation place a distinctive tunnel on the way in.",
+    "conflicts": [
+      "Identifying the decorated passage as the tunnel is an inference. Text does not give its length or reverberation time."
+    ],
+    "interpretation": "Give the existing approach a short, bright response and an audible transition at the cabin.",
+    "compare": [
+      "FX33",
+      "FX35",
+      "VIS03"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-CLEAR",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4060,
+        4077
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L4060–4077",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L4060–4077 · The later system is said to work without distortion or dropout.",
+    "conflicts": [
+      "The claim concerns the fidelity of the signal. It cannot guarantee the uniqueness of its contents."
+    ],
+    "interpretation": "Offer a resolved study with intact impacts and stable picture irrespective of depth.",
+    "compare": [
+      "PROJ01"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-PLACE",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4224,
+        4227
+      ],
+      [
+        4248,
+        4255
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L4224–4227, L4248–4255",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L4224–4227, L4248–4255 · A view reaches over 30,000 years back. Similar paintings at one site are discussed as being 5,000 years apart.",
+    "conflicts": [
+      "Returning to a place does not require a fixed lens. These controls present original examples without cave imagery."
+    ],
+    "interpretation": "Let a viewer hold one camera still and move time, or hold time and change the camera.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-GREEN",
+    "objects": [
+      "THRESHOLD"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4283,
+        4288
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L4283–4288",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L4283–4288 · An exceptional green status is reported on a system. A visitor is let through.",
+    "conflicts": [
+      "A status on a system does not specify a physical lamp. The light, text and normal entry interaction are inferred."
+    ],
+    "interpretation": "Provide a visible green confirmation for a granted entry and keep the resting light distinct.",
+    "compare": [
+      "FX27"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T7-IN",
+    "objects": [
+      "THRESHOLD",
+      "POD"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4291,
+        4308
+      ]
+    ],
+    "episode": 7,
+    "image": "E7 · L4291–4308",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E7 · L4291–4308 · A newcomer receives directions on the way into the facility.",
+    "conflicts": [
+      "No capsule is explicitly named in these lines. They give no compass direction, turn angle or exact number of steps."
+    ],
+    "interpretation": "Emphasize a readable route from entrance to central lab.",
+    "compare": [
+      "VIS03",
+      "POD-A"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T8-STATE",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "inferred",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4357,
+        4396
+      ]
+    ],
+    "episode": 8,
+    "image": "E8 · L4357–4396",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E8 · L4357–4396 · The demonstration is discussed in terms of what it means to be inside an evolving simulation.",
+    "conflicts": [
+      "An original isolated scene can illustrate this distinction without emulating a world."
+    ],
+    "interpretation": "Keep separate state for the moving image, screen viewer and observer camera.",
+    "compare": [
+      "FICTION"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T8-SEAT",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4418,
+        4424
+      ]
+    ],
+    "episode": 8,
+    "image": "E8 · L4418–4424",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E8 · L4418–4424 · A viewer is asked to sit for the demonstration.",
+    "conflicts": [
+      "Count, spacing and upholstery are visual inferences, not consequences of this instruction."
+    ],
+    "interpretation": "Support seated controls with a clear sightline from each chair as well as standing viewing.",
+    "compare": [
+      "PROJ07",
+      "DIM-SCR"
+    ],
+    "variantOf": null,
+    "counted": false
+  },
+  {
+    "id": "T8-ROOM",
+    "objects": [
+      "PROJECTOR"
+    ],
+    "confidence": "high",
+    "status": "explicitly documented",
+    "range": null,
+    "sourceId": "SUB",
+    "url": "../reports/reading.html#episodes",
+    "creator": "Devs · English dialogue and sound cues",
+    "rights": "reference-only",
+    "type": "episode index",
+    "timecode": null,
+    "lines": [
+      [
+        4543,
+        4549
+      ]
+    ],
+    "episode": 8,
+    "image": "E8 · L4543–4549",
+    "local": null,
+    "imageUrl": null,
+    "observation": "E8 · L4543–4549 · A speaker names the visualization chamber as her location and distinguishes it from the position of someone on its screen.",
+    "conflicts": [
+      "The operator role is inferred. Naming the room does not locate it relative to the scanner or core and gives no dimensions."
+    ],
+    "interpretation": "Use Visualization chamber in the map and visitor interface. Keep the separate room, screen and observer.",
+    "compare": [
+      "PROJ07",
+      "DIM-SCR"
+    ],
+    "variantOf": null,
+    "counted": false
   }
 ]

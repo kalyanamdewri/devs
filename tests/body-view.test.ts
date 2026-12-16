@@ -15,7 +15,7 @@ test('standing focus turns the eye and torso together on either side, keeping th
  t.after(()=>j.dispose())
  const stops=[
   ...stations.map(st=>({x:st.x-Math.sign(st.yaw)*1.05,z:st.z,object:st})),
-  ...[[5.11,5.5],[6.9,5.19],[8.56,6.9],[6.9,7.6]].map(([x,z])=>({x,z,object:scanner})),
+  ...[[3.81,8.45],[4.65,7.5],[5.49,7.59],[7.45,8.72],[7.39,7.64]].map(([x,z])=>({x,z,object:scanner})),
   ...[[0,3.78],[2,0],[-2,0],[0,-2],[1.82,-1.88]].map(([x,z])=>({x,z,object:{x:0,z:0}}))
  ]
  for(const {x,z,object} of stops){

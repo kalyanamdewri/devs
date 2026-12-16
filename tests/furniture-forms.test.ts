@@ -95,13 +95,15 @@ test('integrated station transforms, seat datums and display sampling',async t=>
  const f=build()
  try{
   const matrices=new Map<string,T.Matrix4>(),parts=new Map<string,T.Mesh>()
-  let batches=0,triangles=0
+  let batches=0,triangles=0,sampleCalls=0,sampleTris=0,phoneCalls=0,phoneTris=0
   f.root.updateMatrixWorld(true)
   f.root.traverse(o=>{
    if(!(o instanceof T.Mesh))return
    const count=o instanceof T.InstancedMesh?o.count:1
-   batches++
-   triangles+=count*(o.geometry.index?.count??o.geometry.getAttribute('position').count)/3
+   const faces=count*(o.geometry.index?.count??o.geometry.getAttribute('position').count)/3
+   if(o.parent?.name==='SCAN-SAMPLE'){sampleCalls++;sampleTris+=faces}
+   else if(o.parent?.name==='LISTENING-SET'){phoneCalls++;phoneTris+=faces}
+   else{batches++;triangles+=faces}
    for(let i=0;i<count;i++){
     const m=new T.Matrix4()
     if(o instanceof T.InstancedMesh)o.getMatrixAt(i,m)
@@ -117,8 +119,8 @@ test('integrated station transforms, seat datums and display sampling',async t=>
    if(!g.boundingBox)g.computeBoundingBox()
    return g.boundingBox!.clone().applyMatrix4(matrices.get(id)!)
   }
-  await t.test('the six alternating stations retain mounts, controls and grounded casters',()=>{
-   assert.equal(stations.length,6)
+  await t.test('the eight alternating stations retain mounts, controls and grounded casters',()=>{
+   assert.equal(stations.length,8)
    const keys=new Set<T.Mesh>()
    for(const {id,x,z,yaw} of stations){
     const direction=-Math.sign(yaw)
@@ -139,9 +141,20 @@ test('integrated station transforms, seat datums and display sampling',async t=>
     }
    }
    assert.equal(keys.size,1,'all keycaps are one instanced mesh')
-   assert.ok(batches<90&&triangles<105000,`${batches} batches, ${triangles} triangles`)
+   assert.ok(phoneCalls>0&&phoneCalls<=16&&phoneTris>0&&phoneTris<=11500,`${phoneCalls} headset draws · ${phoneTris} faces`)
+   const desk=bounds('DESK-R2/top')
+   for(const side of ['L','R']){
+    const p=bounds('EAR-'+side+'/pad')
+    assert.ok(Math.abs(p.min.y-desk.max.y)<.0001)
+    assert.ok(p.min.z>bounds('DESK-R2/legends').max.z+.14)
+    assert.ok(p.max.z<desk.max.z&&p.min.x>desk.min.x&&p.max.x<desk.max.x)
+   }
+   assert.ok(bounds('CABLE').min.y>desk.max.y-.0001)
+   assert.ok(sampleCalls>0&&sampleCalls<=5&&sampleTris>0&&sampleTris<=25000,'Sugar model and base')
+   // Keep the fixed batches nearly flat and the original 17,500 triangles per station allowance.
+   assert.ok(batches<94&&triangles<stations.length*17500,`${batches} batches, ${triangles} triangles`)
   })
-  await t.test('all six task chairs align to their desks and relax to distinct angles without rotating the casters',()=>{
+  await t.test('all eight task chairs align to their desks and relax to distinct angles without rotating the casters',()=>{
    function pose(id:string){
     const o=parts.get(id)
     assert.ok(o instanceof T.InstancedMesh)
@@ -150,7 +163,7 @@ test('integrated station transforms, seat datums and display sampling',async t=>
     return local.premultiply(o.matrixWorld)
    }
    const chairs=seats.filter(s=>s.kind==='office')
-   assert.equal(new Set(chairs.map(parkedYaw)).size,6)
+   assert.equal(new Set(chairs.map(parkedYaw)).size,8)
    for(const seat of chairs){
     const id=seat.id.slice(6),upper=id+'/backing',lower=id+'/caster0'
     const {x,z}=seat,parked=pose(upper),base=pose(lower)
@@ -315,7 +328,7 @@ test('integrated station transforms, seat datums and display sampling',async t=>
   await t.test('held odd sample and channel match the inspection panel, including mirrored stations',()=>{
    const d=f.display('DESK-R2'),texture=d.mat.emissiveMap!
    const {lines}=texture.image as ReturnType<typeof fakeCanvas>
-   const eye=new T.Vector3(-5.9,1.4,4.76)
+   const eye=new T.Vector3(-5.9,1.4,5.08)
    lines.length=0
    d.set(2,2.19)
    f.update(11,true,-1,eye)

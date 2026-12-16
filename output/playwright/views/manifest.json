@@ -1,5 +1,5 @@
 {
-  "signature": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "signature": "744b3be192dc5dd5f4e7cb248386989af2057d12fafef69c7fe807304a7c1e92",
   "browser": "Chromium 160.0.8195.19",
   "renderer": "ANGLE Metal",
   "pixelRatio": 1,
@@ -11,7 +11,7 @@
       "pos": [
         16.65,
         3.2,
-        17.75
+        17.8397
       ],
       "at": [
         0.08,
@@ -21,11 +21,13 @@
       "fov": 56,
       "refs": [
         "C07",
-        "POD-D"
+        "POD-D",
+        "T1-GAP",
+        "T1-FLOAT"
       ],
       "fit": "Three-quarter view to test thickness of corner returns, both frames and side glass.",
       "aspect": 1.7777777777777777,
-      "pod": 14.262499999999998,
+      "pod": 14.307349999999998,
       "width": 1440,
       "height": 810,
       "buffer": [
@@ -38,22 +40,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "suspension.jpg",
-      "sha256": "249ee6f65970d8cc759ad1be4b78b93d6ab90746acdd0252487ab4aff1058593",
-      "bytes": 494882,
-      "calls": 389,
-      "triangles": 514442,
+      "sha256": "aa89ab0693d69df1b36ba6046c8ff71923b34ebd33b47e7432542104dd8ec5e9",
+      "bytes": 486146,
+      "calls": 405,
+      "triangles": 571230,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 590.6
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 773.2
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 982.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 1019.3
         }
       ]
     },
@@ -61,22 +63,23 @@
       "id": "traverse",
       "title": "Transit axis",
       "pos": [
-        13.76,
-        1.98,
-        13.93
+        13.837,
+        1.71,
+        13.68
       ],
       "at": [
-        5.764,
-        1.899,
-        14.006
+        5.84,
+        1.791,
+        13.884
       ],
-      "fov": 64.15,
+      "fov": 65.07,
       "refs": [
-        "C07"
+        "C07",
+        "T1-GAP"
       ],
       "fit": "Match the midspan cabin height to about 22% of image. Align opposite chamber corners and office light rails.",
       "aspect": 2,
-      "pod": 14.262499999999998,
+      "pod": 14.307349999999998,
       "width": 1440,
       "height": 720,
       "buffer": [
@@ -89,22 +92,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "traverse.jpg",
-      "sha256": "5ee6501d29c7f3d660348a881ca42ed932f3434776311941f4a3159f145050d8",
-      "bytes": 448466,
-      "calls": 327,
-      "triangles": 473924,
+      "sha256": "7036cad1c6c4c442c43373766f785582a87490c097932517269828a270956fed",
+      "bytes": 432250,
+      "calls": 336,
+      "triangles": 527942,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 508.3
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 648.5
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 969.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 948.7
         }
       ]
     },
@@ -112,25 +115,31 @@
       "id": "passenger",
       "title": "Mid-crossing",
       "pos": [
-        12.7,
-        1.6,
-        14.12
+        14.5196,
+        1.6792,
+        14.36
       ],
       "at": [
-        0.31,
-        1.67,
-        14.04
+        6.5208,
+        1.7722,
+        14.2585
       ],
-      "fov": 61,
+      "fov": 61.924,
       "refs": [
         "C07",
         "VP02",
-        "POD-D"
+        "POD-D",
+        "T1-GAP",
+        "T1-CARRY"
       ],
-      "fit": "Use the original visitor as an independent check of headroom and the raked outer jamb. Occupant placement is a study.",
+      "fit": "Fit the cabin, dock and light bands in C07. Six further landmarks check the fit. The shutter instant and visitor position 1.12 m off the car centre are estimates.",
       "aspect": 2,
-      "pod": 14.262499999999998,
+      "pod": 14.54091,
       "visitor": true,
+      "stance": [
+        1.12,
+        -0.204
+      ],
       "width": 1440,
       "height": 720,
       "buffer": [
@@ -143,22 +152,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "passenger.jpg",
-      "sha256": "98fee3bb1f99064e9e2729bcf0add54e53b39391319cb764a45190ea5e115cfd",
-      "bytes": 453993,
-      "calls": 313,
-      "triangles": 667370,
+      "sha256": "708b5f771e3636642938fe45d69e31956b884c6e4d82cb2d2fbb86fc61103386",
+      "bytes": 437038,
+      "calls": 341,
+      "triangles": 725406,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 511.2
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 645.6
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 944.1
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 969.6
         }
       ]
     },
@@ -166,22 +175,23 @@
       "id": "registration",
       "title": "Inner portal",
       "pos": [
-        0.02,
+        0.021,
         1.75,
-        14.53
+        14.582
       ],
       "at": [
         0.027,
         1.757,
-        6.53
+        6.582
       ],
-      "fov": 81.35,
+      "fov": 80.68,
       "refs": [
-        "C08"
+        "C08",
+        "T1-LAYERS"
       ],
       "fit": "Compare central third to frame width and maintain vertical centre through the machine.",
       "aspect": 2,
-      "pod": 16.451199999999996,
+      "pod": 16.540899999999997,
       "width": 1440,
       "height": 720,
       "buffer": [
@@ -194,22 +204,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "registration.jpg",
-      "sha256": "7de592babc00b2072c101584c0715eba64603e853006c1f75b3aafe1d455b212",
-      "bytes": 428037,
-      "calls": 828,
-      "triangles": 1171032,
+      "sha256": "4edb6fab892071596b7d6980b95c2b0222b0c9de37a59a7be09c8699a21ee1e9",
+      "bytes": 415346,
+      "calls": 748,
+      "triangles": 1036450,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 512
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 646.5
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 955.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 963.5
         }
       ]
     },
@@ -229,7 +239,8 @@
       "fov": 51,
       "refs": [
         "VP02",
-        "POD-B"
+        "POD-B",
+        "T1-GAP"
       ],
       "fit": "Frame the amber lip on the left, cabin just after departure and clear separation.",
       "aspect": 2,
@@ -246,22 +257,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "departure.jpg",
-      "sha256": "77d4f6c609e775f8b2dfafc375a2cf95bf0fb3b2e95419cae997706055c93a44",
-      "bytes": 441236,
-      "calls": 256,
-      "triangles": 445480,
+      "sha256": "154990083345317dc8b831cca9639fe5c20d962dcc6b7d481690a9d9a4a05750",
+      "bytes": 444353,
+      "calls": 276,
+      "triangles": 463252,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 518
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 636.6
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 961.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 947.3
         }
       ]
     },
@@ -281,7 +292,8 @@
       "fov": 58,
       "refs": [
         "POD-D",
-        "POD-A"
+        "POD-A",
+        "T1-GAP"
       ],
       "fit": "Skew toward the dark cube, leave the bottom rail visible.",
       "aspect": 2,
@@ -298,22 +310,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "landing.jpg",
-      "sha256": "6e570fd161f40924230f945fd1946bc69fabcee7af55db59bacb928d2e147fab",
-      "bytes": 440640,
-      "calls": 600,
-      "triangles": 753278,
+      "sha256": "0848e14b802d1bfe8c67da944dfa1da7c9d837836970d47c276a83329d8e0ac8",
+      "bytes": 430788,
+      "calls": 561,
+      "triangles": 775652,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 512.6
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 648.2
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 977.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 956.6
         }
       ]
     },
@@ -321,22 +333,25 @@
       "id": "capsule",
       "title": "Through the cabin",
       "pos": [
-        0,
-        1.49,
-        9.48
+        -0.025,
+        1.716631,
+        10.425
       ],
       "at": [
-        0,
-        1.54,
-        19.4
+        0.016871,
+        1.492779,
+        18.421758
       ],
-      "fov": 39.25,
+      "fov": 48.88355,
       "refs": [
-        "C09"
+        "C09",
+        "VIS03",
+        "T1-GAP",
+        "T7-IN"
       ],
-      "fit": "Look outward through the glass. Sightline terminates at the entrance.",
+      "fit": "Look back from just beyond the inner gate. Compare the louvres, glass joints, sloping cheek, dock and more distant openings. The instant of travel is estimated.",
       "aspect": 2,
-      "pod": 14.84,
+      "pod": 14.86015,
       "width": 1440,
       "height": 720,
       "buffer": [
@@ -349,22 +364,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "capsule.jpg",
-      "sha256": "fff0b4ce38fc6ee85b7f581b72942b1fadcc51d1a50e42191cb1053fac6ae457",
-      "bytes": 405640,
-      "calls": 702,
-      "triangles": 1463413,
+      "sha256": "41f6c6aae34203ab5f00d1397841ba2128e0d7762debbb9a6b83b0be65a90b08",
+      "bytes": 396788,
+      "calls": 651,
+      "triangles": 1341578,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 511
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 637.6
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 968.5
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 947.5
         }
       ]
     },
@@ -384,11 +399,13 @@
       "fov": 57,
       "refs": [
         "FXU07",
-        "C02"
+        "C02",
+        "T1-FLOAT",
+        "T4-TREMOR"
       ],
       "fit": "Equidistant from two faces. Compare central field cap and diminishing rectangular edge lights.",
       "aspect": 2,
-      "pod": 14.262499999999998,
+      "pod": 14.307349999999998,
       "width": 1440,
       "height": 720,
       "buffer": [
@@ -401,22 +418,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "below.jpg",
-      "sha256": "2fe95db44bcc4b4d9067be6375189617857f7ee6152e3381842f1221989981d2",
-      "bytes": 390420,
-      "calls": 270,
-      "triangles": 285650,
+      "sha256": "db811d13a1d9e9f4dba25edfb345d57b13998de99736f59d471ddca2e7cdd4c0",
+      "bytes": 428324,
+      "calls": 238,
+      "triangles": 329462,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 509.7
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 642.9
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 937.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 959.5
         }
       ]
     },
@@ -436,7 +453,9 @@
       "fov": 41,
       "refs": [
         "ART15",
-        "DESK22"
+        "DESK22",
+        "T1-OPEN",
+        "T4-TIME"
       ],
       "fit": "Southwest glass corner at about 25% width, axis near 75%. Compare desk vanishing lines to ART15.",
       "aspect": 1.5,
@@ -452,22 +471,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "office.jpg",
-      "sha256": "2b9b0ffd174003ab65ebff5141fbecc13f52eb5c9c96385d652de989866f42e3",
-      "bytes": 574044,
-      "calls": 690,
-      "triangles": 1117208,
+      "sha256": "29115aa85338c673097bca1ec3a8baf668d07e1eb51093d3112da9f59c9369ab",
+      "bytes": 584962,
+      "calls": 612,
+      "triangles": 1176286,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 514.5
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 637
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 945.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 962.6
         }
       ]
     },
@@ -487,7 +506,8 @@
       "fov": 55.25,
       "refs": [
         "ART15",
-        "DESK22"
+        "DESK22",
+        "T1-CORE"
       ],
       "fit": "Southwest corner, near case seam and rear workstations. Fit from nine picks. The position along the landing is estimated.",
       "aspect": 1.5,
@@ -503,22 +523,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "corner.jpg",
-      "sha256": "de2ff2c8263ddeb22639e0925189e7025768b1544ee61cef111392ce7a84e230",
-      "bytes": 596047,
-      "calls": 702,
-      "triangles": 1121192,
+      "sha256": "f5a22f074498fd43be3de8a1fdd6ba6a7926a47451f39c727e9dd3c3d3598888",
+      "bytes": 601722,
+      "calls": 615,
+      "triangles": 1151154,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 511.2
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 653.9
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 945.5
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 983.8
         }
       ]
     },
@@ -538,7 +558,9 @@
       "fov": 52.49,
       "refs": [
         "ART14",
-        "DESK22"
+        "DESK22",
+        "T1-CORE",
+        "T4-PHONES"
       ],
       "fit": "Reverse across the well. Use the concentric glass corners and floor lines to fit the lens. Check the sloped housings independently.",
       "aspect": 1.5,
@@ -554,22 +576,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "gallery.jpg",
-      "sha256": "f48c3245fecaaa0fdd1ec0f620b9a9bbc507d93da1e51405ab3a063674da0b95",
-      "bytes": 643896,
-      "calls": 547,
-      "triangles": 1038166,
+      "sha256": "1a411bac759726c3c6a9da314e0f8061f177eae665f7b6ce19035c09077ed031",
+      "bytes": 661814,
+      "calls": 393,
+      "triangles": 954618,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 514.4
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 654.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 945.3
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 949.8
         }
       ]
     },
@@ -588,7 +610,8 @@
       ],
       "fov": 53.16,
       "refs": [
-        "ART13"
+        "ART13",
+        "T1-CORE"
       ],
       "fit": "24 mm equivalent at 3:2. Fit widest copper comb and the well seams.",
       "aspect": 1.5,
@@ -604,22 +627,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "instrument.jpg",
-      "sha256": "266eb270f1c9a88934a59fc9fd8ce90687d8930e8d0cfd130745e582aaaabca4",
-      "bytes": 671280,
-      "calls": 429,
-      "triangles": 947760,
+      "sha256": "618c6fd3af190b037c209ad2b3b037d795d2acf5488943234af3da17b029b8d7",
+      "bytes": 687205,
+      "calls": 361,
+      "triangles": 989024,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 512.5
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 658.3
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 937.6
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 959.4
         }
       ]
     },
@@ -655,22 +678,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "wiring.jpg",
-      "sha256": "76d9d0c099454972e442bf177336d54c5a614dfbc298709fdbc4f178bcfcaafd",
-      "bytes": 641342,
-      "calls": 802,
-      "triangles": 1942231,
+      "sha256": "072cfded84ba373704dde375d2f0f8600731e311201886578032784cb4e1a4e6",
+      "bytes": 640004,
+      "calls": 723,
+      "triangles": 1823594,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 512
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 645.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 938.8
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 952.9
         }
       ]
     },
@@ -691,7 +714,8 @@
       "refs": [
         "ART11",
         "ART03",
-        "ART01"
+        "ART01",
+        "T1-CORE"
       ],
       "fit": "Check foreshortening, curved hangers and edge bands from below. Portrait crop matches the ART11 orientation.",
       "aspect": 0.7325,
@@ -707,22 +731,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "underplate.jpg",
-      "sha256": "109a9b7dd71eb8d6c25ac482311e45372b20136234b42191ac19f78c080f090f",
-      "bytes": 943264,
-      "calls": 402,
-      "triangles": 890390,
+      "sha256": "3e1d816b8dc830ef6e512ab1ef79eb6273a1352ce21e55016458ea17abb43e4b",
+      "bytes": 940032,
+      "calls": 249,
+      "triangles": 720896,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 515.4
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 670.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 952
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 970.9
         }
       ]
     },
@@ -742,7 +766,8 @@
       "fov": 49,
       "refs": [
         "FX38",
-        "CORE14"
+        "CORE14",
+        "T1-OPEN"
       ],
       "fit": "Keep the machine at left and entry lit through the inner collar.",
       "aspect": 2,
@@ -758,22 +783,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "reverse.jpg",
-      "sha256": "b134716bd9a608fc11a1d35f19964e6f2b302d94164bfb82993560ef7cbca53b",
-      "bytes": 482186,
-      "calls": 824,
-      "triangles": 1948357,
+      "sha256": "967444134f0c629cb64e2e4a6a57429e1134cb5cea411667d3f13e7e3c02f500",
+      "bytes": 474559,
+      "calls": 795,
+      "triangles": 2057680,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 515.4
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 649.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 947
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 957.9
         }
       ]
     },
@@ -781,20 +806,25 @@
       "id": "workstations",
       "title": "Workstations",
       "pos": [
-        -8.79,
-        1.29,
-        9.18
+        -8.9115,
+        1.2945,
+        8.7915
       ],
       "at": [
-        -5.038,
-        1.007,
-        2.123
+        -4.9356,
+        0.9709,
+        1.857
       ],
-      "fov": 50.77,
+      "fov": 53.8111,
       "refs": [
-        "DESK22"
+        "DESK22",
+        "MODEL10",
+        "ART15",
+        "T1-OPEN",
+        "T1-READ",
+        "T4-PHONES"
       ],
-      "fit": "Look along the paired runs. Compare rear stanchions, ceiling grid and square cutouts.",
+      "fit": "Follow the near frame joints, four alternating casings, ceiling and north apertures in DESK22. Exact pitch and the far end remain estimates.",
       "aspect": 1.5,
       "width": 1440,
       "height": 960,
@@ -808,22 +838,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "workstations.jpg",
-      "sha256": "c97c2a2d55422de4be41e3dd7f72bf22cf62f5ba3815d98ce76755bcf218148d",
-      "bytes": 482293,
-      "calls": 645,
-      "triangles": 735112,
+      "sha256": "37891f2a476600636b86a13e03326e30cb289ae0108115f1d933eb1623347c49",
+      "bytes": 502091,
+      "calls": 594,
+      "triangles": 858834,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 515.7
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 641.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 955.9
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 954.4
         }
       ]
     },
@@ -831,19 +861,22 @@
       "id": "terminal",
       "title": "Workstation detail",
       "pos": [
-        -5.2,
+        -5.39,
         1.11,
-        5.75
+        6.08
       ],
       "at": [
-        -6.51,
+        -6.76,
         1.225,
-        4.68
+        5.01
       ],
       "fov": 29,
       "refs": [
         "DESK10",
-        "FXU10"
+        "FXU10",
+        "T1-READ",
+        "T1-HOURS",
+        "T4-PHONES"
       ],
       "fit": "Face and embedded keyboard at desk height.",
       "aspect": 2,
@@ -859,22 +892,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "terminal.jpg",
-      "sha256": "ad80e520b1422b2da69cdf02b1bcebe6639b59b75e43aceb50a31a1ab2811865",
-      "bytes": 414607,
-      "calls": 472,
-      "triangles": 655930,
+      "sha256": "b5b0d02a6f7209d2e42ea5e2b91147262cc92aea7d00453d33ffedcd21c92938",
+      "bytes": 421271,
+      "calls": 401,
+      "triangles": 660596,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 511.9
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 640.8
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 987.7
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 941.5
         }
       ]
     },
@@ -895,7 +928,8 @@
       "refs": [
         "ART13",
         "DESK22",
-        "BENCH"
+        "BENCH",
+        "T1-OPEN"
       ],
       "fit": "Original comparison angle along the central window. Verify the clear floor between desk banks. The long bench has moved to the corner.",
       "aspect": 2,
@@ -911,22 +945,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "bench.jpg",
-      "sha256": "c852d0a8f455602606ae544ff1d1bd61a539ed9692120203bbf7b7bbb3111848",
-      "bytes": 505670,
-      "calls": 469,
-      "triangles": 662168,
+      "sha256": "65c7c6e9ee9e3c332be53ecccaf77f3ee708bfba2076f20b4e48ed274e51991d",
+      "bytes": 535366,
+      "calls": 399,
+      "triangles": 691680,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 514.3
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 674.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 943.1
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 998.4
         }
       ]
     },
@@ -934,21 +968,22 @@
       "id": "alcove",
       "title": "Window seat",
       "pos": [
-        -9.24,
-        1.39,
-        7.42
+        4.3,
+        1.43,
+        4.78
       ],
       "at": [
-        -7.3,
-        1.07,
-        9.61
+        7.09,
+        1,
+        6.9
       ],
-      "fov": 51,
+      "fov": 56,
       "refs": [
         "BENCH",
+        "MODEL10",
         "DESK22"
       ],
-      "fit": "Low padded bench by square side apertures. The south end is an inference. Compare the legs, sill clearance and view across the glass.",
+      "fit": "An indirect view from inside the east corner. The bench projects outwards from the large aperture. The scanner location is provisional.",
       "aspect": 1.7777777777777777,
       "width": 1440,
       "height": 810,
@@ -962,22 +997,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "alcove.jpg",
-      "sha256": "6403ec004e9c691e1a26f189d23ef73f1605a9e2d91a7c18ac98cbb77d216c8f",
-      "bytes": 355708,
-      "calls": 659,
-      "triangles": 700252,
+      "sha256": "12f506b4d27659293bde3d4ae05ec2e2914c655417b2291c63015b642e8c9ab2",
+      "bytes": 387354,
+      "calls": 401,
+      "triangles": 571156,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 516
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 663.3
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 942.6
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 985.9
         }
       ]
     },
@@ -985,19 +1020,23 @@
       "id": "scanner",
       "title": "Scanning table",
       "pos": [
-        4.14,
-        1.72,
-        4.15
+        8.92,
+        1.65,
+        6.12
       ],
       "at": [
-        6.74,
-        0.89,
-        6.2
+        5.55,
+        1,
+        8.76
       ],
-      "fov": 56,
+      "fov": 50,
       "refs": [
         "SET-ROOMS",
-        "MODEL10"
+        "MODEL10",
+        "C08",
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-INOUT"
       ],
       "fit": "The set visit confirms an inlaid table. East bay placement is an interpretation of the model. Radial graphic and sample are invented.",
       "aspect": 2,
@@ -1013,22 +1052,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "scanner.jpg",
-      "sha256": "fa9a370ddca83d1c0455f4e7aff71e5714090b1fe00087c2f4fd3027c65f01e1",
-      "bytes": 336101,
-      "calls": 496,
-      "triangles": 610768,
+      "sha256": "7b2972c4c80f04075cde77a8e9869677608d080ef16e3edbb8aac9981115dc47",
+      "bytes": 366089,
+      "calls": 841,
+      "triangles": 1714420,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 512.5
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 663.4
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 951.1
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 985
         }
       ]
     },
@@ -1048,7 +1087,8 @@
       "fov": 59,
       "refs": [
         "SET-ROOMS",
-        "MODEL10"
+        "MODEL10",
+        "T1-CARRY"
       ],
       "fit": "The set visit identifies refrigerated snacks. This fit tests the inferred rear recess and clearance for a standing user.",
       "aspect": 2,
@@ -1064,22 +1104,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "pantry.jpg",
-      "sha256": "c642ffb5e56e5400ab0030e4fc09ffc08265bcb5741e9f072b3ee26518feb2ff",
-      "bytes": 303455,
-      "calls": 627,
-      "triangles": 953762,
+      "sha256": "c18b5cd98a26ab683e0157b8d34d6804944a7a64d3f239a6209148418e1f9f6c",
+      "bytes": 307176,
+      "calls": 568,
+      "triangles": 911778,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 514.9
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 663.7
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 950.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 960.9
         }
       ]
     },
@@ -1099,7 +1139,8 @@
       "fov": 62,
       "refs": [
         "SET-ROOMS",
-        "MODEL10"
+        "MODEL10",
+        "T1-FLUSH"
       ],
       "fit": "Test the inferred bay next to refreshments. Fixture style and orientation are conjectural.",
       "aspect": 2,
@@ -1115,44 +1156,54 @@
       "simulation": 0,
       "frame": 0,
       "image": "wash.jpg",
-      "sha256": "3c844b68b26caaebc3aa634ed3b716b2f33dc278bb214af78400daf223908801",
-      "bytes": 243824,
-      "calls": 580,
-      "triangles": 814228,
+      "sha256": "e14faae0304e233176c62b68556484e9a5621fd1cdd90dc865978929d71a44dc",
+      "bytes": 243860,
+      "calls": 567,
+      "triangles": 850146,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 521.2
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 650.6
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 969.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 973.1
         }
       ]
     },
     "projection": {
       "id": "projection",
-      "title": "Projection room",
+      "title": "Visualization chamber",
       "pos": [
-        6.56,
-        1.11,
+        6.68,
+        1.35,
         -3.59
       ],
       "at": [
-        6.56,
-        1.414,
+        6.516,
+        1.562,
         -9.45
       ],
-      "fov": 31,
+      "fov": 27.6202,
       "refs": [
         "PROJ07",
-        "PROJ00"
+        "PROJ00",
+        "T8-ROOM",
+        "T8-SEAT",
+        "T2-DISTANCE",
+        "T2-PRIVATE",
+        "T3-RULES",
+        "T3-STOP",
+        "T4-AUDIENCE",
+        "T7-AGE",
+        "T7-CLEAR",
+        "T8-STATE"
       ],
-      "fit": "Two seat backs under the wide screen. Compare relative height, surround and grain, with original content.",
+      "fit": "The rear lens preserves both unoccupied chair backs. Compare the curved top and seat axes against PROJ07. The film and upholstery are original.",
       "aspect": 2,
       "width": 1440,
       "height": 720,
@@ -1166,22 +1217,22 @@
       "simulation": 0,
       "frame": 155,
       "image": "projection.jpg",
-      "sha256": "8c84fc6816bad4ddac5f3d4d43c694bbac543a5c3e8f0f9238b93dcf0c532d13",
-      "bytes": 516039,
-      "calls": 132,
-      "triangles": 193456,
+      "sha256": "2a86af930e3b927f3af037c5f6b390921b6cdfd86def5833b91f3f2de72a211a",
+      "bytes": 598379,
+      "calls": 95,
+      "triangles": 144362,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 513.3
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 653.7
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 941.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 974.3
         }
       ]
     },
@@ -1189,21 +1240,33 @@
       "id": "seated",
       "title": "From the left seat",
       "pos": [
-        5.55,
+        5.9975,
         1.22,
-        -5.665
+        -6.285
       ],
       "at": [
-        6.5,
-        1.58,
+        6.38,
+        1.6,
         -9.45
       ],
-      "fov": 47,
+      "fov": 54,
       "refs": [
         "PROJ00",
-        "VIS01"
+        "PROJ07",
+        "VIS01",
+        "T8-SEAT",
+        "T4-NOISE",
+        "T4-RECOVERY",
+        "T4-LIGHT",
+        "T4-BRANCH",
+        "T6-PEN",
+        "T6-BOTH",
+        "T7-SECOND",
+        "T7-OFF",
+        "T6-WHEN",
+        "T7-PLACE"
       ],
-      "fit": "Perspective off centre at eye height. Check perspective and illuminated floor.",
+      "fit": "Check the off-axis picture from the left seat. Placement uses the two silhouettes in PROJ07 and the full screen width.",
       "aspect": 2,
       "width": 1440,
       "height": 720,
@@ -1217,51 +1280,54 @@
       "simulation": 0,
       "frame": 333,
       "image": "seated.jpg",
-      "sha256": "87fe162ad6064d263d412294a52cdf86132dbe4209fe955cb3d5ac9d2b0750d5",
-      "bytes": 311635,
-      "calls": 118,
-      "triangles": 181352,
+      "sha256": "2891b7e8594fcbaf2f404c68fbdb1f91ec826a43b7418b58fa8c01b5942367e1",
+      "bytes": 312920,
+      "calls": 104,
+      "triangles": 143472,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 506.7
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 643.5
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 934
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 952.4
         }
       ]
     },
     "threshold": {
       "id": "threshold",
-      "title": "Control gallery",
+      "title": "Entrance tunnel",
       "pos": [
-        0,
-        1.64,
-        22.39
+        0.1029,
+        0.39987,
+        22.18007
       ],
       "at": [
-        0,
-        1.56,
-        10
+        -0.0971,
+        1.02645,
+        14.20715
       ],
-      "fov": 60,
+      "fov": 53.6257,
       "refs": [
+        "DOCK15",
         "FX33",
-        "DOCK15"
+        "T7-TUNNEL",
+        "T1-LAYERS"
       ],
-      "fit": "The two circular panels should frame the departing transport.",
-      "aspect": 2,
-      "pod": 12.8,
+      "fit": "Match the cut edges of the discs, two wall controls, lamp centres and floor-level joins in DOCK15. The photograph shows red light. It does not establish the trigger.",
+      "aspect": 1.5,
+      "pod": 15.2316,
+      "redStudy": true,
       "width": 1440,
-      "height": 720,
+      "height": 960,
       "buffer": [
         1440,
-        720
+        960
       ],
       "time": 0,
       "quality": "High",
@@ -1269,22 +1335,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "threshold.jpg",
-      "sha256": "27cc7a7785f02e58f29fb20163cbacf4b24505a01dcddeaa9d1c7fe6237d7fdf",
-      "bytes": 488620,
-      "calls": 836,
-      "triangles": 1241020,
+      "sha256": "c6829266828da20505ca2003d0c8976af7dda06504ecfd2ed5b80a19f7547890",
+      "bytes": 466017,
+      "calls": 840,
+      "triangles": 1288694,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 505.6
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 642.5
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 932.3
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 953
         }
       ]
     },
@@ -1292,23 +1358,25 @@
       "id": "entry",
       "title": "Threshold reverse",
       "pos": [
-        0,
-        1.48,
-        17.11
+        -0.00586,
+        1.65784,
+        14.20229
       ],
       "at": [
-        0,
-        1.6,
-        26
+        -0.01496,
+        1.59307,
+        22.202
       ],
-      "fov": 50,
+      "fov": 18.1457,
       "refs": [
         "VIS03",
-        "C09"
+        "C09",
+        "T7-TUNNEL"
       ],
-      "fit": "Nested head and portal edges. No figure in architectural capture.",
+      "fit": "Frame the two rings of flowers and the nested heads from beyond the sill. Distance and room length remain estimates.",
       "aspect": 2,
       "pod": 12.073799999999999,
+      "night": true,
       "width": 1440,
       "height": 720,
       "buffer": [
@@ -1321,22 +1389,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "entry.jpg",
-      "sha256": "ac52f68cd9cc6e2178df3738d27d1c95ea7a9624670f4395b273c870f141ed89",
-      "bytes": 499786,
-      "calls": 647,
-      "triangles": 1606807,
+      "sha256": "46fce75af21b075835c387246a66daba036630940b6c8b6d7352890216fdb282",
+      "bytes": 371499,
+      "calls": 577,
+      "triangles": 1474316,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 512
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 642.7
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 944.5
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 938.1
         }
       ]
     },
@@ -1356,7 +1424,10 @@
       "fov": 28.88,
       "refs": [
         "GR02",
-        "FX30"
+        "GR02H",
+        "FX30",
+        "T1-LAYERS",
+        "T1-OFFICE"
       ],
       "fit": "Use the edge of the clearing as foreground. Facade target 36% width.",
       "aspect": 2,
@@ -1373,22 +1444,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "bunker.jpg",
-      "sha256": "bc18fdc0a3aaf5bb96ed250f4ee6a6aa389cbcf35f473eb91e5c44a1c3b4d07b",
-      "bytes": 472265,
-      "calls": 204,
-      "triangles": 977113,
+      "sha256": "ee4953b9b8f2a8a827e6a5834d56a4ce30e7ccfff71ece888a273f7f935b4adc",
+      "bytes": 459006,
+      "calls": 214,
+      "triangles": 1012328,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 518.3
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 640
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 942.8
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 939.1
         }
       ]
     },
@@ -1396,21 +1467,22 @@
       "id": "meadow",
       "title": "Approach over the clearing",
       "pos": [
-        0.24,
-        28.62,
-        96
+        9.2519,
+        31,
+        118
       ],
       "at": [
-        0.2,
-        8.52,
-        29.5
+        8.4522,
+        28.946,
+        110.3096
       ],
-      "fov": 49.07,
+      "fov": 39.0097,
       "refs": [
         "GR02",
+        "GR02H",
         "FX30"
       ],
-      "fit": "Shorter flight over the approach. Keep the concrete about one third of frame width and expose the markers beyond the young stand.",
+      "fit": "The lens at Z 118 fits 16 GR02 landmarks with a smaller contribution from the GR02H marker tips. Trees hide some foreground bases.",
       "aspect": 2,
       "scene": "exterior",
       "width": 1440,
@@ -1425,22 +1497,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "meadow.jpg",
-      "sha256": "710fa733875f9dc4c55ea8a91466bd4b9ca2c9f457c82bb9b7391070d99206ed",
-      "bytes": 502102,
-      "calls": 203,
-      "triangles": 975545,
+      "sha256": "709bbdbdad2677834c7e8d8da68de8b93e59fd04ecb8c8339b781bb82b448b27",
+      "bytes": 456360,
+      "calls": 215,
+      "triangles": 1058184,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 510.4
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 642.6
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 962.8
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 943.8
         }
       ]
     },
@@ -1448,21 +1520,22 @@
       "id": "rear",
       "title": "Rear elevation",
       "pos": [
-        0,
-        36,
-        -95
+        3.7496,
+        40.9573,
+        -96
       ],
       "at": [
-        0,
-        19,
-        -24
+        3.6121,
+        39.1913,
+        -88.1985
       ],
-      "fov": 47.6,
+      "fov": 53.6387,
       "refs": [
         "GR07",
-        "GR10"
+        "GR10",
+        "T1-LAYERS"
       ],
-      "fit": "Centre the two apertures. The projected width at the rear wall is about one third of the frame.",
+      "fit": "Use the two bores as a check on the roof and rising grade. A nearer camera keeps the treetops clear. The shorter rear sightline exaggerates perspective.",
       "aspect": 2,
       "scene": "exterior",
       "width": 1440,
@@ -1477,22 +1550,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "rear.jpg",
-      "sha256": "682c6c63e87e6e26370980a5adf2451478f9f0fad39812e6ba08685326c47dc5",
-      "bytes": 449585,
-      "calls": 204,
-      "triangles": 977113,
+      "sha256": "130d0072b230aeb0dfaf099f3f17424bb74bf61e57074a3f785ccca9e7b45bd2",
+      "bytes": 434645,
+      "calls": 214,
+      "triangles": 1012328,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 520.3
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 640.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 957.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 946.2
         }
       ]
     },
@@ -1500,21 +1573,22 @@
       "id": "flank",
       "title": "Roof and side ribs",
       "pos": [
-        -61,
-        25,
-        -60
+        -57.8263,
+        28.4088,
+        -76
       ],
       "at": [
-        5,
-        13,
-        1
+        -53.2457,
+        27.6481,
+        -69.4855
       ],
-      "fov": 37.7,
+      "fov": 32.138,
       "refs": [
         "GR10",
-        "GR07"
+        "GR07",
+        "T1-LAYERS"
       ],
-      "fit": "Look along the seven side bays to check the rake and the separation of the raised spine. The far end is inferred.",
+      "fit": "Count six side bays before the closer rhythm of the canopy. The ridge and grade follow all three exterior views. The lens stays in front of the planted bank.",
       "aspect": 2,
       "scene": "exterior",
       "width": 1440,
@@ -1529,22 +1603,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "flank.jpg",
-      "sha256": "fe9aa6d00773a803c59f9912219095667fc746ae68de13ff40732ccc25dd3068",
-      "bytes": 400661,
-      "calls": 204,
-      "triangles": 977113,
+      "sha256": "d94c836d5c86fa32b0b58ad13def73439d40bfefc821d0d67b92764b297b09f8",
+      "bytes": 400068,
+      "calls": 214,
+      "triangles": 1012328,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 504
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 642.3
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 940.1
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 948.3
         }
       ]
     },
@@ -1565,7 +1639,9 @@
       "refs": [
         "FX27",
         "VIS03",
-        "GR01"
+        "GR01",
+        "T7-GREEN",
+        "T1-CARRY"
       ],
       "fit": "Eye-level detail of the free-standing reader. Pillar position and text are inferred. Other images only constrain the reveal.",
       "aspect": 2,
@@ -1581,22 +1657,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "access.jpg",
-      "sha256": "f13c2537675190372fe06f6d9426335553938c53d74668c0d7c146b0ac53d663",
-      "bytes": 242025,
-      "calls": 451,
-      "triangles": 614812,
+      "sha256": "eefc3be04b1a80479a787de1caae82f9ee527f440ec770b2b8d1cc34a31c0bab",
+      "bytes": 239440,
+      "calls": 409,
+      "triangles": 556135,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 503.7
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 645.4
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 979.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 956.6
         }
       ]
     },
@@ -1606,17 +1682,19 @@
       "pos": [
         0,
         1.58,
-        83.5
+        103.5
       ],
       "at": [
         0.26,
         2.15,
-        72.1
+        92.1
       ],
       "fov": 58,
       "refs": [
         "GR08",
-        "GR09"
+        "GR09",
+        "T1-GUESSES",
+        "T7-IN"
       ],
       "fit": "Eye-level composition testing bark, sequence of rings and path depth.",
       "aspect": 1.7777777777777777,
@@ -1633,22 +1711,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "forest.jpg",
-      "sha256": "6cefb83f46a9df99e284ed94008558ab96d3867d10223099630a519d32b1940a",
-      "bytes": 532494,
-      "calls": 350,
-      "triangles": 832641,
+      "sha256": "2ae1adb48c7b03bde06b5b82e1037006f3b8b96da9377d87ccc954b51ff063d1",
+      "bytes": 628342,
+      "calls": 369,
+      "triangles": 864288,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 502.5
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 644.4
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 958.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 942.6
         }
       ]
     },
@@ -1658,17 +1736,18 @@
       "pos": [
         0.117,
         1.49,
-        79.47
+        99.47
       ],
       "at": [
         -0.27,
         1.97,
-        93.6
+        113.6
       ],
       "fov": 41,
       "refs": [
         "GR08",
-        "GR09"
+        "GR09",
+        "T1-CRICKETS"
       ],
       "fit": "Follow the return sightline through the lit understory. Fit the ring diameters, ground strip and canopy gaps.",
       "aspect": 2,
@@ -1685,22 +1764,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "rings.jpg",
-      "sha256": "37c45734f18b77d876f793d940bbfbdbcd6ca5548288eb76a2d28377b139d8e9",
-      "bytes": 469929,
-      "calls": 88,
-      "triangles": 542112,
+      "sha256": "df4a5a89f56e98806fc3898f8021200b7e1f2a92f1b913f0c367863323728713",
+      "bytes": 495245,
+      "calls": 87,
+      "triangles": 552919,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 547.6
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 643.9
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 1077.1
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 950.3
         }
       ]
     },
@@ -1710,17 +1789,19 @@
       "pos": [
         0.56,
         1.57,
-        76.4
+        96.4
       ],
       "at": [
         0.32,
         2.53,
-        92.1
+        112.1
       ],
       "fov": 35,
       "refs": [
         "GR11",
-        "GR12"
+        "GR12",
+        "T1-CRICKETS",
+        "T1-HOURS"
       ],
       "fit": "Fit the staggered discs and short illuminated strips of bark under each lamp. Lens and pool widths are approximate.",
       "aspect": 1.7777777777777777,
@@ -1738,22 +1819,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "nocturne.jpg",
-      "sha256": "33b46b5484b17f191e0b1c3432a9d6bd32a83e1550da74239ab1e163f2a3c80d",
-      "bytes": 311664,
-      "calls": 90,
-      "triangles": 546854,
+      "sha256": "bf2c7e90f03daeff3507ea070a1ab686c27e34efb69df14177f55db1b5da4b8e",
+      "bytes": 329798,
+      "calls": 88,
+      "triangles": 556339,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 517.2
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 643.5
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 947.3
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 948.3
         }
       ]
     },
@@ -1763,12 +1844,12 @@
       "pos": [
         -3.8,
         1.97,
-        67.6
+        87.6
       ],
       "at": [
         8.3,
         2.22,
-        78.8
+        98.8
       ],
       "fov": 40,
       "refs": [
@@ -1791,22 +1872,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "understory.jpg",
-      "sha256": "71a61d89dae6508278ae7eff95222af4cf38eb1f0755907d8a9047fcc93590ca",
-      "bytes": 349373,
-      "calls": 92,
-      "triangles": 548690,
+      "sha256": "9b23b2c74f8a4f91f69f15e07c92125dc31bf8f6acb98566a4ef2db96dad487b",
+      "bytes": 364827,
+      "calls": 88,
+      "triangles": 556339,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 510.2
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 643.2
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 932.3
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 945.9
         }
       ]
     },
@@ -1814,21 +1895,22 @@
       "id": "posts",
       "title": "Meadow detail",
       "pos": [
-        -6.9,
-        1.54,
-        37.2
+        -5.0393,
+        1.3897,
+        33.3822
       ],
       "at": [
-        2.6,
-        1.31,
-        49.61
+        -5.1619,
+        1.2861,
+        41.3806
       ],
-      "fov": 18.5,
+      "fov": 6.958,
       "refs": [
         "GR06",
+        "GR02H",
         "FX05"
       ],
-      "fit": "Transverse view along a pair of posts. Compare the reflected horizon, straw and relative pillar width.",
+      "fit": "Look back at the grove. Two posts overlap on the left. The long lens uses three GR06 centres, with uncertain depth.",
       "aspect": 1.5,
       "scene": "exterior",
       "width": 1440,
@@ -1843,22 +1925,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "posts.jpg",
-      "sha256": "eb8430efbd8aa56f52333bfec2ce34ac53258774d8e5e255d4ebf6b424cf4001",
-      "bytes": 785019,
-      "calls": 96,
-      "triangles": 616267,
+      "sha256": "35e7fb8158f71587b12d983a1768ff057557ff406d84c02e80d9d0189c37fbce",
+      "bytes": 757729,
+      "calls": 102,
+      "triangles": 608536,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 508
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 693.2
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 957.4
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 1062.5
         }
       ]
     },
@@ -1878,6 +1960,7 @@
       "fov": 47,
       "refs": [
         "GR06",
+        "GR02H",
         "FX05"
       ],
       "fit": "Look through approach pillars along the worn track.",
@@ -1895,22 +1978,22 @@
       "simulation": 0,
       "frame": 0,
       "image": "clearing.jpg",
-      "sha256": "f588a1962bead0f8c1e0fb7d659ad345240a2af15f6d498a116493260fa49a37",
-      "bytes": 485673,
-      "calls": 383,
-      "triangles": 639047,
+      "sha256": "d0c13129406dd33b83d2c55309e80ac4842110ed825cce1089be95df54215d64",
+      "bytes": 467313,
+      "calls": 378,
+      "triangles": 556652,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 516.8
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 661.1
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 944.7
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 970.5
         }
       ]
     },
@@ -1920,17 +2003,18 @@
       "pos": [
         1.16,
         1.47,
-        86.33
+        106.33
       ],
       "at": [
         0,
         1.03,
-        83.42
+        103.42
       ],
       "fov": 49,
       "refs": [
         "VIS01",
-        "GR08"
+        "GR08",
+        "T1-CARRY"
       ],
       "fit": "Check silhouette and clothing in context. Original visitor without performer likeness.",
       "aspect": 1.7777777777777777,
@@ -1948,22 +2032,508 @@
       "simulation": 0,
       "frame": 0,
       "image": "visitor.jpg",
-      "sha256": "7633d87317874c73acef25e4d1abc027ae497ce266fb710c54c820d30a155d40",
-      "bytes": 491602,
-      "calls": 353,
-      "triangles": 1029157,
+      "sha256": "e4d27ad456fa2ddb6c7783517257236b86466bc13a475654e07f34b1e01e93dd",
+      "bytes": 611155,
+      "calls": 374,
+      "triangles": 1062052,
       "startup": [
         {
           "pass": "room probes",
-          "calls": 1547,
-          "triangles": 2226472,
-          "cpuMs": 511.6
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 690.9
         },
         {
           "pass": "sun + meadow",
-          "calls": 379,
-          "triangles": 1518052,
-          "cpuMs": 943.2
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 977.2
+        }
+      ]
+    },
+    "diagonal": {
+      "id": "diagonal",
+      "title": "The two belts",
+      "pos": [
+        12.2862,
+        1.674,
+        17.7433
+      ],
+      "at": [
+        7.1265,
+        1.6983,
+        11.6297
+      ],
+      "fov": 73.6242,
+      "refs": [
+        "C02",
+        "C07",
+        "POD-D",
+        "T1-GAP",
+        "T1-FLOAT"
+      ],
+      "fit": "Compare the four complete runs and the two vertical corners of C02. Starts with the short car. Switch to the braced span to compare the two structures.",
+      "aspect": 2,
+      "pod": 15.290899999999997,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "diagonal.jpg",
+      "sha256": "38143e8484acc4db3e56939c96b5f31449b82c1d5939ea9d7dd384ed58e7e02f",
+      "bytes": 455144,
+      "calls": 400,
+      "triangles": 571120,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 653.9
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 971
+        }
+      ]
+    },
+    "span": {
+      "id": "span",
+      "title": "Braced crossing",
+      "pos": [
+        12.2862,
+        1.674,
+        17.7433
+      ],
+      "at": [
+        7.1265,
+        1.6983,
+        11.6297
+      ],
+      "fov": 73.6242,
+      "refs": [
+        "C02",
+        "C07",
+        "POD-B",
+        "POD-D",
+        "T1-GAP"
+      ],
+      "fit": "Two braced lengths meet between the same docks. Compare C02 to the short car. Membrane profile, width and fittings are inferred. The purpose and duration are unknown.",
+      "aspect": 2,
+      "pod": 14.307349999999998,
+      "spanStudy": true,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "span.jpg",
+      "sha256": "ef73246c1b6420786b0e6bfee5b178215e3f9c05c512b10d44b2e567688d659a",
+      "bytes": 441888,
+      "calls": 370,
+      "triangles": 588522,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 648.6
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 968.5
+        }
+      ]
+    },
+    "crown": {
+      "id": "crown",
+      "title": "Above the central unit",
+      "pos": [
+        1.31,
+        1.68,
+        0.83
+      ],
+      "at": [
+        0.31,
+        3.93,
+        0.24
+      ],
+      "fov": 58,
+      "refs": [
+        "ART11",
+        "ART13",
+        "T1-CORE",
+        "T4-PHONES"
+      ],
+      "fit": "Raking check from outside the glass. The sleeve passes into a recessed return. Connections past the visible column are inferred.",
+      "aspect": 2,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "crown.jpg",
+      "sha256": "2f4897963894ade27f790bbe185a009ef450fe1e8c420245bb0281af0104b987",
+      "bytes": 493753,
+      "calls": 229,
+      "triangles": 722898,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 643.2
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 950.2
+        }
+      ]
+    },
+    "foot": {
+      "id": "foot",
+      "title": "Below the central unit",
+      "pos": [
+        1.31,
+        1.54,
+        0.83
+      ],
+      "at": [
+        0.31,
+        -0.44,
+        0.24
+      ],
+      "fov": 59,
+      "refs": [
+        "ART13",
+        "ART12",
+        "T1-CORE"
+      ],
+      "fit": "Look through the lower glass corner. This checks the well and carrier rather than a known below-floor layout.",
+      "aspect": 2,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "foot.jpg",
+      "sha256": "074bdffbbd0e8fc647783377037dacc64c4ae4d5996cdfb46d9ee27a8b737193",
+      "bytes": 493774,
+      "calls": 312,
+      "triangles": 910818,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 647.3
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 960.5
+        }
+      ]
+    },
+    "phones": {
+      "id": "phones",
+      "title": "Listening at R2",
+      "pos": [
+        -6.05,
+        1.198,
+        5.693
+      ],
+      "at": [
+        -6.526,
+        0.795,
+        5.577
+      ],
+      "fov": 30,
+      "refs": [
+        "DESK10",
+        "DESK22",
+        "T3-EAR",
+        "T4-NOISE",
+        "T4-PHONES",
+        "T4-RECOVERY",
+        "T4-CONTROL"
+      ],
+      "fit": "Test headband, twin ear pads, socket and slack on the R2 desk. Headphones are mentioned. Their form and exact location are original.",
+      "aspect": 2,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "phones.jpg",
+      "sha256": "45118188fde5725079f620e0568e2e1041896eb35601cfbd3de687e3dff66a69",
+      "bytes": 212281,
+      "calls": 213,
+      "triangles": 408590,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 645.3
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 980.3
+        }
+      ]
+    },
+    "seatline": {
+      "id": "seatline",
+      "title": "Along the bench",
+      "pos": [
+        -3.0081,
+        1.4148,
+        7.7398
+      ],
+      "at": [
+        4.7822,
+        1.037,
+        5.96
+      ],
+      "fov": 12.531,
+      "refs": [
+        "BENCH",
+        "MODEL10",
+        "DESK22",
+        "ART13"
+      ],
+      "fit": "Compare both seat edges with the small and large openings. Sightlines favour this direction. Neither the room identity nor the bench length is certain.",
+      "aspect": 2,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "seatline.jpg",
+      "sha256": "8d405a9f85fdc81a1b6710f5e3956bfe23c8103688995df38f1eb9e86af0dfc9",
+      "bytes": 425375,
+      "calls": 243,
+      "triangles": 383848,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 646.3
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 964.6
+        }
+      ]
+    },
+    "sugar": {
+      "id": "sugar",
+      "title": "Pressed sugar",
+      "pos": [
+        4.93,
+        1.42,
+        9.214
+      ],
+      "at": [
+        5.55,
+        1.091,
+        8.76
+      ],
+      "fov": 27,
+      "refs": [
+        "SET-ROOMS",
+        "MODEL10",
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-INOUT"
+      ],
+      "fit": "Isolate the simulation specimen and its inlaid mount. Scale, shape and placement are authored. Compare only the surrounding table with the set.",
+      "aspect": 2,
+      "width": 1440,
+      "height": 720,
+      "buffer": [
+        1440,
+        720
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "sugar.jpg",
+      "sha256": "c9562c4e40b25dfc72244d8433fec701fa8757d913c225eb5390d50930234fa4",
+      "bytes": 351588,
+      "calls": 202,
+      "triangles": 390628,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 642.9
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 969
+        }
+      ]
+    },
+    "oblique": {
+      "id": "oblique",
+      "title": "Screen edge",
+      "pos": [
+        4,
+        1.45137,
+        -6.05238
+      ],
+      "at": [
+        6.06559,
+        1.4136,
+        -9.45
+      ],
+      "fov": 39.16688,
+      "refs": [
+        "PROJ00",
+        "DIM-SCR",
+        "PROJ07",
+        "T8-ROOM",
+        "T4-NOISE"
+      ],
+      "fit": "Match the standing side view from the west aisle. Check upper and lower edges separately. Screen bow is uncertain.",
+      "aspect": 1.498800959232614,
+      "width": 1440,
+      "height": 961,
+      "buffer": [
+        1440,
+        961
+      ],
+      "time": 8.75,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 210,
+      "image": "oblique.jpg",
+      "sha256": "57dd1588650ea92c6243284d750e8caaac54c59f9bac11873b22c76a7293410f",
+      "bytes": 726709,
+      "calls": 98,
+      "triangles": 140442,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 637.2
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 960.1
+        }
+      ]
+    },
+    "rosette": {
+      "id": "rosette",
+      "title": "Bronze relief",
+      "pos": [
+        0,
+        1.66,
+        20.7797
+      ],
+      "at": [
+        1.75,
+        1.73,
+        20.7797
+      ],
+      "fov": 77,
+      "refs": [
+        "VIS03",
+        "DOCK15",
+        "C09",
+        "T7-TUNNEL"
+      ],
+      "fit": "Inspect the east lining from within the tunnel. The flower tracks follow VIS03. The shallow chased leaves are an interpretation of the DOCK15 margin.",
+      "aspect": 1.5,
+      "width": 1440,
+      "height": 960,
+      "buffer": [
+        1440,
+        960
+      ],
+      "time": 0,
+      "quality": "High",
+      "exposure": 1.03,
+      "simulation": 0,
+      "frame": 0,
+      "image": "rosette.jpg",
+      "sha256": "b60128bddc01e707905d05274c06aad4c5dcf35d1852127fd85a88a48ba8372e",
+      "bytes": 464246,
+      "calls": 154,
+      "triangles": 394054,
+      "startup": [
+        {
+          "pass": "room probes",
+          "calls": 1639,
+          "triangles": 2718720,
+          "cpuMs": 652.9
+        },
+        {
+          "pass": "sun + meadow",
+          "calls": 346,
+          "triangles": 1317594,
+          "cpuMs": 967.5
         }
       ]
     }

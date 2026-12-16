@@ -1,6 +1,7 @@
 /** Compare the approach across isolated builds with actual key input.
  * Both pages receive local HTTP content through the same route. Alternate
  * the order of the builds to limit the effect of a warm graphics driver. */
+import {previewOrigin} from './ports.mjs'
 import assert from 'node:assert/strict'
 import {chromium} from '@playwright/test'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
@@ -9,7 +10,7 @@ import {launchOptions} from './renderer.mjs'
 import {rendered,state,walk} from '../tests/e2e/driver.ts'
 import {keys} from '../src/systems/storage.ts'
 const publish='output/playwright/scratch'
-const base='http://127.0.0.1:4178/'
+const base=previewOrigin+'/'
 const builds=process.argv.slice(2)
 assert.ok(builds.length)
 const repetitions=+(process.env.REPEAT||'2')
@@ -56,7 +57,7 @@ for(let cycle=0;cycle<repetitions;cycle++){
    const stats={fps:f(ms.length*1000/total),msP50:p(.5),msP95:p(.95),msP99:p(.99),max:p(1),seconds:f(total/1000),
     draws:Math.max(...frames.map(a=>a[2])),triangles:Math.max(...frames.map(a=>a[3]))}
    console.log(cycle,original.split('/').at(-1),JSON.stringify(stats))
-   results.push({signature:bundle.signature,date:new Date().toISOString(),viewport,night,third,settings,
+   results.push({signature:bundle.signature,viewport,night,third,settings,
     browser:browser.version(),z:[start.pos.z,end.pos.z],stats,frames:frames.map(a=>[f(a[0]),a[2],a[3]])})
    mkdirSync(publish,{recursive:true})
    writeFileSync(publish+'/approach-'+(process.env.PREFIX||'pair')+'.json',JSON.stringify(results)+'\n')

@@ -1,6 +1,6 @@
 import * as T from 'three'
 import {plan as p} from './plan'
-import {Batch,box,flat,group,mesh,pi,rng} from '../visual/kit'
+import {Batch,box,flat,group,mesh,metal,pi,rng} from '../visual/kit'
 import {ChamberMaterials,repousse} from '../visual/materials'
 
 /** The chamber has separate contiguous boundaries, including a real opening at the entrance. */
@@ -27,7 +27,7 @@ export function buildChamber(m:ChamberMaterials,stamp?:T.DataTexture){
   b.put(leaf.detail,leaf.mat,'RELIEF-RETURN-'+side,side*(q+ex)/2,Y,R,q-ex,2*q,1,pi)
  b.put(leaf.detail,leaf.mat,'RELIEF-OVER',0,(p.entry.height+Y+q)/2,R,ex*2,Y+q-p.entry.height,1,pi)
  b.put(leaf.detail,leaf.mat,'RELIEF-UNDER',0,(Y-q)/2,R,ex*2,q-Y,1,pi)
- const base=Y-R
+ const base=Y-R,cap=p.chamber.fieldCap
  b.box('FIELD-BASE',m.dark,0,base+.19,0,20.9,.38,20.9)
  for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){
   const x=i*p.cube.third,z=j*p.cube.third,dim=i||j?1.46:2.16
@@ -38,7 +38,7 @@ export function buildChamber(m:ChamberMaterials,stamp?:T.DataTexture){
   }
   b.cyl(id+'-RIM',m.white,x,base+.70,z,dim*.61,.044)
   b.cyl(id+'-COIL',m.champagne,x,base+.735,z,dim*.54,.083)
-  b.cyl(id+'-CAP',m.bronze,x,base+.79,z,dim*.36,.063)
+  b.cyl(id+'-CAP',m.bronze,x,base+cap.centre,z,dim*.36,cap.thickness)
   for(let k=-10;k<=10;k++){
    if(Math.abs(k)>5)b.box(id+'-RIB'+k,m.bronze,x+.301*k,base+.48,z,.044,.04,6.4)
   }
@@ -60,7 +60,7 @@ function tessera(){
   float hash(vec2 p){return fract(52.982*fract(dot(p,vec2(.06711,.005837))));}
   float max2(vec2 x){return max(x.x,x.y);}
   void main(){
-   float d=abs(wp.y-1.72);
+   float d=abs(wp.y-${p.cube.centreY.toFixed(5)});
    vec2 uv=v*3.;
    vec2 brick=fract(uv);
    vec2 edge=min(brick,1.-brick);
@@ -86,14 +86,43 @@ function tessera(){
    core*=mix(edgeSpill*shoulder*.63,1.57-1.28*smoothstep(1.09,3.69,d),headOn);
    core*=mix(.105,1.,min(1.,smoothstep(-.21,2.55,wp.y)+.65*headOn));
    core*=mix(.41+.59*smoothstep(.79,3.16,wp.y),1.,headOn);
+   float rim=1.-smoothstep(.39,.72,abs(dot(n,V)));
+   float towardCorner=smoothstep(.69,3.1,dot(wp.xz-n.xz*dot(wp,n),V.xz));
+   float low=1.-smoothstep(1.74,3.11,d);
+   float finish=pow(max(0.,abs(dot(n,V))),6.);
+   float soffit=smoothstep(1.21,2.97,d);
+   core*=mix(.073,.69,1.-rim)*(.39+.61*low);
+   core*=1.-.53*soffit*headOn;
    vec3 base=vec3(.0075,.0054,.0037)*(.24+.72*belt+.24*rand+.19*phase);
+   base+=vec3(.061,.025,.006)*low*mix(finish,headOn,.87)*(.42+.74*rand+.62*phase);
    vec3 inlay=vec3(1.,.548,.132)*core*(1.14+phase*.126);
    vec3 col=mix(base,inlay,fill)*(.63+.37*bevel);
    col+=vec3(.024,.013,.004)*band*(1.-.72*headOn)*(.1+.9*below);
    col+=vec3(.017,.009,.0038)*edgeSpill*shoulder*(1.-headOn);
    float engraved=(1.-smoothstep(.004,.024,min(edge.x,edge.y)))*(.17+.83*bevel);
    col+=vec3(.017,.008,.004)*engraved*belt*below;
+   col*=.32+.68*smoothstep(.43,2.5,wp.y)+.51*low*headOn;
+   col*=1.-.68*soffit*headOn;
+   col*=.76+.24*low+.16*headOn;
+   col+=vec3(.0018,.0015,.001)*low;
+   col*=1.-towardCorner*(.70-.35*soffit);
    col+=vec3(.016,.009,.0024)*dist*band*(.5+.5*below);
+   // C02 and the edge of POD-D still resolve the inset squares high
+   // above and below the service band. Estimate the broader return from
+   // the opposing rails as a function of level and pane orientation.
+   float service=smoothstep(1.22,2.42,d);
+   float across=smoothstep(.31,.75,abs(dot(n,V)));
+   float wall=exp(-.044*(d-2.8)*(d-2.8));
+   float returnLight=(.14+.41*across+.45*finish)*(.54+.46*low);
+   float glimmer=(.0035+.097*wall*returnLight)*(.36+.89*rand+.16*phase);
+   col*=1.-.84*service*smoothstep(.43,.83,abs(dot(n,V)))*(1.-fill);
+   col*=1.-.26*headOn*(1.-service)*(1.-fill);
+   col+=vec3(1.,.54,.17)*fill*low*headOn*(.032+.193*rand)*smoothstep(.61,.86,abs(dot(V,n)));
+   col+=vec3(.023,.012,.004)*wall*(.17+.83*soffit)*(1.-headOn)*across;
+   col+=vec3(.039,.019,.007)*exp(-.46*(d-3.)*(d-3.))*across*(1.-headOn*.89)*(.18+.82*(1.-below));
+   col+=vec3(1.,.502,.115)*glimmer*fill*(.77+bevel*.31)*(1.-.77*service*headOn);
+   col+=vec3(.009,.0052,.0017)*wall*(1.-headOn*.89)*(.35+.65*below);
+   col*=1.-.955*smoothstep(.39,.74,abs(dot(n,V)))*service*(1.-fill);
    gl_FragColor=vec4(col,1.);
    #include <tonemapping_fragment>
    #include <colorspace_fragment>
@@ -115,18 +144,31 @@ function railLamp(){
   varying float oblique;
   uniform float approach,motion;
   void main(){
-   float beam=max(approach,smoothstep(.445,.675,oblique)*motion);
-   gl_FragColor=vec4(vec3(.14,.067,.022)+vec3(11.73,7.19,2.23)*beam,1.);
+   float beam=max(approach,smoothstep(.185,.525,oblique)*motion);
+   beam*=3.5-3.054*smoothstep(.42,.812,oblique);
+   gl_FragColor=vec4(vec3(.106,.051,.014)+vec3(10.7,8.0,3.26)*beam,1.);
    #include <tonemapping_fragment>
    #include <colorspace_fragment>
   }`})
 }
 export function buildCube(m:ChamberMaterials,frontOnly=false){
  const root=group('CUBE')
- const {radius:R,centreY:Y,wall:t,third}=p.cube,unit=third/9
+ const {radius:R,centreY:Y,wall:t,third,lampDepth,reveal}=p.cube,unit=third/9
  const skin=tessera(),belt=flat(0xffcf79,5.88),edgeLens=railLamp()
+ // A short streak stays below the fixed sill across C07 and POD-A.
+ // Model the polished return of the two lower hubs. The true attachment
+ // and the distinction between reflection and fixture are unknown.
+ const chrome=metal(0xedbd84,.22,.74,{emissive:0xffe4bb,emissiveIntensity:1.72})
  const status=[flat(0x487ed9,1.22),flat(0x54c151,1.36),flat(0xff6337,2.48)]
  const amber=flat(0xffaa44,1.45)
+ // A cool return from the status indicators is visible inside the two
+ // central recesses in C08. Restrict the fill to their backing plates.
+ const behind=m.black.clone()
+ behind.emissive.setRGB(.0007,.0065,.0042)
+ // The end wall of the desk aisle reads as a dark wine-coloured
+ // lining in DESK22. Keep the service levels and exposed face dark.
+ const endPlate=new T.MeshStandardMaterial({color:0x230906,metalness:.41,roughness:.68,
+  bumpMap:m.micro,bumpScale:.0012,envMapIntensity:.086})
  const random=rng(384)
  for(let f=0;f<(frontOnly?1:4);f++){
   const face=group('FACADE-'+f,root)
@@ -134,10 +176,12 @@ export function buildCube(m:ChamberMaterials,frontOnly=false){
   const b=new Batch(face)
   function pane(id:string,x:number,y:number,width:number,height:number){
    // A very slight projection of the charcoal frame, recessed pane and inner bead.
-   b.box(id+'-h',m.dark,x,y+height/2-.018,R-t/2,width,.036,t+.075)
-   b.box(id+'-l',m.bronze,x,y-height/2+.018,R-t/2,width,.036,t+.075)
+   const {bead,jambProjection,headProjection}=reveal
+   const service=Math.abs(y-Y)>2,lining=service?m.black:m.dark
+   b.box(id+'-h',lining,x,y+(height-bead)/2,R-t/2,width,bead,t+headProjection*2)
+   b.box(id+'-l',service?m.black:m.bronze,x,y-(height-bead)/2,R-t/2,width,bead,t+headProjection*2)
    for(const s of [-1,1])
-    b.box(id+'-v'+s,m.dark,x+s*(width/2-.018),y,R-t/2,.036,height,t+.067)
+    b.box(id+'-v'+s,lining,x+s*(width-bead)/2,y,R-t/2,bead,height,t+jambProjection*2)
    b.face(id+'-pane',m.outerGlass,x,y,R-t*.57,width-.05,height-.05)
   }
   for(let i=-13;i<=13;i++)for(let j=-13;j<=13;j++){
@@ -151,11 +195,13 @@ export function buildCube(m:ChamberMaterials,frontOnly=false){
    }
    // Large groups are glazed through at the work level, upper and lower levels have recesses.
    if(i%3===0&&j%3===0){pane(id+'-1',x,y,unit,unit);continue}
-   b.box(id,m.dark,x,y,R-t/2-.002,unit-.001,unit-.001,t)
+   const westEnd=(f===2&&i>4||f===0&&i< -4)&&Math.abs(j)<3
+   b.box(id,Math.abs(j)>=3?m.black:westEnd?endPlate:m.dark,x,y,R-t/2-.002,unit-.001,unit-.001,t)
    b.face(id+'/gold',skin,x,y,R+.0002,unit,unit)
-   if(Math.abs(j)===4&&Math.abs(i)>5){
-    b.box(id+'/housing',m.champagne,x,y,R+.016,.277,.277,.045)
-    b.box(id+'/lamp',edgeLens,x,y,R+.046,.234,.234,.021)
+   // C02, C07 and POD-D each resolve nine lamps on a complete belt.
+   if(Math.abs(j)===4&&Math.abs(i)>=5){
+    b.box(id+'/housing',m.black,x,y,R+.016,.251,.251,.045)
+    b.box(id+'/lamp',edgeLens,x,y,R+lampDepth,.234,.234,.021)
    }
   }
   // Centre third in each face is an office window with deep service reveals.
@@ -163,14 +209,14 @@ export function buildCube(m:ChamberMaterials,frontOnly=false){
    const floor=side<0?-.067:p.lab.ceiling+.067
    b.box('BAND-RETURN-'+f+side,m.bronze,0,floor,R-.155,third,.13,.39)
    const y=side<0?-.9:p.lab.ceiling+.9
-   b.box('FASCIA-'+f+side,m.black,0,y,R-.97,third,1.75,.15)
+   b.box('FASCIA-'+f+side,f===0?behind:m.black,0,y,R-.97,third,1.75,.15)
    b.box('FASCIA-EDGE-'+f+side,m.dark,0,y+side*.717,R-.45,third,.071,1)
    if(f===0){
     // C08. A dim upper annulus and two small groups of indicators sit over
     // the collar. The cooler recess below it contains a pair of radial grilles.
     const drum=new T.CylinderGeometry(1,1,1,44),z=R-.49
     if(side>0){
-     b.box('UPPER-RETURN',m.black,0,y,z-.32,6.55,1.52,.24)
+     b.box('UPPER-RETURN',behind,0,y,z-.32,6.55,1.52,.24)
      for(let k=-3;k<=3;k++){
       const tx=k*.233
       b.put(drum,m.carbon,'HEADER-CORE-'+k,tx,y,z,.591,.198,.591,-pi/2,0,pi/2)
@@ -203,10 +249,13 @@ export function buildCube(m:ChamberMaterials,frontOnly=false){
     }else{
      for(const sign of [-1,1]){
       const x=sign*1.805,id='EXTRACT-'+sign
-      b.box(id+'-BAY',m.black,x,y,z-.08,2.44,1.394,.29)
+      b.box(id+'-BAY',behind,x,y,z-.08,2.44,1.394,.29)
       for(let n=0;n<4;n++){
        b.put(drum,[m.dark,m.bronze,m.carbon,m.black][n],id+'/rim'+n,x,y,z+.065+n*.016,.616-.022*n,.021,.616-.022*n,0,pi/2)
       }
+      b.cyl(id+'-rail',m.carbon,x,y,R-.024,.042,.805,pi/2)
+      b.cyl(id+'-tip',m.dark,x,y,R+.39,.049,.041,pi/2)
+      b.face(id+'-return',chrome,x+sign*.042,y,R-.016,.778,.022,sign*pi/2)
       b.put(drum,m.dark,id+'-hub',x,y,z+.16,.167,.096,.167,0,pi/2)
       b.put(drum,m.dark,id+'-bolt',x,y,z+.228,.117,.05,.117,0,pi/2)
       for(let n=0;n<16;n++){
@@ -265,7 +314,8 @@ export function buildCube(m:ChamberMaterials,frontOnly=false){
     b.cyl(id+n,n===2?m.champagne:m.dark,x,y+s*(.04+.046*n),z,(1.05-.174*n)*scale,.05)
    }
    b.cyl(id+'-ring',m.white,x,y+s*.17,z,.626*scale,.036)
-   b.cyl(id+'-cap',m.carbon,x,y+s*.20,z,.53*scale,.056)
+   const cap=p.chamber.cubeCap
+   b.cyl(id+'-cap',m.carbon,x,y+s*cap.centre,z,.53*scale,cap.thickness)
    for(let a=0;a<16;a++)b.cyl(id+'-pin'+a,amber,x+scale*.84*Math.cos(pi*a/8),y+s*.134,z+scale*.84*Math.sin(pi*a/8),.018,.04)
   }
   for(const i of [-1,1])for(const j of [-1,1]){

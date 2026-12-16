@@ -3,9 +3,9 @@
     "name": "01-trail",
     "suspended": false,
     "pos": {
-      "x": 2.3755823974624946e-7,
+      "x": -2.478605543032586e-9,
       "y": -0.009999999999999998,
-      "z": 83.5
+      "z": 103.49999952532667
     },
     "yaw": 0,
     "pitch": 0,
@@ -18,7 +18,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -26,8 +26,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -38,11 +41,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 0.0000011907583683523626,
-    "gaitPhase": 0.0000013428449599854326,
+    "distance": 0.0000033310230977495227,
+    "gaitPhase": 0.000003756469572073895,
     "grounded": true,
-    "seconds": 0.13333333333333333,
-    "step": 41,
+    "seconds": 0.15,
+    "step": 37,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -55,13 +58,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -81,34 +102,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 254,
-      "calls": 315,
-      "triangles": 947307,
+      "frame": 267,
+      "calls": 334,
+      "triangles": 978954,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 316,
-      "textures": 103
+      "geometries": 353,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      2.3755823974624946e-7,
+      -2.478605543032586e-9,
       1.57,
-      83.371
+      103.37099952532667
     ]
   },
   {
     "name": "01b-looking-down",
     "suspended": false,
     "pos": {
-      "x": 2.3755823974624946e-7,
+      "x": -2.478605543032586e-9,
       "y": -0.009999999999999998,
-      "z": 83.5
+      "z": 103.49999952532667
     },
     "yaw": 0,
     "pitch": -1.2879999999999994,
@@ -121,7 +142,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -129,8 +150,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -141,11 +165,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 0.0000011907583683523626,
-    "gaitPhase": 0.0000013428449599854326,
+    "distance": 0.000036558156071683725,
+    "gaitPhase": 0.00004122745380756743,
     "grounded": true,
-    "seconds": 1.2833333333333337,
-    "step": 110,
+    "seconds": 1.3166666666666669,
+    "step": 107,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -158,13 +182,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -184,34 +226,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 1151,
+      "frame": 1177,
       "calls": 54,
-      "triangles": 657924,
+      "triangles": 674735,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 316,
-      "textures": 103
+      "geometries": 353,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      2.3755823974624946e-7,
+      -2.478605543032586e-9,
       1.57,
-      83.301
+      103.30099952532667
     ]
   },
   {
     "name": "02-visitor",
     "suspended": false,
     "pos": {
-      "x": -0.0000012279538168513682,
+      "x": -0.0000066133353229247405,
       "y": -0.009999999999999998,
-      "z": 66.98339080810547
+      "z": 86.98358861274676
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -224,7 +266,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -232,8 +274,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": true,
     "side": false,
@@ -244,11 +289,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 16.517235143438906,
-    "gaitPhase": 7.099544067024642,
+    "distance": 16.517098368490398,
+    "gaitPhase": 7.099533552912697,
     "grounded": true,
-    "seconds": 6.633333333333315,
-    "step": 431,
+    "seconds": 6.6166666666666485,
+    "step": 422,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -261,13 +306,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -287,34 +350,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 5324,
-      "calls": 318,
-      "triangles": 988463,
+      "frame": 5272,
+      "calls": 334,
+      "triangles": 1019530,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 316,
-      "textures": 103
+      "geometries": 353,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": true,
     "body": false,
     "camera": [
-      0.45354301849253764,
-      1.9810244733420084,
-      69.81804234839518
+      0.4535443431876539,
+      1.9810305543489473,
+      89.81828209101536
     ]
   },
   {
     "name": "03-bunker",
     "suspended": false,
     "pos": {
-      "x": 0.0002796927721835374,
+      "x": 0.00022011967666912824,
       "y": -0.009999999999999998,
-      "z": 37.97934722503052
+      "z": 37.93438386871901
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -327,7 +390,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -335,8 +398,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -347,11 +413,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 45.52109757276299,
-    "gaitPhase": 19.52785197010592,
+    "distance": 65.566748041701,
+    "gaitPhase": 28.082534252926813,
     "grounded": true,
-    "seconds": 14.133333333333615,
-    "step": 881,
+    "seconds": 19.066666666666865,
+    "step": 1169,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -364,13 +430,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -390,34 +474,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 11174,
-      "calls": 337,
-      "triangles": 660095,
+      "frame": 14983,
+      "calls": 340,
+      "triangles": 651932,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.0002796927721835374,
+      0.00022011967666912824,
       1.57,
-      37.850347225030525
+      37.80538386871901
     ]
   },
   {
     "name": "04-locked",
     "suspended": false,
     "pos": {
-      "x": 0.00016171093739103526,
-      "y": 1.0408340855860843e-17,
-      "z": 26.196751267284583
+      "x": 0.0007688243095409497,
+      "y": -0.00014904927555469197,
+      "z": 26.164793979882234
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -430,7 +514,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -438,8 +522,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -450,11 +537,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 57.30366336495592,
-    "gaitPhase": 24.608158491483657,
+    "distance": 77.33696862588394,
+    "gaitPhase": 33.152436584478195,
     "grounded": true,
-    "seconds": 17.583333333333616,
-    "step": 1088,
+    "seconds": 22.55,
+    "step": 1378,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -467,13 +554,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -493,34 +598,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 13906,
-      "calls": 466,
-      "triangles": 1000008,
+      "frame": 17742,
+      "calls": 465,
+      "triangles": 1047494,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.00016171093739103526,
-      1.58,
-      26.06775126728458
+      0.0007688243095409497,
+      1.5798509507244454,
+      26.035793979882232
     ]
   },
   {
     "name": "05-vestibule",
     "suspended": false,
     "pos": {
-      "x": 0.00010884291388890688,
+      "x": 0.0008528268663212657,
       "y": 1.0408340855860843e-17,
-      "z": 22.070423062625864
+      "z": 22.07022476196289
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -533,7 +638,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -541,8 +646,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -553,11 +661,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 61.43037865850627,
-    "gaitPhase": 26.406610000635396,
+    "distance": 81.43187855185055,
+    "gaitPhase": 34.92455234165432,
     "grounded": true,
-    "seconds": 19.466666666666843,
-    "step": 1197,
+    "seconds": 24.399999999999896,
+    "step": 1489,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -570,13 +678,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -596,34 +722,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 15492,
-      "calls": 849,
-      "triangles": 1484450,
+      "frame": 19360,
+      "calls": 844,
+      "triangles": 1493660,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.00010884291388890688,
+      0.0008528268663212657,
       1.58,
-      21.941423062625862
+      21.94122476196289
     ]
   },
   {
     "name": "06-board",
     "suspended": false,
     "pos": {
-      "x": 0.0002453256225365408,
-      "y": 0.00010001792944970209,
-      "z": 16.421194171761385
+      "x": 0.0009507495117446751,
+      "y": 0.00006664857611761096,
+      "z": 16.55589097632469
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -636,7 +762,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -644,8 +770,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -656,11 +785,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 67.07963778803276,
-    "gaitPhase": 28.86816335926907,
+    "distance": 86.94623806431713,
+    "gaitPhase": 37.328569101252555,
     "grounded": true,
-    "seconds": 21.23333333333341,
-    "step": 1295,
+    "seconds": 26.116666666666465,
+    "step": 1592,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -673,13 +802,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -699,34 +846,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 16962,
-      "calls": 771,
-      "triangles": 1359170,
+      "frame": 20905,
+      "calls": 711,
+      "triangles": 1245856,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.0002453256225365408,
-      1.5801000179294498,
-      16.292194171761384
+      0.0009507495117446751,
+      1.5800666485761177,
+      16.42689097632469
     ]
   },
   {
     "name": "07-continuous-trip",
     "suspended": false,
     "pos": {
-      "x": 0.00024589631357230246,
-      "y": -0.00040388357918707055,
-      "z": 14.893899924913585
+      "x": 0.0009531314135529101,
+      "y": -0.000003625300072574583,
+      "z": 14.997292518615723
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -739,7 +886,7 @@
       "from": 0,
       "t": 2.466666666666663,
       "riding": true,
-      "z": 14.923898785489529,
+      "z": 14.98230191544302,
       "gap": 0
     },
     "services": {
@@ -747,8 +894,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -759,11 +909,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 67.07965775294589,
-    "gaitPhase": 28.86818587415006,
+    "distance": 86.94626065940433,
+    "gaitPhase": 37.32859458223984,
     "grounded": true,
-    "seconds": 25.733333333333153,
-    "step": 1543,
+    "seconds": 30.599999999999543,
+    "step": 1861,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -776,13 +926,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -802,34 +970,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 20682,
-      "calls": 772,
-      "triangles": 1363392,
+      "frame": 24940,
+      "calls": 707,
+      "triangles": 1245048,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.00024589631357230246,
-      1.579596116420813,
-      14.764899924913585
+      0.0009531314135529101,
+      1.5799963746999275,
+      14.868292518615723
     ]
   },
   {
     "name": "07b-side",
     "suspended": false,
     "pos": {
-      "x": 0.0002457859518472105,
-      "y": -4.31790246960273e-9,
-      "z": 14.601593017578125
+      "x": 0.0009530123861800632,
+      "y": -0.000004093326046106932,
+      "z": 14.698994714732393
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -842,7 +1010,7 @@
       "from": 0,
       "t": 2.749999999999995,
       "riding": true,
-      "z": 14.63159195457521,
+      "z": 14.684005245187308,
       "gap": 0
     },
     "services": {
@@ -850,8 +1018,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": true,
@@ -862,11 +1033,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 67.07965839158642,
-    "gaitPhase": 28.868186594359347,
+    "distance": 86.94626222274958,
+    "gaitPhase": 37.328596345259385,
     "grounded": true,
-    "seconds": 26.01666666666647,
-    "step": 1559,
+    "seconds": 30.88333333333286,
+    "step": 1878,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -879,13 +1050,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": false,
       "local": false
     },
@@ -905,17 +1094,17 @@
       "extra": 0
     },
     "render": {
-      "frame": 20920,
-      "calls": 210,
-      "triangles": 608390,
+      "frame": 25191,
+      "calls": 220,
+      "triangles": 591926,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": true,
@@ -923,16 +1112,16 @@
     "camera": [
       12.730052616562054,
       1.6494947928904717,
-      14.506387845742001
+      14.551237845742001
     ]
   },
   {
     "name": "08-docked",
     "suspended": false,
     "pos": {
-      "x": 0.00024618754189358223,
-      "y": 0.00009992639062695804,
-      "z": 12.043802261521872
+      "x": 0.0009562571724961444,
+      "y": 0.00009639128658457327,
+      "z": 12.088797569468987
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -953,8 +1142,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -965,11 +1157,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 67.07967384662368,
-    "gaitPhase": 28.868204023351733,
+    "distance": 86.94628479398224,
+    "gaitPhase": 37.32862179934575,
     "grounded": true,
-    "seconds": 31.633333333332818,
-    "step": 1876,
+    "seconds": 36.49999999999921,
+    "step": 2191,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -982,13 +1174,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -1008,34 +1218,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 25639,
-      "calls": 869,
-      "triangles": 1449946,
+      "frame": 29856,
+      "calls": 779,
+      "triangles": 1407116,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.00024618754189358223,
-      1.580099926390627,
-      11.914802261521872
+      0.0009562571724961444,
+      1.5800963912865846,
+      11.959797569468988
     ]
   },
   {
     "name": "09-arrival",
     "suspended": false,
     "pos": {
-      "x": 0.000334462383762002,
+      "x": 0.0008245154578929714,
       "y": 1.0408340855860843e-17,
-      "z": 7.204163432641977
+      "z": 7.1820783615112305
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -1056,8 +1266,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1068,11 +1281,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 71.91930930871094,
-    "gaitPhase": 30.984239336153244,
+    "distance": 91.85299972463194,
+    "gaitPhase": 39.473319770693976,
     "grounded": true,
-    "seconds": 33.249999999999396,
-    "step": 1960,
+    "seconds": 38.13333333333245,
+    "step": 2268,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1085,13 +1298,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -1111,34 +1342,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 26899,
-      "calls": 770,
-      "triangles": 1390032,
+      "frame": 31011,
+      "calls": 683,
+      "triangles": 1491288,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": false,
     "avatar": false,
     "body": true,
     "camera": [
-      0.000334462383762002,
+      0.0008245154578929714,
       1.58,
-      7.075163432641977
+      7.053078361511231
     ]
   },
   {
     "name": "09b-plan",
     "suspended": false,
     "pos": {
-      "x": 0.000334462383762002,
+      "x": 0.0008247524965554476,
       "y": 1.0408340855860843e-17,
-      "z": 7.204163432641977
+      "z": 7.182078242920369
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -1159,8 +1390,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1171,11 +1405,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 71.91931144510555,
+    "distance": 91.85300174053305,
     "gaitPhase": 0,
     "grounded": true,
-    "seconds": 33.54999999999938,
-    "step": 1981,
+    "seconds": 38.41666666666577,
+    "step": 2291,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1188,13 +1422,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -1214,34 +1466,282 @@
       "extra": 0
     },
     "render": {
-      "frame": 27139,
-      "calls": 770,
-      "triangles": 1390032,
+      "frame": 31266,
+      "calls": 683,
+      "triangles": 1491288,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 317,
-      "textures": 103
+      "geometries": 354,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "suspended",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      0.000334462383762002,
+      0.0008247524965554476,
       1.58,
-      7.075163432641977
+      7.053078242920369
+    ]
+  },
+  {
+    "name": "09c-section",
+    "suspended": false,
+    "pos": {
+      "x": 0.0008247524965554476,
+      "y": 1.0408340855860843e-17,
+      "z": 7.182078242920369
+    },
+    "yaw": 0,
+    "pitch": 1.5959455978986625e-16,
+    "mode": "walk",
+    "page": "plan",
+    "area": "LAB",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 91.85300174053305,
+    "gaitPhase": 0,
+    "grounded": true,
+    "seconds": 38.41666666666577,
+    "step": 2321,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "CORE-S/GL1",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 31266,
+      "calls": 683,
+      "triangles": 1491288,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 354,
+      "textures": 108
+    },
+    "programs": 148,
+    "sound": "suspended",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      0.0008247524965554476,
+      1.58,
+      7.053078242920369
+    ]
+  },
+  {
+    "name": "09d-evidence",
+    "suspended": false,
+    "pos": {
+      "x": 0.0008247524965554476,
+      "y": 1.0408340855860843e-17,
+      "z": 7.182078242920369
+    },
+    "yaw": 0,
+    "pitch": 1.5959455978986625e-16,
+    "mode": "inspect",
+    "page": "",
+    "area": "LAB",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "",
+    "seat": "",
+    "panel": null,
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 91.85300174053305,
+    "gaitPhase": 0,
+    "grounded": true,
+    "seconds": 38.41666666666577,
+    "step": 2336,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 0,
+      "duration": 16,
+      "frame": 0,
+      "playing": true,
+      "reel": "past",
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 31278,
+      "calls": 356,
+      "triangles": 515362,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 354,
+      "textures": 108
+    },
+    "programs": 148,
+    "sound": "suspended",
+    "restored": true,
+    "avatar": false,
+    "body": false,
+    "camera": [
+      12.2862,
+      1.674,
+      17.7433
     ]
   },
   {
     "name": "10-inspect",
     "suspended": false,
     "pos": {
-      "x": 0.00033238157881498864,
-      "y": -0.00012624921638425615,
-      "z": 3.7274855697105522
+      "x": 0.0009683055952791619,
+      "y": -0.00011253516082908657,
+      "z": 3.72750125193852
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -1262,8 +1762,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1274,11 +1777,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 75.3972591459582,
-    "gaitPhase": 1.5516833407117558,
+    "distance": 95.30858348041177,
+    "gaitPhase": 1.5394084040827367,
     "grounded": true,
-    "seconds": 34.83333333333264,
-    "step": 2063,
+    "seconds": 39.683333333332364,
+    "step": 2416,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1291,13 +1794,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -1317,41 +1838,41 @@
       "extra": 0
     },
     "render": {
-      "frame": 28204,
-      "calls": 657,
-      "triangles": 1572168,
+      "frame": 32297,
+      "calls": 627,
+      "triangles": 1636594,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 322,
-      "textures": 103
+      "geometries": 359,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      0.00032087859035405766,
-      1.5798737507836158,
-      3.5984855702234158
+      0.0009347948305245152,
+      1.579887464839171,
+      3.5985012562911223
     ]
   },
   {
     "name": "11-scanner",
     "suspended": false,
     "pos": {
-      "x": 5.114641189575195,
+      "x": 4.634888172149658,
       "y": 1.0408340855860843e-17,
-      "z": 5.3580145835876465
+      "z": 7.524240016937256
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
     "mode": "walk",
-    "page": "",
+    "page": "scan",
     "area": "SCANNER",
-    "action": "scan",
+    "action": "",
     "pod": {
       "phase": "docked/open",
       "from": 1,
@@ -1365,23 +1886,26 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
     "target": "",
     "seat": "",
-    "panel": null,
+    "panel": "scan",
     "pad": 0,
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 82.70687678609731,
-    "gaitPhase": 5.09423442423326,
+    "distance": 103.73984736373352,
+    "gaitPhase": 5.8590755580390725,
     "grounded": true,
-    "seconds": 37.74999999999914,
-    "step": 2205,
+    "seconds": 43.299999999998825,
+    "step": 2576,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1394,13 +1918,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 16,
       "frame": 0,
       "playing": true,
       "reel": "past",
-      "quality": 0.46,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 0,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "local": false
     },
@@ -1413,44 +1955,44 @@
       1280,
       720
     ],
-    "pane": "DOOR-SCAN-N/W/laminate",
+    "pane": "F0/T22.13-2-pane",
     "lens": {
       "focus": 3.4,
       "aperture": 0,
       "extra": 0
     },
     "render": {
-      "frame": 30334,
-      "calls": 676,
-      "triangles": 1339716,
+      "frame": 34697,
+      "calls": 539,
+      "triangles": 1622426,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 322,
-      "textures": 103
+      "geometries": 359,
+      "textures": 108
     },
-    "programs": 126,
+    "programs": 148,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      5.114641189575195,
+      4.711658119882068,
       1.58,
-      5.229014583587647
+      7.6279095646606025
     ]
   },
   {
     "name": "12-past",
     "suspended": false,
     "pos": {
-      "x": 5.114584683429285,
+      "x": 5.0900654792785645,
       "y": 1.0408340855860843e-17,
-      "z": -4.499778508197352
+      "z": -5.107514381408691
     },
-    "yaw": -0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -1468,8 +2010,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1480,11 +2025,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 92.56525203646042,
-    "gaitPhase": 9.35814875056393,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
     "grounded": true,
-    "seconds": 43.93333333333212,
-    "step": 2572,
+    "seconds": 50.7499999999984,
+    "step": 2999,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1497,13 +2042,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
-      "time": 3.2664999999999975,
+      "time": 3.233199999999993,
       "duration": 16,
-      "frame": 78,
+      "frame": 77,
       "playing": true,
       "reel": "past",
-      "quality": 0.6324389802067489,
+      "quality": 0.5664359999995059,
+      "signal": "early",
+      "offset": 0,
+      "view": "track",
+      "sample": 3.233199999999993,
+      "phase": 77,
+      "static": false,
+      "masked": false,
+      "lookback": 0.72,
+      "blanked": false,
+      "dark": false,
+      "spill": 9.156114917058211,
       "crossingReady": true,
       "local": false
     },
@@ -1523,37 +2086,37 @@
       "extra": 0
     },
     "render": {
-      "frame": 35446,
-      "calls": 122,
-      "triangles": 332274,
+      "frame": 40654,
+      "calls": 64,
+      "triangles": 255576,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 323,
-      "textures": 103
+      "geometries": 360,
+      "textures": 108
     },
-    "programs": 127,
+    "programs": 149,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      5.5475,
+      5.9975000000000005,
       1.22,
-      -5.793999999999999
+      -6.414
     ]
   },
   {
-    "name": "13-clear",
+    "name": "12b-signal",
     "suspended": false,
     "pos": {
-      "x": 5.114584683429285,
+      "x": 5.0900654792785645,
       "y": 1.0408340855860843e-17,
-      "z": -4.499778508197352
+      "z": -5.107514381408691
     },
-    "yaw": -0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -1571,8 +2134,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1583,11 +2149,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 92.56526244755194,
-    "gaitPhase": 9.35816049138568,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
     "grounded": true,
-    "seconds": 44.44999999999876,
-    "step": 2603,
+    "seconds": 51.41666666666503,
+    "step": 3039,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1599,6 +2165,261 @@
       "invert": false,
       "reticle": true,
       "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 8,
+      "duration": 16,
+      "frame": 192,
+      "playing": false,
+      "reel": "past",
+      "quality": 0.30999999999999994,
+      "signal": "sound",
+      "offset": 1,
+      "view": "fixed",
+      "sample": 9,
+      "phase": 216,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 9.831647083749434,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 41185,
+      "calls": 102,
+      "triangles": 291826,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 360,
+      "textures": 108
+    },
+    "programs": 149,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      5.9975000000000005,
+      1.22,
+      -6.414
+    ]
+  },
+  {
+    "name": "12c-blank",
+    "suspended": false,
+    "pos": {
+      "x": 5.0900654792785645,
+      "y": 1.0408340855860843e-17,
+      "z": -5.107514381408691
+    },
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
+    "mode": "walk",
+    "page": "",
+    "area": "PROJECTOR",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "SEAT-L",
+    "seat": "SEAT-L",
+    "panel": "screen",
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
+    "grounded": true,
+    "seconds": 51.783333333331676,
+    "step": 3061,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 8,
+      "duration": 16,
+      "frame": 192,
+      "playing": false,
+      "reel": "past",
+      "quality": 0.30999999999999994,
+      "signal": "sound",
+      "offset": 1,
+      "view": "fixed",
+      "sample": 9,
+      "phase": 216,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": true,
+      "dark": true,
+      "spill": 0,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 41471,
+      "calls": 64,
+      "triangles": 255576,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 360,
+      "textures": 108
+    },
+    "programs": 149,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      5.9975000000000005,
+      1.22,
+      -6.414
+    ]
+  },
+  {
+    "name": "13-clear",
+    "suspended": false,
+    "pos": {
+      "x": 5.0900654792785645,
+      "y": 1.0408340855860843e-17,
+      "z": -5.107514381408691
+    },
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
+    "mode": "walk",
+    "page": "",
+    "area": "PROJECTOR",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "SEAT-L",
+    "seat": "SEAT-L",
+    "panel": "screen",
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
+    "grounded": true,
+    "seconds": 52.43333333333164,
+    "step": 3101,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
     },
     "timeline": {
       "time": 16,
@@ -1607,6 +2428,17 @@
       "playing": false,
       "reel": "past",
       "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 16,
+      "phase": 384,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 9.831647083749434,
       "crossingReady": true,
       "local": false
     },
@@ -1626,37 +2458,161 @@
       "extra": 0
     },
     "render": {
-      "frame": 35856,
-      "calls": 122,
-      "triangles": 332274,
+      "frame": 41997,
+      "calls": 102,
+      "triangles": 291826,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 323,
-      "textures": 103
+      "geometries": 360,
+      "textures": 108
     },
-    "programs": 127,
+    "programs": 149,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      5.5475,
+      5.9975000000000005,
       1.22,
-      -5.793999999999999
+      -6.414
+    ]
+  },
+  {
+    "name": "13b-horizon",
+    "suspended": false,
+    "pos": {
+      "x": 5.0900654792785645,
+      "y": 1.0408340855860843e-17,
+      "z": -5.107514381408691
+    },
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
+    "mode": "walk",
+    "page": "",
+    "area": "PROJECTOR",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "SEAT-L",
+    "seat": "SEAT-L",
+    "panel": "screen",
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
+    "grounded": true,
+    "seconds": 53.816666666664894,
+    "step": 3184,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 16,
+      "duration": 16,
+      "frame": 384,
+      "playing": false,
+      "reel": "future",
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 16,
+      "phase": 384,
+      "static": true,
+      "masked": true,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 11.318499450332936,
+      "crossingReady": true,
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 43098,
+      "calls": 64,
+      "triangles": 255576,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 360,
+      "textures": 108
+    },
+    "programs": 149,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      5.9975000000000005,
+      1.22,
+      -6.414
     ]
   },
   {
     "name": "14-future",
     "suspended": false,
     "pos": {
-      "x": 5.114584683429285,
+      "x": 5.0900654792785645,
       "y": 1.0408340855860843e-17,
-      "z": -4.499778508197352
+      "z": -5.107514381408691
     },
-    "yaw": -0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -1674,8 +2630,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1686,11 +2645,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 92.56530140518474,
-    "gaitPhase": 9.358204424783201,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
     "grounded": true,
-    "seconds": 46.38333333333198,
-    "step": 2719,
+    "seconds": 54.983333333331494,
+    "step": 3254,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1703,13 +2662,31 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
-      "time": 0.8166999999999969,
+      "time": 0.8165999999999983,
       "duration": 16,
       "frame": 19,
       "playing": true,
       "reel": "future",
-      "quality": 0.52268458684029,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 0.8165999999999983,
+      "phase": 19,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 8.082095613329802,
       "crossingReady": true,
       "local": false
     },
@@ -1729,37 +2706,37 @@
       "extra": 0
     },
     "render": {
-      "frame": 37407,
-      "calls": 84,
-      "triangles": 296024,
+      "frame": 44030,
+      "calls": 64,
+      "triangles": 255576,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 323,
-      "textures": 103
+      "geometries": 360,
+      "textures": 108
     },
-    "programs": 127,
+    "programs": 149,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      5.5475,
+      5.9975000000000005,
       1.22,
-      -5.793999999999999
+      -6.414
     ]
   },
   {
     "name": "14b-crossing",
     "suspended": false,
     "pos": {
-      "x": 5.114584683429285,
+      "x": 5.0900654792785645,
       "y": 1.0408340855860843e-17,
-      "z": -4.499778508197352
+      "z": -5.107514381408691
     },
-    "yaw": -0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -1777,8 +2754,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -1789,11 +2769,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 92.56531315964291,
-    "gaitPhase": 9.358217680549695,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
     "grounded": true,
-    "seconds": 46.96666666666528,
-    "step": 2754,
+    "seconds": 55.599999999998126,
+    "step": 3291,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1805,6 +2785,13 @@
       "invert": false,
       "reticle": true,
       "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
     },
     "timeline": {
       "time": 5.05,
@@ -1812,14 +2799,25 @@
       "frame": 121,
       "playing": false,
       "reel": "crossing",
-      "quality": 0.7915971526149592,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 5.05,
+      "phase": 121,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 10.072666282973294,
       "crossingReady": true,
       "ride": {
-        "z": 14.042197079444168,
+        "z": 14.082532716586341,
         "phase": "travelling",
         "gap": 0,
-        "x": 0.0002462187952518846,
-        "riderZ": 14.012197051396933,
+        "x": 0.000953335604486627,
+        "riderZ": 14.097526566577631,
         "yaw": 0
       },
       "local": false
@@ -1840,37 +2838,169 @@
       "extra": 0
     },
     "render": {
-      "frame": 37877,
-      "calls": 177,
-      "triangles": 426530,
+      "frame": 44527,
+      "calls": 183,
+      "triangles": 386970,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 103
+      "geometries": 364,
+      "textures": 108
     },
-    "programs": 127,
+    "programs": 149,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      5.5475,
+      5.9975000000000005,
       1.22,
-      -5.793999999999999
+      -6.414
+    ]
+  },
+  {
+    "name": "14c-offset",
+    "suspended": false,
+    "pos": {
+      "x": 5.0900654792785645,
+      "y": 1.0408340855860843e-17,
+      "z": -5.107514381408691
+    },
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
+    "mode": "walk",
+    "page": "",
+    "area": "PROJECTOR",
+    "action": "",
+    "pod": {
+      "phase": "docked/open",
+      "from": 1,
+      "t": 0,
+      "riding": false,
+      "z": 12.073799999999999,
+      "gap": 1
+    },
+    "services": {
+      "cooler": "",
+      "gap": 0,
+      "intended": "",
+      "water": false,
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
+    },
+    "spanStudy": false,
+    "rescues": 0,
+    "third": false,
+    "side": false,
+    "target": "SEAT-L",
+    "seat": "SEAT-L",
+    "panel": "screen",
+    "pad": 0,
+    "tap": 0,
+    "speed": 0,
+    "orbit": 0,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
+    "grounded": true,
+    "seconds": 55.916666666664774,
+    "step": 3310,
+    "settings": {
+      "quality": "High",
+      "exposure": 1.03,
+      "sensitivity": 1,
+      "sound": true,
+      "volume": 0.64,
+      "bob": false,
+      "reduced": false,
+      "invert": false,
+      "reticle": true,
+      "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
+    "timeline": {
+      "time": 5.05,
+      "duration": 10.1,
+      "frame": 121,
+      "playing": false,
+      "reel": "crossing",
+      "quality": 1,
+      "signal": "manual",
+      "offset": 1,
+      "view": "high",
+      "sample": 6.05,
+      "phase": 145,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 10.072666282973294,
+      "crossingReady": true,
+      "ride": {
+        "z": 13.067580198592934,
+        "phase": "travelling",
+        "gap": 0,
+        "x": 0.0009539942485972119,
+        "riderZ": 13.082585333220447,
+        "yaw": 0
+      },
+      "local": false
+    },
+    "graphics": "ANGLE Metal",
+    "viewport": [
+      1280,
+      720
+    ],
+    "buffer": [
+      1280,
+      720
+    ],
+    "pane": "",
+    "lens": {
+      "focus": 3.4,
+      "aperture": 0,
+      "extra": 0
+    },
+    "render": {
+      "frame": 44776,
+      "calls": 64,
+      "triangles": 255576,
+      "points": 0,
+      "lines": 0
+    },
+    "memory": {
+      "geometries": 364,
+      "textures": 108
+    },
+    "programs": 149,
+    "sound": "running",
+    "restored": true,
+    "avatar": false,
+    "body": true,
+    "camera": [
+      5.9975000000000005,
+      1.22,
+      -6.414
     ]
   },
   {
     "name": "15-seated",
     "suspended": false,
     "pos": {
-      "x": 5.114584683429285,
+      "x": 5.0900654792785645,
       "y": 1.0408340855860843e-17,
-      "z": -4.499778508197352
+      "z": -5.107514381408691
     },
-    "yaw": -0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": -0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -1888,8 +3018,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": true,
     "side": false,
@@ -1900,11 +3033,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 92.56531886895117,
-    "gaitPhase": 9.358224119064849,
+    "distance": 116.82806303897726,
+    "gaitPhase": 11.945571305884833,
     "grounded": true,
-    "seconds": 47.2499999999986,
-    "step": 2772,
+    "seconds": 56.28333333333142,
+    "step": 3333,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -1916,6 +3049,13 @@
       "invert": false,
       "reticle": true,
       "night": false
+    },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
     },
     "timeline": {
       "time": 5.05,
@@ -1923,14 +3063,25 @@
       "frame": 121,
       "playing": true,
       "reel": "crossing",
-      "quality": 0.7915971526149592,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 5.05,
+      "phase": 121,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 10.072666282973294,
       "crossingReady": true,
       "ride": {
-        "z": 14.042197079444168,
+        "z": 14.082532716586341,
         "phase": "travelling",
         "gap": 0,
-        "x": 0.0002462187952518846,
-        "riderZ": 14.012197051396933,
+        "x": 0.000953335604486627,
+        "riderZ": 14.097526566577631,
         "yaw": 0
       },
       "local": false
@@ -1951,37 +3102,37 @@
       "extra": 0
     },
     "render": {
-      "frame": 38114,
-      "calls": 208,
-      "triangles": 496758,
+      "frame": 45079,
+      "calls": 210,
+      "triangles": 471268,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 104
+      "geometries": 364,
+      "textures": 109
     },
-    "programs": 128,
+    "programs": 150,
     "sound": "running",
     "restored": true,
     "avatar": true,
     "body": false,
     "camera": [
-      5.227364906241926,
-      1.5995787550490896,
-      -4.081007105300061
+      5.8033992848126355,
+      1.5330215137050947,
+      -4.666376373482233
     ]
   },
   {
     "name": "15b-right",
     "suspended": false,
     "pos": {
-      "x": 7.64179503977266,
+      "x": 7.617492616548976,
       "y": 1.0408340855860843e-17,
-      "z": -4.499660252333342
+      "z": -5.107432845233603
     },
-    "yaw": 0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": 0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -1999,8 +3150,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -2011,11 +3165,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 95.0926351250036,
-    "gaitPhase": 10.879583226466334,
+    "distance": 119.35556241763977,
+    "gaitPhase": 13.467026455145453,
     "grounded": true,
-    "seconds": 54.46666666666486,
-    "step": 3207,
+    "seconds": 62.96666666666437,
+    "step": 3736,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -2028,20 +3182,38 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
-      "time": 2.1663000000000014,
+      "time": 1.6330999999999989,
       "duration": 10.1,
-      "frame": 51,
+      "frame": 39,
       "playing": true,
       "reel": "crossing",
-      "quality": 0.6387650704647516,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 1.6330999999999989,
+      "phase": 39,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 10.072666282973294,
       "crossingReady": true,
       "ride": {
-        "z": 16.40100033214127,
-        "phase": "travelling",
+        "z": 16.540899999999997,
+        "phase": "sealed",
         "gap": 0,
-        "x": 0.0002473640859408377,
-        "riderZ": 16.37098026276401,
+        "x": 0.0009514566896946519,
+        "riderZ": 16.55589095133815,
         "yaw": 0
       },
       "local": false
@@ -2062,37 +3234,37 @@
       "extra": 0
     },
     "render": {
-      "frame": 43942,
-      "calls": 90,
-      "triangles": 294534,
+      "frame": 50479,
+      "calls": 176,
+      "triangles": 385762,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 104
+      "geometries": 364,
+      "textures": 109
     },
-    "programs": 128,
+    "programs": 150,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      7.6275,
+      7.1775,
       1.22,
-      -5.793999999999999
+      -6.414
     ]
   },
   {
     "name": "15c-portrait",
     "suspended": false,
     "pos": {
-      "x": 7.64179503977266,
+      "x": 7.617492794417132,
       "y": 1.0408340855860843e-17,
-      "z": -4.499660252333342
+      "z": -5.107433198162255
     },
-    "yaw": 0.1994201168544708,
-    "pitch": 0.079,
+    "yaw": 0.1193472409516444,
+    "pitch": 0.12,
     "mode": "walk",
     "page": "",
     "area": "PROJECTOR",
@@ -2110,8 +3282,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -2122,11 +3297,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 95.09264175570385,
-    "gaitPhase": 10.87959070405586,
+    "distance": 119.35557473067551,
+    "gaitPhase": 13.46704034083231,
     "grounded": true,
-    "seconds": 54.8833333333315,
-    "step": 3232,
+    "seconds": 63.44999999999768,
+    "step": 3765,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -2139,20 +3314,38 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
-      "time": 2.582999999999998,
+      "time": 2.1164000000000005,
       "duration": 10.1,
-      "frame": 61,
+      "frame": 50,
       "playing": true,
       "reel": "crossing",
-      "quality": 0.6632632677176544,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 2.1164000000000005,
+      "phase": 50,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 10.072666282973294,
       "crossingReady": true,
       "ride": {
-        "z": 16.24738080820592,
+        "z": 16.49980019836108,
         "phase": "travelling",
         "gap": 0,
-        "x": 0.0002472532366900107,
-        "riderZ": 16.217364338205368,
+        "x": 0.0009516486983116579,
+        "riderZ": 16.51479328102746,
         "yaw": 0
       },
       "local": false
@@ -2173,34 +3366,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 44277,
-      "calls": 93,
-      "triangles": 297714,
+      "frame": 50867,
+      "calls": 70,
+      "triangles": 264248,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 104
+      "geometries": 364,
+      "textures": 109
     },
-    "programs": 128,
+    "programs": 150,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      7.6275,
+      7.1775,
       1.22,
-      -5.793999999999999
+      -6.414
     ]
   },
   {
     "name": "16-return",
     "suspended": false,
     "pos": {
-      "x": 0.022981612340366553,
-      "y": 0.00003321037039861682,
-      "z": 12.038862288290268
+      "x": 0.022709729715174376,
+      "y": -0.00003742113366022107,
+      "z": 12.039055944786483
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -2221,8 +3414,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -2233,11 +3429,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 119.25121535138985,
-    "gaitPhase": 21.40529262272283,
+    "distance": 144.09803877932754,
+    "gaitPhase": 24.24131639076312,
     "grounded": true,
-    "seconds": 64.4166666666643,
-    "step": 3786,
+    "seconds": 73.0666666666638,
+    "step": 4337,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -2250,20 +3446,38 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
-      "time": 6.382900000000027,
+      "time": 5.949600000000014,
       "duration": 10.1,
-      "frame": 153,
+      "frame": 142,
       "playing": true,
       "reel": "crossing",
-      "quality": 0.8534334273296706,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 5.949600000000014,
+      "phase": 142,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "ride": {
-        "z": 12.764399643262227,
+        "z": 13.18419891377135,
         "phase": "travelling",
         "gap": 0,
-        "x": 0.000245741499331098,
-        "riderZ": 12.73441364723013,
+        "x": 0.0009535928462578447,
+        "riderZ": 13.199194000246056,
         "yaw": 0
       },
       "local": false
@@ -2284,34 +3498,34 @@
       "extra": 0
     },
     "render": {
-      "frame": 52126,
-      "calls": 869,
-      "triangles": 1449946,
+      "frame": 58991,
+      "calls": 777,
+      "triangles": 1407092,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 104
+      "geometries": 364,
+      "textures": 109
     },
-    "programs": 128,
+    "programs": 150,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      0.022981612340366553,
-      1.5800332103703987,
-      11.909862288290268
+      0.022709729715174376,
+      1.5799625788663398,
+      11.910055944786484
     ]
   },
   {
     "name": "16b-side",
     "suspended": false,
     "pos": {
-      "x": 0.022976376612983185,
-      "y": 0.00008352395199474547,
-      "z": 13.634111404915652
+      "x": 0.02270837500691414,
+      "y": 0.00010001850425035361,
+      "z": 13.66699689713371
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -2324,7 +3538,7 @@
       "from": 1,
       "t": 2.533333333333329,
       "riding": true,
-      "z": 13.669056853362369,
+      "z": 13.701746244267154,
       "gap": 0
     },
     "services": {
@@ -2332,8 +3546,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": true,
@@ -2344,11 +3561,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 119.25123854416317,
-    "gaitPhase": 21.405318777734177,
+    "distance": 144.09805106593203,
+    "gaitPhase": 24.24133024664325,
     "grounded": true,
-    "seconds": 69.01666666666404,
-    "step": 4042,
+    "seconds": 77.63333333333021,
+    "step": 4611,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -2361,20 +3578,38 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
-      "time": 6.382900000000027,
+      "time": 5.949600000000014,
       "duration": 10.1,
-      "frame": 153,
+      "frame": 142,
       "playing": true,
       "reel": "crossing",
-      "quality": 0.8534334273296706,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 5.949600000000014,
+      "phase": 142,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "ride": {
-        "z": 12.764399643262227,
+        "z": 13.18419891377135,
         "phase": "travelling",
         "gap": 0,
-        "x": 0.000245741499331098,
-        "riderZ": 12.73441364723013,
+        "x": 0.0009535928462578447,
+        "riderZ": 13.199194000246056,
         "yaw": 0
       },
       "local": false
@@ -2395,17 +3630,17 @@
       "extra": 0
     },
     "render": {
-      "frame": 55964,
-      "calls": 220,
-      "triangles": 582904,
+      "frame": 63099,
+      "calls": 225,
+      "triangles": 558430,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 104
+      "geometries": 364,
+      "textures": 109
     },
-    "programs": 128,
+    "programs": 150,
     "sound": "running",
     "restored": true,
     "avatar": true,
@@ -2413,16 +3648,16 @@
     "camera": [
       -12.906360036650396,
       1.7099723381533338,
-      13.946346612884573
+      13.991196612884574
     ]
   },
   {
     "name": "17-outside",
     "suspended": false,
     "pos": {
-      "x": 0.023576807230710983,
+      "x": 0.023336416110396385,
       "y": -0.009999999999999998,
-      "z": 33.173927307128906
+      "z": 33.173221588134766
     },
     "yaw": 0,
     "pitch": 1.5959455978986625e-16,
@@ -2435,7 +3670,7 @@
       "from": 0,
       "t": 0,
       "riding": false,
-      "z": 16.451199999999996,
+      "z": 16.540899999999997,
       "gap": 1
     },
     "services": {
@@ -2443,8 +3678,11 @@
       "gap": 0,
       "intended": "",
       "water": false,
-      "flow": 0
+      "flow": 0,
+      "flushes": 0,
+      "flushing": false
     },
+    "spanStudy": false,
     "rescues": 0,
     "third": false,
     "side": false,
@@ -2455,11 +3693,11 @@
     "tap": 0,
     "speed": 0,
     "orbit": 0,
-    "distance": 136.00944207217984,
-    "gaitPhase": 28.662753067682893,
+    "distance": 160.76579348818663,
+    "gaitPhase": 31.46521412207069,
     "grounded": true,
-    "seconds": 79.48333333333011,
-    "step": 4670,
+    "seconds": 88.01666666666296,
+    "step": 5198,
     "settings": {
       "quality": "High",
       "exposure": 1.03,
@@ -2472,20 +3710,38 @@
       "reticle": true,
       "night": false
     },
+    "scans": 0,
+    "audition": {
+      "progress": 0,
+      "sample": -1,
+      "signal": "early",
+      "playing": false
+    },
     "timeline": {
       "time": 0,
       "duration": 10.1,
       "frame": 0,
       "playing": true,
       "reel": "crossing",
-      "quality": 0.46,
+      "quality": 1,
+      "signal": "manual",
+      "offset": 0,
+      "view": "track",
+      "sample": 0,
+      "phase": 142,
+      "static": false,
+      "masked": false,
+      "lookback": 1,
+      "blanked": false,
+      "dark": false,
+      "spill": 0,
       "crossingReady": true,
       "ride": {
-        "z": 12.764399643262227,
+        "z": 13.18419891377135,
         "phase": "travelling",
         "gap": 0,
-        "x": 0.000245741499331098,
-        "riderZ": 12.73441364723013,
+        "x": 0.0009535928462578447,
+        "riderZ": 13.199194000246056,
         "yaw": 0
       },
       "local": false
@@ -2506,25 +3762,25 @@
       "extra": 0
     },
     "render": {
-      "frame": 64812,
-      "calls": 364,
-      "triangles": 700171,
+      "frame": 71333,
+      "calls": 366,
+      "triangles": 729708,
       "points": 0,
       "lines": 0
     },
     "memory": {
-      "geometries": 327,
-      "textures": 104
+      "geometries": 364,
+      "textures": 109
     },
-    "programs": 128,
+    "programs": 150,
     "sound": "running",
     "restored": true,
     "avatar": false,
     "body": true,
     "camera": [
-      0.023576807230710983,
+      0.023336416110396385,
       1.57,
-      33.04492730712891
+      33.04422158813477
     ]
   }
 ]

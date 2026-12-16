@@ -1,12 +1,13 @@
 import * as T from 'three'
 import {initRapier} from '../../src/player/physics'
 import {Journey,still} from '../../src/systems/journey'
-import {berth} from '../../src/world/plan'
+import {berth,startZ} from '../../src/world/plan'
 import {cameras,placeCamera} from '../../src/visual/cameras'
 import {seats} from '../../src/world/layout'
 import {Stage} from '../../src/visual/stage'
 import type {Preset} from '../../src/visual/finishing'
 import {analyzeDraws} from './geometry'
+import {EntryVolume} from '../../src/visual/entry-volume'
 await initRapier()
 const renderer=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true})
 document.body.append(renderer.domElement)
@@ -42,13 +43,15 @@ function view(){
   for(let i=0;i<j.time*60;i++)j.services.step(1/60,{x:1.65,z:-8})
  }
  const def={...(cameras.find(s=>s.id===name)??cameras[0])}
+ if(reel==='span'||reel==='car')def.spanStudy=reel==='span'
  if(reel==='night')def.night=true
- if(name.startsWith('title')){def.visitor=true;j.walker.place({x:0,y:0,z:14.26})}
+ if(reel==='warm'||reel==='red')def.redStudy=reel==='red'
+ if(name.startsWith('title')){def.visitor=true;j.walker.place({x:0,y:0,z:(berth[0]+berth[1])*.5})}
  if(name.startsWith('figure')){
   def.visitor=true;def.scene=undefined;def.pod=undefined
   const seat=name==='figureSeat'?seats[0]:name==='figureDesk'?seats[2]:null
   j.seated=seat
-  j.walker.place(seat?{x:seat.x,y:0,z:seat.z}:{x:0,y:0,z:83.5})
+  j.walker.place(seat?{x:seat.x,y:0,z:seat.z}:{x:0,y:0,z:startZ})
   if(name==='figureWalk'){j.speed=2.25;j.distance=.215;j.gaitPhase=.129}
   else {j.speed=0;j.distance=j.gaitPhase=0}
  }
@@ -59,7 +62,7 @@ function view(){
  stage.resize(innerWidth,innerHeight,(preset as Preset)||'High')
  placeCamera(stage.camera,def,innerWidth/innerHeight)
  if(name.startsWith('tapDesk')||name.startsWith('padFirst')){
-  j.reset();j.walker.place({x:-8.37,y:0,z:-3.12})
+  j.reset();j.walker.place({x:-8.37,y:0,z:-2.44})
   j.yaw=-Math.PI/2;j.step();j.interact()
   if(j.seated?.kind!=='office'||!j.transfer)throw Error('Expected work chair')
   j.panel=null
@@ -100,7 +103,7 @@ function view(){
   // the seat by ordinary walking and verifies both directions of travel.
   j.reset();j.time=0
   const key=name.replace(/^sit/,'').replace(/\d+$/,'')
-  const point=key==='Bench'?[-7.5,8.34,0]:key==='Office'?[-8.37,-3.12,-Math.PI*.5]:[5.11,-4.51,0]
+  const point=key==='Bench'?[-7.5,8.34,0]:key==='Office'?[-8.37,-2.44,-Math.PI*.5]:[5.11,-5.12,0]
   j.walker.place({x:point[0],y:0,z:point[1]})
   j.yaw=point[2];j.third=true
   j.step();j.interact()
@@ -130,5 +133,14 @@ function view(){
 }
 view();addEventListener('hashchange',view);addEventListener('resize',view)
 if(new URLSearchParams(location.search).has('analyze')){
- Object.assign(window,{analyzeDraws:()=>analyzeDraws(stage,view)})
+ // Keep the switch private to this development fixture. The mask is
+ // restored before processing any further event or frame, even on failure.
+ const analyze=(useBounds=true)=>{
+  const proto=EntryVolume.prototype,original=proto.start
+  try{
+   if(!useBounds)proto.start=()=>{}
+   return analyzeDraws(stage,view)
+  }finally{proto.start=original}
+ }
+ Object.assign(window,{analyzeDraws:analyze})
 }

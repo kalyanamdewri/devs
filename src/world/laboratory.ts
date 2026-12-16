@@ -2,10 +2,11 @@ import * as T from 'three'
 import {plan as p,innerDock} from './plan'
 import {sections,projector,rear,doors} from './layout'
 import {Batch,flat,group,metal,pi,rng} from '../visual/kit'
+import {extend} from '../visual/local'
 import {bakeRoom} from '../visual/irradiance'
 import {Materials,type ChamberMaterials} from '../visual/materials'
 import {buildInstrument} from './instrument'
-import {lineWell,grating} from './well'
+import {fitWell,lineWell,grating} from './well'
 import {equipmentStands} from './stands'
 import {architectureDoors} from './transport'
 
@@ -17,9 +18,27 @@ export function laboratory(m:Materials){
  const floor=metal(0x423120,.46,.64,{map:m.patina,bumpMap:m.patina,bumpScale:.003,roughnessMap:m.patina})
  const grille=grating(m),slots=flat(0xffccb4,.642)
  const panel=metal(0x2b2421,.52,.56,{bumpMap:m.concreteMap,bumpScale:.0016})
+ // The open grid looks much darker from the desk aisle than the
+ // large soffit over the landing. Separate the painted sides from the
+ // burnished bottom lips without changing the pitch or heights.
+ const ribs=metal(0x181311,.48,.78,{envMapIntensity:.22,roughnessMap:m.micro})
+ const soffit=metal(0x231913,.56,.62,{envMapIntensity:.50,bumpMap:m.concreteMap,bumpScale:.0016})
+ // Avoid treating the inner faces of the grid as polished strips.
+ // At grazing angles narrow beams can dominate an entire reflected row.
+ extend(ribs,'coffer-black',s=>{s.fragmentShader=s.fragmentShader.replace(
+  '#include <opaque_fragment>',`
+   vec3 dir=inverseTransformDirection(normalize(vViewPosition),viewMatrix);
+   vec3 axis=inverseTransformDirection(normal,viewMatrix);
+   float trim=smoothstep(.48,.94,abs(dir.z))*smoothstep(.5,.95,-axis.y);
+   outgoingLight*=mix(vec3(.262,.239,.222),vec3(.709,.62,.52),trim);
+   outgoingLight+=vec3(.078,.039,.015)*trim*pow(max(0.,1.-abs(dir.y)),3.);
+   #include <opaque_fragment>`)})
  const bounce=bakeRoom()
  bounce.apply(floor,.29)
  bounce.apply(panel,.112)
+ // Lateral illumination from the long openings catches the powder
+ // coat inside the coffer before the dark rib webs. Separate the two.
+ bounce.apply(soffit,.295)
  const paleGold=flat(0xffe1ad,2.55)
  for(let u=-9;u<9;u++)for(let v=-9;v<9;v++){
   const x=G*(u+.5),z=G*(v+.5),d=Math.max(Math.abs(x),Math.abs(z))
@@ -31,12 +50,12 @@ export function laboratory(m:Materials){
   b.box(id+'/floor',core?grille:floor,x,-.01,z,G-.004,.02,G-.004,0,0,0,tint)
   b.box(id+'/roof',panel,x,H+.141,z,G,.16,G)
   const grid=!core&&(x< -C||x>C&&z> -C)
-  b.box(id+'/ceiling',core?grille:panel,x,H+(grid?.05:.015),z,G-.004,.027,G-.004)
+  b.box(id+'/ceiling',core?grille:grid?soffit:panel,x,H+(grid?.05:.015),z,G-.004,.027,G-.004)
   if(grid){
-   b.box(id+'/rib',m.dark,x-G/2,H-.035,z,.047,.189,G)
-   b.box(id+'/flange',m.dark,x-G/2,H-.117,z,.091,.019,G)
-   b.box(id+'/span',m.dark,x,H-.035,z-G/2,G,.183,.05)
-   b.box(id+'/flangeB',m.dark,x,H-.116,z-G/2,G,.016,.092)
+   b.box(id+'/rib',ribs,x-G/2,H-.035,z,.047,.189,G)
+   b.box(id+'/flange',ribs,x-G/2,H-.117,z,.091,.019,G)
+   b.box(id+'/span',ribs,x,H-.035,z-G/2,G,.183,.05)
+   b.box(id+'/flangeB',ribs,x,H-.116,z-G/2,G,.016,.092)
   }
  }
  lineWell(b,m)
@@ -46,12 +65,10 @@ export function laboratory(m:Materials){
   function rail(id:string,mat:T.Material,rad:number,y:number,len:number,height:number,thick:number){
    b.box(id+'-'+k,mat,dx*rad,y,dz*rad,len,height,thick,r)
   }
-  // Inner stem is open at both ends and lined to the lower and upper plant rooms.
+  // The glass sleeve meets two lined openings. Their far joints are inferred.
   b.face('WELL-PANE-'+k,m.caseGlass,dx*Q,H/2,dz*Q,2*Q,H,r)
   rail('WELL-BEAD',m.dark,Q,.015,2*Q,.035,.023)
   rail('WELL-LIP',m.champagne,Q,H-.012,2*Q,.023,.023)
-  rail('PIT',m.black,G+.016,-.35,G*2+.06,.7,.04)
-  rail('PIT-UP',m.dark,G+.016,H+.375,G*2+.06,.75,.04)
   // ART15 shows a break at each end of the floor source. Leave the
   // glazing foot clear so it can also return the near luminous band.
   const rad=C+.187,gap=.116,span=.762,reach=rad-.06
@@ -83,8 +100,7 @@ export function laboratory(m:Materials){
    b.box('WELL-INSERT-'+i+'.'+j+'-'+u+'.'+v+'.'+y,slots,x,y,z,.062,.004,.063)
   }
  }
- b.box('WELL-FOUNDATION',m.dark,0,-.596,0,2*G,.20,2*G)
- b.box('WELL-CROWN',m.steel,0,4.13,0,2*G,.16,2*G)
+ fitWell(b,m)
  for(const s of [-1,1]){
   b.box('VISTA-'+s,m.dark,s*1.83,H/2,W+.05,.14,H,.37)
   b.box('VISTA-CAP-'+s,paleGold,s*1.78,H/2,W-.138,.023,H,.012)

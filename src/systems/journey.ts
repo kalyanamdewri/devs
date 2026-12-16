@@ -1,15 +1,16 @@
+import {formerScannerClear,refitCabin,refitFloor} from './legacy-floor'
 import {Capsule, docking, type Side,type Transit} from './capsule'
 import {blocks,doors,projector,room,scanner,seats,spawn,stations,type XZ,type XYZ,type Seat} from '../world/layout'
-import {plan,outerDock,innerDock} from '../world/plan'
+import {cabinHalf,plan,outerDock,innerDock} from '../world/plan'
 import {coolers,basin,Services} from './services'
 import {dt, radius, Walker} from '../player/physics'
 import {visitorStride} from '../player/visitor-motion'
 import {approach,SeatMotion,type TransferPose} from './seating'
 export type Motion={forward:number,right:number,turn:number,look:number,brisk:boolean,orbit?:boolean}
 export const still:Motion={forward:0,right:0,turn:0,look:0,brisk:false}
-export type Action={kind:'unlock'|'ride'|'call'|'send'|'instrument'|'terminal'|'seat'|'tap'|'cooler'|'screen'|'scan'|'stand'|'notice',label:string,target?:string}
+export type Action={kind:'unlock'|'ride'|'call'|'send'|'instrument'|'terminal'|'seat'|'tap'|'flush'|'cooler'|'screen'|'scan'|'stand'|'notice',label:string,target?:string}
 export type Panel='instrument'|'terminal'|'screen'|'scan'|null
-export interface SavePoint{version:1;pos:XYZ;yaw:number;pitch:number;pod:Transit;entrance:boolean;view:boolean}
+export interface SavePoint{version:1|2;pos:XYZ;yaw:number;pitch:number;pod:Transit;entrance:boolean;view:boolean}
 const dist=(a:XZ,b:XZ)=>Math.hypot(a.x-b.x,a.z-b.z)
 export const clamp=(n:number,a:number,b:number)=>Math.max(a,Math.min(n,b))
 export class Journey{
@@ -90,21 +91,31 @@ export class Journey{
     return {kind:'notice',label:'Board the glass capsule'}
    }
   }
-  if(area==='WELL'||(Math.max(Math.abs(p.x),Math.abs(z))<4.82&&Math.min(Math.abs(p.x),Math.abs(z))<2.6))
+  const byCore=Math.max(Math.abs(p.x),Math.abs(z))<4.82&&Math.min(Math.abs(p.x),Math.abs(z))<2.6
+  if(area==='WELL'||(byCore&&area!=='DESKS'))
     return {kind:'instrument',label:'Inspect computer'}
-  if(area==='SCANNER'&&dist(p,scanner)<2.36)return {kind:'scan',label:'Inspect scanning table'}
-  if(area==='WASHROOM'&&dist(p,basin)<1.69)return {kind:'tap',label:this.services.water?'Turn off water':'Run water',target:'TAP'}
+  if(area==='SCANNER'&&p.z>plan.lab.bench.z&&dist(p,scanner)<2.36)return {kind:'scan',label:'Inspect scanning table'}
+  if(area==='WASHROOM'){
+   const f=this.services.flushPoint
+   // At the basin the tap wins, but a quarter turn can reach the side fixture.
+   const ahead=(q:XZ)=>((p.x-q.x)*Math.sin(this.yaw)+(p.z-q.z)*Math.cos(this.yaw))/Math.max(.01,dist(q,p))
+   if(dist(p,f)<1.68&&(dist(p,basin)>1.69||ahead(f)>ahead(basin)+.15))
+    return this.services.flushing?{kind:'notice',label:'Refilling'}:{kind:'flush',label:'Flush',target:'WC-KEY'}
+   if(dist(p,basin)<1.69)return {kind:'tap',label:this.services.water?'Turn off water':'Run water',target:'TAP'}
+  }
   if(area==='PANTRY'){
    const bay=coolers.reduce((a,b)=>dist(a,p)<dist(b,p)?a:b)
    if(dist(p,bay)<1.64)return {kind:'cooler',label:(this.services.intended===bay.id?'Close':'Open')+' cooler',target:bay.id}
   }
-  const nearest=seats.filter(s=>s.kind==='projection'?area==='PROJECTOR':area==='DESKS')
+  const nearest=seats.filter(s=>s.kind==='projection'?area==='PROJECTOR':
+    s.kind==='bench'?area==='SCANNER'&&p.z<=plan.lab.bench.z:area==='DESKS')
      .sort((a,b)=>dist(a,p)-dist(b,p))[0]
   if(area==='DESKS'){
    const st=[...stations].sort((a,b)=>dist(a,p)-dist(b,p))[0]
    if(dist(st,p)<1.72&&(!nearest||dist(nearest,p)>dist(st,p)))return {kind:'terminal',label:'View station signal',target:st.id}
   }
   if(nearest&&dist(nearest,p)<1.66)return {kind:'seat',label:nearest.kind==='projection'?'Sit and watch':nearest.kind==='bench'?'Sit on bench':'Sit at workstation',target:nearest.id}
+  if(byCore)return {kind:'instrument',label:'Inspect computer'}
   if(area==='PROJECTOR')return {kind:'screen',label:'Projection controls'}
   return null
  }
@@ -120,6 +131,7 @@ export class Journey{
    case 'stand':this.stand();break
    case 'cooler':this.services.cooler(this.target);break
    case 'tap':this.services.tap();break
+   case 'flush':this.services.flush();break
    case 'seat':{
     this.previousAim=[this.yaw,this.pitch]
     this.seated=seats.find(s=>s.id===a.target)!
@@ -127,7 +139,7 @@ export class Journey{
     if(this.seated.kind==='projection'){
      const w=plan.screen.width*.5,dx=this.seated.x-projector.x,d=this.seated.z-(projector.z+.21)
      this.yaw=(Math.atan2(dx-w,d)+Math.atan2(dx+w,d))*.5
-     this.pitch=.079
+     this.pitch=.12
     }
     if(this.seated.kind==='projection')this.panel='screen'
     if(this.seated.kind==='office'){this.target=this.seated.id.slice(6);this.panel='terminal'}
@@ -221,16 +233,46 @@ export class Journey{
  }
  save():SavePoint{
   const [yaw,pitch]=this.seated?this.previousAim:[this.yaw,this.pitch]
-  return {version:1,pos:{...this.pos},yaw,pitch,pod:this.pod.save(),entrance:this.unlocked,view:this.third}
+  return {version:2,pos:{...this.pos},yaw,pitch,pod:this.pod.save(),entrance:this.unlocked,view:this.third}
  }
  restore(v:SavePoint){
-  if(!v||v.version!==1||!Number.isFinite(v.yaw)||!Number.isFinite(v.pitch)||Math.abs(v.pitch)>1.3||Math.abs(v.yaw)>1e6
+  if(!v||!(v.version===1||v.version===2)||!Number.isFinite(v.yaw)||!Number.isFinite(v.pitch)||Math.abs(v.pitch)>1.3||Math.abs(v.yaw)>1e6
     ||typeof v.entrance!=='boolean'||typeof v.view!=='boolean'||!v.pos||![v.pos.x,v.pos.y,v.pos.z].every(n=>Number.isFinite(n)&&Math.abs(n)<150)||!this.pod.restore(v.pod)){this.reset();return false}
+  // A v1 checkpoint may include a moving capsule. Preserve local position
+  // using the eased travel fraction, including return trips and open docks.
+  if(v.version===1){
+   const oldOuter=18.28,dz=oldOuter-outerDock
+   const weight=this.pod.from===0?1-this.pod.progress:this.pod.progress
+   const {x,z}=v.pos
+   const inCabin=Math.abs(z-this.pod.z-dz*weight)<cabinHalf&&Math.abs(x)<cabinHalf
+   // V1 started 54 m out, with the planted trail starting at 28.62.
+   // Preserve positions relative to the halo trees, including the 14 m
+   // behind the start. The post field stays relative to the entrance.
+   if(z>=plan.bunker.face+28.62){
+    v={...v,pos:{...v.pos,z:z+plan.path.spawn-54}}
+   }
+   else if(inCabin)v={...v,pos:{...v.pos,z:z-dz*weight}}
+   else if(z>=oldOuter&&z<plan.entry.door&&Math.abs(x)<plan.entry.width/2){
+    const u=clamp((z-oldOuter-2)/(plan.entry.door-oldOuter-2),0,1)
+    v={...v,pos:{...v.pos,z:z-dz*(1-u)}}
+   }
+  }
   this.stand();this.motion=this.transfer=undefined;this.panel=null
   this.touchStep()
   this.unlocked=v.entrance;this.permitTime=v.entrance?5:0
   this.walker.place(v.pos);this.doorStep(true);this.walker.sync(this.pod,this.open)
   let valid=this.walker.safe(v.pos)
+  if(!valid&&v.version===1&&this.pod.inside(v.pos)){
+   const repaired=refitCabin(v.pos,this.pod.z,this.pod.door(0)<.92)
+   if(repaired&&this.walker.safe(repaired)){this.walker.place(repaired);valid=true}
+  }
+  if(!valid&&v.version===1&&!this.pod.riding){
+   const restored=refitFloor(v.pos,q=>this.walker.safe(q))
+   if(restored){
+    this.walker.place(restored);this.doorStep(true);this.walker.sync(this.pod,this.open)
+    valid=this.walker.safe(restored)
+   }
+  }
   // Older saves can touch the new fixed pane in the outer gallery. Only
   // back up within that same gallery. The inner side has always had a wall.
   if(!valid&&!this.pod.riding&&Math.abs(v.pos.x)>plan.pod.aperture/2&&Math.abs(v.pos.x)<1.68&&
@@ -245,7 +287,7 @@ export class Journey{
    const {x,z}=v.pos
    const item=blocks.find(b=>/^(STANDS-|BENCH-BASE)/.test(b.id)
     &&Math.abs(x-b.x)<b.w/2+radius&&Math.abs(z-b.z)<b.d/2+radius)
-   if(item&&this.walker.beforeFurnishing(v.pos)){
+   if(item&&(v.version!==1||formerScannerClear(v.pos))&&this.walker.beforeFurnishing(v.pos)){
     const target={x,y:0,z}
     if(item.id==='BENCH-BASE'||item.id.startsWith('STANDS-LOW-'))
      target.z=item.z-Math.sign(item.z)*(item.d/2+radius+.097)

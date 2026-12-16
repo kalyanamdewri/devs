@@ -2,6 +2,7 @@ import * as T from 'three'
 import {Batch,box,canvas,flat,group,mesh,metal,pi,plane} from '../visual/kit'
 import {ChamberMaterials} from '../visual/materials'
 import {extend} from '../visual/local'
+import {reflectedHeaders} from '../visual/cabin-optics'
 import {cabinHalf as A,plan as p} from './plan'
 import {doors,type Door} from './layout'
 import {type Capsule,type Side,docking} from '../systems/capsule'
@@ -50,8 +51,21 @@ export function sliding(parent:T.Group,m:ChamberMaterials,id:string,width:number
   const mid=(height+lift-trim)*.5
   if(!thick)plane(g,g.name+'/laminate',material,x,mid,0,width*.5-.009,height-.018-lift-trim)
   else box(g,g.name+'/leaf',material,x,height*.5,0,width*.5-.006,height-.01,.041,.005)
-  const meeting=id.startsWith('GATE-')?.00265:.007
-  const edge=box(g,g.name+'/meeting',m.dark,sign*meeting*.5,mid,0,meeting,height-lift-trim,.026)
+  const transit=/^(GATE|POD)-[01]$/.test(id)
+  // DOCK15 and C08 show three dark lines through the closed glass.
+  // Carry the two secondary seams on the leaves. The stills constrain
+  // their closed interval, not the mechanical travel or hidden overlap.
+  // C09 has a dark centre on the far shutter, with a nearly clear
+  // middle on the near one. Both halves still meet when closed.
+  const inner=id==='POD-1'
+  const meeting=inner?.002:transit?.0105:.007
+  if(transit){
+   const u=sign*p.pod.glassSpan/2
+   const bead=box(g,g.name+'/edge-bead',m.bronze,u,mid,0,.014,height-.022,.014)
+   bead.renderOrder=2
+   box(g,g.name+'/edge-seal',m.dark,u-sign*.003,mid,0,.008,height-.022,.015)
+  }
+  const edge=box(g,g.name+'/meeting',inner?m.podGlass:m.dark,sign*meeting*.5,mid,0,meeting,height-lift-trim,.026)
   edge.renderOrder=2
   box(g,g.name+'/shoe',m.bronze,x,track?.039:.022,0,width/2,.039,track?.029:.036)
   if(thick)box(g,g.name+'/reveal',m.champagne,sign*.047,height*.5,.023,.009,height,.004)
@@ -64,13 +78,20 @@ export function sliding(parent:T.Group,m:ChamberMaterials,id:string,width:number
 }
 
 export function architectureDoors(parent:T.Group,m:ChamberMaterials){
+ // Share only the fixed, opaque hardware on the lab floor. Keep the
+ // moving leaves and sorted glass in their door's frame. The bunker
+ // entrance is reparented separately when the passage is assembled.
+ const hardware=new Batch(group('LAB-DOOR-HARDWARE',parent))
  const moves=doors.map((door:Door)=>{
   const {id,axis,width,x,z}=door,entry=id==='DOOR-ENTRY',projection=id==='DOOR-CINEMA-S'
   const dark=projection||id==='DOOR-WASH-S'
-  const H=entry?p.entry.height:p.lab.ceiling,h=entry?3.05:2.6
+  const H=entry?p.entry.height:p.lab.ceiling,h=entry?p.entry.returns.at(-1)!.head:2.6
   const g=group(id,parent,x,0,z)
   if(axis==='z')g.rotation.y=-pi/2
-  const b=new Batch(g)
+  g.updateMatrix()
+  const local=new Batch(g)
+  const b=entry?local:hardware
+  if(!entry)hardware.basis=g.matrix
   // Thin room leaves slide on an offset guide inside the 100 mm collision
   // strip. Keep both floating seals and the pocket doors on their own datum.
   const track=entry||dark?0:p.lab.glassTrack
@@ -89,7 +110,7 @@ export function architectureDoors(parent:T.Group,m:ChamberMaterials){
   b.box(id+'-head',metal,0,h+.042,0,width+.132,.092,.116)
   b.box(id+'-return',m.dark,0,h-.012,track?-.018:0,width,.025,track?.064:.105)
   if(dark||entry)b.box(id+'-transom',entry?m.bronze:m.wall,0,(H+h)/2,0,width,H-h,.133)
-  else b.face(id+'-fan',m.glass,0,(H+h)/2,0,width,H-h)
+  else local.face(id+'-fan',m.glass,0,(H+h)/2,0,width,H-h)
   b.box(id+'-floor',m.steel,0,.009,0,width+.13,.017,.105)
   if(track){
    for(const s of [-1,1]){
@@ -98,10 +119,11 @@ export function architectureDoors(parent:T.Group,m:ChamberMaterials){
    }
   }
   if(entry)b.box('SILL-ENTRY',m.steel,0,.025,0,3,.05,.40)
-  b.finish()
+  local.finish()
   const move=sliding(g,m,id,width,h,entry?m.outerGlass:dark?m.wall:m.glass,dark,track)
   return (j:Journey)=>move(j.open.get(id)??0)
  })
+ hardware.finish()
  return (j:Journey)=>moves.forEach(f=>f(j))
 }
 export function buildTransport(m:ChamberMaterials){
@@ -110,7 +132,36 @@ export function buildTransport(m:ChamberMaterials){
  const lit=flat(0xffe3a9,5.5)
  const pilot=flat(0x5fdcc6,3.4)
  const filament=flat(0xffcf8a,.62),rim=flat(0xffe3a6,2.35)
- const sidePanel=metal(0x755a3f,.382,.79,{roughnessMap:m.micro})
+ const revealLamp=flat(0xffdaa4,.35)
+ const header=metal(0x5a3728,.48,.85,{roughnessMap:m.micro,emissive:0xff1236,emissiveIntensity:0})
+ // A red diffuser with a dark return and a narrow, brighter rim. The
+ // fall-off is local to each individual panel, including reflected views.
+ extend(header,'edge-fed-red',shader=>{
+  shader.vertexShader='varying vec2 panelSpot;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
+   #include <begin_vertex>
+   panelSpot=uv*2.-1.;`)
+  shader.fragmentShader='varying vec2 panelSpot;\n'+shader.fragmentShader.replace('#include <emissivemap_fragment>',`
+   #include <emissivemap_fragment>
+   vec2 edge=panelSpot*panelSpot;
+   float line=exp(-abs(abs(panelSpot.x)-.798)*72.);
+   float falloff=.94-.32*edge.x-.23*edge.y+.52*edge.x*edge.x*edge.x;
+   totalEmissiveRadiance*=falloff+line*vec3(1.75,38.,11.);`)
+ })
+ // Broad, red-lined lip. Its narrow highlights align with the two
+ // recessed light boxes. Keep the response tied to the physical car.
+ const hoodFinish=metal(0x4c3730,.6,.49,{roughnessMap:m.micro,emissive:0xf71835,emissiveIntensity:0})
+ extend(hoodFinish,'hood-spill',shader=>{
+  shader.vertexShader='varying vec2 hoodSpot;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
+   #include <begin_vertex>
+   hoodSpot=uv*2.-1.;`)
+  shader.fragmentShader='varying vec2 hoodSpot;\n'+shader.fragmentShader.replace('#include <emissivemap_fragment>',`
+   #include <emissivemap_fragment>
+   vec2 rel=vec2((abs(hoodSpot.x)-.463)*16.,hoodSpot.y*.89);
+   float band=exp(-dot(rel,rel));
+   totalEmissiveRadiance*=vec3(.13,.09,.11)+band*vec3(.76,2.,1.25);`)
+ })
+ const paired=flat(0xffda8d,.7)
+ const sidePanel=metal(0x492c22,.463,.85,{roughnessMap:m.micro})
  const blade=metal(0xc4a276,.41,.58,{roughnessMap:m.micro})
  const diffuserBack=metal(0x5a4639,.39,.61)
  // C09 resolves individual vanes from straight ahead. In VP02 the
@@ -125,13 +176,18 @@ export function buildTransport(m:ChamberMaterials){
    outgoingLight+=recessLight*(.023+through*.98);
    #include <opaque_fragment>`)
  })
+ // Bright extruded fascia at the receiving dock. Headlight and returns
+ // share this finish. C08 has a broad, warm cap above the seam.
+ const receiver=metal(0xe8bd82,.31,.68,{roughnessMap:m.micro,emissive:0x744629,emissiveIntensity:.41})
  const sillMetal=metal(0x43382f,.29,.82,{roughnessMap:m.micro})
  const seam=metal(0x49423c,.37,.72)
  const rail=flat(0xffac54,.53)
  const f=new Batch(cabin),fixed=new Batch(group('DOCKS',root))
  const {side:W,aperture:D,head:H,clear:B,cheekTop:top,cheekFoot:foot,returnDepth:tail}=p.pod
  const flare=top-foot,span=W-top-tail
- const deck=metal(0x514337,.32,.83,{bumpMap:m.micro,bumpScale:.0014,roughnessMap:m.micro})
+ const deck=metal(0x79533d,.38,.76,{bumpMap:m.micro,bumpScale:.0014,roughnessMap:m.micro,
+  emissive:0x8f5511,emissiveIntensity:.26})
+ const optics=reflectedHeaders(m.podGlass,deck)
  // Recess the outer corners of the sill under the raked cheeks. The
  // centre remains flush with the dock and supports the full walking strip.
  const plate=(id:string,mat:T.Material,margin:number,y:number,depth:number)=>{
@@ -147,7 +203,7 @@ export function buildTransport(m:ChamberMaterials){
  plate('POD-PLATE',sillMetal,.006,-.012,.174)
  plate('POD-SOLE',m.dark,.084,-.181,.035)
  plate('POD-VINYL',deck,.025,0,.014)
- f.face('POD-ROOF',m.podGlass,0,H-.017,0,W-.074,W-.10,0,pi*.5)
+ f.face('POD-ROOF',m.podGlass,0,H-.017,(tail-top)*.5,W-.074,span+.008,0,pi*.5)
  for(const s of [-1,1]){
   f.box('POD-KEEL-'+s,sillMetal,s*(A-.017),-.077,-flare/2,.043,.151,W-flare)
   f.box('POD-EDGE-'+s,sidePanel,s*(A-.031),-.006,-flare/2,.038,.017,W-flare-.017)
@@ -183,21 +239,37 @@ export function buildTransport(m:ChamberMaterials){
   // full width. The angled end and shorter return use different cap depths.
   const cap=i===0?top:tail,inner=sign*(A-cap)
   const front=(inset:number)=>inner-sign*inset
-  const face=sign*(A-.021)
-  f.box(part+'/header',m.bronze,0,(H+B)/2,sign*(A-cap*.5-.009),W-.201,H-B,cap-.026)
+  // The reverse photograph places the paired lamps behind the
+  // flared lip. The infill ends just over the moving pane.
+  const hood=i===0?p.pod.sealInset[0]-.015:0
+  const face=sign*(A-hood-.021)
+  f.box(part+'/header',header,0,(H+B)/2,sign*(A-(cap+hood)*.5-.009),W-.201,H-B,cap-hood-.026)
   f.box(part+'/reveal-lip',seam,0,H-.03,face,W-.197,.022,.017)
   f.box(part+'/rail',m.dark,0,H-.041,front(.008),W-.24,.051,.044)
-  f.box(part+'/under',sillMetal,0,B+.009,sign*(A-cap/2),W-.211,.019,cap-.031)
+  f.box(part+'/under',sillMetal,0,B+.009,sign*(A-(cap+hood)/2),W-.211,.019,cap-hood-.031)
   f.box(part+'/channel',m.black,0,B-.002,z,D*1.8,.012,.091)
+  if(!i){
+   f.box(part+'/hood',hoodFinish,0,H-.014,A-hood*.5,W-.108,.025,hood)
+   f.box(part+'/hood-lip',m.bronze,0,H-.008,A-.005,W-.101,.016,.011)
+  }
   for(const side of [-1,1]){
+   if(i===0){
+    // Small rectangular lamps above the seam, facing back to the tunnel.
+    const u=side*.822
+    f.box(part+'/bezel'+side,m.champagne,u,B+.298,face+.001,.247,.124,.012)
+    f.box(part+'/inlay'+side,m.dark,u,B+.298,face+.009,.234,.112,.008)
+    f.box(part+'/paired'+side,paired,u,B+.298,face+.015,.215,.098,.006)
+    f.box(part+'/return-strip'+side,header,side*(A-.208),B/2,face+.004,.244,B,.035)
+    f.box(part+'/hood-trim'+side,m.bronze,side*(A-.105),H-.018,A-hood*.5,.01,.031,hood)
+   }
    f.box(part+'/separator'+side,seam,side*.943,3.06,face,.019,.427,.009)
-   f.box(part+'/soffit'+side,lit,side*1.104,B-.011,front(-.123),.176,.015,.048)
+   f.box(part+'/soffit'+side,i?paired:lit,side*1.104,B-.011,front(-.123),.176,.015,.048)
    for(const e of [-1,1])f.box(part+'/lensTrim'+side+e,seam,side*1.104,B-.01,front(-.123+e*.037),.22,.018,.013)
    // A short bevel at the light aperture catches an oblique side view.
-   f.box(part+'/light-return'+side,lit,side*(A-.202),3.06,front(.041),.188,.27,.034,sign*side*.47)
+   f.box(part+'/light-return'+side,i?lit:blade,side*(A-.202),3.06,front(.041),.188,.27,.034,sign*side*.47)
    f.box(part+'/return-bead'+side,m.champagne,side*(A-.103),3.035,front(.009),.014,.414,.044)
   }
-  f.box(part+'/diffuser',lit,0,3.062,front(.015),W-.501,.267,.015)
+  f.box(part+'/diffuser',lit,0,3.062,front(.015),i?W-.501:2.80,.267,.015)
   if(!i){
    f.box(part+'/louvre-back',diffuserBack,0,3.06,front(.035),2.82,.31,.014)
    for(let k=0;k<6;k++)f.box(part+'/louvre'+k,blade,0,2.952+.046*k,front(.056),2.801,.019,.054,0,sign*.59)
@@ -212,7 +284,7 @@ export function buildTransport(m:ChamberMaterials){
   f.box(part+'/sill-base',sillMetal,0,-.122,sign*(A-.012),lipWidth,.126,.028)
   for(const side of [-1,1]){
    const x=side*((A+D/2)*.5)
-   f.box(part+'/post'+side,m.bronze,side*(A-.154),H/2,front(-.166),.133,H,.32)
+   f.box(part+'/post'+side,header,side*(A-.154),H/2,front(-.166),.133,H,.32)
    f.box(part+'/slider'+side,m.dark,side*(A-.163),B/2,front(-.096),.042,B,.117)
    f.face(part+'/return'+side,m.podGlass,x,B/2,z+sign*.056,A-D/2,B)
    f.box(part+'/gasket'+side,m.dark,side*(D/2+.012),B/2,z+sign*.05,.022,B,.05)
@@ -230,33 +302,48 @@ export function buildTransport(m:ChamberMaterials){
     f.box(part+'/edge-lit'+side,rail,edge,H/2,front(.014),.062,H-.19,.007)
    }else{
     f.box(part+'/side'+side,sidePanel,side*(A-.052),H/2,-A+tail*.5,.096,H,tail)
-    f.box(part+'/nose'+side,m.champagne,side*(A-.041),H/2,inner,.105,H,.029)
+    f.box(part+'/nose'+side,header,side*(A-.041),H/2,inner,.105,H,.029)
+    f.box(part+'/side-trim'+side,m.champagne,side*(A-.103),.88,-A+tail*.5,.007,.019,tail-.015)
+    f.box(part+'/lining'+side,seam,side*(A-.102),.42,-A+tail*.5,.004,.816,tail-.017)
    }
    for(let k=0;k<3;k++){
     f.box(part+'/ankle'+side+k,m.carbon,side*(A-.022),.177+k*.096,front(.026),.049,.091,.058)
     f.box(part+'/ankle-lit'+side+k,pilot,side*(A+.006),.177+k*.096,front(.026),.007,.024,.021)
    }
-   fixed.box('DOCK-'+i+'/jamb'+side,m.champagne,side*(A-.061),1.7,docking[i],.19,3.42,.17)
+   fixed.box('DOCK-'+i+'/jamb'+side,i?receiver:m.champagne,side*(A-.061),1.7,docking[i],.19,3.42,.17)
    fixed.box('DOCK-'+i+'/seal'+side,m.dark,side*(A-.158),1.62,docking[i],.029,3.25,.18)
    fixed.face('DOCK-'+i+'/fixed'+side,i===1?m.gateGlass:m.outerGlass,x,1.53,docking[i]+sign*.04,A-D/2,3.06)
-   fixed.box('DOCK-'+i+'/control'+side,m.bronze,side*1.54,1.49,docking[i]+sign*.034,.245,3.01,.083)
-   switchPanel(fixed,'DOCK-'+i+'/call'+side,m,signal.mat,side*1.54,1.35,docking[i]+sign*.086,i===0?0:pi,.18)
+   // DOCK15 shows the outer call pads in the side lining. Their faint
+   // doubles on the glass do not require a second pair of terminals.
+   if(i===1){
+    fixed.box('DOCK-'+i+'/control'+side,m.bronze,side*1.54,1.49,docking[i]+sign*.034,.245,3.01,.083)
+    switchPanel(fixed,'DOCK-'+i+'/call'+side,m,signal.mat,side*1.54,1.35,docking[i]+sign*.086,pi,.18)
+   }
   }
-  fixed.box('DOCK-'+i+'/header',m.champagne,0,3.275,docking[i],W,.49,.198)
-  fixed.box('DOCK-'+i+'/headlight',i?filament:rim,0,3.01,docking[i],W-.3,.031,.211)
+  fixed.box('DOCK-'+i+'/header',i?receiver:m.champagne,0,3.275,docking[i],W,.49,.198)
+  fixed.box('DOCK-'+i+'/headlight',i?filament:revealLamp,0,3.01,docking[i],W-.3,.031,.211)
   fixed.box('DOCK-'+i+'/sill',m.bronze,0,-.058,docking[i],W,.116,.256)
   fixed.box('DOCK-'+i+'/lip',i?filament:rim,0,-.026,docking[i],W-.27,.027,.261)
-  for(const s of [-1,1])fixed.box('DOCK-'+i+'/lamp'+s,i?filament:rim,s*(A-.143),1.51,docking[i]-sign*.08,.027,3.05,.062)
+  for(const s of [-1,1])fixed.box('DOCK-'+i+'/lamp'+s,i?filament:revealLamp,s*(A-.143),1.51,docking[i]-sign*.08,.027,3.05,.062)
  }
  f.finish();fixed.finish()
- return {root,cabin,update(s:Capsule){
+ return {root,cabin,update(s:Capsule,redStudy=false){
   cabin.position.z=s.z
   for(const fn of movers)fn(s)
-  const ready=s.idle,stalled=s.phase==='recovery'
-  lit.color.set(stalled?0xff3e2b:0xffe3a9).multiplyScalar(stalled?3.2:5.5)
-  rim.color.set(stalled?0xff2418:0xffe3a6).multiplyScalar(2.35)
-  filament.color.set(stalled?0xff3022:0xffcf8a).multiplyScalar(stalled?1.76:.62)
+  const ready=s.idle,stalled=s.phase==='recovery',red=stalled||redStudy
+  lit.color.set(red?0xff9186:0xffe3a9).multiplyScalar(red?5.2:5.5)
+  paired.color.set(red?0xffad99:0xffda8d).multiplyScalar(red?8:1.23)
+  rim.color.set(red?0xff2132:0xffe3a6).multiplyScalar(red?7:2.35)
+  filament.color.set(red?0xff2534:0xffcf8a).multiplyScalar(red?4.3:.62)
+  rail.color.set(red?0xff3743:0xffac54).multiplyScalar(red?5.3:.53)
+  revealLamp.color.set(red?0xff1a2f:0xffdaa4).multiplyScalar(red?4.4:.35)
+  receiver.emissive.set(red?0xff0d2b:0x744629)
+  receiver.emissiveIntensity=red?1.05:.41
+  header.emissiveIntensity=red?1.52:0
+  hoodFinish.emissiveIntensity=red?.88:0
+  sidePanel.emissive.set(red?0xff0d28:0).multiplyScalar(.74)
   pilot.color.set(ready?0x46e3ae:0xff5a25).multiplyScalar(ready?2.2:2.8)
+  optics(s.z,lit.color,pilot.color)
   panel.paint(ready?(s.dock===0?'LAB':'EXIT'):s.phase.toUpperCase(),ready)
   signal.paint(ready?(s.dock===0?'OUTER':'LAB'):stalled?'STEP CLEAR':'IN TRANSIT',ready)
  }}

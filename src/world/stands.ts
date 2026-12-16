@@ -8,7 +8,7 @@ import {stands,lowTables} from './layout'
  * gives a partial end view through several layers of glass. The hardware
  * and finish are inferred. No labels or interactive controls are legible. */
 export function equipmentStands(b:Batch,m:Materials){
- const {deck,pitch,height,width:w,rail,footRadius,bevel}=plan.lab.equipment
+ const {deck,pitch,height,width:w,rail,footRadius,bevel,housingScale}=plan.lab.equipment
  const frame=metal(0x64594c,.385,.8,{roughnessMap:m.micro})
  const housing=metal(0x564c40,.56,.37,{bumpMap:m.micro,bumpScale:.0008})
  const shadow=m.black,foot=m.rubber
@@ -65,6 +65,12 @@ export function equipmentStands(b:Batch,m:Materials){
   for(let i=0;i<3;i++){
    const tz=z+(i-1)*pitch,k=id+'/CASE'+(i+1)
    b.box(k+'/TRAY',m.dark,x,deck-.008,tz,w,.016,pitch-.006)
+   // Keep the three trays full width. Their six fitted housings
+   // share a scale in plan about the centre of each tray.
+   const basis=b.basis
+   const placement=new T.Matrix4().makeScale(housingScale,1,housingScale)
+    .setPosition((1-housingScale)*x,0,(1-housingScale)*tz)
+   b.basis=basis?placement.premultiply(basis):placement
    b.box(k+'/STOOL',foot,x,deck+.009,tz,.436,.018,.273)
    b.box(k+'/FOOT',m.carbon,x,deck+.019,tz,.506,.008,.32)
    b.put(shell,housing,k,x,deck+.024,tz)
@@ -87,6 +93,7 @@ export function equipmentStands(b:Batch,m:Materials){
    b.cyl(k+'/TAIL',m.carbon,x+.214,deck-.105,tz,.014,.174)
    b.cyl(k+'/BUSH',m.dark,x+.214,deck-.033,tz,.023,.034)
    b.cyl(k+'/RING',m.bronze,x+.214,deck-.059,tz,.018,.007)
+   b.basis=basis
   }
  }
 }

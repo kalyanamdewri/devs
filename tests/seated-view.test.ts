@@ -24,7 +24,7 @@ function corners(seat:Seat){
    points.push(new Vector3(projector.x+u*width,projector.y+v*height,projector.z+.21+edgeReturn))
   }else{
    assert.ok(station)
-   points.push(new Vector3(station.x-Math.sign(station.yaw)*.0137,1.223+v*.445,station.z+u*.795))
+   points.push(new Vector3(station.x-Math.sign(station.yaw)*(plan.lab.desks.offset-.065+.0137),1.223+v*.445,station.z+u*.795))
   }
  }
  return points

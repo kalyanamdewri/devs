@@ -100,23 +100,43 @@ export function glazing(name:string){
    if(coating>0. && max(abs(w.x),abs(w.z))<10.5 && dot(norm,w)*dot(norm,v)>0.){
     float along=abs(hit.x)>abs(hit.z)?hit.z:hit.x;
     vec2 pitch=vec2(${(2*P.chamber.radius/P.chamber.sheetsX).toFixed(4)},${(2*P.chamber.radius/P.chamber.sheetsY).toFixed(4)});
-    vec3 detail=texture2D(leaf,vec2(along,hit.y-1.72)/pitch).rgb;
-    float y=hit.y-1.72;
+    vec3 detail=texture2D(leaf,vec2(along,hit.y-${P.cube.centreY.toFixed(5)})/pitch).rgb;
+    float y=hit.y-${P.cube.centreY.toFixed(5)};
     float bandLight=1./(1.+.091*y*y);
-    float gate=step(18.36,hit.z)*(1.-smoothstep(1.72,2.05,abs(hit.x)))*(1.-smoothstep(1.66,1.85,abs(y)));
+    // Keep a clear return in the real aperture. Moving the chamber
+    // must not coat the entrance reflection with the gold wall.
+    float gate=step(upper.z-.04,hit.z)
+      *(1.-smoothstep(${(P.entry.width*.5-.23).toFixed(4)},${(P.entry.width*.5+.10).toFixed(4)},abs(hit.x)))
+      *smoothstep(-.065,.10,hit.y)
+      *(1.-smoothstep(${(P.entry.height-.1).toFixed(4)},${(P.entry.height+.05).toFixed(4)},hit.y));
     float response=max(.009,(detail.g-.5)*5.48+.277)*(detail.b+.172);
     float k=coating*(1.-gate)*smoothstep(.35,.76,facing);
     float gloss=1.-smoothstep(.35,1.44,abs(w.x));
     float r=.003+bandLight*bandLight*(1.91*response+.007);
     vec3 layer=mix(image*.19,r*vec3(.83,.48,.124),.73);
+    // Reflected light across an occupied sightline. A smoked inner
+    // laminate picks up the darker tread of the berth near the sill.
+    float tread=step(.98,coating)*smoothstep(.55,.86,facing)*
+     (1.-smoothstep(.29,1.42,w.y))*smoothstep(.045,.59,abs(w.x));
+    layer*=1.-.92*tread;
+    layer*=1.+.46*step(.98,coating)*smoothstep(1.31,2.24,abs(w.x));
+    layer*=1.+1.75*(1.-step(.98,coating))*smoothstep(.48,.625,facing)*(1.-smoothstep(.715,.829,facing));
     layer*=.24+.76*smoothstep(.32,.82,facing);
     reflectance=mix(reflectance,layer,min(1.,2.*k));
-    op=mix(op,.828,k);
+    op=mix(op,.828+.151*tread,k);
     // A vertical specular return of the narrow threshold fixture.
-    float seamLight=exp(-abs(hit.x)*5.98)*(.58+.42*response);
+    float strip=exp(-abs(hit.x)*3.33);
+    float floorLobe=1.-smoothstep(.44,1.51,w.y);
+    float seamLight=strip*(.93+.91*response)+.042*exp(-abs(hit.x)*1.6);
+    seamLight+=.157*floorLobe*response*exp(-abs(w.x)*1.39);
     float directed=gate*gloss*smoothstep(.49,.94,facing);
-    reflectance+=directed*(vec3(1.,.616,.212)*seamLight*6.2+.13*layer);
-    op+=directed*(.122+.37*seamLight);
+    // Continue the reflected column over the floor portion of the
+    // panes. w.x is local to the whole dock, not to either moving leaf.
+    float lower=gloss*floorLobe*smoothstep(.77,.95,facing);
+    reflectance+=directed*(vec3(1.,.616,.212)*seamLight*3.1+.34*layer)
+      +lower*exp(-abs(w.x)*9.8)*(.63+response)*vec3(1.17,.723,.201);
+    op+=directed*(.079+.37*strip);
+    reflectance*=1.-.67*tread;
    }
    // The plane equation and the facing test reject even a parallel sheet
    // in the next seal. The offset return models the second laminate skin.
@@ -139,7 +159,90 @@ export function glazing(name:string){
     float density=.094+.029*coating+.051*veil+.67*pow(1.-facing,4.1)+.22*band;
     op=mix(op,max(op*.79,min(.79,density*amount)),live*fade);
    }
-   op*=1.-diffusion*(.824-.463*pow(1.-facing,2.));
+   // Corner-to-centre views through the front reveal have a very
+   // dark return in C07. Centre-to-corner views in C08 catch the
+   // adjacent foil instead. A directional bronze film is an estimate.
+   if(coating>.85 && abs(norm.y)<.1){
+    float skin=max(abs(w.x),abs(w.z));
+    float outward=step(0.,dot(norm,w)*dot(norm,v));
+    float tangent=dot(w.xz-norm.xz*dot(norm,w),v.xz);
+    float side=smoothstep(.48,2.4,tangent);
+    float obscured=(1.-smoothstep(.74,.97,facing))*outward;
+    float portal=step(upper.z-.4,w.z)*(1.-smoothstep(.36,.69,facing));
+    float inBay=smoothstep(-.47,.31,w.y)*(1.-smoothstep(3.23,3.98,w.y));
+    float veil2=skin<10.5?obscured*side:portal;
+    // The outward oblique return of a glazed office reveal catches
+    // light from the adjacent foil wall. Keep the view from inside clear.
+    if(skin<10.5&&coating<.98){
+     // At the corner an oblique ray can pass right through an
+     // opening in the adjacent elevation. The lit trapezoid in C08
+     // has its own pair of vanishing lines. Preserve the second jamb
+     // and its dark surround instead of coating the entire aperture.
+     float reach=abs(dot(w.xz,vec2(-norm.z,norm.x)));
+     float doubleWindow=1.-step(${(P.cube.third / 6).toFixed(6)},abs(reach-${P.cube.third.toFixed(6)}));
+     float unoccupied=outward*(1.-inBay);
+     reflectance*=1.-.83*unoccupied;
+     float bright=outward*inBay*smoothstep(.27,.51,facing)*(1.-smoothstep(.72,.90,facing))*(1.-side);
+     reflectance=mix(reflectance,reflectance*vec3(2.62,2.27,1.93)+vec3(.21,.109,.022),bright);
+     op=mix(op,.58,bright);
+     float reveal=doubleWindow*outward*inBay*(1.-side);
+     // Across the double glazing the two returns in C08 are not
+     // equally bright. Approximate the extra loss in the dark east bay
+     // at grazing incidence. Never replace the transmitted ray.
+     float east=smoothstep(.0,2.,w.x);
+     float rake=1.-smoothstep(.57,.89,facing);
+     float absorption=(.452+.09*east)*rake;
+     float tint=smoothstep(1.01,1.48,w.y);
+     reflectance*=1.-(.403+.491*east+tint*(.339-.268*east))*reveal;
+     op=mix(op,.322+absorption+.27*pow(1.-facing,4.),reveal);
+    }
+    reflectance=mix(reflectance,vec3(.0028,.0034,.0027)+.027*reflectance,veil2);
+    op=mix(op,.997,veil2);
+    if(skin<10.5&&coating>=.98){
+     // A dim floor return with a narrow, unattenuated centre line.
+     // Keep the lower transmission light when walking through a gate.
+     float sole=outward*smoothstep(.70,.955,facing)*
+       (1.-smoothstep(.47,1.19,w.y))*smoothstep(.092,.42,abs(w.x))*
+       (1.-smoothstep(.71,1.08,abs(w.x)));
+     reflectance*=1.-.76*sole;
+     op=mix(op,.951,sole*.91);
+    }
+    // Multi-pane transmission along the outer tunnel. DOCK15 and
+    // VIS03 preserve the finer details behind the glass. Trim the
+    // overlapping specular returns at normal incidence, retaining
+    // grazing reflections and the edge of each real sliding leaf.
+    float seal=step(upper.z-.4,w.z)*smoothstep(.62,.95,facing);
+    op*=1.-.752*seal*(1.-band);
+   }
+
+   // Light arrives at both surfaces of a laminated case. A weak
+   // return from the adjoining glass gives the case its own edge
+   // colour. The room probe omits the live image and the machine.
+   if(veil>.03&&coating<.1&&diffusion<.1){
+    float shield=step(.089,veil);
+    float facingEdge=pow(1.-facing,1.62);
+    float layering=1.-.932*smoothstep(.81,.992,facing);
+    reflectance=mix(reflectance,image*vec3(1.15,1.07,.92),.27*valid*layering);
+    reflectance+=vec3(.005,.008,.006)+min(vec3(1.35),.16*image)*valid*layering;
+    op=min(.82,op+(.028+.043*shield+.047*facingEdge)*layering);
+    // The laminated side returns darken at an oblique angle. Preserve
+    // views straight through them and the clearer well panes.
+    if(veil<.06){
+     float deeper=1.-smoothstep(.45,.80,facing);
+     reflectance*=1.-.72*deeper;
+     op=mix(op,.495,deeper);
+    }
+   }
+   // Pebbled monitor covers show the broad return of the luminous
+   // external windows. Retain the emissive pixels at reading angles.
+   float skim=1.-smoothstep(.38,.93,facing);
+   if(diffusion>.5){
+    float rake=skim*skim;
+    float aperture=1.-smoothstep(1.2,4.6,abs(hit.z));
+    float room=.65+.35*aperture;
+    op=min(.28,.028+.186*skim+.18*band);
+    reflectance=image*vec3(.68,.60,.56)+vec3(.84,.506,.118)*room*(.49+.51*rake);
+   }
    // The clear pane laid across the cabin has a much lighter coating.
    // At a shallow angle a strong return used to read as an opaque lintel.
    if(abs(norm.y)>.95&&w.z>9.8)op*=.145;

@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {plan} from './plan'
 
 const { sin,cos,PI,abs,min,max }=Math
 const arc=PI/2
@@ -47,7 +48,7 @@ const covers={
  seat:{w:.878,h:.180,d:.707,r:.051,press:.013,resolution:13},
  back:{w:1.091,h:.164,d:.662,r:.053,press:.022,resolution:16},
  arm:{w:.132,h:.375,d:.708,r:.045,press:.003,resolution:7},
- bench:{w:.837,h:.117,d:3.815,r:.033,press:.003,resolution:26},
+ bench:{w:.837,h:plan.lab.bench.cushion,d:3.815,r:.033,press:.003,resolution:26},
  task:{w:.507,h:.101,d:.473,r:.042,press:.004,resolution:6},
 } as const
 
@@ -240,7 +241,7 @@ export function caster(){
  return new T.LatheGeometry(profile,10,PI/10)
 }
 
-export function flex(points:[number,number,number][],radius=.004){
+export function flex(points:[number,number,number][],radius=.004,samples=2){
  const curve=new T.CatmullRomCurve3(points.map(p=>new T.Vector3(...p)))
- return new T.TubeGeometry(curve,points.length*2,radius,5,false)
+ return new T.TubeGeometry(curve,points.length*samples,radius,5,false)
 }

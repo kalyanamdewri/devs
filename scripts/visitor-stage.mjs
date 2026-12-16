@@ -1,5 +1,6 @@
 /** Exercises the full production stage, controller, contacts and camera with
  * deterministic keyboard input. Run alongside the Vite server on port 5178. */
+import {devOrigin} from './ports.mjs'
 import { chromium } from '@playwright/test'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { launchOptions } from './renderer.mjs'
@@ -7,7 +8,7 @@ import { launchOptions } from './renderer.mjs'
 const destination = 'output/playwright/scratch'
 await mkdir(destination, { recursive: true })
 const browser = await chromium.launch(launchOptions)
-const base = 'http://127.0.0.1:5178'
+const base = devOrigin
 const viewport = { width: 1320, height: 825 }
 try {
   const page = await browser.newPage({ viewport, deviceScaleFactor: 1 })
@@ -45,8 +46,8 @@ try {
     const { signature, occlusion } = body.geometry.userData
     if (!occlusion) throw new Error('Missing studio ambient field')
     const gl = r.getContext()
-    const ext = gl.getExtension('WEBGL_debug_renderer_info')
-    const device = gl.getParameter(ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER)
+    const {rendererClass} = await import('/src/visual/backend.ts')
+    const device = rendererClass(gl)
     window.advance = ({ ticks, key = {}, view }) => {
       for (let i = 0; i < ticks; ++i) {
         j.step({ ...still, ...key })

@@ -1,0 +1,1678 @@
+{
+  "build": "744b3be192dc5dd5f4e7cb248386989af2057d12fafef69c7fe807304a7c1e92",
+  "method": "Identical half-open rectangles, native reference canvas. Lanczos resampling of the complete browser frame. Channel medians and 10th, 50th, 90th percentiles of Rec.709 weighted display RGB, 0 to 255. These are crop statistics. Exposure, framing, occupants, reflections and geometry all affect the result. No radiometric calibration or overall accuracy score.",
+  "views": {
+    "span": {
+      "ref": "C02",
+      "size": [
+        2500,
+        1250
+      ],
+      "sourceHash": "12a9e7dc6bae766e1eafd0a01660e564c081f3606238bdeb246c8a6334a4f1e6",
+      "frameHash": "ef73246c1b6420786b0e6bfee5b178215e3f9c05c512b10d44b2e567688d659a",
+      "regions": [
+        {
+          "region": "Outer upper panel",
+          "box": [
+            294,
+            494,
+            418,
+            554
+          ],
+          "reference": {
+            "rgbMedian": [
+              164.0,
+              127.0,
+              47.0
+            ],
+            "luma": [
+              105.4,
+              128.8,
+              152.0
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              170.0,
+              130.0,
+              61.0
+            ],
+            "luma": [
+              93.0,
+              133.5,
+              140.4
+            ]
+          }
+        },
+        {
+          "region": "Outer below hub",
+          "box": [
+            491,
+            663,
+            618,
+            735
+          ],
+          "reference": {
+            "rgbMedian": [
+              114.0,
+              83.0,
+              27.0
+            ],
+            "luma": [
+              70.2,
+              86.0,
+              97.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              122.0,
+              88.0,
+              35.0
+            ],
+            "luma": [
+              67.1,
+              91.3,
+              120.1
+            ]
+          }
+        },
+        {
+          "region": "Outer top return",
+          "box": [
+            521,
+            502,
+            647,
+            548
+          ],
+          "reference": {
+            "rgbMedian": [
+              196.0,
+              167.0,
+              110.0
+            ],
+            "luma": [
+              125.3,
+              168.7,
+              250.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              204.0,
+              175.0,
+              120.0
+            ],
+            "luma": [
+              113.1,
+              176.9,
+              196.9
+            ]
+          }
+        },
+        {
+          "region": "Inner lower panel",
+          "box": [
+            793,
+            657,
+            883,
+            707
+          ],
+          "reference": {
+            "rgbMedian": [
+              60.0,
+              43.0,
+              14.0
+            ],
+            "luma": [
+              37.5,
+              44.6,
+              81.4
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              66.0,
+              50.0,
+              25.5
+            ],
+            "luma": [
+              23.2,
+              52.0,
+              135.1
+            ]
+          }
+        },
+        {
+          "region": "Inner pier",
+          "box": [
+            931,
+            555,
+            982,
+            687
+          ],
+          "reference": {
+            "rgbMedian": [
+              135.0,
+              106.0,
+              48.0
+            ],
+            "luma": [
+              66.3,
+              107.8,
+              250.5
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              150.0,
+              127.0,
+              87.0
+            ],
+            "luma": [
+              41.0,
+              129.2,
+              224.5
+            ]
+          }
+        },
+        {
+          "region": "Inner rail",
+          "box": [
+            801,
+            731,
+            915,
+            751
+          ],
+          "reference": {
+            "rgbMedian": [
+              63.0,
+              46.0,
+              14.0
+            ],
+            "luma": [
+              38.0,
+              47.1,
+              77.7
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              66.0,
+              50.0,
+              28.0
+            ],
+            "luma": [
+              44.8,
+              51.6,
+              55.9
+            ]
+          }
+        }
+      ]
+    },
+    "registration": {
+      "ref": "C08",
+      "size": [
+        2500,
+        1250
+      ],
+      "sourceHash": "20621b86ce578fdc1d66b75119b0042e791118542cd5a9c3376e7bf6e3a39d53",
+      "frameHash": "4edb6fab892071596b7d6980b95c2b0222b0c9de37a59a7be09c8699a21ee1e9",
+      "regions": [
+        {
+          "region": "East sill",
+          "box": [
+            2187,
+            714,
+            2312,
+            742
+          ],
+          "reference": {
+            "rgbMedian": [
+              110.0,
+              78.0,
+              34.0
+            ],
+            "luma": [
+              45.8,
+              81.3,
+              139.6
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              109.0,
+              80.0,
+              31.0
+            ],
+            "luma": [
+              36.4,
+              83.0,
+              179.6
+            ]
+          }
+        },
+        {
+          "region": "West sill",
+          "box": [
+            188,
+            714,
+            313,
+            742
+          ],
+          "reference": {
+            "rgbMedian": [
+              204.0,
+              169.0,
+              74.0
+            ],
+            "luma": [
+              63.9,
+              169.7,
+              227.9
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              190.0,
+              155.0,
+              85.0
+            ],
+            "luma": [
+              76.0,
+              157.5,
+              217.2
+            ]
+          }
+        },
+        {
+          "region": "East glazing",
+          "box": [
+            2187,
+            540,
+            2312,
+            640
+          ],
+          "reference": {
+            "rgbMedian": [
+              152.0,
+              107.0,
+              48.0
+            ],
+            "luma": [
+              74.8,
+              112.2,
+              165.1
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              130.0,
+              108.0,
+              51.0
+            ],
+            "luma": [
+              49.9,
+              108.3,
+              198.3
+            ]
+          }
+        },
+        {
+          "region": "West glazing",
+          "box": [
+            188,
+            540,
+            313,
+            640
+          ],
+          "reference": {
+            "rgbMedian": [
+              209.0,
+              171.0,
+              74.0
+            ],
+            "luma": [
+              83.6,
+              172.2,
+              225.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              203.0,
+              173.0,
+              101.0
+            ],
+            "luma": [
+              97.4,
+              173.9,
+              224.9
+            ]
+          }
+        }
+      ]
+    },
+    "gallery": {
+      "ref": "ART14",
+      "size": [
+        1600,
+        1067
+      ],
+      "sourceHash": "5e3ebc1848f8b3da5f1521fd3ee914fc68be7a828fce865c7ee1cf22ffa02c37",
+      "frameHash": "1a411bac759726c3c6a9da314e0f8061f177eae665f7b6ce19035c09077ed031",
+      "regions": [
+        {
+          "region": "Low east return",
+          "box": [
+            1430,
+            573,
+            1589,
+            637
+          ],
+          "reference": {
+            "rgbMedian": [
+              31.0,
+              13.0,
+              4.0
+            ],
+            "luma": [
+              9.2,
+              16.1,
+              30.4
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              70.0,
+              47.0,
+              25.0
+            ],
+            "luma": [
+              29.8,
+              50.0,
+              138.8
+            ]
+          }
+        },
+        {
+          "region": "Upper return",
+          "box": [
+            1150,
+            227,
+            1490,
+            463
+          ],
+          "reference": {
+            "rgbMedian": [
+              86.0,
+              61.0,
+              24.0
+            ],
+            "luma": [
+              12.3,
+              63.7,
+              158.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              56.0,
+              39.0,
+              19.0
+            ],
+            "luma": [
+              10.1,
+              40.7,
+              168.1
+            ]
+          }
+        },
+        {
+          "region": "West upright",
+          "box": [
+            165,
+            180,
+            250,
+            321
+          ],
+          "reference": {
+            "rgbMedian": [
+              22.0,
+              15.0,
+              5.0
+            ],
+            "luma": [
+              5.9,
+              15.4,
+              40.5
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              38.0,
+              24.0,
+              12.0
+            ],
+            "luma": [
+              10.5,
+              26.5,
+              42.6
+            ]
+          }
+        }
+      ]
+    },
+    "capsule": {
+      "ref": "C09",
+      "size": [
+        2048,
+        1024
+      ],
+      "sourceHash": "20337e778159df80cd7d20358b31cb98f9f611db1a956fa2c7d48032ad44abd3",
+      "frameHash": "41f6c6aae34203ab5f00d1397841ba2128e0d7762debbb9a6b83b0be65a90b08",
+      "regions": [
+        {
+          "region": "Middle of left wall",
+          "box": [
+            5,
+            270,
+            194,
+            762
+          ],
+          "reference": {
+            "rgbMedian": [
+              199.0,
+              161.0,
+              74.0
+            ],
+            "luma": [
+              135.6,
+              162.6,
+              206.6
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              205.0,
+              171.0,
+              86.0
+            ],
+            "luma": [
+              137.1,
+              172.5,
+              197.0
+            ]
+          }
+        },
+        {
+          "region": "Upper left",
+          "box": [
+            30,
+            13,
+            190,
+            181
+          ],
+          "reference": {
+            "rgbMedian": [
+              177.0,
+              130.0,
+              48.0
+            ],
+            "luma": [
+              60.2,
+              134.5,
+              201.4
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              174.0,
+              138.0,
+              60.0
+            ],
+            "luma": [
+              84.4,
+              140.4,
+              187.3
+            ]
+          }
+        },
+        {
+          "region": "Lower left",
+          "box": [
+            16,
+            870,
+            180,
+            1015
+          ],
+          "reference": {
+            "rgbMedian": [
+              184.0,
+              141.0,
+              56.0
+            ],
+            "luma": [
+              106.8,
+              143.9,
+              180.5
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              169.0,
+              132.0,
+              54.0
+            ],
+            "luma": [
+              83.9,
+              134.0,
+              168.1
+            ]
+          }
+        },
+        {
+          "region": "Near upright",
+          "box": [
+            305,
+            230,
+            436,
+            660
+          ],
+          "reference": {
+            "rgbMedian": [
+              73.0,
+              32.0,
+              14.0
+            ],
+            "luma": [
+              23.7,
+              39.5,
+              65.5
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              52.0,
+              27.0,
+              13.0
+            ],
+            "luma": [
+              18.5,
+              30.9,
+              129.6
+            ]
+          }
+        },
+        {
+          "region": "Gold beside upright",
+          "box": [
+            559,
+            161,
+            624,
+            418
+          ],
+          "reference": {
+            "rgbMedian": [
+              175.0,
+              145.0,
+              67.0
+            ],
+            "luma": [
+              108.0,
+              145.5,
+              208.0
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              187.0,
+              144.0,
+              63.0
+            ],
+            "luma": [
+              20.5,
+              147.6,
+              182.4
+            ]
+          }
+        },
+        {
+          "region": "Louvres",
+          "box": [
+            854,
+            141,
+            1193,
+            213
+          ],
+          "reference": {
+            "rgbMedian": [
+              135.0,
+              93.0,
+              54.0
+            ],
+            "luma": [
+              65.2,
+              99.5,
+              119.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              132.0,
+              97.0,
+              54.0
+            ],
+            "luma": [
+              62.0,
+              101.2,
+              161.1
+            ]
+          }
+        },
+        {
+          "region": "Distant opening",
+          "box": [
+            1058,
+            317,
+            1189,
+            700
+          ],
+          "reference": {
+            "rgbMedian": [
+              97.0,
+              54.0,
+              19.0
+            ],
+            "luma": [
+              31.7,
+              60.8,
+              88.7
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              84.0,
+              53.0,
+              27.0
+            ],
+            "luma": [
+              24.0,
+              57.7,
+              88.7
+            ]
+          }
+        },
+        {
+          "region": "Car floor",
+          "box": [
+            1090,
+            892,
+            1212,
+            1019
+          ],
+          "reference": {
+            "rgbMedian": [
+              92.0,
+              54.0,
+              21.0
+            ],
+            "luma": [
+              51.8,
+              59.6,
+              80.5
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              90.0,
+              49.0,
+              21.0
+            ],
+            "luma": [
+              52.3,
+              55.7,
+              60.6
+            ]
+          }
+        }
+      ]
+    },
+    "threshold": {
+      "ref": "DOCK15",
+      "size": [
+        2000,
+        1334
+      ],
+      "sourceHash": "3a2634ba8e7300966a216472a1e7a3442e5841db6a7bb6e917d25eed86455549",
+      "frameHash": "c6829266828da20505ca2003d0c8976af7dda06504ecfd2ed5b80a19f7547890",
+      "regions": [
+        {
+          "region": "Foreground deck",
+          "box": [
+            605,
+            1100,
+            1340,
+            1280
+          ],
+          "reference": {
+            "rgbMedian": [
+              138.0,
+              53.0,
+              43.0
+            ],
+            "luma": [
+              59.5,
+              69.8,
+              77.7
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              169.0,
+              49.0,
+              33.0
+            ],
+            "luma": [
+              65.6,
+              73.4,
+              80.0
+            ]
+          }
+        },
+        {
+          "region": "Near jamb",
+          "box": [
+            401,
+            363,
+            481,
+            772
+          ],
+          "reference": {
+            "rgbMedian": [
+              108.0,
+              40.0,
+              33.0
+            ],
+            "luma": [
+              44.1,
+              54.5,
+              67.1
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              83.0,
+              41.0,
+              21.0
+            ],
+            "luma": [
+              23.2,
+              50.1,
+              138.8
+            ]
+          }
+        },
+        {
+          "region": "Wall below control",
+          "box": [
+            232,
+            375,
+            346,
+            721
+          ],
+          "reference": {
+            "rgbMedian": [
+              134.0,
+              62.0,
+              45.0
+            ],
+            "luma": [
+              52.8,
+              77.1,
+              94.9
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              202.0,
+              87.0,
+              49.0
+            ],
+            "luma": [
+              28.5,
+              107.9,
+              205.6
+            ]
+          }
+        },
+        {
+          "region": "Central lamp panel",
+          "box": [
+            897,
+            111,
+            975,
+            215
+          ],
+          "reference": {
+            "rgbMedian": [
+              244.0,
+              85.0,
+              86.0
+            ],
+            "luma": [
+              105.7,
+              118.9,
+              129.8
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              253.0,
+              80.0,
+              78.0
+            ],
+            "luma": [
+              40.6,
+              116.5,
+              122.8
+            ]
+          }
+        },
+        {
+          "region": "Outer cheek",
+          "box": [
+            640,
+            340,
+            696,
+            684
+          ],
+          "reference": {
+            "rgbMedian": [
+              247.0,
+              97.0,
+              92.0
+            ],
+            "luma": [
+              115.0,
+              128.2,
+              147.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              181.0,
+              71.0,
+              69.0
+            ],
+            "luma": [
+              63.0,
+              106.3,
+              135.8
+            ]
+          }
+        },
+        {
+          "region": "Roof",
+          "box": [
+            843,
+            33,
+            963,
+            69
+          ],
+          "reference": {
+            "rgbMedian": [
+              108.0,
+              29.0,
+              32.0
+            ],
+            "luma": [
+              42.7,
+              45.8,
+              57.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              28.0,
+              10.0,
+              6.0
+            ],
+            "luma": [
+              8.7,
+              14.7,
+              45.3
+            ]
+          }
+        }
+      ]
+    },
+    "meadow": {
+      "ref": "GR02H",
+      "size": [
+        2500,
+        1250
+      ],
+      "sourceHash": "0a3208b6797d2c8f1c0b60a488d11d77763e8ad6a04dec5ae1d4ee5824ffc30a",
+      "frameHash": "709bbdbdad2677834c7e8d8da68de8b93e59fd04ecb8c8339b781bb82b448b27",
+      "regions": [
+        {
+          "region": "West face",
+          "box": [
+            909,
+            443,
+            978,
+            692
+          ],
+          "reference": {
+            "rgbMedian": [
+              86.0,
+              84.0,
+              59.0
+            ],
+            "luma": [
+              50.6,
+              83.0,
+              101.7
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              82.0,
+              79.0,
+              64.0
+            ],
+            "luma": [
+              63.1,
+              78.8,
+              91.1
+            ]
+          }
+        },
+        {
+          "region": "Centre above portal",
+          "box": [
+            1122,
+            485,
+            1369,
+            606
+          ],
+          "reference": {
+            "rgbMedian": [
+              89.0,
+              90.0,
+              65.0
+            ],
+            "luma": [
+              79.9,
+              87.7,
+              97.8
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              88.0,
+              85.0,
+              68.0
+            ],
+            "luma": [
+              75.5,
+              84.4,
+              93.3
+            ]
+          }
+        },
+        {
+          "region": "Inner shade",
+          "box": [
+            1194,
+            676,
+            1221,
+            726
+          ],
+          "reference": {
+            "rgbMedian": [
+              63.0,
+              56.0,
+              30.0
+            ],
+            "luma": [
+              41.3,
+              55.8,
+              63.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              55.0,
+              55.0,
+              45.0
+            ],
+            "luma": [
+              51.1,
+              54.5,
+              57.6
+            ]
+          }
+        },
+        {
+          "region": "Roof",
+          "box": [
+            1026,
+            344,
+            1306,
+            369
+          ],
+          "reference": {
+            "rgbMedian": [
+              192.0,
+              186.5,
+              163.0
+            ],
+            "luma": [
+              120.8,
+              185.8,
+              239.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              187.0,
+              175.0,
+              142.0
+            ],
+            "luma": [
+              157.0,
+              175.0,
+              230.3
+            ]
+          }
+        },
+        {
+          "region": "Unlit front field",
+          "box": [
+            1380,
+            910,
+            1594,
+            1055
+          ],
+          "reference": {
+            "rgbMedian": [
+              45.0,
+              49.0,
+              41.0
+            ],
+            "luma": [
+              40.0,
+              47.6,
+              55.6
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              44.0,
+              45.0,
+              36.0
+            ],
+            "luma": [
+              39.4,
+              44.3,
+              49.8
+            ]
+          }
+        },
+        {
+          "region": "West field",
+          "box": [
+            546,
+            939,
+            888,
+            1117
+          ],
+          "reference": {
+            "rgbMedian": [
+              155.0,
+              149.0,
+              112.0
+            ],
+            "luma": [
+              122.4,
+              147.7,
+              167.5
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              168.0,
+              157.0,
+              112.0
+            ],
+            "luma": [
+              123.0,
+              156.0,
+              182.6
+            ]
+          }
+        },
+        {
+          "region": "Beyond the roof",
+          "box": [
+            1077,
+            148,
+            1380,
+            209
+          ],
+          "reference": {
+            "rgbMedian": [
+              59.0,
+              68.0,
+              59.0
+            ],
+            "luma": [
+              54.5,
+              65.4,
+              122.6
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              85.0,
+              87.0,
+              70.0
+            ],
+            "luma": [
+              71.6,
+              85.1,
+              139.2
+            ]
+          }
+        }
+      ]
+    },
+    "posts": {
+      "ref": "GR06",
+      "size": [
+        3000,
+        2000
+      ],
+      "sourceHash": "e15360a3dc4996831eed798af46ea6a84901e03f7dbbe08cb5c387bd4316c9a8",
+      "frameHash": "35e7fb8158f71587b12d983a1768ff057557ff406d84c02e80d9d0189c37fbce",
+      "regions": [
+        {
+          "region": "Near left face",
+          "box": [
+            271,
+            97,
+            413,
+            1132
+          ],
+          "reference": {
+            "rgbMedian": [
+              113.0,
+              85.0,
+              37.0
+            ],
+            "luma": [
+              46.6,
+              87.1,
+              196.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              107.0,
+              82.0,
+              33.0
+            ],
+            "luma": [
+              71.2,
+              83.8,
+              111.2
+            ]
+          }
+        },
+        {
+          "region": "Left base",
+          "box": [
+            263,
+            1324,
+            417,
+            1744
+          ],
+          "reference": {
+            "rgbMedian": [
+              233.0,
+              180.0,
+              107.0
+            ],
+            "luma": [
+              157.6,
+              186.0,
+              209.8
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              224.0,
+              196.0,
+              134.0
+            ],
+            "luma": [
+              122.0,
+              197.3,
+              228.7
+            ]
+          }
+        },
+        {
+          "region": "Sliver beyond",
+          "box": [
+            535,
+            110,
+            598,
+            877
+          ],
+          "reference": {
+            "rgbMedian": [
+              152.0,
+              137.0,
+              30.0
+            ],
+            "luma": [
+              58.0,
+              133.9,
+              196.9
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              182.0,
+              145.0,
+              73.0
+            ],
+            "luma": [
+              82.1,
+              147.6,
+              235.4
+            ]
+          }
+        },
+        {
+          "region": "Right upper face",
+          "box": [
+            2146,
+            108,
+            2333,
+            535
+          ],
+          "reference": {
+            "rgbMedian": [
+              170.0,
+              153.0,
+              85.0
+            ],
+            "luma": [
+              57.6,
+              151.4,
+              187.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              198.0,
+              155.0,
+              74.0
+            ],
+            "luma": [
+              80.8,
+              158.6,
+              220.8
+            ]
+          }
+        },
+        {
+          "region": "Right lower face",
+          "box": [
+            2101,
+            919,
+            2316,
+            1547
+          ],
+          "reference": {
+            "rgbMedian": [
+              249.0,
+              216.0,
+              164.0
+            ],
+            "luma": [
+              115.5,
+              219.1,
+              225.1
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              248.0,
+              229.0,
+              172.0
+            ],
+            "luma": [
+              142.5,
+              229.3,
+              241.3
+            ]
+          }
+        },
+        {
+          "region": "Near grass",
+          "box": [
+            724,
+            1676,
+            1103,
+            1939
+          ],
+          "reference": {
+            "rgbMedian": [
+              241.0,
+              212.0,
+              186.0
+            ],
+            "luma": [
+              195.6,
+              216.5,
+              235.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              215.0,
+              193.0,
+              143.0
+            ],
+            "luma": [
+              164.5,
+              194.1,
+              220.3
+            ]
+          }
+        },
+        {
+          "region": "Green beyond",
+          "box": [
+            806,
+            42,
+            1393,
+            328
+          ],
+          "reference": {
+            "rgbMedian": [
+              42.0,
+              44.0,
+              42.0
+            ],
+            "luma": [
+              36.9,
+              43.6,
+              54.1
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              109.0,
+              80.0,
+              49.0
+            ],
+            "luma": [
+              30.2,
+              84.6,
+              151.5
+            ]
+          }
+        }
+      ]
+    },
+    "workstations": {
+      "ref": "DESK22",
+      "size": [
+        2500,
+        1668
+      ],
+      "sourceHash": "ec15616cba715745bfebb278b0d3eb0749b5ca42719d3f8023463efe4e7856a4",
+      "frameHash": "37891f2a476600636b86a13e03326e30cb289ae0108115f1d933eb1623347c49",
+      "regions": [
+        {
+          "region": "Table corner",
+          "box": [
+            1880,
+            1083,
+            2006,
+            1262
+          ],
+          "reference": {
+            "rgbMedian": [
+              87.0,
+              55.0,
+              16.0
+            ],
+            "luma": [
+              33.8,
+              59.1,
+              137.0
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              83.0,
+              59.0,
+              35.0
+            ],
+            "luma": [
+              29.7,
+              62.1,
+              128.7
+            ]
+          }
+        },
+        {
+          "region": "Front monitor",
+          "box": [
+            1602,
+            735,
+            1766,
+            893
+          ],
+          "reference": {
+            "rgbMedian": [
+              95.0,
+              68.0,
+              15.0
+            ],
+            "luma": [
+              53.9,
+              69.7,
+              86.2
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              64.0,
+              51.0,
+              25.0
+            ],
+            "luma": [
+              45.8,
+              51.7,
+              82.0
+            ]
+          }
+        },
+        {
+          "region": "Chair back",
+          "box": [
+            1329,
+            963,
+            1471,
+            1150
+          ],
+          "reference": {
+            "rgbMedian": [
+              26.0,
+              17.0,
+              5.0
+            ],
+            "luma": [
+              4.1,
+              17.6,
+              41.6
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              18.0,
+              15.0,
+              7.0
+            ],
+            "luma": [
+              8.9,
+              15.0,
+              30.6
+            ]
+          }
+        },
+        {
+          "region": "Floor in aisle",
+          "box": [
+            310,
+            983,
+            657,
+            1316
+          ],
+          "reference": {
+            "rgbMedian": [
+              190.0,
+              151.0,
+              91.0
+            ],
+            "luma": [
+              88.8,
+              154.7,
+              228.9
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              181.0,
+              145.0,
+              84.0
+            ],
+            "luma": [
+              100.9,
+              148.2,
+              228.5
+            ]
+          }
+        },
+        {
+          "region": "Aisle ceiling",
+          "box": [
+            360,
+            192,
+            715,
+            383
+          ],
+          "reference": {
+            "rgbMedian": [
+              56.0,
+              36.0,
+              10.0
+            ],
+            "luma": [
+              4.8,
+              38.7,
+              137.9
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              61.0,
+              43.0,
+              21.0
+            ],
+            "luma": [
+              1.9,
+              45.0,
+              152.8
+            ]
+          }
+        },
+        {
+          "region": "Far opening",
+          "box": [
+            449,
+            631,
+            621,
+            759
+          ],
+          "reference": {
+            "rgbMedian": [
+              249.0,
+              233.0,
+              197.0
+            ],
+            "luma": [
+              168.0,
+              234.4,
+              252.6
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              237.0,
+              224.0,
+              170.0
+            ],
+            "luma": [
+              190.1,
+              222.8,
+              239.7
+            ]
+          }
+        },
+        {
+          "region": "Far spandrel",
+          "box": [
+            266,
+            573,
+            413,
+            659
+          ],
+          "reference": {
+            "rgbMedian": [
+              15.0,
+              2.0,
+              2.0
+            ],
+            "luma": [
+              2.5,
+              4.8,
+              9.3
+            ]
+          },
+          "render": {
+            "rgbMedian": [
+              31.0,
+              19.0,
+              6.0
+            ],
+            "luma": [
+              15.5,
+              20.6,
+              28.5
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

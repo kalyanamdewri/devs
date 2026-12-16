@@ -112,23 +112,37 @@ export class Walker{
   // sweep the full shape to confirm a blocked horizontal request. Leave
   // edges, stairs, sloping ground and moving-floor contacts to the KCC.
   const n=this.kcc.numComputedCollisions()
-  if(this.grounded&&n&&Math.abs(v.y)<inset*2){
-   const hit=this.kcc.computedCollision(0)
-   const id=hit?.collider?.handle
+  if(this.grounded&&Math.abs(v.y)<inset*2){
+   // The controller can snap to ground without returning a contact. On
+   // long boxes this used to eat the entire vertical margin for one tick.
+   // Confirm the actual support, including its identity, before levelling.
+   const hit=n?this.kcc.computedCollision(0):null
+   const probe=()=>this.world.castRay(new R.Ray(a,{x:0,y:-1,z:0}),
+     half+inset*2,true,undefined,undefined,this.body)?.collider.handle
+   const id=hit?.collider?.handle??(!n&&v.y<-.001?probe():undefined)
    const slab=id===undefined?null:this.slabs.get(id)
-   if(slab&&hit!.normal1.y>.94&&
+   if(slab&&
       Math.abs(a.x-slab.x)+Math.abs(dx)+radius<slab.w/2&&
       Math.abs(a.z-slab.z)+Math.abs(dz)+radius<slab.d/2){
     const level=slab.y+slab.h*.5+half+inset
     let clear=Math.abs(a.y-level)<inset*1.1
+    let upward=!!hit&&hit.normal1.y>.94
     for(let i=1;i<n&&clear;i++){
      const q=this.kcc.computedCollision(i)
-     clear=q?.collider?.handle===id&&q!.normal1.y>.94
+     clear=q?.collider?.handle===id
+     upward||=!!q&&q.normal1.y>.94
     }
-    if(clear){
+    // At an interior point of an axis-aligned slab, multiple contacts
+    // can disagree about the normal. Require either a supporting normal
+    // or a downward ray to this same slab. No other contact is allowed.
+    if(clear&&(n===0||upward||probe()===id)){
      v.y=level-a.y
      if(Math.abs(v.x-dx)+Math.abs(v.z-dz)>.00015){
-      const stop=this.world.castShape(a,this.identity,{x:dx,y:0,z:dz},this.levelProbe,.002,1,true,undefined,undefined,this.body)
+      // The level plane is parallel to the sweep and both ends are
+      // strictly within it. Exclude only that verified support and the
+      // body itself. Trees, walls, steps and every other floor still block.
+      const stop=this.world.castShape({x:a.x,y:level,z:a.z},this.identity,{x:dx,y:0,z:dz},
+        this.levelProbe,.002,1,true,undefined,undefined,this.body,undefined,c=>c.handle!==id)
       if(!stop){v.x=dx;v.z=dz}
      }
     }
@@ -151,8 +165,19 @@ export class Walker{
  beforeFurnishing(p:XYZ){return this.testFloor(p,c=>!this.addedFurniture.has(c.handle))}
  private testFloor(p:XYZ,filter?:(c:R.Collider)=>boolean){
   if(!p||![p.x,p.y,p.z].every(Number.isFinite)||Math.abs(p.x)>10||p.y<-.05||p.y>.25||p.z< -10||p.z>plan.bunker.face+plan.path.end)return false
-  const down=this.world.castRay(new R.Ray({x:p.x,y:p.y+.17,z:p.z},{x:0,y:-1,z:0}),.30,true,undefined,undefined,this.body,undefined,filter)
-  if(!down||!this.floorIds.has(down.collider.handle))return false
+  const drop=(z:number)=>this.world.castRay(new R.Ray({x:p.x,y:p.y+.17,z},{x:0,y:-1,z:0}),.30,true,undefined,undefined,this.body,undefined,filter)
+  const down=drop(p.z)
+  if(down){
+   if(!this.floorIds.has(down.collider.handle))return false
+  }else{
+   // A ray exactly on a dock seam can miss both single-precision faces.
+   // Require supporting slabs on BOTH sides. A missing car still fails.
+   if(!docking.some(d=>Math.abs(p.z-d)<.00001))return false
+   for(const dz of [-.0005,.0005]){
+    const side=drop(p.z+dz)
+    if(!side||!this.floorIds.has(side.collider.handle))return false
+   }
+  }
   let ok=true
   this.world.intersectionsWithShape({x:p.x,y:p.y+half+.018,z:p.z},{x:0,y:0,z:0,w:1},
    new R.Capsule(half-radius-.03,radius-.03),c=>{if(!this.floorIds.has(c.handle))ok=false;return ok},undefined,undefined,this.body,undefined,filter)

@@ -120,7 +120,7 @@ export function budget(site){
   const path='reports/performance/'+quality
   const r=signedReport(path+'.json',signature)
   checks.push(...walkChecks(r,quality,readFileSync(path+'.csv','utf8')))
-  perf.push({quality,date:r.date,viewport:r.viewport,buffer:r.buffer,estimatedMiB:r.estimate.estimatedMiB,
+  perf.push({quality,viewport:r.viewport,buffer:r.buffer,estimatedMiB:r.estimate.estimatedMiB,
    hardware:r.hardware,meanFps:r.overall.meanFps,source:path+'.json'})
   walk[quality]=startup(r.estimate.startup,quality)
  }

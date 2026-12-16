@@ -12,7 +12,7 @@ export interface Settings{
  reticle:boolean
  night:boolean
 }
-export const keys={settings:'amaya:preferences:1',save:'amaya:checkpoint:1',manual:'amaya:manual:1'}
+export const keys={settings:'amaya:preferences:1',save:'amaya:checkpoint:2',manual:'amaya:manual:2'}
 export function options(raw:unknown,reduced=false):Settings{
  const data:Record<string,unknown>=typeof raw==='object'&&raw!==null?raw as Record<string,unknown>:{}
  const bool=(k:string,def=false)=>typeof data[k]==='boolean'?data[k]:def
@@ -23,7 +23,11 @@ export function options(raw:unknown,reduced=false):Settings{
   invert:bool('invert'),reticle:bool('reticle',true),night:bool('night')}
 }
 export function read(k:keyof typeof keys):unknown{
- try{return JSON.parse(localStorage.getItem(keys[k])??'null')}catch{return null}
+ try{
+  let value=localStorage.getItem(keys[k])
+  if(value===null&&k!=='settings')value=localStorage.getItem(keys[k].replace(/:2$/,':1'))
+  return JSON.parse(value??'null')
+ }catch{return null}
 }
 export function write(k:keyof typeof keys,value:SavePoint|Settings):boolean{
  try{localStorage.setItem(keys[k],JSON.stringify(value));return true}catch{return false}

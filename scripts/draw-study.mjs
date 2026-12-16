@@ -1,3 +1,4 @@
+import {devOrigin} from './ports.mjs'
 import {launchOptions} from './renderer.mjs'
 import {chromium} from '@playwright/test'
 import {mkdirSync,writeFileSync} from 'node:fs'
@@ -11,7 +12,7 @@ try{
  mkdirSync(out,{recursive:true})
  for(const view of views){
   const name=view.split('/')[0]
-  await page.goto('http://127.0.0.1:5178/tests/study/slice.html?analyze#'+view)
+  await page.goto(devOrigin+'/tests/study/slice.html?analyze#'+view)
   await page.waitForFunction(n=>document.title.startsWith(n+' '),name,{timeout:65000})
   const sample=await page.evaluate(()=>window.analyzeDraws())
   const grouped=Object.groupBy(sample.rows,a=>a.target)

@@ -1,0 +1,1184 @@
+{
+  "method": "Three draws in one WebGL context. Compare the first unfiltered canvas against the filtered canvas and the repeat with box tests disabled. Existing scene groups, standard sphere tests and shared hardware are identical across all draws. Developer cameras only.",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "browser": "Chromium 160.0.8195.19",
+  "inputs": {
+    "scripts/box-study.mjs": "de5429e5d1b067e64651dd5e8dc9daea8590bec7ff827fe3392b98b3264477e9",
+    "src/visual/portals.ts": "685257b63703c6222813f5f5a922d758b0b9c6f8da567c244eb44b9584b854b2",
+    "src/visual/entry-volume.ts": "255ec549a79376b1448ad635ded7c0c297445db2f46e0e164fb1d56cec119c0b",
+    "src/world/transport.ts": "8965aa91bab5929cf7027c9fff2d4514763ea607aaf434b2dd776ab0dc6906ab",
+    "tests/study/slice.ts": "f2edb470e868f4bcc69449b13df12a4aff6f2bab6c0c05418cd0a79e2dc4a3eb",
+    "tests/study/geometry.ts": "0e6c8552dbb0be3f62959ddbbe8175ddc6f51e2d9645d11f100b288f105758df",
+    "public/lighting/diffuse.bin": "1c5ada07a362fe9e7f0c28bbc3e3bb26540172284d11336d147417ad1c2a974a"
+  },
+  "errors": [],
+  "shots": [
+    {
+      "view": "threshold/0,1.56,26.8,0,1.5,9,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 483,
+        "triangles": 821608,
+        "eyes": {
+          "pane": 72,
+          "scene": 400,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 460,
+        "triangles": 795142,
+        "eyes": {
+          "pane": 72,
+          "scene": 377,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorEntry/0,1.56,25.19,0,1.44,9,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 893,
+        "triangles": 1568736,
+        "eyes": {
+          "post": 13,
+          "pane": 164,
+          "scene": 364,
+          "oxide": 352
+        }
+      },
+      "filtered": {
+        "calls": 827,
+        "triangles": 1502964,
+        "eyes": {
+          "post": 13,
+          "pane": 118,
+          "scene": 357,
+          "oxide": 339
+        }
+      },
+      "delta": {
+        "changed": 23,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000030381944444444444
+      },
+      "repeat": {
+        "changed": 15,
+        "peak": 4,
+        "above": 0,
+        "mean": 0.000023509837962962963
+      }
+    },
+    {
+      "view": "mirrorCabin/0,1.56,14.26,0,1.44,7,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 808,
+        "triangles": 1504506,
+        "eyes": {
+          "post": 13,
+          "pane": 200,
+          "scene": 311,
+          "oxide": 284
+        }
+      },
+      "filtered": {
+        "calls": 703,
+        "triangles": 1244672,
+        "eyes": {
+          "post": 13,
+          "pane": 156,
+          "scene": 284,
+          "oxide": 250
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorLab/0,1.56,7.4,0,1.52,0,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 771,
+        "triangles": 1556726,
+        "eyes": {
+          "post": 13,
+          "pane": 309,
+          "scene": 226,
+          "oxide": 223
+        }
+      },
+      "filtered": {
+        "calls": 693,
+        "triangles": 1491430,
+        "eyes": {
+          "post": 13,
+          "pane": 286,
+          "scene": 197,
+          "oxide": 197
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorCase/0,1.56,3.83,0,1.52,0,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 707,
+        "triangles": 1770380,
+        "eyes": {
+          "post": 13,
+          "pane": 297,
+          "scene": 203,
+          "oxide": 194
+        }
+      },
+      "filtered": {
+        "calls": 612,
+        "triangles": 1616976,
+        "eyes": {
+          "post": 13,
+          "pane": 245,
+          "scene": 179,
+          "oxide": 175
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorToDock/0,1.56,5.32,0,1.52,13,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 809,
+        "triangles": 1787538,
+        "eyes": {
+          "post": 13,
+          "pane": 282,
+          "scene": 265,
+          "oxide": 249
+        }
+      },
+      "filtered": {
+        "calls": 724,
+        "triangles": 1661640,
+        "eyes": {
+          "post": 13,
+          "pane": 261,
+          "scene": 244,
+          "oxide": 206
+        }
+      },
+      "delta": {
+        "changed": 1,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.0000018084490740740741
+      },
+      "repeat": {
+        "changed": 2,
+        "peak": 2,
+        "above": 0,
+        "mean": 0.000002170138888888889
+      }
+    },
+    {
+      "view": "mirrorSide/0,1.56,14.26,9.13,1.52,14,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 439,
+        "triangles": 944148,
+        "eyes": {
+          "post": 13,
+          "pane": 205,
+          "scene": 120,
+          "oxide": 101
+        }
+      },
+      "filtered": {
+        "calls": 321,
+        "triangles": 880358,
+        "eyes": {
+          "post": 13,
+          "pane": 181,
+          "scene": 73,
+          "oxide": 54
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 9,
+        "peak": 1,
+        "above": 0,
+        "mean": 0.0000032552083333333335
+      }
+    },
+    {
+      "view": "traverse",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 308,
+        "triangles": 498700,
+        "eyes": {
+          "scene": 297,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 294,
+        "triangles": 491654,
+        "eyes": {
+          "scene": 283,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 4,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000005063657407407407
+      },
+      "repeat": {
+        "changed": 8,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.00000904224537037037
+      }
+    },
+    {
+      "view": "forest",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 451,
+        "triangles": 977304,
+        "eyes": {
+          "scene": 440,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 331,
+        "triangles": 828038,
+        "eyes": {
+          "scene": 320,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "workstations",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 641,
+        "triangles": 854168,
+        "eyes": {
+          "pane": 121,
+          "scene": 257,
+          "oxide": 252,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 569,
+        "triangles": 820856,
+        "eyes": {
+          "pane": 93,
+          "scene": 232,
+          "oxide": 233,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "projection",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 90,
+        "triangles": 154914,
+        "eyes": {
+          "scene": 79,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 56,
+        "triangles": 107872,
+        "eyes": {
+          "scene": 45,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "seatline",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 346,
+        "triangles": 557312,
+        "eyes": {
+          "pane": 151,
+          "scene": 96,
+          "oxide": 88,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 202,
+        "triangles": 347572,
+        "eyes": {
+          "pane": 102,
+          "scene": 48,
+          "oxide": 41,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "tunnelHigh/0,1.52,25.99,0,1.53,0,61,16.54",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 866,
+        "triangles": 1351016,
+        "eyes": {
+          "pane": 70,
+          "scene": 399,
+          "oxide": 386,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 835,
+        "triangles": 1323744,
+        "eyes": {
+          "pane": 70,
+          "scene": 380,
+          "oxide": 374,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 15,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000019169560185185184
+      },
+      "repeat": {
+        "changed": 6,
+        "peak": 1,
+        "above": 0,
+        "mean": 0.000004340277777777778
+      }
+    },
+    {
+      "view": "tunnelHighNight/0,1.52,25.99,0,1.53,0,61,16.54/High/night",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 866,
+        "triangles": 1351016,
+        "eyes": {
+          "pane": 70,
+          "scene": 399,
+          "oxide": 386,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 835,
+        "triangles": 1323744,
+        "eyes": {
+          "pane": 70,
+          "scene": 380,
+          "oxide": 374,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 6,
+        "peak": 2,
+        "above": 0,
+        "mean": 0.000004701967592592593
+      },
+      "repeat": {
+        "changed": 6,
+        "peak": 2,
+        "above": 0,
+        "mean": 0.000004340277777777778
+      }
+    },
+    {
+      "view": "innerEnd/0,1.52,19.47,0,1.48,7,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 508,
+        "triangles": 933894,
+        "eyes": {
+          "pane": 137,
+          "scene": 350,
+          "oxide": 10,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 469,
+        "triangles": 874262,
+        "eyes": {
+          "pane": 106,
+          "scene": 342,
+          "oxide": 10,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "leftReturn/-1.4,1.67,22.60,1.7,1.23,-2,75",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 851,
+        "triangles": 1315748,
+        "eyes": {
+          "pane": 139,
+          "scene": 354,
+          "oxide": 347,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 788,
+        "triangles": 1235782,
+        "eyes": {
+          "pane": 109,
+          "scene": 333,
+          "oxide": 335,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 8,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000015190972222222222
+      },
+      "repeat": {
+        "changed": 5,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000007595486111111111
+      }
+    },
+    {
+      "view": "wallside/1.62,1.59,21.32,-.8,1.62,33,68",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 597,
+        "triangles": 1406542,
+        "eyes": {
+          "pane": 399,
+          "scene": 103,
+          "oxide": 84,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 597,
+        "triangles": 1406542,
+        "eyes": {
+          "pane": 399,
+          "scene": 103,
+          "oxide": 84,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "lowView/1.22,.47,24.85,-2.29,.6,-11,64",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 860,
+        "triangles": 1315956,
+        "eyes": {
+          "pane": 139,
+          "scene": 358,
+          "oxide": 352,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 780,
+        "triangles": 1208490,
+        "eyes": {
+          "pane": 109,
+          "scene": 320,
+          "oxide": 340,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 6,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000009765625
+      },
+      "repeat": {
+        "changed": 8,
+        "peak": 3,
+        "above": 0,
+        "mean": 0.000014105902777777777
+      }
+    },
+    {
+      "view": "topTurn/-.7,2.41,23,-8.5,1.45,-6.5,68",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 850,
+        "triangles": 1303180,
+        "eyes": {
+          "pane": 139,
+          "scene": 356,
+          "oxide": 344,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 807,
+        "triangles": 1244592,
+        "eyes": {
+          "pane": 109,
+          "scene": 356,
+          "oxide": 331,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 5,
+        "peak": 2,
+        "above": 0,
+        "mean": 0.000006148726851851852
+      },
+      "repeat": {
+        "changed": 1,
+        "peak": 1,
+        "above": 0,
+        "mean": 3.616898148148148e-7
+      }
+    },
+    {
+      "view": "reverseGlass/0,1.53,8.53,.58,1.68,27,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 751,
+        "triangles": 1463412,
+        "eyes": {
+          "pane": 270,
+          "scene": 241,
+          "oxide": 229,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 620,
+        "triangles": 1315074,
+        "eyes": {
+          "pane": 235,
+          "scene": 205,
+          "oxide": 169,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "reverseCar/0,1.7,14,0,1.45,21,68,14",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 689,
+        "triangles": 1591186,
+        "eyes": {
+          "pane": 319,
+          "scene": 193,
+          "oxide": 166,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 590,
+        "triangles": 1445590,
+        "eyes": {
+          "pane": 313,
+          "scene": 145,
+          "oxide": 121,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "interiorAngle/-4.37,1.45,3.73,8.2,1.4,-3.26,70",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 612,
+        "triangles": 949558,
+        "eyes": {
+          "pane": 139,
+          "scene": 234,
+          "oxide": 228,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 465,
+        "triangles": 717540,
+        "eyes": {
+          "pane": 105,
+          "scene": 176,
+          "oxide": 173,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "redroom/7.23,1.2,-7.23,.91,1.46,-3.11,72",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 449,
+        "triangles": 964176,
+        "eyes": {
+          "scene": 438,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 425,
+        "triangles": 941354,
+        "eyes": {
+          "scene": 414,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "washroom/-1.45,1.65,-8.1,-2.27,1.27,-9.82,65",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 476,
+        "triangles": 841794,
+        "eyes": {
+          "scene": 77,
+          "vanity": 388,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 428,
+        "triangles": 789074,
+        "eyes": {
+          "scene": 59,
+          "vanity": 358,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "berthPath/0,1.56,14.58,6.33,1.57,9.13,72,14.58",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 830,
+        "triangles": 1093764,
+        "eyes": {
+          "pane": 265,
+          "scene": 291,
+          "oxide": 263,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 688,
+        "triangles": 750294,
+        "eyes": {
+          "pane": 237,
+          "scene": 233,
+          "oxide": 207,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 14,
+        "peak": 5,
+        "above": 3,
+        "mean": 0.000033275462962962965
+      },
+      "repeat": {
+        "changed": 16,
+        "peak": 5,
+        "above": 3,
+        "mean": 0.00002857349537037037
+      }
+    },
+    {
+      "view": "benchEdge/6.53,1.55,8.74,1.17,.86,-4.84,82",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 816,
+        "triangles": 1218332,
+        "eyes": {
+          "pane": 320,
+          "scene": 248,
+          "oxide": 237,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 739,
+        "triangles": 1159864,
+        "eyes": {
+          "pane": 290,
+          "scene": 226,
+          "oxide": 212,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 1,
+        "peak": 1,
+        "above": 0,
+        "mean": 7.233796296296296e-7
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "fullDock/0,1.6,17.94,-1.3,1.32,8.2,61,16.54",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 819,
+        "triangles": 1241370,
+        "eyes": {
+          "pane": 164,
+          "scene": 340,
+          "oxide": 304,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 725,
+        "triangles": 1160968,
+        "eyes": {
+          "pane": 117,
+          "scene": 317,
+          "oxide": 280,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 15,
+        "peak": 6,
+        "above": 5,
+        "mean": 0.00003833912037037037
+      },
+      "repeat": {
+        "changed": 18,
+        "peak": 5,
+        "above": 2,
+        "mean": 0.000037254050925925924
+      }
+    },
+    {
+      "view": "frameDoor/2.13,1.72,23.33,-2.15,1.46,6.88,64",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 853,
+        "triangles": 1315820,
+        "eyes": {
+          "pane": 139,
+          "scene": 356,
+          "oxide": 347,
+          "post": 11
+        }
+      },
+      "filtered": {
+        "calls": 811,
+        "triangles": 1257244,
+        "eyes": {
+          "pane": 109,
+          "scene": 356,
+          "oxide": 335,
+          "post": 11
+        }
+      },
+      "delta": {
+        "changed": 5,
+        "peak": 4,
+        "above": 0,
+        "mean": 0.000009403935185185186
+      },
+      "repeat": {
+        "changed": 11,
+        "peak": 4,
+        "above": 0,
+        "mean": 0.00002604166666666667
+      }
+    },
+    {
+      "view": "mirrorTunnel/0,1.53,25.96,0,1.47,-1,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 871,
+        "triangles": 1600610,
+        "eyes": {
+          "post": 13,
+          "pane": 72,
+          "scene": 400,
+          "oxide": 386
+        }
+      },
+      "filtered": {
+        "calls": 840,
+        "triangles": 1573338,
+        "eyes": {
+          "post": 13,
+          "pane": 72,
+          "scene": 381,
+          "oxide": 374
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorTurn/1.55,1.53,24.41,-1.66,1.47,-1,75",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 864,
+        "triangles": 1565548,
+        "eyes": {
+          "post": 13,
+          "pane": 141,
+          "scene": 358,
+          "oxide": 352
+        }
+      },
+      "filtered": {
+        "calls": 784,
+        "triangles": 1458082,
+        "eyes": {
+          "post": 13,
+          "pane": 111,
+          "scene": 320,
+          "oxide": 340
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorTunnelOnly/0,1.53,25.96,0,1.47,-1,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 872,
+        "triangles": 1600612,
+        "eyes": {
+          "post": 14,
+          "pane": 72,
+          "scene": 400,
+          "oxide": 386
+        }
+      },
+      "filtered": {
+        "calls": 841,
+        "triangles": 1573340,
+        "eyes": {
+          "post": 14,
+          "pane": 72,
+          "scene": 381,
+          "oxide": 374
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    },
+    {
+      "view": "mirrorLabOnly/0,1.56,7.4,0,1.52,0,61",
+      "width": 1280,
+      "height": 720,
+      "all": {
+        "calls": 772,
+        "triangles": 1556728,
+        "eyes": {
+          "post": 14,
+          "pane": 309,
+          "scene": 226,
+          "oxide": 223
+        }
+      },
+      "filtered": {
+        "calls": 694,
+        "triangles": 1491432,
+        "eyes": {
+          "post": 14,
+          "pane": 286,
+          "scene": 197,
+          "oxide": 197
+        }
+      },
+      "delta": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      },
+      "repeat": {
+        "changed": 0,
+        "peak": 0,
+        "above": 0,
+        "mean": 0
+      }
+    }
+  ]
+}

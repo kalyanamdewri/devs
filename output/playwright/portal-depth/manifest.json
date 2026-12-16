@@ -1,0 +1,117 @@
+{
+  "signature": "744b3be192dc5dd5f4e7cb248386989af2057d12fafef69c7fe807304a7c1e92",
+  "inputs": {
+    "research/portal-depth.json": "df76a577709525aa57c6e4389092680614a967aaf654abc08ecb4320b6ad05cb",
+    "research/through-window.json": "fddf552489bc9a973ccf510552a98d3a9efa204cd9f5a8ba49bd5cacf43f0eae",
+    "tests/study/slice.ts": "f2edb470e868f4bcc69449b13df12a4aff6f2bab6c0c05418cd0a79e2dc4a3eb",
+    "src/world/plan.ts": "33221d20ca3068f30db3bb48a7ec62877e1b986da0b2c3e44045d7141c2852d1",
+    "src/world/transport.ts": "8965aa91bab5929cf7027c9fff2d4514763ea607aaf434b2dd776ab0dc6906ab",
+    "src/world/chamber.ts": "531f9368fd0ea56787e1c263b516f219f68af6ed9c7d58720ea435e51165d895",
+    "src/visual/cameras.ts": "37f6f1ede6e040b09b1f135b01e22cce34dcec23ee8ad1f4da6dc237a0e1b239",
+    "src/visual/materials.ts": "e9533eae47797d2d94e39155379d8dde117e03eaf05dcb3fa653f391fe7deeed",
+    "src/visual/foil.ts": "28cf1093461360a5a6a96d18960437c163ed2159e875aeb6dea097f61f9002b7",
+    "src/visual/reflection.ts": "85e8115d6c059b1105c103108792119a7acba8c5ae727f2fdf5ea25bfceaf7cd",
+    "src/visual/stage.ts": "a0cd95d4cf79bdb12bbdb320c8cd7bb5c840f845f1721242393d64b5e8df9e9c"
+  },
+  "fixture": "Development lens study using the same scene sources as the production build. The car is parked and closed.",
+  "viewport": [
+    1330,
+    665
+  ],
+  "quality": "High",
+  "views": [
+    {
+      "camera": {
+        "key": "gap",
+        "index": 0,
+        "z": 14.582,
+        "fov": 80.68,
+        "pos": [
+          0.021,
+          1.75,
+          14.582
+        ],
+        "at": [
+          0.027,
+          1.757,
+          6.582
+        ],
+        "pod": 16.540899999999997
+      },
+      "sha256": "c2f3eac81c7cb3542273941365fde451af4fd06fd5138d09bb03eead1aac5fcb",
+      "draws": 748,
+      "triangles": 1036450,
+      "pane": "GATE-1/E/laminate"
+    },
+    {
+      "camera": {
+        "key": "glass",
+        "index": 1,
+        "z": 15.3,
+        "fov": 72.36591,
+        "pos": [
+          0.021,
+          1.75,
+          15.3
+        ],
+        "at": [
+          0.027,
+          1.757,
+          7.3
+        ],
+        "pod": 16.540899999999997
+      },
+      "sha256": "722e2a17a8a74757fb90b17d19b9432db8cf0dc0f12d8d815099b36610ccd0c8",
+      "draws": 743,
+      "triangles": 1032904,
+      "pane": "POD-1/E/laminate"
+    },
+    {
+      "camera": {
+        "key": "core",
+        "index": 3,
+        "z": 15.94511,
+        "fov": 66.07669,
+        "pos": [
+          0.021,
+          1.75,
+          15.94511
+        ],
+        "at": [
+          0.027,
+          1.757,
+          7.94511
+        ],
+        "pod": 16.540899999999997
+      },
+      "sha256": "f7a531771c38aec2b2c140713b0a4b0274e3d7ff035464b2f11fe27a5b53e504",
+      "draws": 742,
+      "triangles": 1032364,
+      "pane": "POD-1/E/laminate"
+    },
+    {
+      "camera": {
+        "key": "sides",
+        "index": 4,
+        "z": 15.9718,
+        "fov": 65.83728,
+        "pos": [
+          0.021,
+          1.75,
+          15.9718
+        ],
+        "at": [
+          0.027,
+          1.757,
+          7.9718
+        ],
+        "pod": 16.540899999999997
+      },
+      "sha256": "885020a3bf5c7bb607153d49dd40748aff9b8ee31001d4a859b263916aa4ee0e",
+      "draws": 743,
+      "triangles": 1032508,
+      "pane": "POD-1/E/laminate"
+    }
+  ],
+  "browser": "160.0.8195.19"
+}

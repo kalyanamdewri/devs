@@ -5,7 +5,7 @@ import {mesh,rng} from './kit'
 import type {Preset} from './finishing'
 const P=plan.bunker
 export const solarFocus=new T.Vector3(0,2,18)
-export const solarPosition=new T.Vector3(92,43,24)
+export const solarPosition=new T.Vector3(-80,55,29)
 export const solarVector=solarPosition.clone().sub(solarFocus).normalize()
 
 /** Gradual haze near the skyline and two distant banks of cloud.
@@ -92,7 +92,7 @@ export function skyDome(root:T.Group){
  * Treat it as a lightly weathered polished cap. Only an inspection camera
  * above the assembly renders this pass. */
 export function roofReturn(parent:T.Group){
- const D=plan.entry.door,B=P.face-P.depth,level=P.height+.024
+ const B=P.face-P.depth,D=B+P.roofLength,level=P.height+.024
  const shader={
   name:'Roof return',uniforms:{tDiffuse:{value:null},textureMatrix:{value:null},color:{value:null}},
   vertexShader:`
@@ -122,8 +122,14 @@ export function roofReturn(parent:T.Group){
     // The rough film over the mirror returns a broader band of sky. Cap the
     // sharp sun glint so a tiny hot spot cannot light a whole coarse mip.
     vec3 overcast=textureLod(tDiffuse,uv,4.4).rgb;
-    vec3 reflected=min(c,vec3(4.77))*vec3(.91,.983,.934)*(.82+.28*v);
-    reflected+=vec3(.31,.299,.245)*sqrt(clamp(overcast,vec3(0.),vec3(1.24)))*(.76+.61*s);
+    // Grazing views in GR10 carry a green cast in the broad horizon.
+    // Let more of the red sky through above the ridge in GR02 and GR07.
+    float green=1.-smoothstep(.08,.19,abs(view.y));
+    vec3 reflected=min(c,vec3(4.77))*mix(vec3(.97,.993,.954),vec3(.61,.855,.784),green)*(.82+.28*v);
+    reflected+=vec3(.31,.299,.245)*sqrt(clamp(overcast,vec3(0.),vec3(1.24)))*(.76+.61*s)*(1.-.44*green);
+    // A low sky reflection lies over the dark trees on the mirror.
+    // Keep the colour of the water-green glass at grazing incidence.
+    reflected+=vec3(.247,.321,.271)*(.32+.68*green)*v;
     gl_FragColor=vec4(reflected,clamp(.61+.38*v,.0,.98));
     #include <tonemapping_fragment>
     #include <colorspace_fragment>

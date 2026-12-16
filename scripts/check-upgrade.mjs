@@ -9,7 +9,7 @@ export async function checkUpgrade(page,screens=false,portable=false){
  page.on('pageerror',e=>failures.push(e.message))
  const out='output/playwright/scratch'
  if(screens)mkdirSync(out,{recursive:true})
- const url=pathToFileURL(resolve(portable?'release/devs-v2-comparison.html':'reports/upgrade.html')).href
+ const url=pathToFileURL(resolve(portable?'release/devs-v3-comparison.html':'reports/upgrade.html')).href
  if(portable){
   await page.context().setOffline(true)
   page.on('request',r=>{
@@ -18,7 +18,7 @@ export async function checkUpgrade(page,screens=false,portable=false){
   })
  }
  await page.goto(url)
- assert.equal(await page.locator('#strip button').count(),38)
+ assert.equal(await page.locator('#strip button').count(),47)
  const choose=async id=>{
   await page.locator('#views').selectOption(id)
   await page.waitForURL(url+'#'+id)
@@ -39,7 +39,8 @@ export async function checkUpgrade(page,screens=false,portable=false){
   if(name&&screens)await page.screenshot({path:out+'/upgrade-'+name+'.png',fullPage:true})
  }
  await page.setViewportSize({width:1440,height:930})
- await choose('forest')
+ await choose('clearing')
+ await page.locator('[data-show=split]').click()
  await inspect('start')
  const slider=page.locator('#cut')
  await slider.press('End')
@@ -57,15 +58,31 @@ export async function checkUpgrade(page,screens=false,portable=false){
  await page.waitForURL(url+'#underplate')
  for(const [width,height] of [[1440,930],[1280,720],[844,390],[390,844],[320,568]]){
   await page.setViewportSize({width,height})
-  for(const id of ['underplate','forest','terminal','nocturne','corner','gallery','alcove']){
+  for(const id of ['underplate','forest','visitor','rings','understory','terminal','passenger','below','nocturne','corner','threshold','capsule','scanner','posts','alcove','entry','meadow','rear','flank','projection','seated','diagonal','crown','foot','phones','seatline','rosette','oblique','sugar']){
    await choose(id)
    await inspect(width===390&&id==='forest'?'phone':'')
-   if(['nocturne','corner','gallery','alcove'].includes(id)){
+   if(['diagonal','crown','foot','phones','seatline','rosette','oblique','sugar'].includes(id)){
     assert.ok(await slider.isHidden())
     assert.ok(await page.locator('#only').isVisible())
     continue
    }
+   const label=await page.locator('#match').innerText()
+   if(['forest','rings','nocturne','visitor','understory','passenger','terminal','threshold','capsule','scanner','posts','alcove','entry','meadow','projection','seated','rear','flank'].includes(id)){
+    assert.match(label,/revised camera/i)
+    if(id==='threshold'){
+     assert.match(await page.locator('#hint').innerText(),/red lighting state/i)
+     assert.match(await page.locator('#facts').innerText(),/red lighting/i)
+    }
+    assert.match(await page.locator('#hint').innerText(),/camera position/)
+    assert.equal(await page.locator('#box').getAttribute('data-mode'),'pair')
+   }else if(id==='below')assert.match(label,/car moved/i)
+   else assert.match(label,/same camera and settings/i,id+' should be a matched camera')
    for(const m of ['pair','before','after','split']){
+    if(id==='threshold'&&m==='split'){
+     assert.ok(await page.locator('[data-show=split]').isHidden())
+     // Reset the user preference on a matched pair.
+     await choose('clearing')
+    }
     await page.locator('[data-show='+m+']').click()
     await inspect(width===390&&id==='terminal'&&m==='pair'?'stack':'')
    }
@@ -89,12 +106,19 @@ export async function checkUpgrade(page,screens=false,portable=false){
   }
   await choose('alcove')
  }
+ await choose('passenger')
+ await page.locator('#notes').click()
+ const pose=await page.locator('#pose').innerText()
+ assert.match(pose,/V2.+car Z/)
+ assert.match(pose,/V3.+rider/)
+ await page.keyboard.press('Escape')
+ await choose('sugar')
  await page.locator('#next').click()
  await page.waitForURL(url+'#forest')
  await page.locator('#prev').click()
- await page.waitForURL(url+'#alcove')
+ await page.waitForURL(url+'#sugar')
  assert.deepEqual(failures,[])
- console.log(portable?'Offline viewer passed.':'Linked viewer passed.','38 views, 5 viewport sizes, 4 modes, notes, keyboard and mouse.')
+ console.log(portable?'Offline viewer passed.':'Linked viewer passed.','47 views, 5 viewport sizes, 4 modes, notes, keyboard and mouse.')
 }
 if(pathToFileURL(process.argv[1]).href===import.meta.url){
  const browser=await chromium.launch()

@@ -1,4 +1,5 @@
 import * as T from 'three'
+import {startZ} from './plan'
 import {localTexture} from '../visual/local'
 
 /**
@@ -57,7 +58,7 @@ float shadeFromCrown() {
   vec2 drift = vec2(.012 * sin(.85*t+.61*at.y),.008 * sin(1.26*t+.53*at.x));
   vec2 mask = texture2D(groveGaps,at*.084+drift).rg;
   float holes = smoothstep(.41,.68,mask.r+.24*(mask.g-.5));
-  float shelter = smoothstep(52.,65.,grovePoint.z) * (1.-smoothstep(7.,14.,grovePoint.y));
+  float shelter = smoothstep(${(startZ-31.5).toFixed(1)},${(startZ-18.5).toFixed(1)},grovePoint.z) * (1.-smoothstep(7.,14.,grovePoint.y));
   return mix(1.,.72 + .84*holes, shelter);
 }
 `
@@ -190,7 +191,10 @@ const groundSample=`
     float growth=smoothstep(-.23,.28,chop+.41*straw.x+.25*chaff.x+.62*weather.y);
     vec3 strawTone=mix(vec3(.53,.61,.486),vec3(.85,.799,.67),growth);
     vec3 average=mix(strawTone,vec3(.63,.43,.36),forest);
-    diffuseColor.rgb *= mix(ground,average*density,strip);
+    // Keep the compacted strip legible after individual stalks fade.
+    float wear=smoothstep(.17,.87,groveTrack.y+.53*(disturbance-.5))*(1.-forest);
+    vec3 fieldTone=mix(average*density,vec3(.964,.847,.637)*(.85+.21*density),wear*.53);
+    diffuseColor.rgb *= mix(ground,fieldTone,strip);
     packedSoil.g = mix(packedSoil.g,.95,strip);
 `
 const groundNormals=`
@@ -291,7 +295,9 @@ export class GroveMaterials {
         .replace('#include <lights_fragment_end>',`
           #include <lights_fragment_end>
           reflectedLight.indirectDiffuse *= 1.62;
-          reflectedLight.directDiffuse *= 1.2;`)
+          // Grazing light catches the dry seed heads above their own
+          // shadows. Keep shade and the darker understory independent.
+          reflectedLight.directDiffuse *= ${mode==='grass'?'3.42':'1.2'};`)
     }
     return m
   }

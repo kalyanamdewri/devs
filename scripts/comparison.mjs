@@ -22,6 +22,7 @@ for(const id of checked){
  if(!fields||topics.some(key=>!fields[key]?.trim()))throw Error('Incomplete camera review '+id)
 }
 function link(v){
+ if(v.sourceId==='SUB')return 'reading.html#'+v.id
  const url=new URL(v.url)
  if(v.timecode){
   const [minutes,seconds]=v.timecode.split(':').map(Number)

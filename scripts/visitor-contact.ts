@@ -59,7 +59,7 @@ const bench = seats.find(s=>s.kind==='bench')!
 const pads = {
   projection: envelope(upholstery('seat').translate(0,.370,projector.seatZ-.100-screening.z)),
   office: envelope(upholstery('task').translate(0,.4095,0)),
-  bench: envelope(upholstery('bench').rotateY(Math.PI/2).translate(benchDatum.x-bench.x,.402,benchDatum.z-.008-bench.z)),
+  bench: envelope(upholstery('bench').rotateY(Math.PI/2).translate(benchDatum.x-bench.x,plan.lab.bench.top-plan.lab.bench.cushion/2,benchDatum.z-.008-bench.z)),
 }
 const backs = {
   office: envelope(taskBack(false),true),
@@ -105,9 +105,9 @@ export function support(figure: ReturnType<typeof createVisitor>, seatKind: Seat
       arm=min(arm,clearance(x,y,z,.247,.657,-.027,.051,.035,.231),
         clearance(x,y,z,.236,.542,.036,.025,.217,.034))
       const offset=plan.lab.seatOffset
-      desk=min(desk,clearance(x,y,z,0,.744,-offset,1.635,.059,.944),
-        clearance(x,y,z,0,.738,.467-offset,1.632,.067,.035),
-        clearance(x,y,z,0,.638,-offset-.31,1.56,.149,.23))
+      desk=min(desk,clearance(x,y,z,0,.744,-offset,plan.lab.desks.pitch-.005,.059,.944),
+        clearance(x,y,z,0,.738,.467-offset,plan.lab.desks.pitch-.008,.067,.035),
+        clearance(x,y,z,0,.638,-offset-.31,plan.lab.desks.pitch-.08,.149,.23))
       // Maximum radial envelope of the wheel at any swivel or spoke angle.
       if (y<.14) {
         const r=abs(hypot(x,z)-.295)

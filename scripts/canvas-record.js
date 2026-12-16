@@ -11,7 +11,13 @@
   }
   return connect.call(this,node,...other)
  }
- window.startFilm=()=>{
+ // These points only describe this automated walk. The collision body stays
+ // at the safe standing position during seating. Use the visible transfer
+ // root and then the seat anchor instead. Positions are metres in plan.
+ const route=[]
+ let tracking
+ window.filmRoute=()=>route
+ window.startFilm=seats=>{
   if(!mix||mix.context.state!=='running')throw Error('Audio mix unavailable')
   const canvas=document.querySelector('#viewport')
   const stream=canvas.captureStream(30)
@@ -30,10 +36,24 @@
   })
   start=performance.now()
   recorder.start(1000)
+  const mm=x=>Math.round(x*1000)/1000
+  function observe(){
+   const t=Math.round(performance.now()-start)
+   if(!route.length||t-route.at(-1)[0]>=78){
+    const s=window.studyState
+    const p=s.transfer?.at??seats[s.seat]??s.pos
+    const replay=s.timeline.ride
+    if(s.rescues)throw Error('Rescue during recording')
+    route.push([t,mm(p.x),mm(p.z),mm(s.pod.z),replay?mm(replay.z):null,s.area])
+   }
+   tracking=requestAnimationFrame(observe)
+  }
+  observe()
   return {codec,width:canvas.width,height:canvas.height}
  }
  window.filmTime=()=>Math.round(performance.now()-start)/1000
  window.stopFilm=async()=>{
+  cancelAnimationFrame(tracking)
   recorder.stop()
   return ready
  }

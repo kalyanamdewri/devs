@@ -289,7 +289,7 @@ export class Stage {
   // Ease the width constraint with the same pose as the seated eye.
   const frame=(halfAngleTangent:number)=>2*Math.atan(halfAngleTangent/c.aspect)*180/Math.PI
   const base=Math.min(92,Math.max(61,62/Math.pow(c.aspect,.52)))+this.follow.lens
-  const seated=seatKind==='projection'?Math.min(126,Math.max(51,frame(.776))):
+  const seated=seatKind==='projection'?Math.min(140,Math.max(54,frame(.94))):
    seatKind==='office'?Math.max(base*.81,Math.min(118,frame(.47))):base*.81
   const fov=T.MathUtils.lerp(T.MathUtils.lerp(base,seated,sat),focusFov,frameTarget)
   if(c.fov!==fov){c.fov=fov;c.updateProjectionMatrix()}
@@ -307,7 +307,7 @@ export class Stage {
   // canopy. At 120 metres, a 35 mm near plane aliases the casting seams.
   const near=walking?.036:.035+.31*T.MathUtils.smoothstep(eye.y,16,28)
   if(camera.near!==near){camera.near=near;camera.updateProjectionMatrix()}
-  const behind=eye.z< -plan.chamber.radius||Math.abs(eye.x)>plan.chamber.radius||eye.y>20.1
+  const behind=eye.z< -plan.chamber.radius||Math.abs(eye.x)>plan.chamber.radius||eye.y>plan.chamber.centreY+plan.chamber.radius
   const leaf=interior.chamber.leaf
   const night=def?.night??this.night
   this.lighting(night)
@@ -324,7 +324,7 @@ export class Stage {
   scene.environment=interior.env
   scene.environmentIntensity=.89
   // Cool air within the understory falls away on leaving the tree line.
-  const shade=(1-T.MathUtils.smoothstep(eye.y,3.72,10))*T.MathUtils.smoothstep(eye.z,54,73)
+  const shade=(1-T.MathUtils.smoothstep(eye.y,3.72,10))*T.MathUtils.smoothstep(eye.z,startZ-29.5,startZ-10.5)
   if(night)outside.fog.color.setRGB(.012-.009*shade,.018-.014*shade,.034-.026*shade)
   else outside.fog.color.setRGB(.449-.37*shade,.45-.347*shade,.381-.278*shade)
   outside.fog.density=(night?.0098+.018*shade:.00195+.0155*shade)*daylightFactor
@@ -337,7 +337,9 @@ export class Stage {
   const wash=service&&eye.x<0
   const insidePassage=eye.y>.06&&eye.y<3.68&&Math.abs(eye.x)<2.36&&eye.z>9.7&&eye.z<26.03
   interior.mirror.visible=!low&&(inLab||insidePassage)&&!theatre&&!wash
-  ;(interior.mirror.material as T.ShaderMaterial).uniforms.cabinZ.value=def?.pod??j.pod.z
+  const reflection=(interior.mirror.material as T.ShaderMaterial).uniforms
+  reflection.span.value=def?.spanStudy?1:0
+  reflection.cabinZ.value=def?.spanStudy?(plan.cube.radius+plan.chamber.radius)*.5:def?.pod??j.pod.z
   interior.vanity.visible=!low&&wash
   const bay=j.services.bay,open=wash||!bay?0:T.MathUtils.smoothstep(j.services.amount,.23,1)
   interior.fill.position.x=wash?rear.washX:T.MathUtils.lerp(rear.barX,bay?.x??rear.barX,open)
@@ -345,14 +347,15 @@ export class Stage {
   interior.fill.position.y=wash?2.26:1.89
   interior.fill.color.setRGB(1-.21*open,.776+.12*open,.552+.448*open)
   interior.fill.intensity=service?T.MathUtils.smoothstep(rear.front-eye.z,0,.97)*(2.38+open*.68):0
-  interior.update(j,def?.pod,def?.open)
+  interior.update(j,def?.pod,def?.open,def?.redStudy,def?.spanStudy)
   this.mirrorBody=(walking||photo)&&!avatar&&(interior.vanity.visible||interior.mirror.visible)
   // A photograph holds the exact skeleton pose, including a half stride.
   if(!photo)this.locate(avatar,walking||avatar||this.mirrorBody,walking)
   else this.visitor.root.visible=avatar
   if(def?.visitor&&(def.id==='visitor'||def.pod!==undefined)){
    const z=def.id==='visitor'?startZ:def.pod!
-   this.visitor.root.position.set(0,0,z)
+   const [side,along]=def.stance??[0,0]
+   this.visitor.root.position.set(side,0,z+along)
    this.visitor.root.rotation.y=0
    this.visitor.pose({time:1.12,speed:0,turn:0,distance:0,seated:false,reach:0})
   }

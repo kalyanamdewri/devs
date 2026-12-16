@@ -15,7 +15,7 @@ test('the padded dock retains every sightline through the physical opening, incl
  for(const x of [-16,-9.9,-3.3,0,1.93,6,16])for(const y of [.08,1.56,2.2,5])for(const z of [29.51,34,53,78,89]){
   eye.set(x,y,z)
   for(const a of [-edge,-edge+.001,-1.31,-.2,0,.84,edge-.01,edge])for(const b of [0,.01,.3,1.44,3,plan.entry.height]){
-   for(const end of [18.28,17.6,9.18,4.47,-.13,-9.74,-18.4]){
+   for(const end of [outerDock,outerDock-.68,9.18,4.47,-.13,-9.74,-plan.chamber.radius]){
     // Construct a ray by passing from the eye through a known point.
     point.set(a,b,outerDock).sub(eye)
     hit.copy(eye).addScaledVector(point,(end-z)/point.z)
@@ -101,4 +101,51 @@ test('a simultaneous second eye starts with the full scene and no exclusions per
  assert.ok(panel.visible)
  post();mask.end()
  panel.geometry.dispose();panel.material.dispose()
+})
+
+test('a floor reflection beyond the dock keeps the low return and tests its own frustum',t=>{
+ const scene=new T.Scene(),exterior=new T.Group(),interior=new T.Group()
+ const track=new T.Mesh(new T.BoxGeometry(.03,.15,1),new T.MeshBasicMaterial())
+ t.after(()=>{track.geometry.dispose();track.material.dispose()})
+ track.position.set(.43,.19,2)
+ interior.add(track);scene.add(interior,exterior);scene.updateMatrixWorld()
+ const direct=new T.PerspectiveCamera(61,16/9,.036,300)
+ direct.position.set(0,1.65,plan.entry.door-.2)
+ const reflected=direct.clone()
+ reflected.position.y*=-1
+ for(const c of [direct,reflected])c.updateMatrixWorld()
+ // The real ray hits the floor within the lab. Forcing the virtual
+ // camera's line through the dock at positive Y would lose the track.
+ const bounds=new T.Box3().setFromObject(track)
+ assert.ok(throughDock(direct.position,bounds))
+ assert.ok(!throughDock(reflected.position,bounds))
+ const mask=new PortalCulling(scene,exterior,[interior])
+ const see=(c:T.Camera)=>Reflect.apply(scene.onBeforeRender,scene,[null,scene,c])
+ const restore=()=>Reflect.apply(scene.onAfterRender,scene,[])
+ mask.start(direct.position,true)
+ see(direct);assert.ok(track.visible)
+ see(reflected);assert.ok(track.visible)
+ restore();restore();mask.end()
+ assert.ok(track.visible)
+})
+
+test('box rejection respects rotating rails, hidden state and the safety margin',t=>{
+ const g=new T.BoxGeometry(.012,4,.04),mat=new T.MeshBasicMaterial()
+ t.after(()=>{g.dispose();mat.dispose()})
+ const rail=new T.Mesh(g,mat),other=rail.clone(),root=new T.Group()
+ const eye=new T.PerspectiveCamera(90,1,.036,100)
+ eye.updateMatrixWorld()
+ const frustum=new T.Frustum().setFromProjectionMatrix(new T.Matrix4().multiplyMatrices(eye.projectionMatrix,eye.matrixWorldInverse))
+ root.add(rail,other)
+ other.visible=false
+ const mask=new EntryVolume([root])
+ for(const [x,a,visible] of [[3.6,0,false],[3.6,Math.PI/2,true],[3.03,0,true]] as const){
+  rail.position.set(x,0,-3);rail.rotation.z=a
+  root.updateMatrixWorld()
+  assert.ok(frustum.intersectsObject(rail))
+  mask.start(eye.position,frustum,false)
+  assert.equal(rail.visible,visible)
+  mask.end()
+  assert.ok(rail.visible&&!other.visible)
+ }
 })

@@ -8,43 +8,43 @@
   "traverse": {
     "Silhouette and scale": "The compact cabin spans about a fifth of the image height, with a raked outside cheek and a plumb inside post.",
     "Openings and partitions": "The two clear docking openings line up across the gap. The inner floor edge reads more continuously than in C07.",
-    "Height and lens": "The 1330 × 665 landmark study gave a 9.09 px median residual. The deck is slightly low. This version leaves the car empty.",
+    "Height and lens": "The 1,330 × 665 C07 study gives 5.71 px median error with the car held at midspan. Six reserved points give 14.81 px. The fitted rider study uses a different position along the same rails.",
     "Materials and light": "The right-hand rows reflect in the floor and glazing. The far wall has a broad light band. C07 has more variation between neighbouring foil cells and a deeper brown floor."
   },
   "passenger": {
     "Silhouette and scale": "The original visitor gives a floor contact and headroom check inside the moving shell. Body dimensions were not used to size it.",
-    "Openings and partitions": "The transparent side allows sight of the traveller between unequal cheeks. The outer doorway is more exposed than in C07.",
-    "Height and lens": "A lower, closer angle makes the rider slightly larger and opens the view through to the office.",
-    "Materials and light": "The visitor reads as a dark silhouette against the far wall. The lamps in C07 spread farther into the glass and the rectangular opening on the left is darker."
+    "Openings and partitions": "The openings and the two lamp strips frame the car. Its left jamb and the outer recess are more distinct in the model. The position of the solitary rider is an estimate.",
+    "Height and lens": "A 61.924° vertical lens and fitted travel position give 4.26 px median error on 15 picks at 1,330 × 665. Six reserved points give 11.62 px.",
+    "Materials and light": "The low return measures 37 against 34 on a 0–255 scale. The dark corner reads 15 in both. The lit header repeats faintly in the side pane. The source still has sharper glints on individual dimples, a softer halo and a brighter sill."
   },
   "registration": {
     "Silhouette and scale": "The outer square, inset collar and split door surround align closely with C08. The green upper arcs are slimmer.",
-    "Openings and partitions": "Successive openings reveal the well through a narrow centre. The lateral windows are less bright. Lower grille internals are conjectural.",
-    "Height and lens": "Median residual 2.65 px over eight landmarks in the 1330 × 665 working frame. The far corners remain sensitive to perspective.",
-    "Materials and light": "The green slits and inner opening survive several layers of glass. C08 has a less distinct far frame and darker top and bottom recesses with a green cast."
+    "Openings and partitions": "The active camera fits the front openings. At mid-height the exposed interval through the next wall measures 66 px on the left and 67 px on the right, compared with approximate source spans of 121 and 117 px.",
+    "Height and lens": "Eight marks give 2.64 px median error and four unused marks give 4.91 px at 1,330 × 665. Separate fits to the inner outline and the two corners would put the camera inside the car, behind visible obstructions.",
+    "Materials and light": "The shifted table clears the transmitted pattern. The lower doors measure 55 against 54 on a 0–255 scale. The centred reflection still veils the shaft more than in C08 and both wheels are too clear."
   },
   "departure": {
-    "Silhouette and scale": "The offset jamb, low lip and broad deck remain separate from the concrete side. This study omits the riders.",
-    "Openings and partitions": "The control gallery is visible at left. The apparent gap to the outer frame is smaller than in VP02.",
+    "Silhouette and scale": "The overhang, recessed shutter, raked end and deck are separate parts. The hood follows the lamp study in DOCK15. This view omits occupants.",
+    "Openings and partitions": "The gallery and rosette are visible through the glass. VP02 shows more air between the end of the shutter and the car. Their outlines overlap here.",
     "Height and lens": "The camera sees the car shortly after release. VP02 leaves more space above the distant edge and has a less oblique side window.",
-    "Materials and light": "The gallery, rosette and ceiling beam are visible through the cabin. VP02 has softer edges behind glass and a darker, more copper-coloured chamber."
+    "Materials and light": "The offset white line comes from the divided header. The gold wall remains too bright and legible through the glass. VP02 has a darker copper hue and blends the joints into the surrounding light."
   },
   "landing": {
     "Silhouette and scale": "The raised deck meets the glazed office. The bottom plate projects past the nose in the same direction as POD-D.",
     "Openings and partitions": "The outer return remains at left and the collar and near square at right. The simulated lower grille is more legible.",
     "Height and lens": "The low eye keeps the deck around mid-height. The reference angle shows slightly more of the underside.",
-    "Materials and light": "The intensified lower row follows cabin position. This cue is inferred. The reference flares farther across the dark facing."
+    "Materials and light": "A second header line crosses the side pane. The lower rail brightens near the dock. This response is inferred. POD-D has more amber haze and less yellow light in the nearest lamps."
   },
   "capsule": {
-    "Silhouette and scale": "The near cabin fills roughly seven tenths of the width. The door seam, offset glazing and control jambs have distinct depths.",
-    "Openings and partitions": "A second aperture is visible on axis. The study looks toward the gallery through closed leaves. The far image differs with door state.",
-    "Height and lens": "The tighter field replaced a wide angle that made the outer cheek too narrow. C09 has a more dominant dark lintel.",
-    "Materials and light": "Bright rectangular lamps and small returned highlights separate the panes. The dark floor lacks the amber pool around the rider in C09. Only the selected plane can reflect the moving visitor."
+    "Silhouette and scale": "The nearer frame still spans more of the image than in C09. The hood, parallel louvres and two control plates sit at distinct depths.",
+    "Openings and partitions": "The outer gate now fits within 9.44 px RMS on the 2,048 px crop. The near glass joins look too far apart. The four right return corners worsen to 35.31 px RMS.",
+    "Height and lens": "A 48.88° lens looks out from just past the lab gate. Sixteen fit marks give 30.16 px RMS, four held marks 61.91 px. The left control is the largest miss among the checks.",
+    "Materials and light": "The darker jamb and warmer floor separate the glass layers. More light reaches the low folds of the wall. The passage is sharper and the upper rim is shallower than in C09."
   },
   "below": {
     "Silhouette and scale": "The two opposed squares and circular fittings follow the FXU07 glimpse. C02 supplies a corner view with a different spanning structure.",
     "Openings and partitions": "The underside is closed around nine axial groups. The inferred count, paired foundation and side hardware lack a measured plan.",
-    "Height and lens": "The low diagonal camera checks the vertical gap under the occupied level. C02 has no equivalent low view.",
+    "Height and lens": "This angle reveals the opposed fittings and the eight-yard interval measured between their caps. The measured interval belongs to the model. The endpoints remain a design decision.",
     "Materials and light": "Edge lamps remain distinct against the bottom plane. The dim underside, floor reflection and separation depth have low confidence."
   },
   "office": {
@@ -61,9 +61,9 @@
   },
   "gallery": {
     "Silhouette and scale": "The near case and flared tiers span similar widths. The lower wire carriers project farther forward in this direction.",
-    "Openings and partitions": "The two banks of sloping covers sit together behind the west pane. More copies appear in the photograph, possibly reflected. The new row is closer to the shaft in projection.",
+    "Openings and partitions": "After centring the east cases, two reflection paths reach the left pane near dark forms in ART14. The identification remains tentative. The low diagonal at the right follows a floor edge more closely than the seat.",
     "Height and lens": "The ART14 fit uses 13 approximate correspondences at 1100 × 733 with a median residual of 10.32 px. The cases were held out of the fit.",
-    "Materials and light": "The floor rails form a brighter line across the reflected image here. The source has darker foreground glazing and less saturated copper."
+    "Materials and light": "The east return low on the right measures 50 against 16 in the photograph. The rails under the glass are brighter. The photographed instrument nearly disappears into the reflection around the centre."
   },
   "instrument": {
     "Silhouette and scale": "The flared upper comb spans roughly a third of the image. The waist, double return and foot tiers bracket the centre.",
@@ -90,10 +90,10 @@
     "Materials and light": "The eye can see the entry through the case. In CORE14 the glass has brighter gold reflections that obscure more of the background. One pane can reflect the visitor. The fixed probes miss later changes."
   },
   "workstations": {
-    "Silhouette and scale": "The near legs bracket the warm chair base and tucked seat. The bezel nearly reaches the near post. The far tables stand under the smaller openings.",
-    "Openings and partitions": "The centre opening in the west wall is clear. The red return on the glass post and six sloped cases across the lab are now visible.",
-    "Height and lens": "Twenty-one picks across DESK22 gave a median residual of 8.24 px at 776 × 517. The fitted station stays inside the occupied floor.",
-    "Materials and light": "The floor receives the lamp silhouettes and softer window pools. The photographed aluminium looks cooler, with deeper shadows beneath the key trays."
+    "Silhouette and scale": "Four near modules have alternating screens, low open frames and offset chairs. Model and reverse views guide the far bank. Two of those displays overlap in this view.",
+    "Openings and partitions": "Six sloped case tops now sit near the centre of the east opening. At 2,500 px their horizontal centres fit within 4.03 px RMS in the same photograph. The row of cases is separate from the eight workstations.",
+    "Height and lens": "At 775 × 517 the median error over 23 fitted DESK22 features is 6.23 px. Nine reserved features give 4.34 px. A regular 1.32 m pitch is an estimate.",
+    "Materials and light": "The aisle reads 148 against 155 on a 0–255 scale. The grid is more regular, the seat back darker and the broad pool of light at the end of the floor less sharply outlined."
   },
   "terminal": {
     "Silhouette and scale": "The monitor covers a similar share of the image, with a substantial outer case. The exposed stanchions are taller.",
@@ -103,20 +103,20 @@
   },
   "bench": {
     "Silhouette and scale": "This angled survey checks the clear floor along the central opening visible in ART13. The computer and far tables are outside the field.",
-    "Openings and partitions": "The opening extends between the perforated bays. The older model put an opaque seat across it. See Window seat for the new location.",
+    "Openings and partitions": "The middle opening remains unobstructed. The upholstered seat now sits across the lab, in front of an opening near the southeast corner.",
     "Height and lens": "This viewpoint stays at a fixed 1.24 m for the edition comparison. The reference looks across the aisle from the other side of the case.",
     "Materials and light": "The light breaks over the panel seams and catches the edge of the floor. The relief beyond the glazing appears denser from here."
   },
   "alcove": {
-    "Silhouette and scale": "A padded, low, continuous seat spans the central square opening with a slim projecting frame below it. BENCH only establishes a partial length.",
-    "Openings and partitions": "The guessed southwest bay opens onto the transfer gallery. The reference shows a large and small opening near the bench, without enough information to identify this wall.",
-    "Height and lens": "The reverse oblique camera includes the two ends. No on-set camera, equipment or people are reproduced.",
-    "Materials and light": "The cushion is a subdued rust colour in angled light. The source has a stronger red edge against a deeper shadow."
+    "Silhouette and scale": "Both ends of a 3.816 m seat and its low base are visible. The source confirms part of one end. Length and placement are estimated.",
+    "Openings and partitions": "The seat and table share the southeast bay. The open end of the seat points towards the core. Both outside walls are visible. The table location is inferred from clearance.",
+    "Height and lens": "The standing view checks the gap between the two pieces and the approach to each seat. Only Along the bench is fitted to the photograph.",
+    "Materials and light": "The low cushion is a deep wine red. The photograph has a warmer cast and less light under the seat."
   },
   "scanner": {
-    "Silhouette and scale": "A low freestanding table occupies the near corner. SET-ROOMS supports the inlaid object. Its profile is speculative.",
-    "Openings and partitions": "The two doors form a route from the landing to the theatre. MODEL10 constrains the bay outline only.",
-    "Height and lens": "The standing angle tests working height and the top surface. No observed frame provides a lens match.",
+    "Silhouette and scale": "The wide table stands against the south wall, behind the window seat. Its section and the size of the specimen are estimates.",
+    "Openings and partitions": "Moving the table 1.41 m west clears the view through both openings in C08. MODEL10 suggests the bay boundaries. The text gives no position.",
+    "Height and lens": "From the east window, look diagonally across the table to the opposite bank. There is no documented lens for the scanning table.",
     "Materials and light": "Dark metal, amber rings, test solid, signal sweep and interactive screen are authored details."
   },
   "pantry": {
@@ -132,76 +132,76 @@
     "Materials and light": "The white bowl and overhead strip stand out against the dark grain. High and Cinematic switch the planar reflection from floor to vanity. The fittings and light levels are estimates."
   },
   "projection": {
-    "Silhouette and scale": "A wide illuminated rectangle fills the space above two chair backs. The reference occupants project higher into the picture.",
-    "Openings and partitions": "The frame sits within dark fabric returns. The source does not locate the entrance behind this eye.",
-    "Height and lens": "The 31° field approximates the rear-centre composition. The image uses the reported 2:1 format. A 26 mm return at each screen edge is an estimate.",
-    "Materials and light": "The granular cradle is an original scripted reconstruction at 6.47 seconds. The backlight is whiter than the corridor sequence in PROJ07. A local light adds floor spill."
+    "Silhouette and scale": "The two empty backs just interrupt the image. Their axes fall 838 px apart against about 832 px between the two viewers at 1,880 px wide in PROJ07.",
+    "Openings and partitions": "The dark surround is narrow on all four sides. The backs occlude part of the lower seam. Neither the observer’s position nor this crop fixes the room door.",
+    "Height and lens": "The rear study uses a 27.62° vertical field. At 1,880 × 940, 24 perimeter checks give 12.21 px RMS. A shallow bow remains unresolved.",
+    "Materials and light": "The granular demonstration at 6.47 seconds is original. Its window is cooler and the perimeter less hazy than the cabin projection in PROJ07."
   },
   "seated": {
-    "Silhouette and scale": "The left seat places the nearer side of the screen higher. The source includes a standing foreground figure.",
-    "Openings and partitions": "The dark surround remains visible on all four sides. The view does not establish the width of the hidden doorway.",
-    "Height and lens": "The model uses a 1.22 m seated eye. The chosen time of 13.91 seconds demonstrates the clearer stage of the reconstruction.",
-    "Materials and light": "PROJ00 shows luminous, unresolved silhouettes. At 13.91 s the limbs of the cradle and window frame are clear. These are original demonstration images. The screen spill stays strongest near the front."
+    "Silhouette and scale": "The screen spans the field of the nearer seat. This is a viewing position inferred from the row, distinct from the photographed audience angle.",
+    "Openings and partitions": "There are continuous dark borders with the left reveal broader than the right. The adjacent chair is outside this view.",
+    "Height and lens": "The left eye is at 1.22 m. The reduced distance from the new row requires a wider field to keep the whole screen in frame.",
+    "Materials and light": "At 13.91 seconds the cradle has resolved into sharp metal and wood. The bright rear wall provides much of the room’s warm spill."
   },
   "threshold": {
-    "Silhouette and scale": "Two circular motifs frame the narrower boarding opening. The related photograph shows only the edges of the circles.",
-    "Openings and partitions": "The fixed side pads flank a clear central path. The moving capsule leaves a second set of glazed edges beyond them.",
-    "Height and lens": "FX33 guides the axial view. DOCK15 is lower and has a different door state, so panel height is approximate.",
-    "Materials and light": "In this amber state the radial pattern and pale spokes are much brighter than the side walls of DOCK15. The source shows a red state. In this study the hall turns red only during capsule recovery, an invented trigger."
+    "Silhouette and scale": "The low view clips the two bronze discs. A thin hood now projects over the lamp panel and the raked car end. The ceiling of the hood still falls below the observed top.",
+    "Openings and partitions": "The nearer pair of lines informed a 1.50 m interval. The two contacts give 5.37 px RMS at 2,000 px. The image does not establish the 1.94 m free passage.",
+    "Height and lens": "At an eye height of 0.40 m, 14 wall and control marks give 6.53 px RMS. The recessed pair of lamp centres gives 8.19 px. The car deck sits low.",
+    "Materials and light": "The red study reproduces the observed hue change. The wall highlights sit lower and the floor has a clearer reflected strip. Normal travel uses warm light."
   },
   "entry": {
-    "Silhouette and scale": "Nested rectangular frames close around the daylight exit. The rosettes occupy more of the frame than in VIS03.",
-    "Openings and partitions": "The camera looks back through the outer leaves. The pad pairs, lamp rings and recess share the same opening.",
-    "Height and lens": "The lens shows the full circle on either side. The letterbox in the source and the central actor limit distance estimates.",
-    "Materials and light": "Gold line lighting and dark trim echo the reverse frame. Daylight replaces the dark exterior, and the radial ornament is less diffuse."
+    "Silhouette and scale": "Both truncated discs have alternating tracks. The narrow lit opening now recedes through several reveals as in VIS03. The model hub is more strongly barred.",
+    "Openings and partitions": "The bright corners agree more closely than the lower boundary, 69 px above the projected threshold on the 512 px crop. Its inferred depth differs from C09. The sill stays level.",
+    "Height and lens": "From the lab side, the installed 18.15° lens places 36 sockets within 2.94 px RMS at 1,024 px wide. The missing pieces on either side are inferred.",
+    "Materials and light": "Evening darkens the opening. The glass has sharper, brighter ceiling reflections and fewer blue reflections across the frame."
   },
   "bunker": {
-    "Silhouette and scale": "The base occupies roughly 36% of the frame. Side taper and four front ribs retain the low broad profile of GR02.",
+    "Silhouette and scale": "The base occupies roughly 36% of the frame. The side taper and two closely spaced pairs of front ribs retain the low, broad profile of GR02.",
     "Openings and partitions": "A recessed central entrance cuts into a continuous slab. Foreground posts align with the real traversable trail.",
-    "Height and lens": "The 790 × 395 fit left 2.84 px median residual. The front corners are reliable landmarks. The visible roof length is less certain.",
-    "Materials and light": "The forest occupies more of the foreground. The wall has a lighter haze and the meadow lacks the strong diagonal shadow of GR02."
+    "Height and lens": "The retained long camera gives 2.84 px median over eight points on the original crop. Adding roof and spine points increases error. The spine occupies a more central position here.",
+    "Materials and light": "The exposed shafts catch sunlight. The nearest crowns now frame the post field. The source still has longer shadows beyond the roof on the right, a darker facade and a warmer entrance."
   },
   "meadow": {
-    "Silhouette and scale": "The central slab has two buttress pairs within splayed sides. The front spans 35% of this image near grade. The longer GR02 lens gives a similar span.",
-    "Openings and partitions": "Both the recess and the smaller inner door are centred. The marker spacing, foreground tree line and size of the clearing differ.",
-    "Height and lens": "The elevated eye shows the roof ridge and the route through the marker line. The angle over the clearing is inferred.",
-    "Materials and light": "The track and posts read against the straw. GR02 has much larger areas of cool shadow across a warmer meadow and stronger side light on the ridge."
+    "Silhouette and scale": "The flared outline and paired buttresses frame the recess. The ridge is less conspicuous than GR02. Different planting makes a steeper silhouette against the distant wood.",
+    "Openings and partitions": "The longer approach exposes the meadow, all 27 post tips and 26 lower shafts. GR02H shows 25 distinct traces. Overlapping pairs are inferred. The foreground shade runs too far left.",
+    "Height and lens": "The camera at Z 118 m gives 9.46 px RMS for 16 points at 1,170 px wide. At 2,500 px width the same lens gives 38.77 px for 27 paired tips. The posts helped set the lens.",
+    "Materials and light": "West grass has median brightness 156 against 148 on GR02H. The shaded front patch gives 44 against 48. The bright posts, shorter shade beyond the roof and greener trees remain visible differences."
   },
   "rear": {
-    "Silhouette and scale": "A round lower bore and narrow upper slot share the tapered spine. The return looks taller and the lower cutout is clearer.",
-    "Openings and partitions": "Both holes have actual depth and dark backing. Their inner terminations and the roof overlap are inferred.",
-    "Height and lens": "The body spans about a third of the view. The camera replaces the lower-contrast, distant shot with a slightly closer inspection.",
-    "Materials and light": "The pale roof has a strong return from the sky. Woodland silhouettes are more separated than the late light in GR07."
+    "Silhouette and scale": "The low circular aperture and slot share a casting rising from the meadow. The tall spine and relative spacing now track the rear frame of GR07.",
+    "Openings and partitions": "The tall slot and low circle share a deep, dark backing. More of the lower circle is visible here. Function and back faces remain unknown.",
+    "Height and lens": "A camera among the planted trees fits four ground contacts to 4.90 px RMS at 1,400 px wide. Perspectival compression still shortens the far side of the roof.",
+    "Materials and light": "GR07 shows warm sunset in the canopy and reflected plate. The daylight study has a cool reflection, a brighter clearing and a less varied tree line."
   },
   "flank": {
-    "Silhouette and scale": "The repeated side ribs rake toward the ground and meet a raised roof plate. The projection of the rear mass is different.",
-    "Openings and partitions": "Both bores hold their outline at an angle. The depth of the last bay is a compromise with the frontal fit.",
-    "Height and lens": "The lower oblique lens shows all seven side intervals. The reference reveals more of the upper roof surface.",
-    "Materials and light": "Rib shadows fall on the opposite side in the shared daytime setup. The source roof has a greener sheen and the recesses read darker."
+    "Silhouette and scale": "Six bays divide the side. A tighter set of blades projects ahead of the reflective roof. A wider, sloping return gives a much closer profile than the older tapered wall.",
+    "Openings and partitions": "Both cutouts are modelled into the slope. A change in brightness reveals more of the inner wall of the lower opening than in GR10.",
+    "Height and lens": "The near roof corner lands within two pixels. The far end misses by over 40 px at 2,554 wide. Five reserved fin heads give 12.06 px RMS.",
+    "Materials and light": "Sun hits the near flank with the opening face in shadow. Compared with GR10 the ribs and heel of the rear casting are too bright and the planted ridge rises too high."
   },
   "access": {
     "Silhouette and scale": "An offset post and inset panel leave the entry axis clear. The freestanding silhouette comes from FX27.",
-    "Openings and partitions": "Glazed leaves screen the gallery. VIS03 gives the interior return, and GR01 gives the entry cutout. Neither sizes the pedestal.",
+    "Openings and partitions": "The return frames lead through the tunnel to the capsule. VIS03 puts the reader on the other side when looking out. GR01 gives the entry cutout. Neither view fixes the pedestal size.",
     "Height and lens": "The close view uses a standing eye in the recess. The housing dimensions follow the interaction clearance.",
     "Materials and light": "Indicator, blue screen, pattern and text are simulated. There is no collection of identity or biometric data."
   },
   "forest": {
     "Silhouette and scale": "The two nearest trunks spread at ground level and carry horizontal luminous rings. The centre is more open than GR08.",
-    "Openings and partitions": "The earth track leads directly between two rows of trunks. The distance and bend to the meadow are unknown.",
-    "Height and lens": "The spawn view is a navigation composition. It sees the facade above the saplings and shows more foreground soil.",
-    "Materials and light": "The bark, fluted roots and needles remain distinct in shadow. GR08 has warmer soil and less direct sky through the trees. The visible bunker marks an estimated join between two views."
+    "Openings and partitions": "A broad, almost level track leads to the clearing. The spacing to the nearest trees stays fixed, while the longer approach leaves the post field visible in the distance.",
+    "Height and lens": "The spawn view looks out toward the concrete front. GR08 looks deeper into the trees. The slope and the distance to the clearing are inferred.",
+    "Materials and light": "Bark, fluted roots and fallen needles remain distinct in shadow. The foreground catches more direct light than GR08 and a larger area of sky opens in the centre."
   },
   "rings": {
     "Silhouette and scale": "The return view brings the nearer fixtures against older trees. Rings have a dark upper casing and three small stays.",
     "Openings and partitions": "Several ranks overlap across a narrow gap. The middle distance remains more regular and less steep than GR08.",
     "Height and lens": "A low angle with a 41° vertical field checks ellipse depth and scale against the stationary trunks. The foreground actor is omitted.",
-    "Materials and light": "A new mixed stand closes the distant ground line. Cool haze, curved roots and sorrel interrupt the ground. Folded branch surfaces remain visible at close range."
+    "Materials and light": "Cool haze, curved roots and sorrel interrupt the ground. A sunlit patch picks out more of the near roots than GR08. At close range some branches show the folds of their geometry."
   },
   "nocturne": {
     "Silhouette and scale": "The wide lamp rings break the dark silhouettes of the upper trunks as in GR11. The nearest discs overlap less than in the photographed view.",
     "Openings and partitions": "The path stays open. GR11 shows people and a bank to the left. This empty study checks the lamps and ground.",
     "Height and lens": "The 35° lens looks back over a level patch of trail. The light heights are estimates from several angles.",
-    "Materials and light": "The lamps light the lower bark and leave darkness between pools. The rims and ground are brighter than GR11. The vegetation has less red in its shadows."
+    "Materials and light": "The lamps light the lower bark and leave darkness between pools. The rims are brighter than GR11. The ground reads cooler in shadow and the central trunk is more strongly modelled."
   },
   "understory": {
     "Silhouette and scale": "Branches and lit saplings break up the large trunks. The line of trees is denser and the nearest rings are larger in frame than GR12.",
@@ -210,21 +210,75 @@
     "Materials and light": "Yellow-green highlights catch needles under the fixtures. The original leans further toward red in the near soil and has more saturated yellow bark."
   },
   "posts": {
-    "Silhouette and scale": "The close upright occupies much of the near left and continues above the crop. Its companion is farther back than in GR06.",
-    "Openings and partitions": "The transverse lens shows a real gap between posts. Placement permits walking along the trail. The reference has no dimensioned marker grid.",
-    "Height and lens": "The 18.5° field compresses the background at the meadow edge. The luminous trees appear nearer than in the source.",
-    "Materials and light": "The gold faces carry the hills and bright grass from a local reflection capture. The visitor is absent from this static sample. The field in GR06 receives more direct sun."
+    "Silhouette and scale": "The near posts on the left overlap. The right-hand upright has almost the same apparent width. A smaller post seen at the far right of GR06 falls outside the model view.",
+    "Openings and partitions": "The gap down the trail allows the two closest silhouettes to merge while leaving a clear walk. The depths, notches and hidden faces remain inferred.",
+    "Height and lens": "Three GR06 centres guide a 6.96° lens looking away from the entrance. The taller grass crosses more of the lower stems. The angle places the lamps high on the tree line.",
+    "Materials and light": "The upper right post is within eight brightness levels of GR06. The near grass reads 194 against 217. The woodland between the posts is too bright and the collars are visible."
   },
   "clearing": {
     "Silhouette and scale": "The axial walk reveals several heights through perspective. The source looks across the meadow instead.",
-    "Openings and partitions": "A break through the centre leads to the recess. Pillar spacing and the visible gaps between tufts are estimates.",
+    "Openings and partitions": "The six groups part around the route. Rows, stagger and burial depth were estimated from GR02H and the scale of the grass.",
     "Height and lens": "The angle checks path width and entrance visibility. GR06 supports the parts, with FX05 guiding the surface treatment.",
-    "Materials and light": "The lower stems and oat clusters frame the path. GR06 has a brighter, sunlit foreground. The clumps repeat more visibly here where the ground is in shadow."
+    "Materials and light": "Stems wrap the post bases and pick up a narrow band of shade across the approach. The far wall and sunlit grass give a stronger contrast than GR06."
   },
   "visitor": {
     "Silhouette and scale": "An original adult figure carries the relaxed hood and narrow lower silhouette. Hair, face, trousers and rust shoulder panel are original designs.",
     "Openings and partitions": "The open walk allows the trailing camera to frame the entire body. This is a wardrobe comparison only.",
     "Height and lens": "Third-person distance and eye height come from the rig and camera collision. The source supplies no body measurement.",
     "Materials and light": "The matte sage surface catches light on the folds. VIS01 is backlit from a screen. No attempt was made to duplicate an actor or the projected scene."
+  },
+  "diagonal": {
+    "Silhouette and scale": "The inner silhouette and two tiers of rails read across a real gap. The far vertical edge still falls inward of the corner in C02.",
+    "Openings and partitions": "Nine lamps per complete run. Four observed runs support the repeat on the others by symmetry. This view shows ordinary travel. Choose Braced crossing at the same angle for the second structure in C02.",
+    "Height and lens": "The C02 study gives 10.5 px RMS across 31 reserved lamp centres at 1,330 px width. A larger face gap improves those points at the expense of the other side view. Neither fit gives a surveyed distance.",
+    "Materials and light": "The side glass carries a faint displaced header. The opposite bay has two distinct warm bands. The reference has more diffuse haze and highlights reaching over the whole far wall."
+  },
+  "crown": {
+    "Silhouette and scale": "The upper discs and graduated sheets converge on a shaft that continues through the ceiling. Overall height follows the fabrication account.",
+    "Openings and partitions": "The upper plate has a central bore and four cable openings. Their shape and count are inferred from the space left by the 4.5 m unit.",
+    "Height and lens": "This angle isolates the high return through the case. ART11 constrains the hanging elements but provides no matching view into the recess.",
+    "Materials and light": "The grille, lamp and matte backing separate. More of the ceiling source shows between the blades than in ART11."
+  },
+  "foot": {
+    "Silhouette and scale": "The stack enters a lower collar within the square opening. The number, spacing and course of the unseen lines are estimates.",
+    "Openings and partitions": "The floor panel stops short of the back plate. Four small banks continue through cutouts. No additional walkable level follows from the dialogue.",
+    "Height and lens": "This inspection looks down across the glass corner. ART13 establishes the visible base and ART12 informs the lower loops. Neither fixes the depth of the sleeve.",
+    "Materials and light": "A warm line light picks out the frame. The return beneath the floor and the four small groups of conductors have no verified colour or finish."
+  },
+  "phones": {
+    "Silhouette and scale": "The headband, paired cups and lead accompany the R2 keyboard. Their design and scale are original.",
+    "Openings and partitions": "The cable curves toward the rear of the monitor. The keyboard and pad remain accessible. A request for headphones does not establish a dedicated listening bay.",
+    "Height and lens": "A close view from above the worktop tests the physical fit. DESK10 helps place the monitor but offers no measured view of a headset.",
+    "Materials and light": "The dark pads separate from the tabletop along the warm rim. The cable is difficult to see in the deepest shadows."
+  },
+  "seatline": {
+    "Silhouette and scale": "The visible cushion end and plinth point toward the camera. The base centre is at x 1,185, about 2.5 px left of the photograph on a 1,600 px frame. The length behind it is inferred.",
+    "Openings and partitions": "Looking toward the southeast aligns the small aperture and the low sill of the larger one. The dark vertical in the foreground is an internal partition. The photograph is partly obscured by camera equipment.",
+    "Height and lens": "At 12.53° the fitted points give 8.93 px RMS and four unused edge points give 5.13 px in the same crop. A rotated seat and table also fit but constrict the aisle.",
+    "Materials and light": "The cushion is now darker over a bronze plinth. The high light at left and bright floor around the feet persist. The right dark upright is unconfirmed."
+  },
+  "sugar": {
+    "Silhouette and scale": "The enlarged 192 mm sample and circular mount are original. The source places no dimension on the sugar or shell.",
+    "Openings and partitions": "The lit test bed remains part of the single table. There is no evidence for an additional sampling room.",
+    "Height and lens": "No matching camera is available. The angle checks the sample edge, cradle and engraved scales from close to the surface.",
+    "Materials and light": "The unlit pits and broken edges distinguish the specimen from its satin support. The colour and dial markings are invented."
+  },
+  "rosette": {
+    "Silhouette and scale": "The disc has 32 stations split between two radii plus a spoke-filled centre. Lamp spacing follows VIS03. The full perpendicular view is an extrapolation.",
+    "Openings and partitions": "Small petals, sockets and a narrow engraved outer border resolve at walking distance. The edge thickness and fastening scheme are estimates.",
+    "Height and lens": "The camera looks across the passage to expose the entire profile. The photographed circles are foreshortened by the view along the passage.",
+    "Materials and light": "The central band and petals are brighter than the plate. Variation in the outer band is shallower than in the raking light of DOCK15."
+  },
+  "oblique": {
+    "Silhouette and scale": "The leading screen edge is outside the frame and the far edge leans very slightly as in PROJ00. The sample subject is a separate original composition.",
+    "Openings and partitions": "The thin edge holds around the top and right. More of the dark kick plate below is visible. The shape of the room beyond it is unknown.",
+    "Height and lens": "The 39.17° left-side field fits 31 perimeter points. Fifteen checks give 1.93 px RMS at 1,250 × 834. A slight apparent curve may be an optical effect.",
+    "Materials and light": "The particles cling to the subject as it resolves. PROJ00 has more isolated white masses against a nearly black background and stronger light scattering."
+  },
+  "span": {
+    "Silhouette and scale": "The continuous cover and two X-shaped bays in C02 have a different profile from the short cabin. The floor and attachment points meet the same two docks.",
+    "Openings and partitions": "Each pair shares the joining pins. The two central bosses miss by 9.34 px RMS. The outer plate has too little curvature and the far side is inferred.",
+    "Height and lens": "Same 2:1 lens as The two belts. Six clamp centres fit within 3.61 px RMS at 2,500 px width. A range of cross sections fits them equally well.",
+    "Materials and light": "The covering catches a broad warm patch. Its outer panel measures 134 against 129 on a 0–255 scale. The inner pier measures 129 against 108. Reflections are softer than C02 and the cover is more opaque. No event or figure is staged."
   }
 }

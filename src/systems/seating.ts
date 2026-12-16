@@ -60,6 +60,13 @@ export function approach(seat:Seat,origin:XZ,safe:Safe){
    const a=point(rear,x),b=point(front,x)
    consider(b)
    consider(a,b)
+   if(projection){
+    // Tangents at 45° around both outside corners avoid a square detour
+    // from the centre rear. Check the swept visitor at every segment.
+    const r=.318,k=r*(Math.SQRT2-1),w=.575,back=.655,lip=.365
+    consider(point(-back-r,s*(w+k)),point(-back-k,s*(w+r)),
+     point(lip+k,s*(w+r)),point(lip+r,s*(w+k)))
+   }
    // A person already in the side aisle can first clear the armrest.
    const z=Math.max(rear,Math.min(front,-(start.x-seat.x)*Math.sin(yaw)-(start.z-seat.z)*Math.cos(yaw)))
    consider(point(z,x),b)

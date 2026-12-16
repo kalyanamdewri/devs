@@ -29,8 +29,16 @@ export class EntryVolume{
     !o.morphTargetInfluences&&o.frustumCulled)this.leaves.push(o)
   })
  }
- start(eye:T.Vector3){
-  if(eye.z<=plan.bunker.face||eye.y<.08||eye.y>5||Math.abs(eye.x)>16)return
+ // Three's sphere can intersect the cone even when the entire door track
+ // lies outside it. Test the world box too, with room for shader relief.
+ // Only use the tunnel edges for the real observer. The reflected eye
+ // can see a point via a floor patch *beyond* the aperture. Its virtual
+ // sightline would pass below the opening and is invalid for this test.
+ start(eye:T.Vector3,frustum?:T.Frustum,throughBore=true){
+  const outside=eye.z>plan.bunker.face&&eye.y>=.08&&eye.y<=5&&Math.abs(eye.x)<=16
+  const passage=frustum&&eye.z>outerDock+.4&&Math.abs(eye.x)<plan.entry.width/2&&eye.y>.02&&eye.y<top
+  const aperture=throughBore&&(outside||passage)
+  if(!aperture&&!frustum)return
   for(const mesh of this.leaves){
    if(!mesh.visible||mesh.children.length)continue
    let local:T.Box3|null
@@ -49,7 +57,7 @@ export class EntryVolume{
    }
    if(!local||local.isEmpty())continue
    this.box.copy(local).applyMatrix4(mesh.matrixWorld).expandByScalar(.08)
-   if(!throughDock(eye,this.box)){
+   if((frustum&&!frustum.intersectsBox(this.box))||(aperture&&!throughDock(eye,this.box))){
     this.omitted.push(mesh)
     mesh.visible=false
    }

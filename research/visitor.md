@@ -89,7 +89,7 @@ PREFIX=vis2-final- W=1250 H=780 node scripts/study.mjs \
   figureClose/.41,1.64,82.83,0,1.49,83.5,42/Cinematic
 ```
 
-Local checks are in the ignored `output/playwright/scratch/` directory. Compare `vis2-study-before-*.png` and `vis2-study-after-*.png` for face, blink, upper garment and orbit. The final pass adds amber, glance, pose, walk and back. The thirteen visitor test results are in `vis2-study-tests.tap`. Earlier production views use `vis2-stage-*.png` and `vis2-final-figure*.png`. See `vis2-stage.json` for inputs, camera and foot positions, and `vis2-vertices.json` for mesh, texture and motion measurements.
+Compare the close, orbit and seated views to check facial movement, garment clearance and sightlines.
 
 The [isolated seat study](../scripts/visitor-sit.mjs) writes `vis2-sit-office.png`, `vis2-sit-bench.png`, `vis2-sit-projection.png` and `vis2-sit.json`. Each sheet shows side and oblique views at 0, 29, 54, 76 and 100 percent of the descent. It uses the production upholstery and backs, simplified furniture supports and desk, and neutral lights. The local dense test output was saved as `vis2-sit-dense.tap`.
 

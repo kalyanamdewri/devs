@@ -1,3 +1,4 @@
+import {berth} from '../../src/world/plan'
 import {expect,test} from '@playwright/test'
 import {state,walk,ready,rendered,ledger,entrance,trip} from './driver'
 
@@ -10,7 +11,7 @@ test('visit the washroom and all three break-area coolers via the west aisle',as
  await entrance(page)
  const press=(key='e')=>page.keyboard.press(key)
  await press()
- await walk(page,'z',16.46)
+ await walk(page,'z',berth[0])
  await trip(page)
  await walk(page,'z',5.51)
  await walk(page,'x',-4.36)
@@ -37,6 +38,29 @@ test('visit the washroom and all three break-area coolers via the west aisle',as
  await page.waitForFunction(()=>window.studyState.services.flow===1)
  await page.waitForFunction(()=>window.studyState.services.flow===0,undefined,{timeout:18_000})
  await expect(page.locator('#prompt')).toContainText('Run water')
+ // A physical horizontal drag addresses the side fixture. Keep both
+ // interactions independent even within reach of the same station.
+ const face=async (target:number)=>{
+  const {settings,yaw}=await state(page)
+  const dx=Math.round((yaw-target)/(settings.sensitivity*.00235))
+  const start=dx>0?176:1100
+  await page.mouse.move(start,339)
+  await page.mouse.down()
+  await page.mouse.move(start+dx,339,{steps:6})
+  await page.mouse.up()
+  expect((await state(page)).yaw).toBeCloseTo(target,2)
+ }
+ await face(-Math.PI/2)
+ await expect(page.locator('#prompt')).toContainText('Flush')
+ await press()
+ await page.waitForFunction(()=>window.studyState.services.flushing)
+ await press()
+ expect((await state(page)).services).toMatchObject({water:false,flushes:1})
+ await record('01b-flush')
+ await page.waitForFunction(()=>window.studyState.action==='flush')
+ await press()
+ expect((await state(page)).services.flushes).toBe(2)
+ await face(0)
  await page.keyboard.down('ArrowUp')
  await page.waitForFunction(()=>window.studyState.pitch>-.154)
  await page.keyboard.up('ArrowUp')
@@ -75,5 +99,21 @@ test('visit the washroom and all three break-area coolers via the west aisle',as
  await page.waitForFunction(()=>!window.studyState.services.cooler)
  await record('05-rear-aisle')
  expect((await state(page)).action).not.toBe('cooler')
+ // Both doors to the grating open on the same side of the well. Cross
+ // the entire enclosure on foot, with the automatic leaves active.
+ await walk(page,'x',-4.43)
+ await walk(page,'z',-1.63,false)
+ await face(-Math.PI/2)
+ await record('06-west-door')
+ await face(0)
+ await walk(page,'x',-1.67,false)
+ expect((await state(page)).area).toBe('WELL')
+ expect((await state(page)).action).toBe('instrument')
+ await face(-Math.PI/2)
+ await record('07-cross-aisle')
+ await face(0)
+ await walk(page,'x',4.53,false)
+ expect((await state(page)).area).toBe('LAB')
+ expect((await state(page)).rescues).toBe(0)
  expect(errors).toEqual([])
 })

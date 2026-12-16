@@ -1,12 +1,14 @@
+import {berth} from '../../src/world/plan'
 import {type Page,expect} from '@playwright/test'
 import {mkdirSync,writeFileSync} from 'node:fs'
 type Status={
  suspended:boolean;area:string;pos:{x:number;y:number;z:number};yaw:number;pitch:number
  pad:number;tap:number;transfer?:{sit:number|null,at:{x:number,z:number},swivel:number,pull:number}
- services:{cooler:string;gap:number;intended:string;water:boolean;flow:number}
- action:string;page:string;mode:string;seat:string;panel:string|null;target:string
+ services:{cooler:string;gap:number;intended:string;flushes:number,flushing:boolean,water:boolean;flow:number}
+ action:string;page:string;spanStudy:boolean;mode:string;seat:string;panel:string|null;target:string
  distance:number;speed:number;orbit:number;gaitPhase:number;grounded:boolean;rescues:number;third:boolean;side:boolean;step:number;seconds:number;avatar:boolean;body:boolean
- timeline:{time:number;duration:number;frame:number;playing:boolean;reel:string;quality:number;local:boolean;videoTime?:number;videoGain?:number
+ scans:number;audition:{signal:string;progress:number;playing:boolean;sample:number}
+ timeline:{signal:string;offset:number;view:string;blanked:boolean;dark:boolean;spill:number;sample:number;phase:number;static:boolean;masked:boolean;lookback:number;time:number;duration:number;frame:number;playing:boolean;reel:string;quality:number;local:boolean;videoTime?:number;videoGain?:number
   crossingReady:boolean;ride?:{z:number;phase:string;gap:number;x:number;riderZ:number;yaw:number}}
  pod:{phase:string;from:number;t:number;riding:boolean;gap:number;z:number}
  graphics:string;viewport:number[];buffer:number[];settings:{sensitivity:number;quality:string;sound:boolean;reduced:boolean;exposure:number;night:boolean}
@@ -69,7 +71,7 @@ export async function trip(page:Page,captureMidpoint?:()=>Promise<void>){
  await page.waitForFunction(()=>window.studyState.pod.t>2.45)
  const mid=await state(page)
  expect(mid.pod.phase).toBe('travelling');expect(mid.pod.gap).toBe(0)
- expect(mid.pod.z).toBeGreaterThan(12.15);expect(mid.pod.z).toBeLessThan(16.35)
+ expect(mid.pod.z).toBeGreaterThan(berth[1]+.076);expect(mid.pod.z).toBeLessThan(berth[0]-.10)
  expect(Math.abs((mid.pos.z-prev.pos.z)-(mid.pod.z-prev.pod.z))).toBeLessThan(.03)
  if(captureMidpoint)await captureMidpoint()
  await page.waitForFunction(s=>window.studyState.pod.phase==='docked/open'&&window.studyState.pod.from!==s,side,{timeout:20_000})
@@ -95,7 +97,7 @@ export function ledger(page:Page,out=process.env.WALK_RECORD??'output/playwright
  return {out,record,errors}
 }
 export async function entrance(page:Page){
- await walk(page,'z',26.2,true,32000)
+ await walk(page,'z',26.2,true,42_000)
  await page.waitForTimeout(200)
  expect((await state(page)).action).toBe('unlock')
 }

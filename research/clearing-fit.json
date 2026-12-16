@@ -1,0 +1,128 @@
+{
+  "camera": "meadow",
+  "size": [
+    2500,
+    1250
+  ],
+  "fields": {
+    "west": [
+      546,
+      888,
+      888,
+      1117
+    ],
+    "leftFoot": [
+      87,
+      1023,
+      504,
+      1223
+    ],
+    "near": [
+      685,
+      1122,
+      1296,
+      1233
+    ],
+    "shade": [
+      1380,
+      910,
+      1594,
+      1055
+    ],
+    "eastTrees": [
+      1901,
+      795,
+      2179,
+      1130
+    ],
+    "westTrees": [
+      4,
+      282,
+      104,
+      549
+    ]
+  },
+  "samplesPerBox": 273,
+  "samplesOnPosts": 2835,
+  "selected": 74,
+  "rows": [
+    {
+      "start": 54,
+      "clear": {
+        "west": 88,
+        "leftFoot": 5,
+        "near": 7,
+        "shade": 35,
+        "eastTrees": 2,
+        "westTrees": 0
+      },
+      "meadow": 2412,
+      "bunker": 1737
+    },
+    {
+      "start": 62,
+      "clear": {
+        "west": 193,
+        "leftFoot": 61,
+        "near": 51,
+        "shade": 191,
+        "eastTrees": 3,
+        "westTrees": 0
+      },
+      "meadow": 2829,
+      "bunker": 2627
+    },
+    {
+      "start": 66,
+      "clear": {
+        "west": 240,
+        "leftFoot": 163,
+        "near": 113,
+        "shade": 252,
+        "eastTrees": 6,
+        "westTrees": 0
+      },
+      "meadow": 2835,
+      "bunker": 2806
+    },
+    {
+      "start": 70,
+      "clear": {
+        "west": 260,
+        "leftFoot": 225,
+        "near": 233,
+        "shade": 273,
+        "eastTrees": 6,
+        "westTrees": 0
+      },
+      "meadow": 2835,
+      "bunker": 2831
+    },
+    {
+      "start": 74,
+      "clear": {
+        "west": 273,
+        "leftFoot": 270,
+        "near": 273,
+        "shade": 273,
+        "eastTrees": 11,
+        "westTrees": 0
+      },
+      "meadow": 2835,
+      "bunker": 2835
+    },
+    {
+      "start": 78,
+      "clear": {
+        "west": 273,
+        "leftFoot": 271,
+        "near": 273,
+        "shade": 273,
+        "eastTrees": 11,
+        "westTrees": 0
+      },
+      "meadow": 2835,
+      "bunker": 2835
+    }
+  ]
+}

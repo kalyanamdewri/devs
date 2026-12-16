@@ -1,3 +1,4 @@
+import {rendererClass} from '../src/visual/backend'
 /** This optical fixture isolates foliage motion from shadows cast by a moving
  * avatar. The full project journey remains the integration test for walking. */
 import * as T from 'three'
@@ -12,8 +13,7 @@ export async function exerciseGrove() {
   render.toneMapping=T.ACESFilmicToneMapping
   render.info.autoReset=false
   const gl=render.getContext()
-  const debug=gl.getExtension('WEBGL_debug_renderer_info')
-  const gpu=debug?gl.getParameter(debug.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER)
+  const gpu=rendererClass(gl)
   const options={start:plan.path.spawn,halfWidth:plan.bunker.width/2,depth:plan.bunker.depth}
   let site=buildGrove(options)
   const root=site.root,face=plan.bunker.face

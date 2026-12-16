@@ -64,6 +64,13 @@ export class Projection{
   this.timeline.seek(t)
   if(this.timeline.reel==='local')this.media.seek(this.timeline.time)
  }
+ blank(on:boolean){
+  this.timeline.setBlank(on)
+  if(on){
+   this.media.pause()
+   this.lightLevel=this.spill.intensity=0
+  }
+ }
  play(play:boolean){
   this.lastFrame=-1
   this.timeline.playing=play
@@ -80,30 +87,46 @@ export class Projection{
   this.media.update(t,visible,volume)
  }
  frame(renderer:T.WebGLRenderer,visible:boolean){
-  if(!visible||this.lastFrame===this.timeline.revision*1000000+this.timeline.frame)return
-  this.lastFrame=this.timeline.revision*1000000+this.timeline.frame
-  const time=this.timeline.frame/24,future=this.timeline.reel==='future'
+  const t=this.timeline
+  const stamp=t.revision*1000000+t.sampleFrame
+  if(!visible||this.lastFrame===stamp)return
+  this.lastFrame=stamp
+  const time=t.sampleFrame/24,future=t.reel==='future'
   const source=this.timeline.reel==='local'?this.media.active:undefined
   this.screen.uniforms.picture.value=source?.tex??this.target.texture
   this.screen.uniforms.aspect.value=source?.ratio??2
   this.screen.uniforms.video.value=!!source?.video
   this.screen.uniforms.clarity.value=this.timeline.resolution
-  this.screen.uniforms.phase.value=this.timeline.frame
+  this.screen.uniforms.phase.value=t.sampleFrame
+  this.screen.uniforms.blanked.value=t.blanked
+  this.screen.uniforms.loss.value=t.staticLoss&&!t.blanked
+  if(t.blanked){
+   this.lightLevel=this.spill.intensity=0
+   return
+  }
+  if(t.staticLoss){
+   this.spill.color.setRGB(.89,.94,1)
+   this.lightLevel=16.8*(1-Math.exp(-3.2*.35))
+   return
+  }
   const ride=this.timeline.reel==='crossing'
-  this.lightLevel=this.light.update(this.spill.color,source,future,this.timeline.resolution,this.timeline.frame,ride)
+  this.lightLevel=this.light.update(this.spill.color,source,future,t.resolution,t.sampleFrame,ride)
   if(source)return
   let shot:{scene:T.Scene,camera:T.PerspectiveCamera}=this
   if(ride){
    const {duration}=this.timeline
-   const tick=this.timeline.time===duration?duration:time
+   const tick=t.sampleTime===duration?duration:time
    const sample=this.record.sample(tick)
    if(!sample)return
    const film=this.crossing??=new CrossingFilm(this.stamp,this.scene.environment)
-   film.set(sample,tick/duration)
+   film.set(sample,tick/duration,t.view)
    shot=film
   }else{
    this.tabletop.update(pendulum(time,future),future,time)
-   this.camera.position.set((future?-1:1)*(.47+.655*Math.cos(time*Math.PI/16)),future?1.67:1.06,3.46-.13*Math.sin(time*.19))
+   // Fixed sites allow a matched comparison across releases and times.
+   if(t.view==='fixed')this.camera.position.set(0,1.04,3.42)
+   else if(t.view==='high')this.camera.position.set(-1.31,3.62,1.77)
+   else this.camera.position.set((future?-1:1)*(.47+.655*Math.cos(time*Math.PI/16)),future?1.67:1.06,3.46-.13*Math.sin(time*.19))
    this.camera.lookAt(0,.69,0)
   }
   const last=renderer.getRenderTarget()

@@ -7,14 +7,23 @@ const projected=T.ShaderChunk.envmap_physical_pars_fragment.replace(
   'return envMapColor.rgb * envMapIntensity;',`
     if (meadowReady < .5) return envMapColor.rgb * envMapIntensity;
     vec3 at = meadowPoint - meadowEye;
+    // A shallow vertical roll redirects a narrow strip of the field
+    // on each face. Use the same object-space slope from every eye.
+    float bow=meadowFold.x*2.;
+    reflectVec.y-=bow*(1.-reflectVec.y*reflectVec.y);
+    reflectVec=normalize(reflectVec);
     vec3 signR = step(vec3(0.),reflectVec)*2.-1.;
     vec3 safeRay = signR * max(abs(reflectVec),vec3(.0001));
-    vec3 target = mix(vec3(-43.,-1.62,-14.),vec3(43.,31.,25.),step(vec3(0.),reflectVec));
+    vec3 target = mix(vec3(-43.,-1.34,-14.),vec3(43.,31.,25.),step(vec3(0.),reflectVec));
     vec3 distanceToFace = (target-at)/safeRay;
     float t=max(.01,min(distanceToFace.x,min(distanceToFace.y,distanceToFace.z)));
     vec3 sampleDir=at+t*reflectVec;
     vec3 reflection=textureLod(meadowCube,sampleDir,1.31+.94*smoothstep(2.,28.,length(meadowPoint-cameraPosition))+roughness*3.).rgb;
-    return mix(envMapColor.rgb,reflection*1.24,.87)*envMapIntensity;`
+    // Bound the gain to the reflected floor, leaving trees, the
+    // building and the fallback environment in their own exposure.
+    float field = 1.-smoothstep(-1.34,-.78,sampleDir.y);
+    reflection*=mix(1.22,2.24*meadowFold.z,field);
+    return mix(envMapColor.rgb,reflection,.914)*envMapIntensity;`
 )
 
 /** Refresh on context restoration, a lighting change or late asset delivery.
@@ -34,24 +43,30 @@ export class MeadowProbe {
   }
   constructor(private posts:T.InstancedMesh<T.BufferGeometry,T.MeshStandardMaterial>) {
     const m=posts.material
-    m.customProgramCacheKey=()=>'meadow-reflection-v2'
+    m.customProgramCacheKey=()=>'meadow-reflection-v3'
     m.onBeforeCompile=shader=>{
       Object.assign(shader.uniforms,{meadowCube:this.map,meadowReady:this.ready,meadowEye:{value:this.eye}})
-      shader.vertexShader='varying vec3 meadowPoint;\n'+shader.vertexShader
+      shader.vertexShader='attribute vec3 tension; varying vec3 meadowFold; varying vec3 meadowPoint;\n'+shader.vertexShader
         .replace('#include <uv_vertex>',`
           #include <uv_vertex>
           // Unequal stretching between the edge folds of each foil face.
           vec2 phase=instanceMatrix[3].xz;
+          meadowFold=mix(vec3(0.,.97,.255),tension,max(-normal.z,0.));
           vNormalMapUv += phase * vec2(.81,.23) + normal.xz * vec2(.12,.43);`)
         .replace('#include <begin_vertex>',`
           #include <begin_vertex>
           meadowPoint=(modelMatrix*instanceMatrix*vec4(transformed,1.)).xyz;`)
       shader.fragmentShader=`
         varying vec3 meadowPoint;
+        varying vec3 meadowFold;
         uniform vec3 meadowEye;
         uniform samplerCube meadowCube;
         uniform float meadowReady;
       `+shader.fragmentShader.replace('#include <envmap_physical_pars_fragment>',projected)
+        .replace('#include <normal_fragment_maps>',`
+         vec3 beforeFoil=normal;
+         #include <normal_fragment_maps>
+         normal=normalize(mix(beforeFoil,normal,meadowFold.y));`)
     }
   }
   setLow(value:boolean) {

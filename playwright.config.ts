@@ -1,3 +1,4 @@
+import {previewOrigin} from './scripts/ports.mjs'
 import {defineConfig} from '@playwright/test'
 import {launchOptions} from './scripts/renderer.mjs'
 export default defineConfig({
@@ -12,11 +13,11 @@ export default defineConfig({
  use:{
   browserName:'chromium',
   launchOptions,
-  baseURL:'http://127.0.0.1:4178',
+  baseURL:previewOrigin,
   viewport:{width:1280,height:720},
   deviceScaleFactor:1,acceptDownloads:true,
   screenshot:'only-on-failure',
   trace:'retain-on-failure',
  },
- webServer:{command:'npm run preview',url:'http://127.0.0.1:4178',reuseExistingServer:true,timeout:30_000}
+ webServer:{command:'npm run preview',url:previewOrigin,reuseExistingServer:true,timeout:30_000}
 })

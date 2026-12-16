@@ -58,6 +58,6 @@ for(const {originals,...s} of sources){
  }
  materials.push({...s,files})
 }
-const provenance={accessed:'2026-12-14',license:'CC0-1.0',dedication:'https://creativecommons.org/publicdomain/zero/1.0/',
+const provenance={license:'CC0-1.0',dedication:'https://creativecommons.org/publicdomain/zero/1.0/',
  rights:'distributable',processing:'JPEG to WebP with cwebp '+encoder+' -sharp_yuv -m 6. ARM reduced to 512 px. Only normal and roughness channels used from procedural Metal 049 A. Colours, scale and blends are design estimates.',materials}
 writeFileSync(join(dir,'credits.json'),JSON.stringify(provenance,null,2)+'\n')

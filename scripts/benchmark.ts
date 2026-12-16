@@ -1,7 +1,7 @@
+import {previewOrigin} from './ports.mjs'
+import {berth} from '../src/world/plan'
 import {chromium} from '@playwright/test'
-import {execFileSync} from 'node:child_process'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
-import {release,totalmem,cpus} from 'node:os'
 import {launchOptions} from './renderer.mjs'
 import {buildId} from './build-id.mjs'
 import {walk,state,ready,rendered} from '../tests/e2e/driver'
@@ -10,12 +10,6 @@ import type {Preset} from '../src/visual/finishing'
 
 const platform=process.platform
 const signature=buildId()
-const ram=Math.round(totalmem()/1073741824)+' GiB'
-const machine=platform==='darwin'?{
- model:cpus()[0].model,ram,
- os:execFileSync('sw_vers',['-productVersion']).toString().trim(),
- gpuCores:Number(execFileSync('system_profiler',['SPDisplaysDataType']).toString().match(/Total Number of Cores: (\d+)/)?.[1])
-}:{model:cpus()[0].model,os:release(),ram}
 const out=process.env.OUT??'reports/performance'
 mkdirSync(out,{recursive:true})
 type Frame=[number,string,number,number,number,number,number]
@@ -34,7 +28,7 @@ function summarize(data:Frame[]){
 async function run(quality:Preset){
  const browser=await chromium.launch(launchOptions)
  const viewport={width:1920,height:1080}
- const ctx=await browser.newContext({viewport,deviceScaleFactor:1,baseURL:'http://127.0.0.1:4178'})
+ const ctx=await browser.newContext({viewport,deviceScaleFactor:1,baseURL:previewOrigin})
  const page=await ctx.newPage()
  const errors:string[]=[]
  page.on('pageerror',e=>errors.push(e.message))
@@ -52,14 +46,14 @@ async function run(quality:Preset){
   console.log(quality,config)
   await walk(page,'z',26.20,true,55000)
   await page.keyboard.press('e')
-  await walk(page,'z',16.43,true,18000)
+  await walk(page,'z',berth[0],true,18000)
   await page.keyboard.press('e')
   await page.waitForFunction(()=>window.studyState.pod.from===1&&window.studyState.pod.phase==='docked/open',null,{timeout:45_000})
   await walk(page,'z',3.84)
   await page.waitForTimeout(1850)
   await walk(page,'z',5.5,false)
   await walk(page,'x',5.1,false)
-  await walk(page,'z',-4.5)
+  await walk(page,'z',-5.12)
   await page.keyboard.press('e')
   await page.waitForFunction(()=>window.studyState.seat==='SEAT-L'&&!window.studyState.transfer)
   await page.waitForTimeout(3800)
@@ -80,8 +74,8 @@ async function run(quality:Preset){
   const masked=!config.graphics||/^(WebKit WebGL|WebGL Renderer|Generic Renderer|WebGL|ANGLE|Unknown)$/i.test(config.graphics)
   const hardware=!masked&&!/swiftshader|llvmpipe|software|lavapipe|Microsoft Basic Render|WARP|softpipe/i.test(config.graphics)
   const version=browser.version(),game=JSON.parse(readFileSync('package.json','utf8'))
-  const result={date:new Date().toISOString(),method:'Playwright Chromium headless. Wall intervals measured with performance.now at animation callbacks, after first walk frame and 0.78 seconds settling. No trace or screenshots. New page for each quality. GPU commands may complete asynchronously. Closed gate, transit, machine stop, two automatic doors, the complete seating movement, 3.8 seconds of the pendulum and selection plus five seconds of the personal replay included.',
-   signature,machine,browser:'Chromium '+version,platform,version:game.version,dependencies:game.dependencies,hardware,
+  const result={method:'Playwright Chromium headless. Wall intervals measured with performance.now at animation callbacks, after first walk frame and 0.78 seconds settling. No trace or screenshots. New page for each quality. GPU commands may complete asynchronously. Closed gate, transit, machine stop, two automatic doors, the complete seating movement, 3.8 seconds of the pendulum and selection plus five seconds of the personal replay included.',
+   signature,browser:'Chromium '+version,platform,version:game.version,dependencies:game.dependencies,hardware,
    quality,viewport,...config,estimate,bootMs:Math.round(bootMs),overall:summarize(data),stages,errors}
   console.log(result.overall)
   writeFileSync(out+'/'+quality+'.json',JSON.stringify(result,null,2)+'\n')

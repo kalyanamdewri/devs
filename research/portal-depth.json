@@ -1,0 +1,285 @@
+{
+  "id": "C08",
+  "frame": [
+    2500,
+    1250
+  ],
+  "imageSha256": "20621b86ce578fdc1d66b75119b0042e791118542cd5a9c3376e7bf6e3a39d53",
+  "lens": "registration",
+  "basis": "Keep the apparent pitch at the front plane fixed. Solve depth and field from the two nested heights and one width alone. Separate from the two transmitted side windows.",
+  "caveat": "Conditional on three feature identities, ceiling height and two depths. Reflections, occlusion and postproduction can change the outlines. Variants measure sensitivity and have no probability weight.",
+  "marks": [
+    {
+      "feature": "Outer dark boundary",
+      "axis": "vertical",
+      "start": 502,
+      "end": 770,
+      "span": 268,
+      "individualZ": 16.0891
+    },
+    {
+      "feature": "Inner bright strips",
+      "axis": "vertical",
+      "start": 529,
+      "end": 745,
+      "span": 216,
+      "individualZ": 15.6358
+    },
+    {
+      "feature": "Uprights beside the column",
+      "axis": "horizontal",
+      "start": 1173,
+      "end": 1316,
+      "span": 143,
+      "individualZ": 16.3857
+    }
+  ],
+  "pod": {
+    "noseZ": 14.7121,
+    "glassZ": 14.8141,
+    "seamX": 0.75
+  },
+  "cases": [
+    {
+      "name": "Clear gap",
+      "z": 14.582,
+      "fov": 80.68,
+      "inside": false,
+      "glassX": null,
+      "windows": {
+        "limits": [
+          [
+            179.53,
+            303.23
+          ],
+          [
+            2186.87,
+            2312.47
+          ]
+        ],
+        "widths": [
+          123.7,
+          125.6
+        ],
+        "rms": 72.436
+      },
+      "spans": [
+        227.21,
+        188.31,
+        115.38
+      ],
+      "spanRms": 32.626
+    },
+    {
+      "name": "Cabin glass",
+      "z": 15.3,
+      "fov": 72.36591,
+      "inside": true,
+      "glassX": [
+        -0.6891,
+        0.7334
+      ],
+      "windows": {
+        "limits": [
+          [
+            126.75,
+            304.26
+          ],
+          [
+            2185.92,
+            2364.96
+          ]
+        ],
+        "widths": [
+          177.51,
+          179.04
+        ],
+        "rms": 35.746
+      },
+      "spans": [
+        247.93,
+        207.62,
+        127.21
+      ],
+      "spanRms": 15.516
+    },
+    {
+      "name": "First join at frame edge",
+      "z": 15.31252,
+      "fov": 72.234,
+      "inside": true,
+      "glassX": [
+        -0.7057,
+        0.75
+      ],
+      "windows": {
+        "limits": [
+          [
+            125.92,
+            304.28
+          ],
+          [
+            2185.91,
+            2365.79
+          ]
+        ],
+        "widths": [
+          178.36,
+          179.88
+        ],
+        "rms": 35.178
+      },
+      "spans": [
+        248.27,
+        207.94,
+        127.41
+      ],
+      "spanRms": 15.247
+    },
+    {
+      "name": "Fit enclosure alone",
+      "z": 15.94511,
+      "fov": 66.07669,
+      "inside": true,
+      "glassX": [
+        -1.4487,
+        1.4953
+      ],
+      "windows": {
+        "limits": [
+          [
+            87.29,
+            297.34
+          ],
+          [
+            2195.89,
+            2404.19
+          ]
+        ],
+        "widths": [
+          210.05,
+          208.31
+        ],
+        "rms": 11.471
+      },
+      "spans": [
+        264.52,
+        223.38,
+        136.87
+      ],
+      "spanRms": 5.893
+    },
+    {
+      "name": "Fit two window patches alone",
+      "z": 15.9718,
+      "fov": 65.83728,
+      "inside": true,
+      "glassX": [
+        -1.4765,
+        1.5231
+      ],
+      "windows": {
+        "limits": [
+          [
+            85.79,
+            295.45
+          ],
+          [
+            2197.76,
+            2405.68
+          ]
+        ],
+        "widths": [
+          209.65,
+          207.92
+        ],
+        "rms": 11.344
+      },
+      "spans": [
+        265.17,
+        224.01,
+        137.25
+      ],
+      "spanRms": 5.92
+    }
+  ],
+  "trimAtCurrent": {
+    "installed": {
+      "limits": [
+        [
+          179.53,
+          303.23
+        ],
+        [
+          2186.87,
+          2312.47
+        ]
+      ],
+      "widths": [
+        123.7,
+        125.6
+      ],
+      "rms": 72.436
+    },
+    "splay": {
+      "limits": [
+        [
+          140.68,
+          316.3
+        ],
+        [
+          2173.9,
+          2350.98
+        ]
+      ],
+      "widths": [
+        175.62,
+        177.08
+      ],
+      "rms": 46.667
+    },
+    "limit": {
+      "limits": [
+        [
+          134.9,
+          316.3
+        ],
+        [
+          2173.9,
+          2356.87
+        ]
+      ],
+      "widths": [
+        181.4,
+        182.97
+      ],
+      "rms": 42.749
+    }
+  },
+  "sensitivity": {
+    "inputs": "Ceiling [3.2, 3.46, 3.7, 3.9], glass half-width [0.96, 1.06, 1.125, 1.18], core plane [3.2, 3.375, 3.55] metres. Each apparent dimension varied by the same [-6, 0, +6] pixels.",
+    "trials": 144,
+    "minZ": 14.6106,
+    "maxZ": 17.3242,
+    "beforeCar": 3,
+    "beforeJoin": 51,
+    "ceilingOnly": [
+      [
+        3.2,
+        16.6709
+      ],
+      [
+        3.46,
+        15.9451
+      ],
+      [
+        3.7,
+        15.3913
+      ],
+      [
+        3.9,
+        14.9974
+      ]
+    ]
+  }
+}

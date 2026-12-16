@@ -69,6 +69,16 @@ const bounce=`
    vec4 groundField=texture2D(roomFloor,lightPoint.xz/${(2*R).toFixed(3)}+.5);
    diffuseLight=groundField.rgb*groundField.rgb*4.;
    access=groundField.a;
+   // The end apertures in DESK22 send warm light across the floor.
+   // Account for their broad contribution separately from the sharp
+   // floor reflection. Suppress it in the opaque projection corner.
+   float side=abs(lightPoint.x);
+   float distanceToEnd=max(.0,${plan.lab.wall.toFixed(4)}-abs(lightPoint.z));
+   float lateral=max(.0,abs(side-${plan.cube.third.toFixed(4)})-1.09);
+   float transmitted=(1.-smoothstep(0.,1.7+.62*distanceToEnd,lateral))*
+     (1.-smoothstep(.6,5.3,distanceToEnd))*smoothstep(3.78,4.77,side);
+   if(lightPoint.x<.0||lightPoint.z>.0)
+    diffuseLight+=vec3(4.5,3.04,1.7)*transmitted*access*access;
   }
   float facing=clamp(dot(normal,normalize(vViewPosition)),.0,1.);
   float coating=metalnessFactor;
@@ -112,7 +122,7 @@ export class BounceField {
    if(o instanceof T.Mesh&&o.material instanceof T.MeshStandardMaterial)mats.add(o.material)
   })
   const set={roomMean:{value:data.ambient},roomMoment:{value:data.direction},roomFloor:{value:data.floor}}
-  for(const mat of mats)extend(mat,'irradiance-2',shader=>{
+  for(const mat of mats)extend(mat,'irradiance-3',shader=>{
    Object.assign(shader.uniforms,set)
    shader.fragmentShader=header+shader.fragmentShader.replace('#include <aomap_fragment>',bounce)
   })

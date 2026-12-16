@@ -35,7 +35,8 @@ test('frontispiece and the compact control layout',async({page})=>{
  await compare(page,'compact')
 })
 
-for(const [id,quality,t] of [['forest','Low',0],['traverse','High',0],['instrument','High',0],['workstations','High',0],['projection','High',13.77],['nocturne','High',0],['underplate','High',0]] as const){
+for(const [id,quality,t] of [['forest','Low',0],['traverse','High',0],['instrument','High',0],['workstations','High',0],['projection','High',13.77],['nocturne','High',0],['underplate','High',0],
+ ['passenger','High',0],['registration','High',0],['seatline','High',0],['sugar','High',0],['span','High',0]] as const){
  test('frozen camera · '+id+' · '+quality,async({page})=>{
   const warnings:string[]=[]
   page.on('pageerror',e=>warnings.push(e.message))

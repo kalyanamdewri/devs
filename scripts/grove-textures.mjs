@@ -65,8 +65,7 @@ for (const {key,id,name,creator,metres,hashes} of sources) {
   materials.push({key,id,name,creator,metres,url:'https://polyhaven.com/a/'+id,files})
 }
 const credit = {
-  provider:'Poly Haven', license:'CC0-1.0', rights:'distributable', accessed:'2026-12-14',
-  terms:'https://polyhaven.com/license', dedication:'https://creativecommons.org/publicdomain/zero/1.0/',
+  provider:'Poly Haven', license:'CC0-1.0', rights:'distributable', terms:'https://polyhaven.com/license', dedication:'https://creativecommons.org/publicdomain/zero/1.0/',
   processing:'Encoded from JPEG to WebP with cwebp '+encoder+' (-sharp_yuv -m 6). ARM channels reduced to 512px. Runtime tints and layering in grove-materials.ts.',
   materials
 }

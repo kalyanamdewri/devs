@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>DEVS · Before and after</title>
+<title>DEVS · V2 and V3</title>
 <link rel="icon" href="../public/cube.svg">
 <style>
 *{box-sizing:border-box}
@@ -30,13 +30,15 @@ button svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.4
 .bar{margin:18px 0 13px;gap:14px}
 h1{margin:0;font-size:clamp(21px,2.1vw,30px);font-weight:500;letter-spacing:-.026em;line-height:1.26}
 #index{color:var(--warm);padding-top:4px}
+#match{font-size:10px;color:var(--warm);letter-spacing:.08em;text-transform:uppercase}
+#pose{font:var(--small);line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;color:var(--quiet)}
 .modes{border:1px solid var(--line);border-radius:5px;gap:1px;padding:3px;background:#171611}
 .modes button{font-size:12px;border:none;padding:0 14px;height:29px;color:#d1cabf;background:none}
 .modes button:hover{color:white}
 .modes button[aria-pressed=true]{color:#21180a;background:#f7e6c7;font-weight:600}
 #frame{display:flex;align-items:center;justify-content:center;background:#080806;min-height:230px;height:min(68vh,calc(100dvh - 330px));border:1px solid #302b23;border-radius:4px;overflow:hidden}
 #box{position:relative;isolation:isolate;user-select:none;touch-action:pan-y;--cut:50%;display:flex;overflow:hidden}
-.photo{position:relative;flex:1;min-width:0;height:100%}
+.photo{position:relative;flex:1;min-width:0;min-height:0;height:100%}
 .photo img{width:100%;height:100%;display:block;pointer-events:none}
 .pill{position:absolute;top:13px;z-index:1;font-size:10px;background:#100d08c9;color:#fff5dd;padding:6px 10px 5px;border:1px solid #fff5dc38;border-radius:2px;letter-spacing:.07em;pointer-events:none}
 #first .pill{left:13px}
@@ -99,7 +101,7 @@ dialog>a{display:block;width:fit-content;margin:0 21px 20px;font-size:14px}
  #second .pill{top:7px;right:7px}
  #grip span{width:33px;height:33px}
  #frame{height:auto;aspect-ratio:var(--aspect,1.77);max-height:62dvh}
- #frame:has([data-mode=pair]){aspect-ratio:calc(var(--aspect) / 2);max-height:68dvh}
+ #frame:has([data-mode=pair]){aspect-ratio:var(--aspect);max-height:68dvh}
  [data-mode=pair] #box,#box[data-mode=pair]{flex-direction:column}
  [data-mode=pair] #first{border-right:none;border-bottom:1px solid #af9772}
  #text{font-size:13px}
@@ -109,20 +111,20 @@ dialog>a{display:block;width:fit-content;margin:0 21px 20px;font-size:14px}
 <body>
 <main>
 <header>
- <div class="brand"><img src="../public/cube.svg" width="27" height="31" alt="">DEVS<span>Before and after</span></div>
- <nav aria-label="Camera"><span class="count">38 views</span><select id="views" aria-label="Choose a view"></select>
+ <div class="brand"><img src="../public/cube.svg" width="27" height="31" alt="">DEVS<span>V2 and V3</span></div>
+ <nav aria-label="Camera"><span class="count">44 views</span><select id="views" aria-label="Choose a view"></select>
  <button id="prev" aria-label="Previous view"><svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></button>
  <button id="next" aria-label="Next view"><svg viewBox="0 0 24 24"><path d="M10 5l7 7-7 7"/></svg></button></nav>
 </header>
 <div class="bar">
- <div class="group"><span id="index"></span><h1 aria-live="polite"></h1></div>
- <div class="modes" role="group" aria-label="Comparison mode"><button data-show="split">Split</button><button data-show="pair">Side by side</button><button data-show="before">V1</button><button data-show="after">V2</button></div>
- <span class="overline" id="only" hidden>NEW IN V2</span>
+ <div class="group"><span id="index"></span><div><h1 aria-live="polite"></h1><span class="overline" id="match"></span></div></div>
+ <div class="modes" role="group" aria-label="Comparison mode"><button data-show="split">Split</button><button data-show="pair">Side by side</button><button data-show="before">V2</button><button data-show="after">V3</button></div>
+ <span class="overline" id="only" hidden>NEW IN V3</span>
 </div>
 <div id="frame">
  <div id="box" data-mode="split">
-  <div class="photo" id="first"><img alt=""><span class="pill">V1</span></div>
-  <div class="photo" id="second"><img alt=""><span class="pill">V2</span></div>
+  <div class="photo" id="first"><img alt=""><span class="pill">V2</span></div>
+  <div class="photo" id="second"><img alt=""><span class="pill">V3</span></div>
   <input type="range" id="cut" min="0" max="100" value="46" step=".1" aria-label="Amount of earlier view" aria-describedby="hint">
   <div id="grip"><span><svg width="27" height="19" viewBox="0 0 27 19" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m9 5-5 5 5 5M18 5l5 5-5 5"/></svg></span></div>
  </div>
@@ -131,13 +133,14 @@ dialog>a{display:block;width:fit-content;margin:0 21px 20px;font-size:14px}
 <div class="caption"><p id="text"></p><div id="facts"></div></div>
 <nav id="strip" aria-label="Views from the walkthrough"></nav>
 <footer>
- <div id="hint">Drag the divider to compare two browser renders. The 32 shared views use matched cameras, exposure and playback times. The last six are new.</div>
- <div><a href="#" id="open1" target="_blank">V1 image ↗</a><a id="open2" href="#" target="_blank">V2 image ↗</a><button id="notes" aria-haspopup="dialog">Camera notes</button></div>
+ <div id="hint">The camera, capture settings and playback time match across both browser renders.</div>
+ <div><a href="#" id="open1" target="_blank">V2 image ↗</a><a id="open2" href="#" target="_blank">V3 image ↗</a><button id="notes" aria-haspopup="dialog">Camera notes</button></div>
 </footer>
 </main>
 <dialog aria-labelledby="cameraName">
  <form method="dialog"><h2 id="cameraName"></h2><button autofocus>Close</button></form>
  <p id="credit"></p>
+ <p id="pose"></p>
  <p id="limits"></p>
  <dl></dl>
  <a id="further" href="comparison.html">Full reference review ↗</a>
@@ -149,7 +152,7 @@ const strip=one('#strip'),select=one('#views'),box=one('#box'),frame=one('#frame
 const left=one('#first img'),right=one('#second img'),n=i=>String(i+1).padStart(2,'0')
 const urls=new Map(),notes=one('dialog'),hint=one('#hint').textContent
 function url(id,first=false){
- const file=(first?'v1':'views')+'/'+id+'.jpg'
+ const file=(first?'v2':'views')+'/'+id+'.jpg'
  if(!plates)return '../output/playwright/'+file
  if(!urls.has(file)){
   const raw=atob(plates[file]),bytes=new Uint8Array(raw.length)
@@ -165,6 +168,10 @@ one('#notes').onclick=()=>{
  const s=views[index]
  one('#cameraName').textContent=s.title
  one('#credit').textContent=(s.scope.indirect?'INDIRECT STUDY':'CAMERA STUDY')+'   /   '+s.refs.join('   ·   ')
+ const point=v=>v.map(n=>Math.round(n*1000)/1000).join(', ')
+ const pose=(label,p)=>label+'   /   '+p.fov+'° vertical    ·    '+p.width+' × '+p.height+'    ·    '+(p.night?'Night':'Day')+(p.redStudy?'    ·    Red lighting':'')+'    ·    eye ('+point(p.pos)+') m    ·    aim ('+point(p.at)+') m'+(p.pod!=null?'    ·    car Z '+p.pod.toFixed(3)+' m':'')+(p.stance?'    ·    rider X, Z ('+point(p.stance)+') m from centre':'')
+ const list=s.changes.length?[pose('V2',s.earlier),pose('V3',s.current)]:[pose(s.pair?'V2 and V3':'V3',s.current)]
+ one('#pose').textContent=list.join('\n')
  one('#limits').textContent=s.scope.note
  one('dl').replaceChildren(...Object.entries(s.review).flatMap(([title,text])=>{
   const term=document.createElement('dt'),body=document.createElement('dd')
@@ -192,14 +199,22 @@ for(const [label,ids] of Object.entries(groups)){
 }
 function layout(){
  const shot=views[index],paired=box.dataset.mode==='pair',narrow=matchMedia('(max-width:630px)').matches
- const ratio=shot.w/shot.h
- frame.style.setProperty('--aspect',ratio)
- const r=ratio*(paired?narrow?.5:2:1),w=Math.min(frame.clientWidth,frame.clientHeight*r)
+ const b=shot.w/shot.h,a=shot.pair?shot.earlier.width/shot.earlier.height:b
+ // Two independently fitted lenses can have different crops. Keep
+ // equal heights across the desk and equal widths on a phone.
+ const stack=paired&&narrow
+ const r=paired?(stack?1/(1/a+1/b):a+b):(box.dataset.mode==='before'?a:b)
+ frame.style.setProperty('--aspect',r)
+ one('#first').style.flexGrow=paired?(stack?1/a:a):1
+ one('#second').style.flexGrow=paired?(stack?1/b:b):1
+ const w=Math.min(frame.clientWidth,frame.clientHeight*r)
  box.style.width=w+'px';box.style.height=(w/r)+'px'
 }
-function showMode(m){
- mode=m
- const pair=views[index].pair
+function showMode(m,temporary=false){
+ if(!temporary)mode=m
+ const s=views[index],pair=s.pair,unlike=s.changes.includes('aspect')
+ one('[data-show=split]').hidden=unlike
+ if(unlike&&m==='split')m='pair'
  box.dataset.mode=pair?m:'single'
  one('.modes').hidden=!pair;one('#only').hidden=pair
  cut.hidden=!pair||m!=='split'
@@ -215,21 +230,25 @@ function choice(){
  one('h1').textContent=s.title
  one('#index').textContent=n(index)+' / '+views.length
  one('#text').textContent=s.caption
- one('#hint').textContent=s.pair?hint:'This camera is new in V2. Open Camera notes for the evidence and the limits of this view.'
- one('#facts').textContent=s.w+' × '+s.h+'    ·    '+s.fov+'°    ·    High'+(s.time?'    ·    '+s.time.toFixed(2)+' s':'')
+ const refit=s.changes.some(k=>['pos','at','fov'].includes(k))
+ const changeWords={pos:'camera position',at:'aim',fov:'lens',pod:'capsule position',stance:'rider position',aspect:'frame shape',night:'time of day',redStudy:'red lighting state'}
+ one('#match').textContent=!s.pair?'':refit?'Revised camera':s.changes.length?'Same camera · car moved':'Same camera and settings'
+ one('#hint').textContent=!s.pair?'New study. Camera notes explain what can be compared with production evidence.':
+  s.changes.length?'Changes include '+s.changes.map(k=>changeWords[k]).filter(Boolean).join(', ')+'. See Camera notes for the measurements.':hint
+ one('#facts').textContent=s.w+' × '+s.h+'    ·    '+s.fov+'°    ·    High'+(s.current.night?'    ·    Night':'')+(s.current.redStudy?'    ·    Red lighting':'')+(s.time?'    ·    '+s.time.toFixed(2)+' s':'')
  one('#open1').hidden=!s.pair
- if(s.pair){left.src=one('#open1').href=url(s.id,true);left.alt='First version, '+s.title}
+ if(s.pair){left.src=one('#open1').href=url(s.id,true);left.alt='V2, '+s.title}
  else left.removeAttribute('src')
- right.src=one('#open2').href=url(s.id);right.dataset.view=s.id;right.alt='Revised version, '+s.title
+ right.src=one('#open2').href=url(s.id);right.dataset.view=s.id;right.alt='V3, '+s.title
  all('#strip button').forEach((b,i)=>b.setAttribute('aria-current',String(i===index)))
  const b=strip.children[index]
  strip.scrollLeft=b.offsetLeft-strip.offsetLeft-(strip.clientWidth-b.clientWidth)*.5
- showMode(mode)
+ showMode(refit&&mode==='split'?'pair':mode,true)
 }
 function go(i){location.hash=views[(views.length+i)%views.length].id}
 function wipe(){
  box.style.setProperty('--cut',cut.value+'%')
- cut.setAttribute('aria-valuetext',Math.round(Number(cut.value))+' percent V1')
+ cut.setAttribute('aria-valuetext',Math.round(Number(cut.value))+' percent V2')
 }
 for(const im of [left,right])im.onerror=()=>{if(im.getAttribute('src'))one('#error').hidden=false}
 cut.oninput=wipe

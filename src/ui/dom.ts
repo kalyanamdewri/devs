@@ -44,9 +44,9 @@ export function toast(message:string){
  pending=window.setTimeout(()=>show('toast',false),3400)
 }
 export const areas:Record<string,string>={
- GROVE:'Redwood approach',BUNKER:'Outer entrance',THRESHOLD:'Control gallery',
+ GROVE:'Redwood approach',BUNKER:'Outer entrance',THRESHOLD:'Entrance tunnel',
  POD:'Glass capsule',LAB:'Main laboratory',WELL:'Computer enclosure',SCANNER:'Scanning room',
- DESKS:'Workstations',WASHROOM:'Washroom',PANTRY:'Break area',PROJECTOR:'Projection room',
+ DESKS:'Workstations',WASHROOM:'Washroom',PANTRY:'Break area',PROJECTOR:'Visualization chamber',
 }
 export function fail(message:string){
  for(const d of document.querySelectorAll<HTMLDialogElement>('dialog[open]'))d.close()

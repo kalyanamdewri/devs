@@ -64,7 +64,7 @@ test('Baked illumination is directional and spatially varying, including rug, be
   const at=(x:number,z:number,channel=0)=>red[4*(cell(x)+n*cell(z))+channel]
   assert.ok(at(-8.16,1)>at(6.51,-5.6)+30,'window and enclosed room should receive different light')
   assert.ok(at(6.51,-6.9,3)>150,'probe origin should clear the rug')
-  assert.ok(at(-6.56,9.25,3)<at(-6.56,8.17,3),'bench blocks a substantial solid angle')
+  assert.ok(at(plan.lab.bench.x,plan.lab.bench.z,3)<at(plan.lab.bench.x,plan.lab.bench.z-1.08,3),'bench blocks a substantial solid angle')
   const deltas=direction.image.data as Uint8Array
   assert.ok(deltas.some((v,i)=>i%4===0&&v>172))
   assert.ok(deltas.some((v,i)=>i%4===0&&v<84))

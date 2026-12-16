@@ -4,7 +4,7 @@
 
 The visitor's overground walking and running use numeric motion-capture data. The model, pose solver and other actions are original to this project. The measurements guide stride timing, weight transfer and coordination between limbs. It says nothing about the costume, the set, or any performer in the series.
 
-**MOTION01** • Object `VISITOR` • Accessed 2026-12-14 • Research dataset • Directly measured from the listed numeric files • High confidence for those files • Distributable under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+**MOTION01** • Object `VISITOR` • Research dataset • Directly measured from the listed numeric files • High confidence for those files • Distributable under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 
 Riglet, Louis, Corentin Delphin, Lauranne Claquesin, Baptiste Orliac, Paul Ornetti, Davy Laroche and colleagues (2024). [3D motion analysis dataset of healthy young adult volunteers walking and running on overground and treadmill](https://doi.org/10.6084/m9.figshare.25592865.v1). Figshare, version 1. See also the [dataset paper](https://doi.org/10.1038/s41597-024-03420-y).
 

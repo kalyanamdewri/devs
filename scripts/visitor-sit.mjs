@@ -1,5 +1,6 @@
 /** Neutral-light pose contact sheets. Cushions and backs come from the
  * production meshes. Stands, supports and the worktop are clearance proxies. */
+import {devOrigin} from './ports.mjs'
 import { chromium } from '@playwright/test'
 import { mkdir,writeFile } from 'node:fs/promises'
 import { launchOptions } from './renderer.mjs'
@@ -7,7 +8,7 @@ import { launchOptions } from './renderer.mjs'
 const dir='output/playwright/scratch'
 await mkdir(dir,{recursive:true})
 const browser=await chromium.launch(launchOptions)
-const base='http://127.0.0.1:5178'
+const base=devOrigin
 try{
   const page=await browser.newPage()
   const errors=[]
@@ -84,9 +85,9 @@ try{
         add(upholstery('task'),0x383331,0,.4095,0)
         add(taskBack(false),dark,0,0,0)
         add(taskBack(true),dark,0,0,0)
-        box(1.635,.059,.944,0x917b68,0,.744,-offset)
-        box(1.632,.067,.035,trim,0,.738,.467-offset)
-        box(1.535,.019,.024,trim,0,.013,.442-offset)
+        box(plan.lab.desks.pitch-.005,.059,.944,0x917b68,0,.744,-offset)
+        box(plan.lab.desks.pitch-.008,.067,.035,trim,0,.738,.467-offset)
+        box(plan.lab.desks.pitch-.105,.019,.024,trim,0,.013,.442-offset)
         box(.092,.339,.092,trim,0,.218,0)
         for(const s of [-1,1]){
           box(.051,.035,.231,dark,s*.247,.657,-.027)
@@ -100,9 +101,10 @@ try{
         }
       }else{
         const shift=benchDatum.z-.008-chosen.z,dx=benchDatum.x-chosen.x
-        add(upholstery('bench'),0x674735,dx,.402,shift).rotation.y=Math.PI/2
-        box(3.816,.083,.844,trim,dx,.307,benchDatum.z-chosen.z)
-        for(const s of [-1,1])box(.031,.285,.76,dark,dx+s*1.62,.1425,shift)
+        const q=plan.lab.bench,base=q.top-q.cushion+q.overlap-q.plinth
+        add(upholstery('bench'),0x674735,dx,q.top-q.cushion/2,shift).rotation.y=Math.PI/2
+        box(q.length,q.plinth,q.width,trim,dx,base+q.plinth/2,benchDatum.z-chosen.z)
+        for(const s of [-1,1])box(.031,base,.76,dark,dx+s*1.62,base*.5,shift)
       }
       box(10,.02,10,0x817b73,0,-.01,0).castShadow=false
     }

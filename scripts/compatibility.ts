@@ -1,3 +1,5 @@
+import {previewOrigin} from './ports.mjs'
+import {berth,startZ} from '../src/world/plan'
 import {chromium,firefox,webkit,expect,type BrowserType} from '@playwright/test'
 import {mkdirSync,readFileSync,writeFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
@@ -15,11 +17,12 @@ const output='reports/'+kind
 const signature=buildId()
 const requested=process.argv.slice(2).filter(s=>s!=='--portable')
 const names=requested.length?requested:(portable?['chromium','firefox','webkit']:['firefox','webkit'])
-const localFile='release/devs-v2-play.html'
+const localFile='release/devs-v3-play.html'
 const entry=pathToFileURL(localFile).href+'?qa=1'
 // Browser warnings can include the absolute path of a local walkthrough.
-const redact=(message:string)=>message.replaceAll(pathToFileURL(localFile).href,'file:///<local>/devs-v2-play.html')
-const standalone=portable?JSON.parse(readFileSync('release/devs-v2-play.json','utf8')):undefined
+const redact=(message:string)=>message.replaceAll(pathToFileURL(localFile).href,'devs-v3-play.html')
+ .replaceAll(previewOrigin,'preview').replace(/file:\/\/[^\s'"]+/g,'local resource')
+const standalone=portable?JSON.parse(readFileSync('release/devs-v3-play.json','utf8')):undefined
 if(portable){
  expect(standalone.staticBuild).toBe(signature)
  expect(standalone.path).toBe(localFile)
@@ -32,7 +35,7 @@ for(const name of names){
  const dir=root+'/'+name
  mkdirSync(dir,{recursive:true})
  const browser=await driver.launch(name==='chromium'?launchOptions:{})
- const page=await browser.newPage({baseURL:'http://127.0.0.1:4178',viewport:{width:1152,height:648},deviceScaleFactor:1})
+ const page=await browser.newPage({baseURL:previewOrigin,viewport:{width:1152,height:648},deviceScaleFactor:1})
  const log:unknown[]=[],errors:string[]=[],warnings:string[]=[]
  page.on('pageerror',e=>errors.push(e.message))
  page.on('console',m=>{
@@ -43,7 +46,7 @@ for(const name of names){
   const url=r.url()
   if(portable){
    if(url!==entry&&!/^(blob|data):/.test(url))errors.push('Unexpected request for '+url.slice(0,120))
-  }else if(/^https?:/.test(url)&&!url.startsWith('http://127.0.0.1:4178/'))errors.push('External request')
+  }else if(/^https?:/.test(url)&&!url.startsWith(previewOrigin+'/'))errors.push('External request')
  })
  const record=async(key:string)=>{
   const s=await state(page)
@@ -76,14 +79,14 @@ for(const name of names){
   await page.locator('#enter').click()
   await page.waitForFunction(()=>window.studyState.grounded)
   await page.keyboard.press('v')
-  await walk(page,'z',78,true,32000)
+  await walk(page,'z',startZ-5.5,true,32000)
   await page.waitForFunction(()=>window.studyState.avatar)
   await record('grove')
   await page.keyboard.press('v')
   await walk(page,'z',26.21,true,65000)
   expect((await state(page)).action).toBe('unlock')
   await page.keyboard.press('e')
-  await walk(page,'z',16.44,true,19000)
+  await walk(page,'z',berth[0],true,19000)
   await page.keyboard.press('v')
   await trip(page,async()=>{
    const s=await state(page)
@@ -102,7 +105,7 @@ for(const name of names){
   await page.keyboard.press('Escape')
   await walk(page,'z',5.51,false)
   await walk(page,'x',5.11,false)
-  await walk(page,'z',-4.48,true,16000)
+  await walk(page,'z',-5.12,true,16000)
   await page.keyboard.press('p')
   await expect(page.locator('#player')).toBeVisible()
   expect((await state(page)).seat).toBe('')
@@ -134,7 +137,7 @@ for(const name of names){
   await record('return')
   expect(errors).toEqual([])
   const identity=portable?{offline:true,sha256:standalone.sha256,staticBuild:signature}:{signature}
-  const report={date:new Date().toISOString(),name,version:browser.version(),...identity,quality,headless:true,graphics:cfg.graphics,log,errors,warnings}
+  const report={name,version:browser.version(),...identity,quality,headless:true,graphics:cfg.graphics,log,errors,warnings}
   writeFileSync(output+'/'+name+'.json',JSON.stringify(report,null,2)+'\n')
  }catch(e){
   console.error(name,e,errors,warnings)

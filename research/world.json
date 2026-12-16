@@ -7,6 +7,12 @@
     "origin": "lab floor under the shaft"
   },
   "dimensions": {
+    "shielding": {
+      "lead": null,
+      "concrete": 11.8872,
+      "mesh": null,
+      "vacuum": 7.3152
+    },
     "bunker": {
       "face": 29.5,
       "recess": 3.7,
@@ -16,9 +22,24 @@
       "portico": 11.2,
       "height": 22.3,
       "shell": 20.04,
-      "ridge": 25.18,
-      "taper": 12.18,
-      "bridge": 35.82
+      "roofLength": 39,
+      "finHeight": 19.45,
+      "finInset": 1.3,
+      "finCount": 7,
+      "flutes": 6,
+      "grade": 0.085,
+      "ridge": 26.1,
+      "taper": 16.2,
+      "bridge": 30.75,
+      "crown": 7.2,
+      "crownHalf": 4.8,
+      "footHalf": 6.5,
+      "reveal": 2.4,
+      "ventY": 11.15,
+      "ventRadius": 3.74,
+      "slotBottom": 17.75,
+      "slotTop": 22.75,
+      "slotRadius": 1.15
     },
     "entry": {
       "door": 25.8,
@@ -27,13 +48,56 @@
       "aperture": 2,
       "readerX": 1.32,
       "readerZ": 26.89,
-      "dialRadius": 1.582,
-      "dialOffset": 2.41
+      "dialRadius": 1.32,
+      "dialOffset": 2.41,
+      "dialFace": {
+        "y": 1.73,
+        "stations": 32,
+        "hub": 0.19,
+        "opal": 0.48,
+        "innerTrack": 0.93,
+        "outerTrack": 1.02
+      },
+      "returns": [
+        {
+          "z": 22.35,
+          "half": 1.62,
+          "head": 3.24
+        },
+        {
+          "z": 23.45,
+          "half": 1.41,
+          "head": 3.06
+        },
+        {
+          "z": 24.65,
+          "half": 1.28,
+          "head": 2.91
+        },
+        {
+          "z": 25.46,
+          "half": 1.15,
+          "head": 2.77
+        },
+        {
+          "z": 25.72,
+          "half": 1,
+          "head": 2.7
+        }
+      ]
     },
     "chamber": {
-      "radius": 18.4,
+      "radius": 18.4897,
+      "fieldCap": {
+        "centre": 0.79,
+        "thickness": 0.063
+      },
+      "cubeCap": {
+        "centre": 0.2,
+        "thickness": 0.056
+      },
       "centreY": 1.72,
-      "tile": 2.3,
+      "tile": 2.3112125,
       "sheetsX": 18,
       "sheetsY": 19,
       "cellsX": 10,
@@ -43,14 +107,33 @@
       "radius": 10.125,
       "centreY": 1.72,
       "wall": 0.32,
-      "third": 6.75
+      "third": 6.75,
+      "lampDepth": 0.046,
+      "reveal": {
+        "bead": 0.036,
+        "jambProjection": 0.0335,
+        "headProjection": 0.0375
+      }
+    },
+    "span": {
+      "halfWidth": 1.7,
+      "anchorZ": [
+        10.65,
+        14.27,
+        17.68
+      ],
+      "hubY": 1.675,
+      "braceHalf": 1.39,
+      "height": 3.25,
+      "rise": 0.069
     },
     "pod": {
       "side": 3.6576,
       "aperture": 1.94,
+      "glassSpan": 1.5,
       "height": 3.35,
       "sealInset": [
-        0.205,
+        0.51,
         0.102
       ],
       "sealDepth": 0.095,
@@ -71,11 +154,39 @@
       "well": 1.06,
       "base": -0.49,
       "seatOffset": 1.11,
+      "desks": {
+        "x": -6.7,
+        "edge": 7.06,
+        "pitch": 1.32,
+        "offset": 0.12,
+        "depth": 0.944,
+        "count": 4
+      },
+      "scanDoorZ": 5.7,
+      "scanner": {
+        "x": 5.55,
+        "z": 8.76
+      },
+      "bench": {
+        "x": 7.153,
+        "z": 6.75,
+        "top": 0.4605,
+        "cushion": 0.142,
+        "plinth": 0.132,
+        "width": 0.844,
+        "length": 3.816,
+        "overlap": 0.005
+      },
+      "coreDoor": {
+        "z": -1.63,
+        "width": 1.48
+      },
       "equipment": {
         "x": 7.34,
-        "first": -2.744,
-        "pitch": 0.587,
+        "first": -1.34,
+        "pitch": 0.52,
         "gap": 0.079,
+        "housingScale": 0.85,
         "width": 0.635,
         "height": 1.47,
         "deck": 1.209,
@@ -92,32 +203,397 @@
     "screen": {
       "width": 4.8768,
       "height": 2.4384,
-      "edgeReturn": 0.026
+      "edgeReturn": 0.026,
+      "seatZ": -6.14,
+      "seatPitch": 1.18
     },
     "path": {
-      "spawn": 54,
-      "end": 68,
-      "width": 5.6
+      "spawn": 74,
+      "end": 88,
+      "width": 5.6,
+      "posts": {
+        "width": 0.284,
+        "height": 2.5,
+        "burial": 0.08,
+        "collision": 0.184,
+        "XZ": [
+          [
+            -7.5,
+            4.75
+          ],
+          [
+            7.5,
+            4.25
+          ],
+          [
+            -12.75,
+            10.25
+          ],
+          [
+            -3.75,
+            8.75
+          ],
+          [
+            3.75,
+            8.5
+          ],
+          [
+            13,
+            8.75
+          ],
+          [
+            -13.25,
+            17.25
+          ],
+          [
+            -7.25,
+            14.25
+          ],
+          [
+            -1.75,
+            13.75
+          ],
+          [
+            2,
+            13.5
+          ],
+          [
+            7.25,
+            13
+          ],
+          [
+            -7.75,
+            19.75
+          ],
+          [
+            -6,
+            19.75
+          ],
+          [
+            -3.25,
+            18.75
+          ],
+          [
+            3.75,
+            18.5
+          ],
+          [
+            6.25,
+            18
+          ],
+          [
+            9,
+            18.25
+          ],
+          [
+            13.25,
+            19.5
+          ],
+          [
+            -7.5,
+            23.25
+          ],
+          [
+            -4,
+            23
+          ],
+          [
+            -1.75,
+            22.25
+          ],
+          [
+            2.25,
+            22.25
+          ],
+          [
+            8,
+            23.5
+          ],
+          [
+            -11.25,
+            28.5
+          ],
+          [
+            -4,
+            28
+          ],
+          [
+            4.25,
+            26.25
+          ],
+          [
+            12.25,
+            27.25
+          ]
+        ]
+      }
     }
   },
   "anchors": {
-    "startZ": 83.5,
+    "profile": {
+      "back": -24.5,
+      "crown": -31.7,
+      "toe": -40.7,
+      "toeY": 5.9670000000000005,
+      "backPlane": -26.9,
+      "slope": 0.44702726866338843,
+      "cos": 0.9129343122477105,
+      "thickness": 1.16,
+      "end": -0.9499999999999993,
+      "roofEnd": 14.5,
+      "front": 20.58,
+      "mouth": 5.26,
+      "fluteDepth": 0.91,
+      "step": 2.5,
+      "shell": [
+        [
+          -24.5,
+          0
+        ],
+        [
+          29.5,
+          0
+        ],
+        [
+          29.5,
+          20.857
+        ],
+        [
+          28.59,
+          20.857
+        ],
+        [
+          28.59,
+          20.666999999999998
+        ],
+        [
+          27,
+          20.666999999999998
+        ],
+        [
+          27,
+          20.968999999999998
+        ],
+        [
+          26.09,
+          20.968999999999998
+        ],
+        [
+          26.09,
+          20.778999999999996
+        ],
+        [
+          24.5,
+          20.778999999999996
+        ],
+        [
+          24.5,
+          21.081
+        ],
+        [
+          23.59,
+          21.081
+        ],
+        [
+          23.59,
+          20.891
+        ],
+        [
+          22,
+          20.891
+        ],
+        [
+          22,
+          21.192999999999998
+        ],
+        [
+          21.09,
+          21.192999999999998
+        ],
+        [
+          21.09,
+          21.002999999999997
+        ],
+        [
+          19.5,
+          21.002999999999997
+        ],
+        [
+          19.5,
+          21.305
+        ],
+        [
+          18.59,
+          21.305
+        ],
+        [
+          18.59,
+          21.115
+        ],
+        [
+          17,
+          21.115
+        ],
+        [
+          17,
+          21.416999999999998
+        ],
+        [
+          16.09,
+          21.416999999999998
+        ],
+        [
+          16.09,
+          21.226999999999997
+        ],
+        [
+          14.5,
+          21.226999999999997
+        ],
+        [
+          14.5,
+          22.3
+        ],
+        [
+          -24.5,
+          22.3
+        ]
+      ],
+      "spine": [
+        [
+          -24.5,
+          0
+        ],
+        [
+          -40.7,
+          0
+        ],
+        [
+          -40.7,
+          5.9670000000000005
+        ],
+        [
+          -31.7,
+          26.1
+        ],
+        [
+          -26.9,
+          26.1
+        ],
+        [
+          -26.9,
+          22.3
+        ],
+        [
+          -24.5,
+          22.3
+        ]
+      ],
+      "bridge": [
+        -26.9,
+        -0.9499999999999993,
+        24.94,
+        26.1
+      ],
+      "bores": [
+        [
+          [
+            -39.90937609647136,
+            7.735625672193563
+          ],
+          [
+            -36.85673923656395,
+            14.564374327806437
+          ],
+          [
+            -26.9,
+            14.564374327806437
+          ],
+          [
+            -26.9,
+            7.735625672193563
+          ]
+        ],
+        [
+          [
+            -35.90200020522346,
+            16.70012554091513
+          ],
+          [
+            -32.72821883813819,
+            23.79987445908487
+          ],
+          [
+            -26.9,
+            23.79987445908487
+          ],
+          [
+            -26.9,
+            16.70012554091513
+          ]
+        ]
+      ],
+      "tunnel": [
+        [
+          22.35,
+          3.24
+        ],
+        [
+          23.45,
+          3.24
+        ],
+        [
+          23.45,
+          3.06
+        ],
+        [
+          24.65,
+          3.06
+        ],
+        [
+          24.65,
+          2.91
+        ],
+        [
+          25.46,
+          2.91
+        ],
+        [
+          25.46,
+          2.77
+        ],
+        [
+          25.72,
+          2.77
+        ],
+        [
+          25.72,
+          2.7
+        ],
+        [
+          25.8,
+          2.7
+        ]
+      ]
+    },
+    "startZ": 103.5,
     "innerDock": 10.245,
-    "outerDock": 18.279999999999998,
+    "outerDock": 18.369699999999998,
     "berth": [
-      16.451199999999996,
+      16.540899999999997,
       12.073799999999999
     ],
     "projector": {
       "x": 6.5875,
       "z": -9.45,
       "y": 1.6,
-      "seatZ": -5.52,
+      "seatZ": -6.14,
+      "seatPitch": 1.18,
       "doorX": 5.1
     },
     "scanner": {
-      "x": 6.79,
-      "z": 6.35
+      "x": 5.55,
+      "z": 8.76
     },
     "rear": {
       "front": -6.47,
@@ -138,7 +614,7 @@
     },
     {
       "id": "THRESHOLD",
-      "title": "Control gallery",
+      "title": "Entrance tunnel",
       "inferredLocation": false
     },
     {
@@ -178,7 +654,7 @@
     },
     {
       "id": "PROJECTOR",
-      "title": "Projection room",
+      "title": "Visualization chamber",
       "inferredLocation": true
     }
   ],
@@ -265,16 +741,16 @@
       "id": "CORE-W-A",
       "axis": "z",
       "x": -3.375,
-      "z": -1.2425000000000002,
-      "length": 4.265,
+      "z": -2.8725,
+      "length": 1.005,
       "kind": "glass"
     },
     {
       "id": "CORE-W-B",
       "axis": "z",
       "x": -3.375,
-      "z": 2.8725,
-      "length": 1.005,
+      "z": 1.2425000000000002,
+      "length": 4.265,
       "kind": "glass"
     },
     {
@@ -321,16 +797,16 @@
       "id": "SCAN-W-A",
       "axis": "z",
       "x": 3.375,
-      "z": 4.074999999999999,
-      "length": 1.3999999999999995,
+      "z": 4.15,
+      "length": 1.5499999999999998,
       "kind": "glass"
     },
     {
       "id": "SCAN-W-B",
       "axis": "z",
       "x": 3.375,
-      "z": 8.0625,
-      "length": 3.4750000000000005,
+      "z": 8.137500000000001,
+      "length": 3.325,
       "kind": "glass"
     },
     {
@@ -403,7 +879,7 @@
       "id": "DOOR-CORE-W",
       "axis": "z",
       "x": -3.375,
-      "z": 1.63,
+      "z": -1.63,
       "width": 1.48,
       "auto": true
     },
@@ -427,7 +903,7 @@
       "id": "DOOR-SCAN-W",
       "axis": "z",
       "x": 3.375,
-      "z": 5.55,
+      "z": 5.7,
       "width": 1.55,
       "auto": true
     },
@@ -467,109 +943,143 @@
   "stations": [
     {
       "id": "DESK-L1",
-      "x": -6.51,
-      "z": -3.12,
-      "yaw": -1.5707963267948966
+      "x": -6.7,
+      "z": -2.4399999999999995,
+      "yaw": -1.5707963267948966,
+      "channelIndex": 1
     },
     {
       "id": "DESK-L2",
-      "x": -6.51,
-      "z": -4.76,
-      "yaw": 1.5707963267948966
+      "x": -6.7,
+      "z": -3.7599999999999993,
+      "yaw": 1.5707963267948966,
+      "channelIndex": 2
     },
     {
       "id": "DESK-L3",
-      "x": -6.51,
-      "z": -6.4,
-      "yaw": -1.5707963267948966
+      "x": -6.7,
+      "z": -5.08,
+      "yaw": -1.5707963267948966,
+      "channelIndex": 3
+    },
+    {
+      "id": "DESK-L4",
+      "x": -6.7,
+      "z": -6.3999999999999995,
+      "yaw": 1.5707963267948966,
+      "channelIndex": 7
+    },
+    {
+      "id": "DESK-R4",
+      "x": -6.7,
+      "z": 2.4399999999999995,
+      "yaw": 1.5707963267948966,
+      "channelIndex": 8
     },
     {
       "id": "DESK-R1",
-      "x": -6.51,
-      "z": 3.12,
-      "yaw": -1.5707963267948966
+      "x": -6.7,
+      "z": 3.7599999999999993,
+      "yaw": -1.5707963267948966,
+      "channelIndex": 4
     },
     {
       "id": "DESK-R2",
-      "x": -6.51,
-      "z": 4.76,
-      "yaw": 1.5707963267948966
+      "x": -6.7,
+      "z": 5.08,
+      "yaw": 1.5707963267948966,
+      "channelIndex": 5
     },
     {
       "id": "DESK-R3",
-      "x": -6.51,
-      "z": 6.4,
-      "yaw": -1.5707963267948966
+      "x": -6.7,
+      "z": 6.3999999999999995,
+      "yaw": -1.5707963267948966,
+      "channelIndex": 6
     }
   ],
   "seats": [
     {
       "id": "SEAT-L",
-      "x": 5.5475,
-      "z": -5.664999999999999,
+      "x": 5.9975000000000005,
+      "z": -6.284999999999999,
       "yaw": 0,
       "kind": "projection"
     },
     {
       "id": "BENCH-L",
-      "x": -7.43,
-      "z": 9.04,
+      "x": 6.2829999999999995,
+      "z": 6.54,
       "yaw": 0,
       "kind": "bench"
     },
     {
       "id": "STOOL-DESK-L1",
-      "x": -7.62,
-      "z": -3.12,
+      "x": -7.8100000000000005,
+      "z": -2.4399999999999995,
       "yaw": -1.5707963267948966,
       "kind": "office"
     },
     {
       "id": "STOOL-DESK-L2",
-      "x": -5.3999999999999995,
-      "z": -4.76,
+      "x": -5.59,
+      "z": -3.7599999999999993,
       "yaw": 1.5707963267948966,
       "kind": "office"
     },
     {
       "id": "STOOL-DESK-L3",
-      "x": -7.62,
-      "z": -6.4,
+      "x": -7.8100000000000005,
+      "z": -5.08,
       "yaw": -1.5707963267948966,
       "kind": "office"
     },
     {
+      "id": "STOOL-DESK-L4",
+      "x": -5.59,
+      "z": -6.3999999999999995,
+      "yaw": 1.5707963267948966,
+      "kind": "office"
+    },
+    {
       "id": "SEAT-R",
-      "x": 7.6275,
-      "z": -5.664999999999999,
+      "x": 7.1775,
+      "z": -6.284999999999999,
       "yaw": 0,
       "kind": "projection"
     },
     {
       "id": "BENCH-R",
-      "x": -5.6899999999999995,
-      "z": 9.04,
+      "x": 8.023,
+      "z": 6.54,
       "yaw": 0,
       "kind": "bench"
     },
     {
+      "id": "STOOL-DESK-R4",
+      "x": -5.59,
+      "z": 2.4399999999999995,
+      "yaw": 1.5707963267948966,
+      "kind": "office"
+    },
+    {
       "id": "STOOL-DESK-R1",
-      "x": -7.62,
-      "z": 3.12,
+      "x": -7.8100000000000005,
+      "z": 3.7599999999999993,
       "yaw": -1.5707963267948966,
       "kind": "office"
     },
     {
       "id": "STOOL-DESK-R2",
-      "x": -5.3999999999999995,
-      "z": 4.76,
+      "x": -5.59,
+      "z": 5.08,
       "yaw": 1.5707963267948966,
       "kind": "office"
     },
     {
       "id": "STOOL-DESK-R3",
-      "x": -7.62,
-      "z": 6.4,
+      "x": -7.8100000000000005,
+      "z": 6.3999999999999995,
       "yaw": -1.5707963267948966,
       "kind": "office"
     }
@@ -579,10 +1089,10 @@
       "id": "STANDS-1",
       "x": 7.34,
       "y": 0.735,
-      "z": -2.157,
+      "z": -0.8200000000000001,
       "w": 0.657,
       "h": 1.47,
-      "d": 1.778,
+      "d": 1.5770000000000002,
       "yaw": 0,
       "pitch": 0
     },
@@ -590,10 +1100,10 @@
       "id": "STANDS-2",
       "x": 7.34,
       "y": 0.735,
-      "z": -0.31700000000000034,
+      "z": 0.819,
       "w": 0.657,
       "h": 1.47,
-      "d": 1.778,
+      "d": 1.5770000000000002,
       "yaw": 0,
       "pitch": 0
     },
@@ -645,10 +1155,10 @@
       "id": "CORE-W-A",
       "x": -3.375,
       "y": 1.73,
-      "z": -1.2425000000000002,
+      "z": -2.8725,
       "w": 0.115,
       "h": 3.46,
-      "d": 4.265,
+      "d": 1.005,
       "yaw": 0,
       "pitch": 0
     },
@@ -656,10 +1166,10 @@
       "id": "CORE-W-B",
       "x": -3.375,
       "y": 1.73,
-      "z": 2.8725,
+      "z": 1.2425000000000002,
       "w": 0.115,
       "h": 3.46,
-      "d": 1.005,
+      "d": 4.265,
       "yaw": 0,
       "pitch": 0
     },
@@ -722,10 +1232,10 @@
       "id": "SCAN-W-A",
       "x": 3.375,
       "y": 1.73,
-      "z": 4.074999999999999,
+      "z": 4.15,
       "w": 0.115,
       "h": 3.46,
-      "d": 1.3999999999999995,
+      "d": 1.5499999999999998,
       "yaw": 0,
       "pitch": 0
     },
@@ -733,10 +1243,10 @@
       "id": "SCAN-W-B",
       "x": 3.375,
       "y": 1.73,
-      "z": 8.0625,
+      "z": 8.137500000000001,
       "w": 0.115,
       "h": 3.46,
-      "d": 3.4750000000000005,
+      "d": 3.325,
       "yaw": 0,
       "pitch": 0
     },
@@ -854,10 +1364,10 @@
       "id": "FOYER-W",
       "x": -2.1,
       "y": 1.73,
-      "z": 22.04,
+      "z": 22.08485,
       "w": 0.3,
       "h": 3.46,
-      "d": 7.520000000000003,
+      "d": 7.430300000000003,
       "yaw": 0,
       "pitch": 0
     },
@@ -865,10 +1375,65 @@
       "id": "LIGHT-RELIEF-W",
       "x": -1.876,
       "y": 1.73,
-      "z": 20.689999999999998,
+      "z": 20.7797,
       "w": 0.168,
-      "h": 3.23,
-      "d": 3.166,
+      "h": 2.708,
+      "d": 2.708,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST--1-0",
+      "x": -1.7850000000000001,
+      "y": 1.79,
+      "z": 22.9,
+      "w": 0.32999999999999985,
+      "h": 3.58,
+      "d": 1.0999999999999979,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST--1-1",
+      "x": -1.68,
+      "y": 1.79,
+      "z": 24.049999999999997,
+      "w": 0.54,
+      "h": 3.58,
+      "d": 1.1999999999999993,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST--1-2",
+      "x": -1.615,
+      "y": 1.79,
+      "z": 25.055,
+      "w": 0.6699999999999999,
+      "h": 3.58,
+      "d": 0.8100000000000023,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST--1-3",
+      "x": -1.5499999999999998,
+      "y": 1.79,
+      "z": 25.59,
+      "w": 0.8,
+      "h": 3.58,
+      "d": 0.259999999999998,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST--1-4",
+      "x": -1.475,
+      "y": 1.79,
+      "z": 25.759999999999998,
+      "w": 0.95,
+      "h": 3.58,
+      "d": 0.08000000000000185,
       "yaw": 0,
       "pitch": 0
     },
@@ -909,10 +1474,10 @@
       "id": "TRAIL-W",
       "x": -5.739999999999999,
       "y": 1.7,
-      "z": 63.5,
+      "z": 73.5,
       "w": 0.22,
       "h": 3.6,
-      "d": 68,
+      "d": 88,
       "yaw": 0,
       "pitch": 0
     },
@@ -942,10 +1507,10 @@
       "id": "FOYER-E",
       "x": 2.1,
       "y": 1.73,
-      "z": 22.04,
+      "z": 22.08485,
       "w": 0.3,
       "h": 3.46,
-      "d": 7.520000000000003,
+      "d": 7.430300000000003,
       "yaw": 0,
       "pitch": 0
     },
@@ -953,10 +1518,120 @@
       "id": "LIGHT-RELIEF-E",
       "x": 1.876,
       "y": 1.73,
-      "z": 20.689999999999998,
+      "z": 20.7797,
       "w": 0.168,
-      "h": 3.23,
-      "d": 3.166,
+      "h": 2.708,
+      "d": 2.708,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST-1-0",
+      "x": 1.7850000000000001,
+      "y": 1.79,
+      "z": 22.9,
+      "w": 0.32999999999999985,
+      "h": 3.58,
+      "d": 1.0999999999999979,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "HEAD-RIB-0",
+      "x": 0,
+      "y": 3.41,
+      "z": 22.9,
+      "w": 3.24,
+      "h": 0.33999999999999986,
+      "d": 1.0999999999999979,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST-1-1",
+      "x": 1.68,
+      "y": 1.79,
+      "z": 24.049999999999997,
+      "w": 0.54,
+      "h": 3.58,
+      "d": 1.1999999999999993,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "HEAD-RIB-1",
+      "x": 0,
+      "y": 3.3200000000000003,
+      "z": 24.049999999999997,
+      "w": 2.82,
+      "h": 0.52,
+      "d": 1.1999999999999993,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST-1-2",
+      "x": 1.615,
+      "y": 1.79,
+      "z": 25.055,
+      "w": 0.6699999999999999,
+      "h": 3.58,
+      "d": 0.8100000000000023,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "HEAD-RIB-2",
+      "x": 0,
+      "y": 3.245,
+      "z": 25.055,
+      "w": 2.56,
+      "h": 0.6699999999999999,
+      "d": 0.8100000000000023,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST-1-3",
+      "x": 1.5499999999999998,
+      "y": 1.79,
+      "z": 25.59,
+      "w": 0.8,
+      "h": 3.58,
+      "d": 0.259999999999998,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "HEAD-RIB-3",
+      "x": 0,
+      "y": 3.175,
+      "z": 25.59,
+      "w": 2.3,
+      "h": 0.81,
+      "d": 0.259999999999998,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "VEST-1-4",
+      "x": 1.475,
+      "y": 1.79,
+      "z": 25.759999999999998,
+      "w": 0.95,
+      "h": 3.58,
+      "d": 0.08000000000000185,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "HEAD-RIB-4",
+      "x": 0,
+      "y": 3.14,
+      "z": 25.759999999999998,
+      "w": 2,
+      "h": 0.8799999999999999,
+      "d": 0.08000000000000185,
       "yaw": 0,
       "pitch": 0
     },
@@ -997,10 +1672,10 @@
       "id": "TRAIL-E",
       "x": 5.739999999999999,
       "y": 1.7,
-      "z": 63.5,
+      "z": 73.5,
       "w": 0.22,
       "h": 3.6,
-      "d": 68,
+      "d": 88,
       "yaw": 0,
       "pitch": 0
     },
@@ -1008,7 +1683,7 @@
       "id": "TRAIL-LIMIT",
       "x": 0,
       "y": 2,
-      "z": 97.5,
+      "z": 117.5,
       "w": 11.2,
       "h": 4,
       "d": 0.2,
@@ -1030,10 +1705,10 @@
       "id": "GROVE-GROUND",
       "x": 0,
       "y": -0.26,
-      "z": 63.5,
+      "z": 73.5,
       "w": 11.6,
       "h": 0.5,
-      "d": 69,
+      "d": 89,
       "yaw": 0,
       "pitch": 0
     },
@@ -1074,10 +1749,10 @@
       "id": "FOYER-FLOOR",
       "x": 0,
       "y": -0.12,
-      "z": 22.04,
+      "z": 22.08485,
       "w": 3.9,
       "h": 0.24,
-      "d": 7.520000000000003,
+      "d": 7.430300000000003,
       "yaw": 0,
       "pitch": 0
     },
@@ -1085,10 +1760,10 @@
       "id": "FOYER-CEILING",
       "x": 0,
       "y": 3.7,
-      "z": 22.04,
+      "z": 22.08485,
       "w": 3.9,
       "h": 0.24,
-      "d": 7.520000000000003,
+      "d": 7.430300000000003,
       "yaw": 0,
       "pitch": 0
     },
@@ -1127,9 +1802,9 @@
     },
     {
       "id": "SCANNER",
-      "x": 6.79,
+      "x": 5.55,
       "y": 0.49,
-      "z": 6.35,
+      "z": 8.76,
       "w": 2.65,
       "h": 0.98,
       "d": 1.48,
@@ -1182,9 +1857,9 @@
     },
     {
       "id": "BENCH-BASE",
-      "x": -6.56,
+      "x": 7.153,
       "y": 0.24,
-      "z": 9.25,
+      "z": 6.75,
       "w": 3.86,
       "h": 0.48,
       "d": 0.85,
@@ -1193,9 +1868,9 @@
     },
     {
       "id": "SOFA-L",
-      "x": 5.5475,
+      "x": 5.9975000000000005,
       "y": 0.43,
-      "z": -5.52,
+      "z": -6.14,
       "w": 1.15,
       "h": 0.86,
       "d": 1.02,
@@ -1204,20 +1879,20 @@
     },
     {
       "id": "DESK-L1",
-      "x": -6.51,
+      "x": -6.7,
       "y": 0.69,
-      "z": -3.12,
+      "z": -2.4399999999999995,
       "w": 0.95,
       "h": 1.38,
-      "d": 1.605,
+      "d": 1.2850000000000001,
       "yaw": 0,
       "pitch": 0
     },
     {
       "id": "STOOL-DESK-L1",
-      "x": -7.023,
+      "x": -7.213,
       "y": 0.46,
-      "z": -3.12,
+      "z": -2.4399999999999995,
       "w": 0.68,
       "h": 0.92,
       "d": 0.67,
@@ -1226,20 +1901,20 @@
     },
     {
       "id": "DESK-L2",
-      "x": -6.51,
+      "x": -6.7,
       "y": 0.69,
-      "z": -4.76,
+      "z": -3.7599999999999993,
       "w": 0.95,
       "h": 1.38,
-      "d": 1.605,
+      "d": 1.2850000000000001,
       "yaw": 0,
       "pitch": 0
     },
     {
       "id": "STOOL-DESK-L2",
-      "x": -6.039999999999999,
+      "x": -6.23,
       "y": 0.46,
-      "z": -4.76,
+      "z": -3.7599999999999993,
       "w": 0.68,
       "h": 0.92,
       "d": 0.67,
@@ -1248,20 +1923,42 @@
     },
     {
       "id": "DESK-L3",
-      "x": -6.51,
+      "x": -6.7,
       "y": 0.69,
-      "z": -6.4,
+      "z": -5.08,
       "w": 0.95,
       "h": 1.38,
-      "d": 1.605,
+      "d": 1.2850000000000001,
       "yaw": 0,
       "pitch": 0
     },
     {
       "id": "STOOL-DESK-L3",
-      "x": -7.01,
+      "x": -7.2,
       "y": 0.46,
-      "z": -6.4,
+      "z": -5.08,
+      "w": 0.68,
+      "h": 0.92,
+      "d": 0.67,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "DESK-L4",
+      "x": -6.7,
+      "y": 0.69,
+      "z": -6.3999999999999995,
+      "w": 0.95,
+      "h": 1.38,
+      "d": 1.2850000000000001,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "STOOL-DESK-L4",
+      "x": -6.21,
+      "y": 0.46,
+      "z": -6.3999999999999995,
       "w": 0.68,
       "h": 0.92,
       "d": 0.67,
@@ -1270,9 +1967,9 @@
     },
     {
       "id": "SOFA-R",
-      "x": 7.6275,
+      "x": 7.1775,
       "y": 0.43,
-      "z": -5.52,
+      "z": -6.14,
       "w": 1.15,
       "h": 0.86,
       "d": 1.02,
@@ -1280,21 +1977,43 @@
       "pitch": 0
     },
     {
-      "id": "DESK-R1",
-      "x": -6.51,
+      "id": "DESK-R4",
+      "x": -6.7,
       "y": 0.69,
-      "z": 3.12,
+      "z": 2.4399999999999995,
       "w": 0.95,
       "h": 1.38,
-      "d": 1.605,
+      "d": 1.2850000000000001,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "STOOL-DESK-R4",
+      "x": -6.217,
+      "y": 0.46,
+      "z": 2.4399999999999995,
+      "w": 0.68,
+      "h": 0.92,
+      "d": 0.67,
+      "yaw": 0,
+      "pitch": 0
+    },
+    {
+      "id": "DESK-R1",
+      "x": -6.7,
+      "y": 0.69,
+      "z": 3.7599999999999993,
+      "w": 0.95,
+      "h": 1.38,
+      "d": 1.2850000000000001,
       "yaw": 0,
       "pitch": 0
     },
     {
       "id": "STOOL-DESK-R1",
-      "x": -6.995,
+      "x": -7.1850000000000005,
       "y": 0.46,
-      "z": 3.12,
+      "z": 3.7599999999999993,
       "w": 0.68,
       "h": 0.92,
       "d": 0.67,
@@ -1303,20 +2022,20 @@
     },
     {
       "id": "DESK-R2",
-      "x": -6.51,
+      "x": -6.7,
       "y": 0.69,
-      "z": 4.76,
+      "z": 5.08,
       "w": 0.95,
       "h": 1.38,
-      "d": 1.605,
+      "d": 1.2850000000000001,
       "yaw": 0,
       "pitch": 0
     },
     {
       "id": "STOOL-DESK-R2",
-      "x": -6.058,
+      "x": -6.248,
       "y": 0.46,
-      "z": 4.76,
+      "z": 5.08,
       "w": 0.68,
       "h": 0.92,
       "d": 0.67,
@@ -1325,20 +2044,20 @@
     },
     {
       "id": "DESK-R3",
-      "x": -6.51,
+      "x": -6.7,
       "y": 0.69,
-      "z": 6.4,
+      "z": 6.3999999999999995,
       "w": 0.95,
       "h": 1.38,
-      "d": 1.605,
+      "d": 1.2850000000000001,
       "yaw": 0,
       "pitch": 0
     },
     {
       "id": "STOOL-DESK-R3",
-      "x": -6.998,
+      "x": -7.188000000000001,
       "y": 0.46,
-      "z": 6.4,
+      "z": 6.3999999999999995,
       "w": 0.68,
       "h": 0.92,
       "d": 0.67,
@@ -1353,7 +2072,7 @@
       "pos": [
         16.65,
         3.2,
-        17.75
+        17.8397
       ],
       "at": [
         0.08,
@@ -1363,77 +2082,87 @@
       "fov": 56,
       "refs": [
         "C07",
-        "POD-D"
+        "POD-D",
+        "T1-GAP",
+        "T1-FLOAT"
       ],
       "fit": "Three-quarter view to test thickness of corner returns, both frames and side glass.",
       "aspect": 1.7777777777777777,
-      "pod": 14.262499999999998
+      "pod": 14.307349999999998
     },
     {
       "id": "traverse",
       "title": "Transit axis",
       "pos": [
-        13.76,
-        1.98,
-        13.93
+        13.837,
+        1.71,
+        13.68
       ],
       "at": [
-        5.764,
-        1.899,
-        14.006
+        5.84,
+        1.791,
+        13.884
       ],
-      "fov": 64.15,
+      "fov": 65.07,
       "refs": [
-        "C07"
+        "C07",
+        "T1-GAP"
       ],
       "fit": "Match the midspan cabin height to about 22% of image. Align opposite chamber corners and office light rails.",
       "aspect": 2,
-      "pod": 14.262499999999998
+      "pod": 14.307349999999998
     },
     {
       "id": "passenger",
       "title": "Mid-crossing",
       "pos": [
-        12.7,
-        1.6,
-        14.12
+        14.5196,
+        1.6792,
+        14.36
       ],
       "at": [
-        0.31,
-        1.67,
-        14.04
+        6.5208,
+        1.7722,
+        14.2585
       ],
-      "fov": 61,
+      "fov": 61.924,
       "refs": [
         "C07",
         "VP02",
-        "POD-D"
+        "POD-D",
+        "T1-GAP",
+        "T1-CARRY"
       ],
-      "fit": "Use the original visitor as an independent check of headroom and the raked outer jamb. Occupant placement is a study.",
+      "fit": "Fit the cabin, dock and light bands in C07. Six further landmarks check the fit. The shutter instant and visitor position 1.12 m off the car centre are estimates.",
       "aspect": 2,
-      "pod": 14.262499999999998,
-      "visitor": true
+      "pod": 14.54091,
+      "visitor": true,
+      "stance": [
+        1.12,
+        -0.204
+      ]
     },
     {
       "id": "registration",
       "title": "Inner portal",
       "pos": [
-        0.02,
+        0.021,
         1.75,
-        14.53
+        14.582
       ],
       "at": [
         0.027,
         1.757,
-        6.53
+        6.582
       ],
-      "fov": 81.35,
+      "fov": 80.68,
       "refs": [
-        "C08"
+        "C08",
+        "T1-LAYERS"
       ],
       "fit": "Compare central third to frame width and maintain vertical centre through the machine.",
       "aspect": 2,
-      "pod": 16.451199999999996
+      "pod": 16.540899999999997
     },
     {
       "id": "departure",
@@ -1451,7 +2180,8 @@
       "fov": 51,
       "refs": [
         "VP02",
-        "POD-B"
+        "POD-B",
+        "T1-GAP"
       ],
       "fit": "Frame the amber lip on the left, cabin just after departure and clear separation.",
       "aspect": 2,
@@ -1473,7 +2203,8 @@
       "fov": 58,
       "refs": [
         "POD-D",
-        "POD-A"
+        "POD-A",
+        "T1-GAP"
       ],
       "fit": "Skew toward the dark cube, leave the bottom rail visible.",
       "aspect": 2,
@@ -1483,22 +2214,25 @@
       "id": "capsule",
       "title": "Through the cabin",
       "pos": [
-        0,
-        1.49,
-        9.48
+        -0.025,
+        1.716631,
+        10.425
       ],
       "at": [
-        0,
-        1.54,
-        19.4
+        0.016871,
+        1.492779,
+        18.421758
       ],
-      "fov": 39.25,
+      "fov": 48.88355,
       "refs": [
-        "C09"
+        "C09",
+        "VIS03",
+        "T1-GAP",
+        "T7-IN"
       ],
-      "fit": "Look outward through the glass. Sightline terminates at the entrance.",
+      "fit": "Look back from just beyond the inner gate. Compare the louvres, glass joints, sloping cheek, dock and more distant openings. The instant of travel is estimated.",
       "aspect": 2,
-      "pod": 14.84
+      "pod": 14.86015
     },
     {
       "id": "below",
@@ -1516,11 +2250,13 @@
       "fov": 57,
       "refs": [
         "FXU07",
-        "C02"
+        "C02",
+        "T1-FLOAT",
+        "T4-TREMOR"
       ],
       "fit": "Equidistant from two faces. Compare central field cap and diminishing rectangular edge lights.",
       "aspect": 2,
-      "pod": 14.262499999999998
+      "pod": 14.307349999999998
     },
     {
       "id": "office",
@@ -1538,7 +2274,9 @@
       "fov": 41,
       "refs": [
         "ART15",
-        "DESK22"
+        "DESK22",
+        "T1-OPEN",
+        "T4-TIME"
       ],
       "fit": "Southwest glass corner at about 25% width, axis near 75%. Compare desk vanishing lines to ART15.",
       "aspect": 1.5
@@ -1559,7 +2297,8 @@
       "fov": 55.25,
       "refs": [
         "ART15",
-        "DESK22"
+        "DESK22",
+        "T1-CORE"
       ],
       "fit": "Southwest corner, near case seam and rear workstations. Fit from nine picks. The position along the landing is estimated.",
       "aspect": 1.5
@@ -1580,7 +2319,9 @@
       "fov": 52.49,
       "refs": [
         "ART14",
-        "DESK22"
+        "DESK22",
+        "T1-CORE",
+        "T4-PHONES"
       ],
       "fit": "Reverse across the well. Use the concentric glass corners and floor lines to fit the lens. Check the sloped housings independently.",
       "aspect": 1.5
@@ -1600,7 +2341,8 @@
       ],
       "fov": 53.16,
       "refs": [
-        "ART13"
+        "ART13",
+        "T1-CORE"
       ],
       "fit": "24 mm equivalent at 3:2. Fit widest copper comb and the well seams.",
       "aspect": 1.5
@@ -1643,7 +2385,8 @@
       "refs": [
         "ART11",
         "ART03",
-        "ART01"
+        "ART01",
+        "T1-CORE"
       ],
       "fit": "Check foreshortening, curved hangers and edge bands from below. Portrait crop matches the ART11 orientation.",
       "aspect": 0.7325
@@ -1664,7 +2407,8 @@
       "fov": 49,
       "refs": [
         "FX38",
-        "CORE14"
+        "CORE14",
+        "T1-OPEN"
       ],
       "fit": "Keep the machine at left and entry lit through the inner collar.",
       "aspect": 2
@@ -1673,39 +2417,47 @@
       "id": "workstations",
       "title": "Workstations",
       "pos": [
-        -8.79,
-        1.29,
-        9.18
+        -8.9115,
+        1.2945,
+        8.7915
       ],
       "at": [
-        -5.038,
-        1.007,
-        2.123
+        -4.9356,
+        0.9709,
+        1.857
       ],
-      "fov": 50.77,
+      "fov": 53.8111,
       "refs": [
-        "DESK22"
+        "DESK22",
+        "MODEL10",
+        "ART15",
+        "T1-OPEN",
+        "T1-READ",
+        "T4-PHONES"
       ],
-      "fit": "Look along the paired runs. Compare rear stanchions, ceiling grid and square cutouts.",
+      "fit": "Follow the near frame joints, four alternating casings, ceiling and north apertures in DESK22. Exact pitch and the far end remain estimates.",
       "aspect": 1.5
     },
     {
       "id": "terminal",
       "title": "Workstation detail",
       "pos": [
-        -5.2,
+        -5.39,
         1.11,
-        5.75
+        6.08
       ],
       "at": [
-        -6.51,
+        -6.76,
         1.225,
-        4.68
+        5.01
       ],
       "fov": 29,
       "refs": [
         "DESK10",
-        "FXU10"
+        "FXU10",
+        "T1-READ",
+        "T1-HOURS",
+        "T4-PHONES"
       ],
       "fit": "Face and embedded keyboard at desk height.",
       "aspect": 2
@@ -1727,7 +2479,8 @@
       "refs": [
         "ART13",
         "DESK22",
-        "BENCH"
+        "BENCH",
+        "T1-OPEN"
       ],
       "fit": "Original comparison angle along the central window. Verify the clear floor between desk banks. The long bench has moved to the corner.",
       "aspect": 2
@@ -1736,40 +2489,45 @@
       "id": "alcove",
       "title": "Window seat",
       "pos": [
-        -9.24,
-        1.39,
-        7.42
+        4.3,
+        1.43,
+        4.78
       ],
       "at": [
-        -7.3,
-        1.07,
-        9.61
+        7.09,
+        1,
+        6.9
       ],
-      "fov": 51,
+      "fov": 56,
       "refs": [
         "BENCH",
+        "MODEL10",
         "DESK22"
       ],
-      "fit": "Low padded bench by square side apertures. The south end is an inference. Compare the legs, sill clearance and view across the glass.",
+      "fit": "An indirect view from inside the east corner. The bench projects outwards from the large aperture. The scanner location is provisional.",
       "aspect": 1.7777777777777777
     },
     {
       "id": "scanner",
       "title": "Scanning table",
       "pos": [
-        4.14,
-        1.72,
-        4.15
+        8.92,
+        1.65,
+        6.12
       ],
       "at": [
-        6.74,
-        0.89,
-        6.2
+        5.55,
+        1,
+        8.76
       ],
-      "fov": 56,
+      "fov": 50,
       "refs": [
         "SET-ROOMS",
-        "MODEL10"
+        "MODEL10",
+        "C08",
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-INOUT"
       ],
       "fit": "The set visit confirms an inlaid table. East bay placement is an interpretation of the model. Radial graphic and sample are invented.",
       "aspect": 2
@@ -1790,7 +2548,8 @@
       "fov": 59,
       "refs": [
         "SET-ROOMS",
-        "MODEL10"
+        "MODEL10",
+        "T1-CARRY"
       ],
       "fit": "The set visit identifies refrigerated snacks. This fit tests the inferred rear recess and clearance for a standing user.",
       "aspect": 2
@@ -1811,96 +2570,124 @@
       "fov": 62,
       "refs": [
         "SET-ROOMS",
-        "MODEL10"
+        "MODEL10",
+        "T1-FLUSH"
       ],
       "fit": "Test the inferred bay next to refreshments. Fixture style and orientation are conjectural.",
       "aspect": 2
     },
     {
       "id": "projection",
-      "title": "Projection room",
+      "title": "Visualization chamber",
       "pos": [
-        6.56,
-        1.11,
+        6.68,
+        1.35,
         -3.59
       ],
       "at": [
-        6.56,
-        1.414,
+        6.516,
+        1.562,
         -9.45
       ],
-      "fov": 31,
+      "fov": 27.6202,
       "refs": [
         "PROJ07",
-        "PROJ00"
+        "PROJ00",
+        "T8-ROOM",
+        "T8-SEAT",
+        "T2-DISTANCE",
+        "T2-PRIVATE",
+        "T3-RULES",
+        "T3-STOP",
+        "T4-AUDIENCE",
+        "T7-AGE",
+        "T7-CLEAR",
+        "T8-STATE"
       ],
-      "fit": "Two seat backs under the wide screen. Compare relative height, surround and grain, with original content.",
+      "fit": "The rear lens preserves both unoccupied chair backs. Compare the curved top and seat axes against PROJ07. The film and upholstery are original.",
       "aspect": 2
     },
     {
       "id": "seated",
       "title": "From the left seat",
       "pos": [
-        5.55,
+        5.9975,
         1.22,
-        -5.665
+        -6.285
       ],
       "at": [
-        6.5,
-        1.58,
+        6.38,
+        1.6,
         -9.45
       ],
-      "fov": 47,
+      "fov": 54,
       "refs": [
         "PROJ00",
-        "VIS01"
+        "PROJ07",
+        "VIS01",
+        "T8-SEAT",
+        "T4-NOISE",
+        "T4-RECOVERY",
+        "T4-LIGHT",
+        "T4-BRANCH",
+        "T6-PEN",
+        "T6-BOTH",
+        "T7-SECOND",
+        "T7-OFF",
+        "T6-WHEN",
+        "T7-PLACE"
       ],
-      "fit": "Perspective off centre at eye height. Check perspective and illuminated floor.",
+      "fit": "Check the off-axis picture from the left seat. Placement uses the two silhouettes in PROJ07 and the full screen width.",
       "aspect": 2
     },
     {
       "id": "threshold",
-      "title": "Control gallery",
+      "title": "Entrance tunnel",
       "pos": [
-        0,
-        1.64,
-        22.39
+        0.1029,
+        0.39987,
+        22.18007
       ],
       "at": [
-        0,
-        1.56,
-        10
+        -0.0971,
+        1.02645,
+        14.20715
       ],
-      "fov": 60,
+      "fov": 53.6257,
       "refs": [
+        "DOCK15",
         "FX33",
-        "DOCK15"
+        "T7-TUNNEL",
+        "T1-LAYERS"
       ],
-      "fit": "The two circular panels should frame the departing transport.",
-      "aspect": 2,
-      "pod": 12.8
+      "fit": "Match the cut edges of the discs, two wall controls, lamp centres and floor-level joins in DOCK15. The photograph shows red light. It does not establish the trigger.",
+      "aspect": 1.5,
+      "pod": 15.2316,
+      "redStudy": true
     },
     {
       "id": "entry",
       "title": "Threshold reverse",
       "pos": [
-        0,
-        1.48,
-        17.11
+        -0.00586,
+        1.65784,
+        14.20229
       ],
       "at": [
-        0,
-        1.6,
-        26
+        -0.01496,
+        1.59307,
+        22.202
       ],
-      "fov": 50,
+      "fov": 18.1457,
       "refs": [
         "VIS03",
-        "C09"
+        "C09",
+        "T7-TUNNEL"
       ],
-      "fit": "Nested head and portal edges. No figure in architectural capture.",
+      "fit": "Frame the two rings of flowers and the nested heads from beyond the sill. Distance and room length remain estimates.",
       "aspect": 2,
-      "pod": 12.073799999999999
+      "pod": 12.073799999999999,
+      "night": true
     },
     {
       "id": "bunker",
@@ -1918,7 +2705,10 @@
       "fov": 28.88,
       "refs": [
         "GR02",
-        "FX30"
+        "GR02H",
+        "FX30",
+        "T1-LAYERS",
+        "T1-OFFICE"
       ],
       "fit": "Use the edge of the clearing as foreground. Facade target 36% width.",
       "aspect": 2,
@@ -1928,21 +2718,22 @@
       "id": "meadow",
       "title": "Approach over the clearing",
       "pos": [
-        0.24,
-        28.62,
-        96
+        9.2519,
+        31,
+        118
       ],
       "at": [
-        0.2,
-        8.52,
-        29.5
+        8.4522,
+        28.946,
+        110.3096
       ],
-      "fov": 49.07,
+      "fov": 39.0097,
       "refs": [
         "GR02",
+        "GR02H",
         "FX30"
       ],
-      "fit": "Shorter flight over the approach. Keep the concrete about one third of frame width and expose the markers beyond the young stand.",
+      "fit": "The lens at Z 118 fits 16 GR02 landmarks with a smaller contribution from the GR02H marker tips. Trees hide some foreground bases.",
       "aspect": 2,
       "scene": "exterior"
     },
@@ -1950,21 +2741,22 @@
       "id": "rear",
       "title": "Rear elevation",
       "pos": [
-        0,
-        36,
-        -95
+        3.7496,
+        40.9573,
+        -96
       ],
       "at": [
-        0,
-        19,
-        -24
+        3.6121,
+        39.1913,
+        -88.1985
       ],
-      "fov": 47.6,
+      "fov": 53.6387,
       "refs": [
         "GR07",
-        "GR10"
+        "GR10",
+        "T1-LAYERS"
       ],
-      "fit": "Centre the two apertures. The projected width at the rear wall is about one third of the frame.",
+      "fit": "Use the two bores as a check on the roof and rising grade. A nearer camera keeps the treetops clear. The shorter rear sightline exaggerates perspective.",
       "aspect": 2,
       "scene": "exterior"
     },
@@ -1972,21 +2764,22 @@
       "id": "flank",
       "title": "Roof and side ribs",
       "pos": [
-        -61,
-        25,
-        -60
+        -57.8263,
+        28.4088,
+        -76
       ],
       "at": [
-        5,
-        13,
-        1
+        -53.2457,
+        27.6481,
+        -69.4855
       ],
-      "fov": 37.7,
+      "fov": 32.138,
       "refs": [
         "GR10",
-        "GR07"
+        "GR07",
+        "T1-LAYERS"
       ],
-      "fit": "Look along the seven side bays to check the rake and the separation of the raised spine. The far end is inferred.",
+      "fit": "Count six side bays before the closer rhythm of the canopy. The ridge and grade follow all three exterior views. The lens stays in front of the planted bank.",
       "aspect": 2,
       "scene": "exterior"
     },
@@ -2007,7 +2800,9 @@
       "refs": [
         "FX27",
         "VIS03",
-        "GR01"
+        "GR01",
+        "T7-GREEN",
+        "T1-CARRY"
       ],
       "fit": "Eye-level detail of the free-standing reader. Pillar position and text are inferred. Other images only constrain the reveal.",
       "aspect": 2
@@ -2018,17 +2813,19 @@
       "pos": [
         0,
         1.58,
-        83.5
+        103.5
       ],
       "at": [
         0.26,
         2.15,
-        72.1
+        92.1
       ],
       "fov": 58,
       "refs": [
         "GR08",
-        "GR09"
+        "GR09",
+        "T1-GUESSES",
+        "T7-IN"
       ],
       "fit": "Eye-level composition testing bark, sequence of rings and path depth.",
       "aspect": 1.7777777777777777,
@@ -2040,17 +2837,18 @@
       "pos": [
         0.117,
         1.49,
-        79.47
+        99.47
       ],
       "at": [
         -0.27,
         1.97,
-        93.6
+        113.6
       ],
       "fov": 41,
       "refs": [
         "GR08",
-        "GR09"
+        "GR09",
+        "T1-CRICKETS"
       ],
       "fit": "Follow the return sightline through the lit understory. Fit the ring diameters, ground strip and canopy gaps.",
       "aspect": 2,
@@ -2062,17 +2860,19 @@
       "pos": [
         0.56,
         1.57,
-        76.4
+        96.4
       ],
       "at": [
         0.32,
         2.53,
-        92.1
+        112.1
       ],
       "fov": 35,
       "refs": [
         "GR11",
-        "GR12"
+        "GR12",
+        "T1-CRICKETS",
+        "T1-HOURS"
       ],
       "fit": "Fit the staggered discs and short illuminated strips of bark under each lamp. Lens and pool widths are approximate.",
       "aspect": 1.7777777777777777,
@@ -2085,12 +2885,12 @@
       "pos": [
         -3.8,
         1.97,
-        67.6
+        87.6
       ],
       "at": [
         8.3,
         2.22,
-        78.8
+        98.8
       ],
       "fov": 40,
       "refs": [
@@ -2106,21 +2906,22 @@
       "id": "posts",
       "title": "Meadow detail",
       "pos": [
-        -6.9,
-        1.54,
-        37.2
+        -5.0393,
+        1.3897,
+        33.3822
       ],
       "at": [
-        2.6,
-        1.31,
-        49.61
+        -5.1619,
+        1.2861,
+        41.3806
       ],
-      "fov": 18.5,
+      "fov": 6.958,
       "refs": [
         "GR06",
+        "GR02H",
         "FX05"
       ],
-      "fit": "Transverse view along a pair of posts. Compare the reflected horizon, straw and relative pillar width.",
+      "fit": "Look back at the grove. Two posts overlap on the left. The long lens uses three GR06 centres, with uncertain depth.",
       "aspect": 1.5,
       "scene": "exterior"
     },
@@ -2140,6 +2941,7 @@
       "fov": 47,
       "refs": [
         "GR06",
+        "GR02H",
         "FX05"
       ],
       "fit": "Look through approach pillars along the worn track.",
@@ -2152,22 +2954,239 @@
       "pos": [
         1.16,
         1.47,
-        86.33
+        106.33
       ],
       "at": [
         0,
         1.03,
-        83.42
+        103.42
       ],
       "fov": 49,
       "refs": [
         "VIS01",
-        "GR08"
+        "GR08",
+        "T1-CARRY"
       ],
       "fit": "Check silhouette and clothing in context. Original visitor without performer likeness.",
       "aspect": 1.7777777777777777,
       "scene": "exterior",
       "visitor": true
+    },
+    {
+      "id": "diagonal",
+      "title": "The two belts",
+      "pos": [
+        12.2862,
+        1.674,
+        17.7433
+      ],
+      "at": [
+        7.1265,
+        1.6983,
+        11.6297
+      ],
+      "fov": 73.6242,
+      "refs": [
+        "C02",
+        "C07",
+        "POD-D",
+        "T1-GAP",
+        "T1-FLOAT"
+      ],
+      "fit": "Compare the four complete runs and the two vertical corners of C02. Starts with the short car. Switch to the braced span to compare the two structures.",
+      "aspect": 2,
+      "pod": 15.290899999999997
+    },
+    {
+      "id": "span",
+      "title": "Braced crossing",
+      "pos": [
+        12.2862,
+        1.674,
+        17.7433
+      ],
+      "at": [
+        7.1265,
+        1.6983,
+        11.6297
+      ],
+      "fov": 73.6242,
+      "refs": [
+        "C02",
+        "C07",
+        "POD-B",
+        "POD-D",
+        "T1-GAP"
+      ],
+      "fit": "Two braced lengths meet between the same docks. Compare C02 to the short car. Membrane profile, width and fittings are inferred. The purpose and duration are unknown.",
+      "aspect": 2,
+      "pod": 14.307349999999998,
+      "spanStudy": true
+    },
+    {
+      "id": "crown",
+      "title": "Above the central unit",
+      "pos": [
+        1.31,
+        1.68,
+        0.83
+      ],
+      "at": [
+        0.31,
+        3.93,
+        0.24
+      ],
+      "fov": 58,
+      "refs": [
+        "ART11",
+        "ART13",
+        "T1-CORE",
+        "T4-PHONES"
+      ],
+      "fit": "Raking check from outside the glass. The sleeve passes into a recessed return. Connections past the visible column are inferred.",
+      "aspect": 2
+    },
+    {
+      "id": "foot",
+      "title": "Below the central unit",
+      "pos": [
+        1.31,
+        1.54,
+        0.83
+      ],
+      "at": [
+        0.31,
+        -0.44,
+        0.24
+      ],
+      "fov": 59,
+      "refs": [
+        "ART13",
+        "ART12",
+        "T1-CORE"
+      ],
+      "fit": "Look through the lower glass corner. This checks the well and carrier rather than a known below-floor layout.",
+      "aspect": 2
+    },
+    {
+      "id": "phones",
+      "title": "Listening at R2",
+      "pos": [
+        -6.05,
+        1.198,
+        5.693
+      ],
+      "at": [
+        -6.526,
+        0.795,
+        5.577
+      ],
+      "fov": 30,
+      "refs": [
+        "DESK10",
+        "DESK22",
+        "T3-EAR",
+        "T4-NOISE",
+        "T4-PHONES",
+        "T4-RECOVERY",
+        "T4-CONTROL"
+      ],
+      "fit": "Test headband, twin ear pads, socket and slack on the R2 desk. Headphones are mentioned. Their form and exact location are original.",
+      "aspect": 2
+    },
+    {
+      "id": "seatline",
+      "title": "Along the bench",
+      "pos": [
+        -3.0081,
+        1.4148,
+        7.7398
+      ],
+      "at": [
+        4.7822,
+        1.037,
+        5.96
+      ],
+      "fov": 12.531,
+      "refs": [
+        "BENCH",
+        "MODEL10",
+        "DESK22",
+        "ART13"
+      ],
+      "fit": "Compare both seat edges with the small and large openings. Sightlines favour this direction. Neither the room identity nor the bench length is certain.",
+      "aspect": 2
+    },
+    {
+      "id": "sugar",
+      "title": "Pressed sugar",
+      "pos": [
+        4.93,
+        1.42,
+        9.214
+      ],
+      "at": [
+        5.55,
+        1.091,
+        8.76
+      ],
+      "fov": 27,
+      "refs": [
+        "SET-ROOMS",
+        "MODEL10",
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-INOUT"
+      ],
+      "fit": "Isolate the simulation specimen and its inlaid mount. Scale, shape and placement are authored. Compare only the surrounding table with the set.",
+      "aspect": 2
+    },
+    {
+      "id": "oblique",
+      "title": "Screen edge",
+      "pos": [
+        4,
+        1.45137,
+        -6.05238
+      ],
+      "at": [
+        6.06559,
+        1.4136,
+        -9.45
+      ],
+      "fov": 39.16688,
+      "refs": [
+        "PROJ00",
+        "DIM-SCR",
+        "PROJ07",
+        "T8-ROOM",
+        "T4-NOISE"
+      ],
+      "fit": "Match the standing side view from the west aisle. Check upper and lower edges separately. Screen bow is uncertain.",
+      "aspect": 1.498800959232614
+    },
+    {
+      "id": "rosette",
+      "title": "Bronze relief",
+      "pos": [
+        0,
+        1.66,
+        20.7797
+      ],
+      "at": [
+        1.75,
+        1.73,
+        20.7797
+      ],
+      "fov": 77,
+      "refs": [
+        "VIS03",
+        "DOCK15",
+        "C09",
+        "T7-TUNNEL"
+      ],
+      "fit": "Inspect the east lining from within the tunnel. The flower tracks follow VIS03. The shallow chased leaves are an interpretation of the DOCK15 margin.",
+      "aspect": 1.5
     }
   ]
 }

@@ -9,25 +9,28 @@
       "source": [
         {
           "path": "src/world/chamber.ts",
-          "bytes": 12697,
-          "sha256": "1b99703320f82c54f0a1fa721db053684fbc745e61f2d4ff8f91c6b67ffdd363"
+          "bytes": 15894,
+          "sha256": "531f9368fd0ea56787e1c263b516f219f68af6ed9c7d58720ea435e51165d895"
         },
         {
           "path": "src/world/plan.ts",
-          "bytes": 1434,
-          "sha256": "3d0d102fb7806460d69afc11e46ed2c63c5bb68f4968e1ddd8e3d23829b68105"
+          "bytes": 5196,
+          "sha256": "33221d20ca3068f30db3bb48a7ec62877e1b986da0b2c3e44045d7141c2852d1"
         },
         {
           "path": "src/visual/foil.ts",
-          "bytes": 9663,
-          "sha256": "61f59f0ebb003ea650475b249e7c3da8b9a7a00697faaea08802fff80b6800e4"
+          "bytes": 14530,
+          "sha256": "28cf1093461360a5a6a96d18960437c163ed2159e875aeb6dea097f61f9002b7"
         }
       ],
       "guidedBy": [
         "C07",
         "C08",
         "C02",
-        "FXU07"
+        "FXU07",
+        "T1-LAYERS",
+        "T1-GAP",
+        "T1-FLOAT"
       ],
       "origin": "Local implementation. External data and material origins are listed separately."
     },
@@ -37,8 +40,13 @@
       "source": [
         {
           "path": "src/world/transport.ts",
-          "bytes": 14119,
-          "sha256": "09bc2790d834594074e8aee0c85a9e0d9024a03e79e2cf7d236e3f9d07ac3d85"
+          "bytes": 18972,
+          "sha256": "8965aa91bab5929cf7027c9fff2d4514763ea607aaf434b2dd776ab0dc6906ab"
+        },
+        {
+          "path": "src/world/span.ts",
+          "bytes": 7729,
+          "sha256": "96c01800be9bc19a96cd6e5e148f107c0060c3a4f7dc1a8f05e5b8aa7077ea9e"
         },
         {
           "path": "src/systems/capsule.ts",
@@ -49,11 +57,18 @@
           "path": "src/visual/crossing-camera.ts",
           "bytes": 1236,
           "sha256": "372b9fbb539ad8184c01f223a4d0abb730691ef3bb259132df0797aecf233337"
+        },
+        {
+          "path": "src/visual/cabin-optics.ts",
+          "bytes": 4436,
+          "sha256": "4a228fd1bbd99e2951adf21a043e1e453fe89d631738367ec459a3a44cabb540"
         }
       ],
       "guidedBy": [
         "POD-A",
         "POD-B",
+        "POD-D",
+        "C02",
         "C07",
         "C08",
         "C09",
@@ -67,27 +82,28 @@
       "source": [
         {
           "path": "src/world/grove.ts",
-          "bytes": 95491,
-          "sha256": "cf874239f26117fcc334f037222e7df75ead54880be2aa703fb354665cc7f75c"
+          "bytes": 106722,
+          "sha256": "061b5bd8cc5a5d127a9d1b68ddb31deb102058b6a46dd80960ad347aaae653ba"
         },
         {
           "path": "src/world/grove-materials.ts",
-          "bytes": 19637,
-          "sha256": "c0402cd82a10f1cca2284eeeddf7e9488496df65f187dcb9d90278c9a5a0e789"
+          "bytes": 20119,
+          "sha256": "d6e34f125a959672d3a6984da4d6da9a63a8234a8a5cb93e20954076226eb414"
         },
         {
           "path": "src/world/grove-probe.ts",
-          "bytes": 5195,
-          "sha256": "5a5563ad8500f87c4449f140b599efc0133607210159ce27f605347a068c6dd3"
+          "bytes": 6039,
+          "sha256": "efb2ae04d233c568b9d48de7f9ff19ddb73e6c530de01b9f8861ccca07f1d616"
         },
         {
           "path": "src/visual/night.ts",
-          "bytes": 6688,
-          "sha256": "58e4532774488c1ae41184bc133e41cfc0470dc177fcd10d601935b997d9d8f5"
+          "bytes": 6824,
+          "sha256": "f915ff44a4e91b3799faf2d91ebf39def49db31bc4ef2751562c3f3b672412f7"
         }
       ],
       "guidedBy": [
         "GR02",
+        "GR02H",
         "GR06",
         "GR08",
         "GR09",
@@ -102,13 +118,18 @@
       "source": [
         {
           "path": "src/world/exterior.ts",
-          "bytes": 8595,
-          "sha256": "2bfce63dede273d1a6d4cc05726da47c01a0bc8e52724fb1989e93a243bd0f10"
+          "bytes": 12017,
+          "sha256": "e6fdd9f7806d4e7315b86efa82ebba228b67b2e6aaeafe6a980721376810e4eb"
+        },
+        {
+          "path": "src/world/profile.ts",
+          "bytes": 1452,
+          "sha256": "9d47eeb56601993872f2b776b11f64987bfe6a79433e036807d5bd69e7ff89b4"
         },
         {
           "path": "src/visual/daylight.ts",
-          "bytes": 6226,
-          "sha256": "4bed4e9787f4c5f6ca513fc19fd72f5ef0120c09e9d6b3979afb875e84ae8661"
+          "bytes": 6660,
+          "sha256": "42194608f54432c747cd23c9d07e546c048447360d9ab40f99def3d8bd9089be"
         }
       ],
       "guidedBy": [
@@ -124,19 +145,23 @@
       "source": [
         {
           "path": "src/world/threshold.ts",
-          "bytes": 4238,
-          "sha256": "ce8ebf77541dc14921f4659b2b55b6e5be1ec45755352bf775eb59c13433b54b"
+          "bytes": 7041,
+          "sha256": "2076d0310867419c77a06731d49ef7d824cee0d47edcb7244e5ab331a440707f"
         },
         {
           "path": "src/world/filigree.ts",
-          "bytes": 5792,
-          "sha256": "8932427255025eec4263a1bd555d6976e6b07b6d098c3bfc5ccd6c8f700025ba"
+          "bytes": 7951,
+          "sha256": "c5111675a40fdc50406dff5a2fe08a4bc016b6d5bfcd1719363f155470a18d2c"
         }
       ],
       "guidedBy": [
         "FX27",
         "FX33",
-        "VIS03"
+        "VIS03",
+        "DOCK15",
+        "C09",
+        "T7-TUNNEL",
+        "T7-GREEN"
       ],
       "origin": "Local implementation. External data and material origins are listed separately."
     },
@@ -146,28 +171,28 @@
       "source": [
         {
           "path": "src/world/layout.ts",
-          "bytes": 6682,
-          "sha256": "ce05c1391d72c83eae8384f4e868f736429b9fb936289528c1f0703f94994159"
+          "bytes": 7985,
+          "sha256": "86fd310e2f4c7715d3645f4dcb60349e29e134aaa80d915782f081a9d17af967"
         },
         {
           "path": "src/world/laboratory.ts",
-          "bytes": 7466,
-          "sha256": "d0a96460cdcd61d610b2ef5a651e065017bf7470beee668640623ef7041bf92b"
+          "bytes": 8496,
+          "sha256": "5d4f58857207d637672e705c6b05288cdebea245d68dc72527828d5aee29b3ea"
         },
         {
           "path": "src/world/stands.ts",
-          "bytes": 4066,
-          "sha256": "feb5afff207fd73d97e2b923917f6804f00317fa28c95cb84f2d482865359647"
+          "bytes": 4432,
+          "sha256": "a5dbf013778d70755ebde52e345bfbca7da2538a3679973c519d9c565f4e022a"
         },
         {
           "path": "src/world/interior.ts",
-          "bytes": 5493,
-          "sha256": "f0dde73b96b4f1e2a2e84044ec58e0ee6fa63ebb18c0b44ae3631c70b8c9689d"
+          "bytes": 6298,
+          "sha256": "12ccb47b194afb4091937b4638873c3679fe313d8b0757bbc2bd3d808203e4ff"
         },
         {
           "path": "src/world/well.ts",
-          "bytes": 4364,
-          "sha256": "7e2ff3a8933ee7de231c496cb65152534d9835702878a1f8efc7976ee82f07ae"
+          "bytes": 8475,
+          "sha256": "2f41c9221ac03623f8320e0b0a754e99f73985b44802a7f7392c926f21061876"
         }
       ],
       "guidedBy": [
@@ -175,7 +200,10 @@
         "ART13",
         "ART14",
         "ART15",
-        "DESK22"
+        "DESK22",
+        "T1-CORE",
+        "T1-OPEN",
+        "T4-TIME"
       ],
       "origin": "Local implementation. External data and material origins are listed separately."
     },
@@ -185,13 +213,18 @@
       "source": [
         {
           "path": "src/world/furniture.ts",
-          "bytes": 25360,
-          "sha256": "6b11a5afc35a912467d676ee71dfd8a678086f5d88d0eb305c4d588af5cd058f"
+          "bytes": 27677,
+          "sha256": "3041bd53746736428e71de7d5ac57103807e9b8b69f4ce8aae6019dabf2bf02d"
         },
         {
           "path": "src/world/provisions.ts",
           "bytes": 7310,
           "sha256": "2bdb79575b809103c5179fef411b33145bbf676d7c2c675ea9cd967259b3d184"
+        },
+        {
+          "path": "src/world/headphones.ts",
+          "bytes": 3680,
+          "sha256": "22835e5aa027326e95d546364181bf6b9d07931952c691da8d82793b2cd2d7ab"
         },
         {
           "path": "src/world/water.ts",
@@ -200,40 +233,66 @@
         },
         {
           "path": "src/systems/services.ts",
-          "bytes": 1880,
-          "sha256": "49e65794eeb4b2b492d89cc9dd442644010651449c50e929a397144b9f470292"
+          "bytes": 2330,
+          "sha256": "83e2bd727e418b8f753cff3f6ffcf7a814ec448d248fd5c8cb0dcfacbfe44abb"
         },
         {
           "path": "src/world/furniture-finishes.ts",
-          "bytes": 6302,
-          "sha256": "06c7533e98b867f80359b032f241ad03aac1218cfd36360db839e0cc6c720fa1"
+          "bytes": 10238,
+          "sha256": "3641de32d5d47c635374458da9bc5f9483d91993d5741f5d43d7ea0867cebe45"
         },
         {
           "path": "src/world/furniture-forms.ts",
-          "bytes": 9696,
-          "sha256": "68786b02ebc4ed08c93d7e2b2164e864dcb2585bc12e70398d048320c3f5dd37"
+          "bytes": 9758,
+          "sha256": "6cedfa3848b5b61218e1b631a76da7e4e84a82dd04cf7f864c86a1e785663b20"
         },
         {
           "path": "src/world/swivel.ts",
-          "bytes": 2355,
-          "sha256": "db02f614f9b6fbc1525f3b22eff236c352fb296813f1a440a8ea7950195f3533"
+          "bytes": 4980,
+          "sha256": "949906bfd0003deb8d7ef588d76837277fab11ce2e4c03243ff7b1e15813bd2b"
+        },
+        {
+          "path": "src/systems/experiment.ts",
+          "bytes": 211,
+          "sha256": "ca2550f2c1100c3f6e37737ef378f31f304fc9d777453eb09b9369f811c2f68f"
         },
         {
           "path": "src/systems/sweep.ts",
-          "bytes": 2373,
-          "sha256": "c36c9ed7525fad0de911a3c63713fb37a19906afa9341df2a02a2ced63ca1ba8"
+          "bytes": 9308,
+          "sha256": "4ff94a1bf61f39d029a8e5999e029aa080adb3f29dff4c254f1ac17cb98d5721"
+        },
+        {
+          "path": "src/systems/specimen.ts",
+          "bytes": 4678,
+          "sha256": "91062f7f46e46716c7fa1005a3dfdd7687519e582028e168e396c5ad3a074797"
+        },
+        {
+          "path": "src/world/specimen.ts",
+          "bytes": 3561,
+          "sha256": "d3eabcc381f9070d5ebbfcf34f5a10961ddbf9825209e92c7f263850d9d5cc45"
+        },
+        {
+          "path": "src/ui/sweep.ts",
+          "bytes": 3669,
+          "sha256": "c590516df67fe22ee7ed1bfd6b21e95e06bb0fa363c87bb99dd192e9adeea95b"
         },
         {
           "path": "src/ui/instruments.ts",
-          "bytes": 2849,
-          "sha256": "ea1e2aaa1b15ba23c24ee83d2dc8fc24849abf3683947b55eec640d4abc2fd50"
+          "bytes": 4177,
+          "sha256": "de1d08a1e2afa394b74a9171712a94c1cf101d1fa744b69a8c6daa9f9d5966b7"
         }
       ],
       "guidedBy": [
         "DESK10",
         "DESK22",
         "SET-ROOMS",
-        "BENCH"
+        "BENCH",
+        "T1-READ",
+        "T4-PHONES",
+        "T1-FLUSH",
+        "T5-SUGAR",
+        "T5-SHELL",
+        "T5-INOUT"
       ],
       "origin": "Local implementation. External data and material origins are listed separately."
     },
@@ -243,13 +302,13 @@
       "source": [
         {
           "path": "src/world/instrument.ts",
-          "bytes": 41169,
-          "sha256": "3ad03d21b38ac00c4f0c03b8f5583ebc88f57c33d303839ecea5a7aaf67713cc"
+          "bytes": 43278,
+          "sha256": "f94734d80555d68dde279f4774dea0ae13e1f62806fa0a3e7b3cae08871d1adb"
         },
         {
           "path": "src/world/instrument-optics.ts",
-          "bytes": 14558,
-          "sha256": "859f9563c627a10609160ad882c4c46201ca9e28050343896e7d3fe69aca2a01"
+          "bytes": 15906,
+          "sha256": "9ffc720115d6bb456d99f772b4620cf3b2c65e7817902edac8439cc60a32a11f"
         }
       ],
       "guidedBy": [
@@ -327,8 +386,8 @@
         },
         {
           "path": "src/systems/seating.ts",
-          "bytes": 8656,
-          "sha256": "60ef9ca669e8d634a5b41b1ef242c38278778a07dcf9a17b33b3b6a25c32ecc8"
+          "bytes": 8995,
+          "sha256": "7e97f8bde62d64adb0b282632325eb20295249d103878196d24d93e9da95e65f"
         }
       ],
       "guidedBy": [
@@ -359,13 +418,13 @@
         },
         {
           "path": "src/visual/materials.ts",
-          "bytes": 11447,
-          "sha256": "7071c8e0ef0765a538d97fd14ef6fad4d73f903d720f6dffcd31efa985189f35"
+          "bytes": 17034,
+          "sha256": "e9533eae47797d2d94e39155379d8dde117e03eaf05dcb3fa653f391fe7deeed"
         },
         {
           "path": "src/visual/reflection.ts",
-          "bytes": 5727,
-          "sha256": "9f37ae440ddbbc1c755d872ea78c6e95ef4723a5ef7eec8c6147f34fd99486c1"
+          "bytes": 6740,
+          "sha256": "85e8115d6c059b1105c103108792119a7acba8c5ae727f2fdf5ea25bfceaf7cd"
         },
         {
           "path": "src/visual/reflected-detail.ts",
@@ -374,13 +433,13 @@
         },
         {
           "path": "src/visual/stage.ts",
-          "bytes": 18896,
-          "sha256": "e95fec33f3056175e7eadd345db403754d2f4e9ca697995c858196e979f238a3"
+          "bytes": 19156,
+          "sha256": "a0cd95d4cf79bdb12bbdb320c8cd7bb5c840f845f1721242393d64b5e8df9e9c"
         },
         {
           "path": "src/visual/light-shaders.ts",
           "bytes": 7206,
-          "sha256": "07124d90c02be45f55088cf78180ea051c4e58a4d2d7ceaa2b2d210b85d3c8c1"
+          "sha256": "9da1ec070171e5f926bfbf700f14cfb7475e444e5a297ee6ad5c10dc3624b1dd"
         },
         {
           "path": "src/visual/zones.ts",
@@ -399,8 +458,8 @@
         },
         {
           "path": "src/visual/bounce.ts",
-          "bytes": 5421,
-          "sha256": "921ec843e2a5edc55f4a7ea0e058c00c9ebda60b70d75d6c2c80fd62ad4141c0"
+          "bytes": 6056,
+          "sha256": "241589d26757f9a4f4dd5de08325a82fb3f3a26504c269eb408edc2983dae7fd"
         },
         {
           "path": "src/visual/pane.ts",
@@ -409,18 +468,18 @@
         },
         {
           "path": "src/visual/portals.ts",
-          "bytes": 2904,
-          "sha256": "862348f4ead5dc0facb3cabb81a2010fe3ca7e5c02b580ca469a8cbf03e7aacb"
+          "bytes": 3071,
+          "sha256": "685257b63703c6222813f5f5a922d758b0b9c6f8da567c244eb44b9584b854b2"
         },
         {
           "path": "src/visual/entry-volume.ts",
-          "bytes": 2299,
-          "sha256": "d4f66982fc991a9e19903d322c00dde32b8f48b0d89195ea926ceab351ec00d6"
+          "bytes": 2946,
+          "sha256": "255ec549a79376b1448ad635ded7c0c297445db2f46e0e164fb1d56cec119c0b"
         },
         {
           "path": "src/visual/contact.ts",
-          "bytes": 5760,
-          "sha256": "37f06039df875e59465feaacaae505fb4e8b80db777dd630c32dfaa1dc4c9593"
+          "bytes": 5829,
+          "sha256": "4c907436732a39ea3d6b2400bbce1344e723129fb930e011dd553440df5e7651"
         }
       ],
       "guidedBy": [
@@ -437,18 +496,18 @@
       "source": [
         {
           "path": "src/systems/timeline.ts",
-          "bytes": 1354,
-          "sha256": "52045d9d2bef510b6b5c9a0de10f9c63a56bb5fdc0e023ebf71df29732300bb0"
+          "bytes": 4510,
+          "sha256": "7ef4fd6d4a05d56afc7ee6cf78f7f21727c6fee2b284e0070b875400093b199d"
         },
         {
           "path": "src/systems/projection.ts",
-          "bytes": 4632,
-          "sha256": "8b912aff20e03d2f562c66cb7ee6e8393d1f3bdc453bd0f208ec8d56ffe9ebe3"
+          "bytes": 5207,
+          "sha256": "7f8820ea9d479417c2a1b8355186b417e6f1aedbabce483d3be840f681d4467f"
         },
         {
           "path": "src/ui/player.ts",
-          "bytes": 3358,
-          "sha256": "71b1884d95b1f08c636c5f7f2966c9c8ab5d0aff2a09913ca278f843e07d3a20"
+          "bytes": 5879,
+          "sha256": "aeffb7be764cea03e39a54102db3ea163e57ef62ff9f3fba654f11089f768912"
         },
         {
           "path": "src/systems/media.ts",
@@ -462,8 +521,8 @@
         },
         {
           "path": "src/visual/reconstruction.ts",
-          "bytes": 3280,
-          "sha256": "187474c6455a4fd96072d8c3f785d8b0298c6893bc8cd2203aa1782361e915ca"
+          "bytes": 4000,
+          "sha256": "9824ad275dbe25caf9053ede7e62da584ea7110f883978375cfdbba5fbcb9373"
         },
         {
           "path": "src/world/tabletop.ts",
@@ -474,7 +533,19 @@
       "guidedBy": [
         "PROJ00",
         "PROJ01",
-        "PROJ07"
+        "PROJ07",
+        "T2-DISTANCE",
+        "T2-PRIVATE",
+        "T3-STOP",
+        "T3-RULES",
+        "T4-AUDIENCE",
+        "T4-LIGHT",
+        "T6-BOTH",
+        "T7-CLEAR",
+        "T7-SECOND",
+        "T7-OFF",
+        "T8-ROOM",
+        "T8-STATE"
       ],
       "origin": "Local implementation. External data and material origins are listed separately."
     },
@@ -489,8 +560,8 @@
         },
         {
           "path": "src/world/crossing-film.ts",
-          "bytes": 6862,
-          "sha256": "055d9a781516e4dddf916c55802d8c3f804f983930680071fa6c772787956acb"
+          "bytes": 7323,
+          "sha256": "174b8c7513d63efd57bc11deda01b733040d58a3c067ba5db9f57c48adf033f0"
         }
       ],
       "guidedBy": [
@@ -507,21 +578,39 @@
       "source": [
         {
           "path": "src/systems/audio.ts",
-          "bytes": 14413,
-          "sha256": "30c92b25a7ddd0d9a8bdd0f2000a3cb21a8fe20bdc9fd0d0bc0e706ead69e4c3"
+          "bytes": 15548,
+          "sha256": "dae322ae6f9963754d01738257a0e5bc7e5e2ecaf819ed059ecb02f67af1a450"
         },
         {
           "path": "src/systems/audio-space.ts",
-          "bytes": 7562,
-          "sha256": "1abfff372b4890c534a621f48d8618fea35ff244434b52a4cd186ca31bc737b3"
+          "bytes": 9760,
+          "sha256": "c8f13b5973655c21b2a47dd0f023c935036570612ba8aeebc46a5f089bef65e3"
         },
         {
           "path": "src/systems/audio-samples.ts",
-          "bytes": 14105,
-          "sha256": "9f08aed1fa4af1b8649e8869acd9cdedbffa2eae461e107fad9cc349b2ee27b3"
+          "bytes": 16419,
+          "sha256": "101de67fe671d9361fd4afa23c628c82b05cce70d781d8d2b299183ffc205dab"
+        },
+        {
+          "path": "src/systems/audition.ts",
+          "bytes": 1397,
+          "sha256": "2a42a70763fda6679a9874b420e37dbdef812bf89188346ac1009b7d5d7d53b1"
+        },
+        {
+          "path": "src/ui/listen.ts",
+          "bytes": 2311,
+          "sha256": "f910fdb4850d19ac998c4ca12c3c4557630d4a47a3f22927e360585471488df7"
         }
       ],
-      "guidedBy": [],
+      "guidedBy": [
+        "T1-FLUSH",
+        "T3-EAR",
+        "T4-NOISE",
+        "T4-PHONES",
+        "T4-RECOVERY",
+        "T4-CONTROL",
+        "T7-TUNNEL"
+      ],
       "origin": "Local implementation. External data and material origins are listed separately."
     },
     {
@@ -535,18 +624,23 @@
         },
         {
           "path": "src/player/physics.ts",
-          "bytes": 7216,
-          "sha256": "20651b3204df12f27ec902daf867e282ad40fe74af54818f80521a00ead8b6ae"
+          "bytes": 8567,
+          "sha256": "4cc7286820288d9be8710af40d6af84fd3479e61ecabc27a2fc6332fc9514fcc"
         },
         {
           "path": "src/systems/journey.ts",
-          "bytes": 13347,
-          "sha256": "12016b70108badab603fe20662699492945e70d5032dec134608fcb4fce1a3c0"
+          "bytes": 15562,
+          "sha256": "3fe0703c229325d7a5f9630f6252b9189ef40d0322e76d9b5a3bfb2944fceb5d"
+        },
+        {
+          "path": "src/systems/legacy-floor.ts",
+          "bytes": 5747,
+          "sha256": "1e471be22e42004cc21d4403b06b67072bef22a0efeedccad4ae259a75642988"
         },
         {
           "path": "src/systems/storage.ts",
-          "bytes": 1398,
-          "sha256": "b74e4c914db057f594ae37327251f9bffa6417029a21b8126fb6762c24dca904"
+          "bytes": 1511,
+          "sha256": "cbe9d0703302b53e4b9fb14b0c04837860de12dffbe1b863766207c9e4e8720d"
         },
         {
           "path": "src/visual/follow.ts",
@@ -563,8 +657,8 @@
       "source": [
         {
           "path": "src/visual/cameras.ts",
-          "bytes": 8479,
-          "sha256": "3ede1a47f6137b5ec5c50e1fd08460fe1b4705b18d511bef6e36f5db23da96a1"
+          "bytes": 12830,
+          "sha256": "37f6f1ede6e040b09b1f135b01e22cce34dcec23ee8ad1f4da6dc237a0e1b239"
         },
         {
           "path": "src/visual/probe.ts",
@@ -578,17 +672,24 @@
         },
         {
           "path": "src/ui/inspection.ts",
-          "bytes": 10288,
-          "sha256": "2a94753324a9b65dac1931652048c60519007e1ce45cbe5a8777b1f8ebe4c6af"
+          "bytes": 13044,
+          "sha256": "a92ab2777683eac300482ec6e6663d530caf89ec79462899c5bda0ef4aca8111"
         },
         {
           "path": "src/ui/plan.ts",
-          "bytes": 4674,
-          "sha256": "4239d246f2a66e033465fc167f0e25fa4482438302df8b077691a3ee1bb20b71"
+          "bytes": 5656,
+          "sha256": "f2d038b209734cf9d0b9a7a1e3c6b2293daeab2e50b40361dea6d92d377c84a7"
+        },
+        {
+          "path": "src/ui/section.ts",
+          "bytes": 4459,
+          "sha256": "338b0ce00e887cb4684014a5739f8e93629e076494dfe8ac67aa4fccad132ca4"
         }
       ],
       "guidedBy": [
-        "MODEL10"
+        "MODEL10",
+        "T1-LAYERS",
+        "T1-GAP"
       ],
       "origin": "Local implementation. External data and material origins are listed separately."
     }
@@ -641,7 +742,6 @@
   ],
   "motion": {
     "id": "MOTION01",
-    "accessed": "2026-12-14",
     "creator": "Riglet et al. (2024)",
     "license": "CC0-1.0",
     "rights": "distributable",
@@ -664,16 +764,15 @@
       "id": "grove",
       "license": "CC0-1.0",
       "rights": "distributable",
-      "accessed": "2026-12-14",
       "credits": {
         "path": "public/grove/credits.json",
-        "bytes": 5194,
-        "sha256": "da195f3c07c0d6896fe4a51af3646db16393b908e3bb75373306caa137c53e68"
+        "bytes": 5166,
+        "sha256": "d0f95c4f8369539ef60d6a20f90a29af0c5bcf3189caeaf574eb79ecd4866601"
       },
       "generator": {
         "path": "scripts/grove-textures.mjs",
-        "bytes": 3721,
-        "sha256": "33f792b078180567efebc3df596d2f9fbbf96d2565659e420b657cbffd41fbd8"
+        "bytes": 3696,
+        "sha256": "87640a4ec0d0cb64a778ec1b4fa1514a6192059847a9be0aa7e634aa0899663a"
       },
       "maps": [
         {
@@ -754,16 +853,15 @@
       "id": "surfaces",
       "license": "CC0-1.0",
       "rights": "distributable",
-      "accessed": "2026-12-14",
       "credits": {
         "path": "public/surfaces/credits.json",
-        "bytes": 5192,
-        "sha256": "222792738da93f07be17274a7d54c501eb8890b5b5051d05673084699712880d"
+        "bytes": 5164,
+        "sha256": "8c7a0df816222672393ff62824d94b44ca0ad43e9766e92b8466d3b64883157f"
       },
       "generator": {
         "path": "scripts/surfaces.mjs",
-        "bytes": 4022,
-        "sha256": "5908ec507cfc8f2f3aea16f05f9648374881a1cec2e932f6ac0c84c315a47c09"
+        "bytes": 4000,
+        "sha256": "62b310fe33d89e1d1f19017cb3d5e4daa3b607b716faa8042a6324a17011ee6d"
       },
       "maps": [
         {
@@ -856,13 +954,13 @@
       "outputs": [
         {
           "path": "public/lighting/diffuse.bin",
-          "bytes": 1016825,
-          "sha256": "d3a554aea692245cbf1c9cb6ea936607a330c29f72fa29b33e11d57d32028eb2"
+          "bytes": 1039141,
+          "sha256": "1c5ada07a362fe9e7f0c28bbc3e3bb26540172284d11336d147417ad1c2a974a"
         },
         {
           "path": "public/lighting/bake.json",
           "bytes": 845,
-          "sha256": "ef80b739ad411776cc7c32dc3cebd5138d0b6948381412f2dfa562a9bb1a29ba"
+          "sha256": "573e0e2bd7cfd8f362d658c3f354ecae519f03e20621dc71723d8117e89c9bc5"
         }
       ]
     },
@@ -893,35 +991,35 @@
         },
         {
           "path": "scripts/plans.ts",
-          "bytes": 12653,
-          "sha256": "369d5a0b9b54a77186eedc09beef5d7e0c4fec4909da0acc6ba4ba0d4ffd0ae7"
+          "bytes": 13356,
+          "sha256": "249dd1096908e57edcab82c016b14ebaca53d819319f8c09f5cfda8d9a83095c"
         }
       ],
       "outputs": [
         {
           "path": "research/instrument.json",
-          "bytes": 12159,
-          "sha256": "26767731a1f931867b576bc03134fcfe9be34754d82ff8cdda2157644548259d"
+          "bytes": 12095,
+          "sha256": "483ae67c579c71c0df4a3114767faa84b4d55a8313ef25ff02597a0ee8f51642"
         },
         {
           "path": "research/world.json",
-          "bytes": 39032,
-          "sha256": "a28dd6ee06751a43966b53d187de8b41565daebd3202bd04edbd08be6913444d"
+          "bytes": 58907,
+          "sha256": "c79c81266263d5cdd4580decb66ff0e4acddb7aa715794ac9d3b3faec1ec2fc2"
         },
         {
           "path": "research/plan.svg",
-          "bytes": 21936,
-          "sha256": "57390ec86b0ab00c0b38a7312697c7a8020b878fdf10b621ad112c57b79e8bf6"
+          "bytes": 22611,
+          "sha256": "f916a84b7609c49eb44832b9c8cbd966cb8e164edb59d594f590a026ee87004d"
         },
         {
           "path": "research/section.svg",
-          "bytes": 51915,
-          "sha256": "e33d7585434ccd96d33320857de0c167ddb16a95f3eb31260012e0e497405c93"
+          "bytes": 53160,
+          "sha256": "9b43c70af7e38ecfde3c5f0daf8da516d2173b83d1c0699a5216d4ce518e25df"
         },
         {
           "path": "research/adjacency.svg",
-          "bytes": 9010,
-          "sha256": "46ecda83b1065dc805191f94316cc6c5eee11f577a1fdef44b15045f55ed776f"
+          "bytes": 9016,
+          "sha256": "d6273d697b6baa74cf73796ebd3cec7e56f7abd278f425a327c6d44728efd767"
         }
       ]
     }
@@ -929,8 +1027,8 @@
   "graphicDesign": [
     {
       "path": "index.html",
-      "bytes": 15772,
-      "sha256": "76a05da4b911dd27893c4e40adf679275d56796f198a12dfabe4c3cf08f670f8"
+      "bytes": 20407,
+      "sha256": "e6cb6e750b05279668f46c9e13717ac72bd1e104511cb6c04cc9094fc165a05f"
     },
     {
       "path": "src/main.ts",
@@ -939,18 +1037,23 @@
     },
     {
       "path": "src/experience.ts",
-      "bytes": 19010,
-      "sha256": "bb8521ddc74b2e838649deddd2ae992ae3e411adc80a7619b90cf5b887505b1a"
+      "bytes": 20103,
+      "sha256": "0765bba03c59fb4088541f870871ab002a1720a06dbe73ff7ef971f5a01528bb"
+    },
+    {
+      "path": "src/visual/backend.ts",
+      "bytes": 733,
+      "sha256": "d7c5c55055283cf94ff258b85bea3ada6c10f587da136259cc86a4fa55b22577"
     },
     {
       "path": "src/ui/dom.ts",
-      "bytes": 3438,
-      "sha256": "12d59dd6cd860ec3b4e93726bfdf0836e3dab9d1ef9dc2efdcad3def5365cad9"
+      "bytes": 3444,
+      "sha256": "5f9591881a76384d25e6fe080fca188931ae5fa4145ca0d157cd8a176daa9d5a"
     },
     {
       "path": "src/ui/style.css",
-      "bytes": 18495,
-      "sha256": "a98761d10fe6e93b2bcc5047af9d3f2ad3df39c1a290eb9a13f5a3bcf9a1bac4"
+      "bytes": 23954,
+      "sha256": "0ec6f3b98e2a13e979aa86e8af9dab20fbb2bad8e2456928e4ec1b7e088bbb50"
     },
     {
       "path": "src/ui/overlay.ts",
@@ -975,8 +1078,8 @@
   ],
   "bundledMetadata": {
     "path": "public/ledger.json",
-    "bytes": 40346,
-    "sha256": "535d89e3f50f43075fccf6da87f6df8f0544949414544c83cb56b733e0130bf9"
+    "bytes": 72689,
+    "sha256": "8661f73b119dff3e9c8b3535dfefb0a6f2bf7cbf906dbc71140338290db4f85b"
   },
   "machineInventory": "research/instrument.json",
   "roomInventory": "research/world.json",

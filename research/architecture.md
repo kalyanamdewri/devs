@@ -17,3 +17,11 @@ The most visible pane gets a live reflection. Less prominent surfaces sample the
 The [controller](../src/player/physics.ts) advances at 60 Hz. Walking distance drives the [stride cycle](visitor-motion.md) so the feet stay in step when speed changes. Sitting moves the visitor and chair together, and leaving the seat returns the visitor to a clear patch of floor.
 
 **Resume** uses the latest automatic checkpoint. **Load** uses the position pinned by **Save**. The last completed [capsule trip](crossing-record.md) lives in memory separately from both positions. Watching it in the theatre leaves the current capsule where it is.
+
+## Plan and section
+
+The map and the section follow the visitor and the capsule in the same coordinate system. The [depth study](portal-depth.md) compares the position of the capsule, its glazing and the door reveals along a common sightline. The section can overlay the wall thickness suggested by dialogue without changing collision geometry.
+
+## Projection and sound
+
+The [timeline](../src/systems/timeline.ts) maps a playback position to a sample. The [projection system](../src/systems/projection.ts) draws an independent view to a render target and passes its light to the room. [Local media](../src/systems/media.ts) uses in-memory file objects and object URLs. The [sound model](audio.md) treats the passage, sealed cabin and theatre separately.

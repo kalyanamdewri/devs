@@ -76,8 +76,8 @@ test('the synchronous grove keeps a clear centre, dry ground and fixed obstacles
   const site=buildGrove({start:plan.path.spawn,halfWidth:plan.bunker.width/2,depth:plan.bunker.depth})
   assert.deepEqual(await site.ready,[])
   assert.equal(site.root.userData.planting.lit,24)
-  assert.equal(site.root.userData.planting.markers,19)
-  assert.equal(site.obstacles.length,37)
+  assert.equal(site.root.userData.planting.markers,27)
+  assert.equal(site.obstacles.length,45)
   assert.ok(site.obstacles.every(o=>Math.abs(o.x)-o.r>1.4))
   const frozen=JSON.stringify(site.obstacles)
   const floor=site.root.getObjectByName('GROVE/FLOOR') as T.Mesh<T.BufferGeometry,T.MeshStandardMaterial>
@@ -133,7 +133,7 @@ test('the synchronous grove keeps a clear centre, dry ground and fixed obstacles
   assert.ok(root.array.every(n=>n===0))
   const full=grass.count
   const ray=new T.Raycaster(new T.Vector3(),new T.Vector3(0,-1,0))
-  for(const z of [.25,4,10.8,27.8,49.1,54,67.9]){
+  for(const z of [.25,4,10.8,27.8,49.1,54,67.9,plan.path.spawn,plan.path.end-.1]){
     for(const x of [-6,-3,0,3,6]){
       ray.ray.origin.set(x,1,z)
       const hits=ray.intersectObject(floor,false)

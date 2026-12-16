@@ -1,0 +1,163 @@
+[
+  {
+    "name": "Redwoods",
+    "area": "approach",
+    "cue": "T1-GUESSES",
+    "line": "Look for the building between the rings.",
+    "body": "The visitors speculate about the work as they approach. The straight path lets you glimpse the facade through the rings. The 74 m starting distance is a design choice."
+  },
+  {
+    "name": "Meadow",
+    "area": "front",
+    "cue": "T1-LAYERS",
+    "line": "Seven concrete fins frame the approach.",
+    "body": "A production view shows 25 distinct post traces. Two possible overlaps bring this layout to 27. A uniform 13 yards of concrete on every side would need more width than this facade provides."
+  },
+  {
+    "name": "Entry",
+    "area": "shell",
+    "cue": "T7-GREEN",
+    "line": "Watch the reader and the sliding entrance.",
+    "body": "A later exchange mentions a green state. It supports a visible change when access is granted. The reader face, markings and placement in the walk are interpretations."
+  },
+  {
+    "name": "Threshold",
+    "area": "relief",
+    "cue": "T7-TUNNEL",
+    "line": "Listen to the return of the footsteps.",
+    "body": "A later recollection places the resonant passage in a tunnel. The short echo follows the modelled width, height and distance to the dock. The circular panels come from the image evidence."
+  },
+  {
+    "name": "Glass cabin",
+    "area": "cabin",
+    "cue": "T7-IN",
+    "line": "Look for the two seams as the glass doors close.",
+    "body": "There are lines in the glass even with the doors fully closed. At this scale the strongest pair is about 1.50 m apart. A 1.94 m clear opening in motion remains an estimate."
+  },
+  {
+    "name": "Live side view",
+    "area": "gap",
+    "cue": "T1-GAP",
+    "line": "Eight yards of space. How far does the car move?",
+    "body": "This view keeps the car moving in real time. Episode 1 gives no endpoints for the eight yards. The model reserves 7.3152 m between the fittings below the cube. The car is already inside the gap, so its centre moves only 4.47 m."
+  },
+  {
+    "name": "Inner dock",
+    "area": "berth",
+    "cue": "T1-FLOAT",
+    "line": "The car meets the inner threshold.",
+    "body": "The central floor is isolated from the exterior. Look at the layers of glazing here. The near frame and the far windows still disagree about where the camera stood."
+  },
+  {
+    "name": "Laboratory",
+    "area": "floor",
+    "cue": "T4-TIME",
+    "line": "Inside, daylight no longer sets the hour.",
+    "body": "The instrument occupies the middle of the floor. A miniature and two opposing set views guide the work bays and aisles. Their exact dimensions remain open."
+  },
+  {
+    "name": "Workstation",
+    "area": "row",
+    "cue": "T1-OPEN",
+    "line": "A chair pulls back from a shared station.",
+    "body": "The choice of station matters. All eight desks can reach the same experiment. Four positions per bank are a reading of the photographs and model."
+  },
+  {
+    "name": "At the touchpad",
+    "area": "row",
+    "cue": "T1-READ",
+    "line": "Watch the hand reach the touchpad.",
+    "body": "The introductory task involves reading code that has already run. In the walk, Code shows the function that produces the plotted samples. This recording contains the rendered world and its sound, with the menu layer omitted."
+  },
+  {
+    "name": "Partial sound",
+    "area": "row",
+    "cue": "T3-EAR",
+    "line": "Three contacts survive the damaged pass.",
+    "body": "Listen for the gaps. The original five-contact recording loses its second and fifth events. The source positions of the surviving beats remain fixed."
+  },
+  {
+    "name": "Recovered sound",
+    "area": "row",
+    "cue": "T4-RECOVERY",
+    "line": "Now you can hear all five contacts.",
+    "body": "The restored pass uses the same timing and the same desk. Sound can recover before the image. The demonstration substitutes an original pendulum experiment for the speech discussed in the file."
+  },
+  {
+    "name": "West door",
+    "area": "floor",
+    "cue": "T1-OPEN",
+    "line": "A side door opens into the central well.",
+    "body": "Open circulation is supported by the dialogue. The two side entrances are offset toward the rear based on the miniature and the view through the room."
+  },
+  {
+    "name": "Upper instrument",
+    "area": "well",
+    "cue": "T1-CORE",
+    "line": "Follow the upper connections into the ceiling.",
+    "body": "The fabrication record gives an overall prop height of about 4.5 m. The dialogue extends the fictional machine above and below the occupied level. The concealed connections are an estimate."
+  },
+  {
+    "name": "Lower instrument",
+    "area": "well",
+    "cue": "T1-CORE",
+    "line": "The lower structure continues below the floor.",
+    "body": "Eleven discs, forty illuminated panels and around 3,000 connectors constrain the visible instrument. Placement of hidden connectors and the exact cable paths are reconstructed."
+  },
+  {
+    "name": "Glass well",
+    "area": "well",
+    "cue": "T4-TREMOR",
+    "line": "Two glass boundaries surround the machine.",
+    "body": "The wider enclosure leaves a walkable margin around a separate inner sleeve. The dialogue emphasizes separation and glass. The two outlines come from views of the set."
+  },
+  {
+    "name": "East aisle",
+    "area": "cases",
+    "cue": "T1-CORE",
+    "line": "Watch the casework beyond the glass.",
+    "body": "Six sloping housings are visible across the room. The reflections help locate them. Their contents are unknown, and they are counted separately from the workstations."
+  },
+  {
+    "name": "Window seat",
+    "area": "bench",
+    "cue": "T1-HOURS",
+    "line": "The low bench sits between the window and the table.",
+    "body": "The bench belongs to a photographed view of the corner. The dialogue about working hours supplies context only. The bench is still more visible across the gallery than the reverse photograph suggests."
+  },
+  {
+    "name": "Sugar sample",
+    "area": "scan",
+    "cue": "T5-SUGAR",
+    "line": "The table scans an original sugar specimen.",
+    "body": "The experiment distinguishes measured sections from guesses about the interior and surroundings. Inspect a section, then check the estimate. The sample and pores are modelled for this demonstration."
+  },
+  {
+    "name": "Theatre",
+    "area": "screen",
+    "cue": "T8-SEAT",
+    "line": "The visitor takes one of two seats.",
+    "body": "There is enough space to watch while standing or sitting. The screen is based on a documented 16 by 8 ft surface. A rear perspective guides the seating, with greater uncertainty behind the chairs."
+  },
+  {
+    "name": "Past",
+    "area": "signal",
+    "cue": "T2-DISTANCE",
+    "line": "The image resolves out of the grain.",
+    "body": "An early result is described as difficult to read. A separate camera renders this original pendulum experiment. Grain and missing sound can be adjusted independently in the walk."
+  },
+  {
+    "name": "Fictional alternative",
+    "area": "sightline",
+    "cue": "T6-BOTH",
+    "line": "A different release changes the sequence.",
+    "body": "A second, deterministic initial condition supplies the alternative. The scene is fictional. In the app the viewing instant and camera position can be changed independently."
+  },
+  {
+    "name": "Replaying this ride",
+    "area": "crossing",
+    "cue": "T8-STATE",
+    "line": "The earlier crossing plays in a second scene.",
+    "body": "The recording follows this visit’s car and rider. The viewer stays in the room and the live car remains docked. In the app, pause the replay and compare the same view one second ahead."
+  }
+]

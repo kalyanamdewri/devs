@@ -1,5 +1,5 @@
 {
-  "signature": "1d81258eb4c49b36cd78a8c14ccbef4b24f89dcc70221bb2bee536e1e46e101a",
+  "signature": "744b3be192dc5dd5f4e7cb248386989af2057d12fafef69c7fe807304a7c1e92",
   "limits": {
     "codeAndMetadataGzipMiB": 2.7,
     "totalRawMiB": 28,
@@ -13,113 +13,113 @@
     "triangles": 2400000
   },
   "totals": {
-    "applicationRawMiB": 5.3297,
-    "applicationGzipMiB": 1.9847,
+    "applicationRawMiB": 5.4601,
+    "applicationGzipMiB": 2.0295,
     "metadataRawMiB": 0.0107,
     "metadataGzipMiB": 0.0036,
     "noticeRawMiB": 0.0211,
     "noticeGzipMiB": 0.0082,
-    "streamRawMiB": 9.3453,
-    "streamGzipMiB": 9.3453,
-    "codeAndMetadataRawMiB": 5.3404,
-    "codeAndMetadataGzipMiB": 1.9883,
-    "initialRawMiB": 14.675,
-    "initialGzipMiB": 11.3301,
-    "totalRawMiB": 14.7068,
-    "totalGzipMiB": 11.3418
+    "streamRawMiB": 9.3666,
+    "streamGzipMiB": 9.3666,
+    "codeAndMetadataRawMiB": 5.4708,
+    "codeAndMetadataGzipMiB": 2.0331,
+    "initialRawMiB": 14.8267,
+    "initialGzipMiB": 11.3961,
+    "totalRawMiB": 14.8584,
+    "totalGzipMiB": 11.4079
   },
   "bytes": {
-    "applicationRaw": 5588595,
-    "applicationGzip": 2081150,
-    "metadataRaw": 11231,
-    "metadataGzip": 3755,
+    "applicationRaw": 5725330,
+    "applicationGzip": 2128122,
+    "metadataRaw": 11175,
+    "metadataGzip": 3724,
     "noticeRaw": 22109,
     "noticeGzip": 8597,
-    "streamRaw": 9799271,
-    "streamGzip": 9799271,
-    "codeAndMetadataRaw": 5599826,
-    "codeAndMetadataGzip": 2084905,
-    "initialRaw": 15387866,
-    "initialGzip": 11880421,
-    "totalRaw": 15421206,
-    "totalGzip": 11892773
+    "streamRaw": 9821587,
+    "streamGzip": 9821587,
+    "codeAndMetadataRaw": 5736505,
+    "codeAndMetadataGzip": 2131846,
+    "initialRaw": 15546917,
+    "initialGzip": 11949709,
+    "totalRaw": 15580201,
+    "totalGzip": 11962030
   },
   "checks": [
     {
       "name": "Application and JSON metadata, gzip MiB",
-      "actual": 1.9883,
+      "actual": 2.0331,
       "maximum": 2.7,
       "ok": true
     },
     {
       "name": "All static files, raw MiB",
-      "actual": 14.7068,
+      "actual": 14.8584,
       "maximum": 28,
       "ok": true
     },
     {
-      "name": "Peak draws across 38 steady studies",
-      "actual": 836,
+      "name": "Peak draws across 47 steady studies",
+      "actual": 841,
       "maximum": 1300,
       "ok": true
     },
     {
       "name": "Peak triangles across steady studies",
-      "actual": 1948357,
+      "actual": 2057680,
       "maximum": 2400000,
       "ok": true
     },
     {
       "name": "Low walk peak draws",
-      "actual": 400,
+      "actual": 381,
       "maximum": 1000,
       "ok": true
     },
     {
       "name": "Low walk peak triangles",
-      "actual": 595039,
+      "actual": 618980,
       "maximum": 2400000,
       "ok": true
     },
     {
       "name": "Low estimated graphics MiB",
-      "actual": 259.79,
+      "actual": 265.65,
       "maximum": 300,
       "ok": true
     },
     {
       "name": "High walk peak draws",
-      "actual": 929,
+      "actual": 888,
       "maximum": 1000,
       "ok": true
     },
     {
       "name": "High walk peak triangles",
-      "actual": 1755326,
+      "actual": 1792716,
       "maximum": 2400000,
       "ok": true
     },
     {
       "name": "High estimated graphics MiB",
-      "actual": 512.52,
+      "actual": 518.38,
       "maximum": 640,
       "ok": true
     },
     {
       "name": "Cinematic walk peak draws",
-      "actual": 929,
+      "actual": 888,
       "maximum": 1000,
       "ok": true
     },
     {
       "name": "Cinematic walk peak triangles",
-      "actual": 1755326,
+      "actual": 1792716,
       "maximum": 2400000,
       "ok": true
     },
     {
       "name": "Cinematic estimated graphics MiB",
-      "actual": 649.37,
+      "actual": 655.24,
       "maximum": 850,
       "ok": true
     }
@@ -127,7 +127,6 @@
   "perf": [
     {
       "quality": "Low",
-      "date": null,
       "viewport": {
         "width": 1920,
         "height": 1080
@@ -136,14 +135,13 @@
         1357,
         763
       ],
-      "estimatedMiB": 259.79,
+      "estimatedMiB": 265.65,
       "hardware": true,
       "meanFps": 60.01,
       "source": "reports/performance/Low.json"
     },
     {
       "quality": "High",
-      "date": null,
       "viewport": {
         "width": 1920,
         "height": 1080
@@ -152,14 +150,13 @@
         1920,
         1080
       ],
-      "estimatedMiB": 512.52,
+      "estimatedMiB": 518.38,
       "hardware": true,
-      "meanFps": 60.01,
+      "meanFps": 59.17,
       "source": "reports/performance/High.json"
     },
     {
       "quality": "Cinematic",
-      "date": null,
       "viewport": {
         "width": 1920,
         "height": 1080
@@ -168,9 +165,9 @@
         2400,
         1350
       ],
-      "estimatedMiB": 649.37,
+      "estimatedMiB": 655.24,
       "hardware": true,
-      "meanFps": 47.62,
+      "meanFps": 47.35,
       "source": "reports/performance/Cinematic.json"
     }
   ],
@@ -185,28 +182,28 @@
       "initial": true
     },
     {
-      "path": "assets/index-OHC5LRFL.js",
+      "path": "assets/index-sTzm4sH3.js",
       "bytes": 2864,
-      "gzip": 1376,
-      "sha256": "7fc71ba226d0650058bef16cb83b7cec93ada091a8efb27dca48038fc7ef0c4e",
+      "gzip": 1373,
+      "sha256": "742bebd941575edfefe5f2d4ddeb9877ca9a2461781e8b0dfe27c8a5ca407582",
       "type": "text/javascript",
       "category": "application",
       "initial": true
     },
     {
-      "path": "assets/main-CTQDDUtq.css",
-      "bytes": 18094,
-      "gzip": 5339,
-      "sha256": "63c1a57d8ff6cf756d8761b5984bf89e179576ef72d0568ad6b29084569f066f",
+      "path": "assets/main-Bcqh4aHD.css",
+      "bytes": 26214,
+      "gzip": 6934,
+      "sha256": "89befba82ed1be4a3f83eece731981179d5e3980b2301eb8b628c76428641680",
       "type": "text/css",
       "category": "application",
       "initial": true
     },
     {
-      "path": "assets/main-ZbCxVWMU.js",
-      "bytes": 544533,
-      "gzip": 228158,
-      "sha256": "30d74739db88955a44e4509c8ab89b7b99471049f80437a30a447238f27c64e6",
+      "path": "assets/main-CRmOrAPS.js",
+      "bytes": 636143,
+      "gzip": 263831,
+      "sha256": "0abfd32207e9e98237154f11854df1b3719c3ec622e0b282b8d846f4539300d3",
       "type": "text/javascript",
       "category": "application",
       "initial": true
@@ -230,10 +227,10 @@
       "initial": true
     },
     {
-      "path": "assets/three-B6fEAGEW.js",
-      "bytes": 595026,
-      "gzip": 148215,
-      "sha256": "f5c91ce7910a20e1ca0bf001fa5ae9ff6a52ae20c0bb1ddd9fb33c15b9cbdd21",
+      "path": "assets/three-BHRuklRH.js",
+      "bytes": 595053,
+      "gzip": 148226,
+      "sha256": "2d5cbf60d292413ad2d6882749300d01e1dfe11df345e73523ea2c457f3d88d1",
       "type": "text/javascript",
       "category": "application",
       "initial": true
@@ -276,9 +273,9 @@
     },
     {
       "path": "grove/credits.json",
-      "bytes": 5194,
-      "gzip": 1550,
-      "sha256": "da195f3c07c0d6896fe4a51af3646db16393b908e3bb75373306caa137c53e68",
+      "bytes": 5166,
+      "gzip": 1534,
+      "sha256": "d0f95c4f8369539ef60d6a20f90a29af0c5bcf3189caeaf574eb79ecd4866601",
       "type": "application/json",
       "category": "metadata",
       "initial": false
@@ -339,18 +336,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 15484,
-      "gzip": 5505,
-      "sha256": "b312cf733a7a29685ac4548ac8dff809b57543141c6bd9a0d1d2d20f240815ba",
+      "bytes": 20119,
+      "gzip": 6721,
+      "sha256": "8ff9408b756b0178318463bd5e403ee45b8054e23eaeffafc706c241e3ec2ff3",
       "type": "text/html",
       "category": "application",
       "initial": true
     },
     {
       "path": "ledger.json",
-      "bytes": 40346,
-      "gzip": 10462,
-      "sha256": "535d89e3f50f43075fccf6da87f6df8f0544949414544c83cb56b733e0130bf9",
+      "bytes": 72689,
+      "gzip": 18942,
+      "sha256": "8661f73b119dff3e9c8b3535dfefb0a6f2bf7cbf906dbc71140338290db4f85b",
       "type": "application/json",
       "category": "application",
       "initial": true
@@ -394,17 +391,17 @@
     {
       "path": "lighting/bake.json",
       "bytes": 845,
-      "gzip": 537,
-      "sha256": "ef80b739ad411776cc7c32dc3cebd5138d0b6948381412f2dfa562a9bb1a29ba",
+      "gzip": 536,
+      "sha256": "573e0e2bd7cfd8f362d658c3f354ecae519f03e20621dc71723d8117e89c9bc5",
       "type": "application/json",
       "category": "metadata",
       "initial": false
     },
     {
       "path": "lighting/diffuse.bin",
-      "bytes": 1016825,
-      "gzip": 1016825,
-      "sha256": "d3a554aea692245cbf1c9cb6ea936607a330c29f72fa29b33e11d57d32028eb2",
+      "bytes": 1039141,
+      "gzip": 1039141,
+      "sha256": "1c5ada07a362fe9e7f0c28bbc3e3bb26540172284d11336d147417ad1c2a974a",
       "type": "application/octet-stream",
       "category": "stream",
       "initial": true
@@ -429,9 +426,9 @@
     },
     {
       "path": "surfaces/credits.json",
-      "bytes": 5192,
-      "gzip": 1668,
-      "sha256": "222792738da93f07be17274a7d54c501eb8890b5b5051d05673084699712880d",
+      "bytes": 5164,
+      "gzip": 1654,
+      "sha256": "8c7a0df816222672393ff62824d94b44ca0ad43e9766e92b8466d3b64883157f",
       "type": "application/json",
       "category": "metadata",
       "initial": false
@@ -496,761 +493,941 @@
     "studies": {
       "suspension": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1572.8,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1792.5,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 590.6
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 773.2
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 982.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 1019.3
           }
         ]
       },
       "traverse": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1477.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1597.2,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 508.3
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 648.5
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 969.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 948.7
           }
         ]
       },
       "passenger": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1455.3,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1615.2,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 511.2
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 645.6
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 944.1
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 969.6
           }
         ]
       },
       "registration": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1467.4,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1610,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 512
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 646.5
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 955.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 963.5
           }
         ]
       },
       "departure": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1479.2,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1583.9,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 518
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 636.6
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 961.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 947.3
           }
         ]
       },
       "landing": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1490,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1604.8,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 512.6
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 648.2
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 977.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 956.6
           }
         ]
       },
       "capsule": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1479.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1585.1,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 511
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 637.6
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 968.5
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 947.5
           }
         ]
       },
       "below": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1446.9,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1602.4,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 509.7
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 642.9
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 937.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 959.5
           }
         ]
       },
       "office": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1459.9,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1599.6,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 514.5
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 637
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 945.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 962.6
           }
         ]
       },
       "corner": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1456.7,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1637.7,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 511.2
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 653.9
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 945.5
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 983.8
           }
         ]
       },
       "gallery": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1459.7,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1603.9,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 514.4
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 654.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 945.3
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 949.8
           }
         ]
       },
       "instrument": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1450.1,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1617.7,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 512.5
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 658.3
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 937.6
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 959.4
           }
         ]
       },
       "wiring": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1450.8,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1598,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 512
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 645.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 938.8
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 952.9
           }
         ]
       },
       "underplate": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1467.4,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1641,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 515.4
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 670.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 952
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 970.9
           }
         ]
       },
       "reverse": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1462.4,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1607,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 515.4
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 649.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 947
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 957.9
           }
         ]
       },
       "workstations": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1471.6,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1595.5,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 515.7
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 641.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 955.9
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 954.4
           }
         ]
       },
       "terminal": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1499.6,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1582.3,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 511.9
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 640.8
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 987.7
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 941.5
           }
         ]
       },
       "bench": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1457.4,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1672.5,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 514.3
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 674.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 943.1
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 998.4
           }
         ]
       },
       "alcove": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1458.6,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1649.2,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 516
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 663.3
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 942.6
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 985.9
           }
         ]
       },
       "scanner": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1463.6,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1648.4,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 512.5
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 663.4
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 951.1
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 985
           }
         ]
       },
       "pantry": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1465.1,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1624.6,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 514.9
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 663.7
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 950.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 960.9
           }
         ]
       },
       "wash": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1490.6,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1623.7,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 521.2
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 650.6
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 969.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 973.1
           }
         ]
       },
       "projection": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1454.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1628,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 513.3
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 653.7
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 941.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 974.3
           }
         ]
       },
       "seated": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1440.7,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1595.9,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 506.7
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 643.5
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 934
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 952.4
           }
         ]
       },
       "threshold": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1437.9,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1595.5,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 505.6
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 642.5
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 932.3
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 953
           }
         ]
       },
       "entry": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1456.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1580.8,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 512
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 642.7
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 944.5
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 938.1
           }
         ]
       },
       "bunker": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1461.1,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1579.1,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 518.3
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 640
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 942.8
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 939.1
           }
         ]
       },
       "meadow": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1473.2,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1586.4,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 510.4
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 642.6
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 962.8
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 943.8
           }
         ]
       },
       "rear": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1477.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1586.3,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 520.3
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 640.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 957.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 946.2
           }
         ]
       },
       "flank": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1444.1,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1590.6,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 504
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 642.3
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 940.1
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 948.3
           }
         ]
       },
       "access": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1483.1,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1602,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 503.7
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 645.4
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 979.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 956.6
           }
         ]
       },
       "forest": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1460.9,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1587,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 502.5
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 644.4
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 958.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 942.6
           }
         ]
       },
       "rings": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1624.7,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1594.2,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 547.6
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 643.9
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 1077.1
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 950.3
           }
         ]
       },
       "nocturne": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1464.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1591.8,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 517.2
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 643.5
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 947.3
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 948.3
           }
         ]
       },
       "understory": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1442.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1589.1,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 510.2
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 643.2
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 932.3
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 945.9
           }
         ]
       },
       "posts": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1465.4,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1755.7,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 508
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 693.2
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 957.4
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 1062.5
           }
         ]
       },
       "clearing": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1461.5,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1631.6,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 516.8
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 661.1
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 944.7
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 970.5
           }
         ]
       },
       "visitor": {
         "recorded": true,
-        "calls": 1926,
-        "triangles": 3744524,
-        "cpuMs": 1454.8,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1668.1,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 511.6
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 690.9
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 943.2
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 977.2
+          }
+        ]
+      },
+      "diagonal": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1624.9,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 653.9
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 971
+          }
+        ]
+      },
+      "span": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1617.1,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 648.6
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 968.5
+          }
+        ]
+      },
+      "crown": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1593.4,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 643.2
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 950.2
+          }
+        ]
+      },
+      "foot": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1607.8,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 647.3
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 960.5
+          }
+        ]
+      },
+      "phones": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1625.6,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 645.3
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 980.3
+          }
+        ]
+      },
+      "seatline": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1610.9,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 646.3
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 964.6
+          }
+        ]
+      },
+      "sugar": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1611.9,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 642.9
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 969
+          }
+        ]
+      },
+      "oblique": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1597.3,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 637.2
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 960.1
+          }
+        ]
+      },
+      "rosette": {
+        "recorded": true,
+        "calls": 1985,
+        "triangles": 4036314,
+        "cpuMs": 1620.4,
+        "passes": [
+          {
+            "pass": "room probes",
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 652.9
+          },
+          {
+            "pass": "sun + meadow",
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 967.5
           }
         ]
       }
@@ -1258,85 +1435,85 @@
     "walk": {
       "Low": {
         "recorded": true,
-        "calls": 439,
-        "triangles": 463692,
-        "cpuMs": 993.2,
+        "calls": 423,
+        "triangles": 498228,
+        "cpuMs": 1114.4,
         "passes": [
           {
             "pass": "replay warm-up",
-            "calls": 127,
-            "triangles": 128194,
-            "cpuMs": 295.2
+            "calls": 152,
+            "triangles": 128938,
+            "cpuMs": 332.4
           },
           {
             "pass": "shader warm-up",
-            "calls": 312,
-            "triangles": 335498,
-            "cpuMs": 698
+            "calls": 271,
+            "triangles": 369290,
+            "cpuMs": 782
           }
         ]
       },
       "High": {
         "recorded": true,
-        "calls": 2793,
-        "triangles": 5047028,
-        "cpuMs": 2141.6,
+        "calls": 2810,
+        "triangles": 5440798,
+        "cpuMs": 2462.3,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 630.3
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 789.7
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 1027.1
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 1041.9
           },
           {
             "pass": "replay warm-up",
-            "calls": 85,
-            "triangles": 127690,
-            "cpuMs": 252.1
+            "calls": 110,
+            "triangles": 128434,
+            "cpuMs": 299
           },
           {
             "pass": "shader warm-up",
-            "calls": 782,
-            "triangles": 1174814,
-            "cpuMs": 232.1
+            "calls": 715,
+            "triangles": 1276050,
+            "cpuMs": 331.7
           }
         ]
       },
       "Cinematic": {
         "recorded": true,
-        "calls": 2793,
-        "triangles": 5047028,
-        "cpuMs": 2043.3,
+        "calls": 2810,
+        "triangles": 5440798,
+        "cpuMs": 2414.2,
         "passes": [
           {
             "pass": "room probes",
-            "calls": 1547,
-            "triangles": 2226472,
-            "cpuMs": 593.2
+            "calls": 1639,
+            "triangles": 2718720,
+            "cpuMs": 764
           },
           {
             "pass": "sun + meadow",
-            "calls": 379,
-            "triangles": 1518052,
-            "cpuMs": 984.9
+            "calls": 346,
+            "triangles": 1317594,
+            "cpuMs": 1057.7
           },
           {
             "pass": "replay warm-up",
-            "calls": 85,
-            "triangles": 127690,
-            "cpuMs": 245.4
+            "calls": 110,
+            "triangles": 128434,
+            "cpuMs": 295.9
           },
           {
             "pass": "shader warm-up",
-            "calls": 782,
-            "triangles": 1174814,
-            "cpuMs": 219.8
+            "calls": 715,
+            "triangles": 1276050,
+            "cpuMs": 296.6
           }
         ]
       }

@@ -1,8 +1,8 @@
 import {spout} from './services'
-import { doors, parkedShift, projector, scanner, type XZ } from '../world/layout'
+import { doors, parkedShift, projector, scanner, stations, type XZ } from '../world/layout'
 import { plan, innerDock, outerDock } from '../world/plan'
 import type { Journey } from './journey'
-import type { Timeline } from './timeline'
+import { historicalLoss, type Timeline } from './timeline'
 import type { Chamber, Cue, Surface } from './audio-samples'
 
 const { min, max, cos, sin, hypot, abs, floor } = Math
@@ -31,7 +31,7 @@ export function space(j:Listener){
   const rug=screen&&abs(x-projector.x)<3.14&&abs(z+6.505)<3.08
   const surface:Surface = inside?'vinyl':z>=face?'earth':rug?'carpet':
     (z>=outerDock-.15 && z<entry || abs(z-innerDock)<.14)?'metal':'slab'
-  const chamber:Chamber = inside?'small':screen?'lined':z>face?'overlook':'hard'
+  const chamber:Chamber = inside?'small':screen?'lined':area==='THRESHOLD'?'tunnel':z>face?'overlook':'hard'
   const distance=(p:XZ)=>hypot(p.x-x,p.z-z)
   const anchor=(p:XZ,w=1)=>panorama(p.x-x,p.z-z,yaw,w)
   const coreRadius=hypot(x,z)
@@ -47,8 +47,16 @@ export function space(j:Listener){
   // At travel speed, the strongest structure-borne component passes from
   // the departure sill to the opposite frame. Both emitters are onboard.
   const rail=inside ? anchor({x:1.16,z:j.pod.z+(j.pod.from===0?1:-1)*(1-2*j.pod.progress)},1.1) : 0
-  const desks={x:-6.51,z:0}
-  const rack=lab?.089*(1-smooth(1.5,7.3,distance(desks))):0
+  // One continuous sound bed, positioned between the desks in earshot.
+  // Weighting by distance avoids an audible jump across the centre aisle.
+  let sum=0,weighted=0,nearest=Infinity
+  if(lab)for(const station of stations){
+    const d=distance(station),w=1/(1.3+d*d)
+    nearest=min(nearest,d)
+    sum+=w;weighted+=w*station.z
+  }
+  const desks={x:plan.lab.desks.x,z:sum?weighted/sum:0}
+  const rack=lab?.089*(1-smooth(1.5,7.3,nearest)):0
   const imager=lab?.079*(1-smooth(.65,4.1,distance(scanner))):0
   const stream=area==='WASHROOM'?j.services.flow*(1-smooth(.53,2.76,distance(spout))):0
   return {x,z,yaw,stream,inside,gap,screen,trees,surface,chamber,anchor,distance,machine,
@@ -56,34 +64,66 @@ export function space(j:Listener){
 }
 
 export const screenHalfPeriod=1.86/2
-const contact=(seconds:number)=>floor(seconds/screenHalfPeriod-.5+1e-8)
+export const pendulumContact=(seconds:number)=>floor(seconds/screenHalfPeriod-.5+1e-8)
+
+/** Shared by the workstation's five indicators and the two audio paths. */
+export function missingContact(index:number,depth:number){
+  const rank=(Math.imul(index+1,0x9e3779b1)>>>0)/4294967296
+  return rank<.14+.38*historicalLoss(depth)
+}
+
+const silent={print:0,noise:0,hit:0,variation:0}
+const lost={print:0,noise:.043,hit:0,variation:0}
+const clean={print:.082,noise:0,hit:1,variation:0}
+
+/** Reconstruction gains. Key gaps to source contacts so replay, scrubbing and
+ * the one-second offset all expose the same interruptions. The continuous
+ * motor and hiss beds can fade independently of the struck transients. */
+export function projectedSound(t:Timeline){
+  if(!t.playing||t.reel==='local')return silent
+  if(t.staticLoss)return lost
+  if(t.signal!=='early')return clean
+  const depth=historicalLoss(t.lookback),time=t.sampleTime
+  const index=floor(time/screenHalfPeriod)
+  const missing=missingContact(index,t.lookback)
+  const offset=abs(time-(index+.5)*screenHalfPeriod)
+  const gate=missing ? .21+.79*smooth(.08+.07*depth,.24+.07*depth,offset) : 1
+  return {print:.046*gate,noise:(.044+.031*depth)*gate,hit:missing?0:.8-.24*depth,
+    variation:1+min(2,floor(depth*3))}
+}
 
 /** The rendered pendulum changes hands at each zero crossing of cos(phase).
  * Fire from continuous playback only. No queued lookahead survives a seek. */
 export class PendulumClock {
   private reel=''
+  private source?:Timeline
   private revision=-1
   private clarity=0
-  private automatic=false
+  private signal:Timeline['signal']='auto'
+  private lookback=0
   private time=0
   private live=false
   discontinuity=false
-  reset(){ this.live=false }
+  reset(){ this.live=false;this.source=undefined }
   sample(t:Timeline,audible:boolean){
-    const play=audible&&t.playing&&(t.reel==='past'||t.reel==='future')
-    const elapsed=t.time-this.time
-    const edited=t.revision===this.revision+1&&(t.clarity!==this.clarity||t.automatic!==this.automatic)
-    const contiguous=this.live&&play&&this.reel===t.reel&&(this.revision===t.revision||edited)
+    const play=audible&&t.playing&&!t.staticLoss&&(t.reel==='past'||t.reel==='future')
+    const elapsed=t.sampleTime-this.time
+    const edited=t.revision===this.revision+1&&
+      (t.clarity!==this.clarity||t.signal!==this.signal||t.lookback!==this.lookback)
+    const contiguous=this.live&&play&&this.source===t&&this.reel===t.reel&&(this.revision===t.revision||edited)
       &&elapsed>=0&&elapsed<=.16
-    const index=contact(t.time)
-    const strike=contiguous && index===contact(this.time)+1
-    this.discontinuity=this.live&&!contiguous
+    const index=pendulumContact(t.sampleTime)
+    const strike=contiguous && index===pendulumContact(this.time)+1
+    const changedSound=(t.signal==='early')!==(this.signal==='early')
+    this.discontinuity=this.live&&(!contiguous||changedSound)
     this.live=play
+    this.source=play?t:undefined
     this.reel=t.reel
-    this.time=t.time
+    this.time=t.sampleTime
     this.revision=t.revision
     this.clarity=t.clarity
-    this.automatic=t.automatic
+    this.signal=t.signal
+    this.lookback=t.lookback
     return strike ? index : undefined
   }
 }
@@ -106,6 +146,7 @@ export class Thresholds {
   private unlocked=false
   private scans=0
   private water=false
+  private flushes=0
   private slide=0
   private tapping=false
   private rolling=false
@@ -136,7 +177,7 @@ export class Thresholds {
       if(j.scans>this.scans&&s.distance(scanner)<3.6)
         play({kind:'scanner',level:.084,pan:s.anchor(scanner)})
     }
-    const {water,slide,bay}=j.services
+    const {water,slide,bay,flushes,flushPoint}=j.services
     const transfer=j.transfer
     const rolling=!!transfer && transfer.pull>0 && transfer.pull<1
     if(rolling&&!this.rolling&&!quiet){
@@ -154,10 +195,14 @@ export class Thresholds {
     if(!quiet&&j.area==='WASHROOM'&&water!==this.water){
       play({kind:'valve',level:.098*(1-smooth(.63,2.9,s.distance(spout))),pan:s.anchor(spout),rate:water?1:.79})
     }
+    if(!quiet&&j.area==='WASHROOM'&&flushes>this.flushes){
+      play({kind:'flush',place:flushPoint,level:.178*(1-smooth(.72,3.2,s.distance(flushPoint))),
+        pan:s.anchor(flushPoint,.68)})
+    }
     if(!quiet&&j.area==='PANTRY'&&bay&&slide&&slide!==this.slide){
       play({kind:'cooler',level:.118*(1-smooth(.6,2.94,s.distance(bay))),pan:s.anchor(bay,.63),rate:slide>0?1:.96})
     }
-    this.water=water;this.slide=slide
+    this.water=water;this.slide=slide;this.flushes=flushes
     this.scans=j.scans
     this.unlocked=j.unlocked
     for(const door of doors){

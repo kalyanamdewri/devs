@@ -37,8 +37,6 @@ npm run instrument
 
 ## Camera review
 
-The initial checks used `floor-office.png` and `glazed-instrument.png`. Iterations A–G covered the frontal span, oblique office view, side views, low angles, spring, crown and sockets. Studies are ignored local files in `output/playwright/scratch/inst2-g-*.png`. To repeat with `npm run dev` on port 5178, run this in another shell.
-
 ```sh
 PREFIX=inst2-review- W=1320 H=880 node scripts/study.mjs \
   instrument \
@@ -66,8 +64,6 @@ In ART11 the upper undersides carry dark gold reflections separated by bright gl
 The response runs on the existing meshes, including every instanced terminal. Curvature and footprint control the strength of fine glints. Close views resolve turned grain, the slight roll of the exposed lip and warmer light around the copper racks. These reflections simplify the wire paths, skip some blockers and omit successive bounces. Fine leads still break up in Low. ART11 has darker surroundings and a different projected comb position. The lower harness in the current view has deeper shadows than CORE14, and the glass can still veil the spindle from the office.
 
 ### Checks
-
-Local studies at 1000 × 650 are in `output/playwright/scratch/`. Compare `inst3-pre-*.png` and `inst3-f-*.png` for High. The Low and Cinematic repeats use `inst3-f-low-*` and `inst3-f-cinematic-*`. The four fixed cameras ran on all three presets. The supplementary angles ran on High.
 
 For a repeatable check on highlight range, the table gives the 10th, 50th and 99th percentiles of 0.2126 R + 0.7152 G + 0.0722 B on the stored 8-bit channels, rounded down. Pixel rectangles give the upper left and exclusive lower right in the High studies. These rectangles include gaps and reflections. They describe changes between builds only.
 

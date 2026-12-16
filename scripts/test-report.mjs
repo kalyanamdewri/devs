@@ -10,7 +10,8 @@ const simulation={total:number('tests'),passed:number('pass'),skipped:number('sk
 const cases=playwright.suites.flatMap(s=>s.specs.flatMap(k=>k.tests.map(t=>({
  file:s.title,test:k.title,status:t.results.at(-1).status,seconds:+(t.results.reduce((n,x)=>n+x.duration,0)/1000).toFixed(3),attempts:t.results.length,notes:t.annotations??[]
 }))))
-const browser={...playwright.stats,runner:'Playwright Chromium',cases}
+const {duration,expected,skipped,unexpected,flaky}=playwright.stats
+const browser={duration,expected,skipped,unexpected,flaky,runner:'Playwright Chromium',cases}
 const paths=['journey','recovery','service'].map(name=>{
  const root='output/playwright/'+name
  const poses=read(root+'/path.json')
@@ -19,6 +20,11 @@ const paths=['journey','recovery','service'].map(name=>{
   return {file:image,bytes:data.length,sha256:createHash('sha256').update(data).digest('hex')}
  })
  if(poses.length!==images.length||poses.some((p,i)=>p.name+'.png'!==images[i].file))throw Error('Image and state ledger disagree in '+name)
+ if(name==='journey'&&(!poses.some(p=>p.timeline.masked&&p.timeline.static)||
+  !poses.some(p=>p.timeline.offset===1&&p.timeline.ride&&p.timeline.view==='high')))throw Error('Missing projection states')
+ if(name==='recovery'&&(!poses.some(p=>p.scans===1&&p.panel==='scan')||
+  !poses.some(p=>p.audition.progress===1&&p.audition.signal==='sound')))throw Error('Missing scanner or sound comparison')
+ if(name==='service'&&!poses.some(p=>p.services.flushing&&p.services.flushes===1))throw Error('Missing independent flush')
  if(name==='service'&&(!poses.some(p=>p.services.water&&p.services.flow===1)||
   new Set(poses.filter(p=>p.services.gap===1).map(p=>p.services.cooler)).size!==3))throw Error('Missing working service fixtures')
  if(name==='journey'&&!poses.some(p=>p.pod.phase==='travelling'&&p.pod.riding&&p.pod.gap===0))throw Error('Missing mid-transit sample')

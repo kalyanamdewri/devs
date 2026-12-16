@@ -1,0 +1,279 @@
+{
+  "shot": "C08",
+  "resolution": [
+    1330,
+    665
+  ],
+  "lineY": 332.5,
+  "method": "Manual patch extents. Pinhole intersections with both jambs at each opening. Horizontal centreline only. Maintain apparent front pitch. No fitting of the active camera from the transmitted patches.",
+  "limitations": "Interpretation of bright areas as views through two openings is a hypothesis. Compositing, unmodelled occluders, flare, crop and the underlying geometry could also change those boundaries.",
+  "measuredPx": [
+    [
+      36.0,
+      157.0
+    ],
+    [
+      1162.0,
+      1279.0
+    ]
+  ],
+  "nominalNoseZ": 14.7121,
+  "active": {
+    "z": 14.582,
+    "verticalFov": 80.68,
+    "wall": 0.32,
+    "trim": true,
+    "intervalsPx": [
+      [
+        95.5,
+        161.3
+      ],
+      [
+        1163.4,
+        1230.2
+      ]
+    ],
+    "widthsPx": [
+      65.8,
+      66.8
+    ],
+    "edgeErrorsPx": [
+      [
+        59.5,
+        4.3
+      ],
+      [
+        1.4,
+        -48.8
+      ]
+    ],
+    "rmsPx": 38.54,
+    "beforeParkedCabin": true
+  },
+  "idealThinSheet": {
+    "z": 14.582,
+    "verticalFov": 80.68,
+    "wall": 0.0,
+    "trim": false,
+    "intervalsPx": [
+      [
+        71.8,
+        168.3
+      ],
+      [
+        1156.5,
+        1253.9
+      ]
+    ],
+    "widthsPx": [
+      96.5,
+      97.3
+    ],
+    "edgeErrorsPx": [
+      [
+        35.8,
+        11.3
+      ],
+      [
+        -5.5,
+        -25.1
+      ]
+    ],
+    "rmsPx": 22.74,
+    "beforeParkedCabin": true
+  },
+  "free": {
+    "z": 15.9718,
+    "verticalFov": 65.837,
+    "wall": 0.32,
+    "trim": true,
+    "intervalsPx": [
+      [
+        45.6,
+        157.2
+      ],
+      [
+        1169.2,
+        1279.8
+      ]
+    ],
+    "widthsPx": [
+      111.5,
+      110.6
+    ],
+    "edgeErrorsPx": [
+      [
+        9.6,
+        0.2
+      ],
+      [
+        7.2,
+        0.8
+      ]
+    ],
+    "rmsPx": 6.03,
+    "beforeParkedCabin": false
+  },
+  "freeWestOnly": {
+    "z": 16.1008,
+    "verticalFov": 64.702,
+    "wall": 0.32,
+    "trim": true,
+    "intervalsPx": [
+      [
+        41.9,
+        152.4
+      ],
+      [
+        1174.0,
+        1283.6
+      ]
+    ],
+    "widthsPx": [
+      110.5,
+      109.6
+    ],
+    "edgeErrorsPx": [
+      [
+        5.9,
+        -4.6
+      ],
+      [
+        12.0,
+        4.6
+      ]
+    ],
+    "rmsPx": 7.41,
+    "beforeParkedCabin": false
+  },
+  "freeEastOnly": {
+    "z": 15.8444,
+    "verticalFov": 66.994,
+    "wall": 0.32,
+    "trim": true,
+    "intervalsPx": [
+      [
+        49.5,
+        162.0
+      ],
+      [
+        1164.4,
+        1276.0
+      ]
+    ],
+    "widthsPx": [
+      112.5,
+      111.6
+    ],
+    "edgeErrorsPx": [
+      [
+        13.5,
+        5.0
+      ],
+      [
+        2.4,
+        -3.0
+      ]
+    ],
+    "rmsPx": 7.45,
+    "beforeParkedCabin": false
+  },
+  "alternativeWallDepths": [
+    {
+      "z": 15.8072,
+      "verticalFov": 67.338,
+      "wall": 0.18,
+      "trim": true,
+      "intervalsPx": [
+        [
+          41.9,
+          162.2
+        ],
+        [
+          1163.0,
+          1283.6
+        ]
+      ],
+      "widthsPx": [
+        120.3,
+        120.6
+      ],
+      "edgeErrorsPx": [
+        [
+          5.9,
+          5.2
+        ],
+        [
+          1.0,
+          4.6
+        ]
+      ],
+      "rmsPx": 4.56,
+      "beforeParkedCabin": false
+    },
+    {
+      "z": 16.0779,
+      "verticalFov": 64.901,
+      "wall": 0.45,
+      "trim": true,
+      "intervalsPx": [
+        [
+          50.8,
+          153.2
+        ],
+        [
+          1173.1,
+          1274.7
+        ]
+      ],
+      "widthsPx": [
+        102.4,
+        101.6
+      ],
+      "edgeErrorsPx": [
+        [
+          14.8,
+          -3.8
+        ],
+        [
+          11.1,
+          -4.3
+        ]
+      ],
+      "rmsPx": 9.69,
+      "beforeParkedCabin": false
+    },
+    {
+      "z": 15.3448,
+      "verticalFov": 71.896,
+      "wall": 0.0,
+      "trim": false,
+      "intervalsPx": [
+        [
+          41.2,
+          168.3
+        ],
+        [
+          1156.5,
+          1284.2
+        ]
+      ],
+      "widthsPx": [
+        127.1,
+        127.7
+      ],
+      "edgeErrorsPx": [
+        [
+          5.2,
+          11.3
+        ],
+        [
+          -5.5,
+          5.2
+        ]
+      ],
+      "rmsPx": 7.28,
+      "beforeParkedCabin": false
+    }
+  ]
+}

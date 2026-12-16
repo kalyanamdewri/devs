@@ -9,7 +9,6 @@
       "sourceId": "S1",
       "url": "https://www.artem.com/projects/devs-quantum-computer",
       "creator": "Artem",
-      "accessed": "2026-12-14",
       "type": "fabricator report",
       "image": "Project Breakdown, paragraphs 3 and 4, operation and installation notes",
       "timecode": null,
@@ -46,7 +45,6 @@
       "sourceId": "S9",
       "url": "https://www.motionpictures.org/2020/05/devs-production-designer-embellishes-big-tech-aesthetic-in-alex-garlands-gorgeous-beguiling-series/",
       "creator": "Mark Digby interviewed by Hugh Hart for The Credits",
-      "accessed": "2026-12-14",
       "type": "designer interview",
       "image": "Answer on design of the computer",
       "timecode": null,
@@ -315,9 +313,9 @@
         "name": "INSTRUMENT.close",
         "fromDistance": 0,
         "draws": 5,
-        "vertices": 191983,
-        "triangles": 303964,
-        "bufferBytes": 9468168,
+        "vertices": 197559,
+        "triangles": 304716,
+        "bufferBytes": 9701544,
         "socketInstances": 3000,
         "diameter": 1.516,
         "height": 4.5
@@ -326,9 +324,9 @@
         "name": "INSTRUMENT.room",
         "fromDistance": 4.8,
         "draws": 5,
-        "vertices": 56312,
-        "triangles": 68084,
-        "bufferBytes": 2449224,
+        "vertices": 59960,
+        "triangles": 69876,
+        "bufferBytes": 2591304,
         "socketInstances": 840,
         "diameter": 1.516,
         "height": 4.5
@@ -398,7 +396,7 @@
         ]
       ],
       "art13AxisNote": "Estimated projected station centres for camera (0,1.55,2.89), horizontal −Z, 53.16° vertical field, 1400 × 934. Outside-frame rows are intentional. Not a render comparison.",
-      "sha256": "f000b5e21218a715d337486dff18bbdc4371577ecf81e2b8b30438b728a736b7"
+      "sha256": "3bc6895cf74fab36e1bbd94fc0b3885d194ea684a327952c2748992e839a50a7"
     },
     "upperSectors": 8,
     "upperLevels": 4

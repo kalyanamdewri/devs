@@ -1,0 +1,1663 @@
+{
+  "modelSpacingM": 1.94,
+  "alternateLineSpacingM": 1.5,
+  "lowDock": {
+    "source": "DOCK15",
+    "frame": [
+      2000,
+      1334
+    ],
+    "outerSeam": [
+      [
+        740,
+        915
+      ],
+      [
+        1266,
+        912
+      ]
+    ],
+    "centre": [
+      1001.0,
+      916.0
+    ],
+    "jambFoot": [
+      [
+        385,
+        913
+      ],
+      [
+        1621,
+        911
+      ]
+    ],
+    "podZ": 15.2316,
+    "comparison": {
+      "outerFixedPane": {
+        "z": 18.4097,
+        "centreAtFloor": [
+          997.058,
+          912.637
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              656.275,
+              911.72
+            ],
+            [
+              1342.302,
+              913.566
+            ]
+          ],
+          "rmsPx": 80.141
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              733.179,
+              911.927
+            ],
+            [
+              1263.603,
+              913.354
+            ]
+          ],
+          "rmsPx": 5.637
+        }
+      },
+      "outerMovingLeaves": {
+        "z": 18.3697,
+        "centreAtFloor": [
+          997.44,
+          911.135
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              660.236,
+              910.237
+            ],
+            [
+              1339.011,
+              912.045
+            ]
+          ],
+          "rmsPx": 76.536
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              736.337,
+              910.44
+            ],
+            [
+              1261.154,
+              911.838
+            ]
+          ],
+          "rmsPx": 5.372
+        }
+      },
+      "cabExtremeAtRoof": {
+        "z": 17.0604,
+        "centreAtFloor": [
+          1006.634,
+          875.012
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              755.699,
+              874.516
+            ],
+            [
+              1259.98,
+              875.513
+            ]
+          ],
+          "rmsPx": 40.33
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              812.403,
+              874.628
+            ],
+            [
+              1202.307,
+              875.399
+            ]
+          ],
+          "rmsPx": 78.321
+        }
+      },
+      "cabOuterLeaves": {
+        "z": 16.5504,
+        "centreAtFloor": [
+          1009.052,
+          865.512
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              780.858,
+              865.102
+            ],
+            [
+              1239.239,
+              865.926
+            ]
+          ],
+          "rmsPx": 59.153
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              832.44,
+              865.194
+            ],
+            [
+              1186.856,
+              865.831
+            ]
+          ],
+          "rmsPx": 98.542
+        }
+      },
+      "cabCheekFoot": {
+        "z": 16.6474,
+        "centreAtFloor": [
+          1008.627,
+          867.183
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              776.43,
+              866.758
+            ],
+            [
+              1242.886,
+              867.612
+            ]
+          ],
+          "rmsPx": 55.493
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              828.914,
+              866.854
+            ],
+            [
+              1189.573,
+              867.514
+            ]
+          ],
+          "rmsPx": 94.984
+        }
+      },
+      "cabCheekRoot": {
+        "z": 16.1804,
+        "centreAtFloor": [
+          1010.548,
+          859.635
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              796.431,
+              859.274
+            ],
+            [
+              1226.418,
+              859.999
+            ]
+          ],
+          "rmsPx": 72.666
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              844.841,
+              859.356
+            ],
+            [
+              1177.303,
+              859.916
+            ]
+          ],
+          "rmsPx": 111.058
+        }
+      },
+      "cabInnerLeaves": {
+        "z": 13.5048,
+        "centreAtFloor": [
+          1017.555,
+          832.109
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              869.489,
+              831.936
+            ],
+            [
+              1166.456,
+              832.282
+            ]
+          ],
+          "rmsPx": 141.299
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              902.998,
+              831.975
+            ],
+            [
+              1132.611,
+              832.243
+            ]
+          ],
+          "rmsPx": 169.728
+        }
+      },
+      "innerDock": {
+        "z": 10.245,
+        "centreAtFloor": [
+          1021.835,
+          815.29
+        ],
+        "outerEdge": {
+          "projected": [
+            [
+              914.217,
+              815.199
+            ],
+            [
+              1129.894,
+              815.382
+            ]
+          ],
+          "rmsPx": 184.624
+        },
+        "narrowerLine": {
+          "projected": [
+            [
+              938.587,
+              815.22
+            ],
+            [
+              1105.347,
+              815.361
+            ]
+          ],
+          "rmsPx": 205.598
+        }
+      }
+    },
+    "freeDepthWithOldWidth": {
+      "z": 17.4875,
+      "projected": [
+        [
+          730.418,
+          883.976
+        ],
+        [
+          1280.858,
+          885.164
+        ]
+      ],
+      "rmsPx": 31.585,
+      "cabCentreIfOuterLeaf": 16.1687,
+      "verticalCorrectionM": -0.1007
+    },
+    "freeHalfSpacingAtDock": 0.7518,
+    "note": "Candidate Z values are projected onto a common floor. The roof tip has no floor glass."
+  },
+  "otherAngles": {
+    "projectedLines": [
+      {
+        "source": "C08",
+        "row": 625.0,
+        "observed": [
+          1136.0,
+          1360.0
+        ],
+        "leaf": {
+          "x": [
+            1081.259,
+            1410.455
+          ],
+          "rmsX": 52.641
+        },
+        "line": {
+          "x": [
+            1118.602,
+            1373.134
+          ],
+          "rmsX": 15.414
+        }
+      },
+      {
+        "source": "VIS03 secondary",
+        "row": 256.0,
+        "observed": [
+          218.0,
+          788.0
+        ],
+        "leaf": {
+          "x": [
+            134.693,
+            880.954
+          ],
+          "rmsX": 88.262
+        },
+        "line": {
+          "x": [
+            219.36,
+            796.366
+          ],
+          "rmsX": 5.993
+        }
+      },
+      {
+        "source": "VIS03 prominent",
+        "row": 256.0,
+        "observed": [
+          249.0,
+          756.0
+        ],
+        "leaf": {
+          "x": [
+            134.693,
+            880.954
+          ],
+          "rmsX": 119.749
+        },
+        "line": {
+          "x": [
+            219.36,
+            796.366
+          ],
+          "rmsX": 35.411
+        }
+      }
+    ],
+    "throughCar": {
+      "source": "C09",
+      "rightSeam": [
+        1110,
+        703
+      ],
+      "centreEstimate": 1026,
+      "rightJambEstimate": 1237,
+      "leaf": [
+        1163.194,
+        722.754
+      ],
+      "line": [
+        1132.14,
+        722.719
+      ]
+    },
+    "ratios": {
+      "DOCK15": {
+        "seamPx": 526,
+        "borderPx": 1236,
+        "requiredFullBorderForExistingWidthM": 4.559,
+        "fraction": 0.4256,
+        "spacingM": [
+          1.422,
+          1.505,
+          1.557
+        ]
+      },
+      "C08": {
+        "seamPx": 224,
+        "borderPx": 521,
+        "requiredFullBorderForExistingWidthM": 4.512,
+        "fraction": 0.4299,
+        "spacingM": [
+          1.437,
+          1.52,
+          1.573
+        ]
+      },
+      "C09 right half": {
+        "seamPx": 84,
+        "borderPx": 211,
+        "requiredFullBorderForExistingWidthM": 4.873,
+        "fraction": 0.3981,
+        "spacingM": [
+          1.33,
+          1.408,
+          1.456
+        ]
+      }
+    }
+  },
+  "carGlass": {
+    "DOCK15": {
+      "marks": [
+        [
+          849.0,
+          237.0
+        ],
+        [
+          1158.0,
+          235.0
+        ],
+        [
+          843.0,
+          831.0
+        ],
+        [
+          1165.0,
+          830.0
+        ]
+      ],
+      "podZ": 15.2316,
+      "outerLeafZ": 16.5504,
+      "observedHeadFootHeightPx": [
+        309.0,
+        322.0,
+        594.5
+      ],
+      "leaf": {
+        "projected": [
+          [
+            789.079,
+            227.475
+          ],
+          [
+            1230.188,
+            222.914
+          ],
+          [
+            780.858,
+            865.102
+          ],
+          [
+            1239.239,
+            865.926
+          ]
+        ],
+        "rmsPx": 72.224,
+        "headFootHeightPx": [
+          441.109,
+          458.381,
+          640.319
+        ]
+      },
+      "line": {
+        "projected": [
+          [
+            838.732,
+            226.962
+          ],
+          [
+            1179.793,
+            223.435
+          ],
+          [
+            832.44,
+            865.194
+          ],
+          [
+            1186.856,
+            865.831
+          ]
+        ],
+        "rmsPx": 31.053,
+        "headFootHeightPx": [
+          341.061,
+          354.416,
+          640.315
+        ]
+      },
+      "widthFromAspectM": [
+        1.464,
+        1.468
+      ]
+    },
+    "C09": {
+      "marks": [
+        [
+          865.0,
+          265.0
+        ],
+        [
+          1193.0,
+          263.0
+        ],
+        [
+          857.0,
+          851.0
+        ],
+        [
+          1189.0,
+          849.0
+        ]
+      ],
+      "podZ": 14.86015,
+      "outerLeafZ": 16.179,
+      "observedHeadFootHeightPx": [
+        328.0,
+        332.0,
+        586.0
+      ],
+      "leaf": {
+        "projected": [
+          [
+            834.203,
+            269.242
+          ],
+          [
+            1216.155,
+            268.866
+          ],
+          [
+            836.756,
+            813.733
+          ],
+          [
+            1213.566,
+            814.317
+          ]
+        ],
+        "rmsPx": 35.854,
+        "headFootHeightPx": [
+          381.952,
+          376.81,
+          544.971
+        ]
+      },
+      "line": {
+        "projected": [
+          [
+            877.449,
+            269.199
+          ],
+          [
+            1172.773,
+            268.909
+          ],
+          [
+            879.42,
+            813.799
+          ],
+          [
+            1170.769,
+            814.25
+          ]
+        ],
+        "rmsPx": 31.793,
+        "headFootHeightPx": [
+          295.323,
+          291.348,
+          544.971
+        ]
+      },
+      "widthFromAspectM": [
+        1.549,
+        1.59
+      ]
+    }
+  },
+  "opening": {
+    "narrower leaf": {
+      "clearWidthM": 1.5,
+      "poses": [
+        {
+          "open": 0.0,
+          "rightMeetingX": 0.0,
+          "rightLineX": 0.75,
+          "rightLeafOutsideX": 0.75,
+          "rightLineAtFloorPx": [
+            1261.154,
+            911.838
+          ]
+        },
+        {
+          "open": 0.25,
+          "rightMeetingX": 0.1875,
+          "rightLineX": 0.9375,
+          "rightLeafOutsideX": 0.9375,
+          "rightLineAtFloorPx": [
+            1327.495,
+            912.014
+          ]
+        },
+        {
+          "open": 0.5,
+          "rightMeetingX": 0.375,
+          "rightLineX": 1.125,
+          "rightLeafOutsideX": 1.125,
+          "rightLineAtFloorPx": [
+            1394.002,
+            912.191
+          ]
+        },
+        {
+          "open": 0.75,
+          "rightMeetingX": 0.5625,
+          "rightLineX": 1.3125,
+          "rightLeafOutsideX": 1.3125,
+          "rightLineAtFloorPx": [
+            1460.677,
+            912.369
+          ]
+        },
+        {
+          "open": 1.0,
+          "rightMeetingX": 0.75,
+          "rightLineX": 1.5,
+          "rightLeafOutsideX": 1.5,
+          "rightLineAtFloorPx": [
+            1527.519,
+            912.547
+          ]
+        }
+      ],
+      "centredClearEachSideM": 0.455
+    },
+    "existing leaf with inner line": {
+      "clearWidthM": 1.94,
+      "poses": [
+        {
+          "open": 0.0,
+          "rightMeetingX": 0.0,
+          "rightLineX": 0.75,
+          "rightLeafOutsideX": 0.97,
+          "rightLineAtFloorPx": [
+            1261.154,
+            911.838
+          ]
+        },
+        {
+          "open": 0.25,
+          "rightMeetingX": 0.2425,
+          "rightLineX": 0.9925,
+          "rightLeafOutsideX": 1.2125,
+          "rightLineAtFloorPx": [
+            1346.987,
+            912.066
+          ]
+        },
+        {
+          "open": 0.5,
+          "rightMeetingX": 0.485,
+          "rightLineX": 1.235,
+          "rightLeafOutsideX": 1.455,
+          "rightLineAtFloorPx": [
+            1433.098,
+            912.295
+          ]
+        },
+        {
+          "open": 0.75,
+          "rightMeetingX": 0.7275,
+          "rightLineX": 1.4775,
+          "rightLeafOutsideX": 1.6975,
+          "rightLineAtFloorPx": [
+            1519.489,
+            912.525
+          ]
+        },
+        {
+          "open": 1.0,
+          "rightMeetingX": 0.97,
+          "rightLineX": 1.72,
+          "rightLeafOutsideX": 1.94,
+          "rightLineAtFloorPx": [
+            1606.161,
+            912.756
+          ]
+        }
+      ],
+      "centredClearEachSideM": 0.675
+    },
+    "existing leaf, outer edge": {
+      "clearWidthM": 1.94,
+      "poses": [
+        {
+          "open": 0.0,
+          "rightMeetingX": 0.0,
+          "rightLineX": 0.97,
+          "rightLeafOutsideX": 0.97,
+          "rightLineAtFloorPx": [
+            1339.011,
+            912.045
+          ]
+        },
+        {
+          "open": 0.25,
+          "rightMeetingX": 0.2425,
+          "rightLineX": 1.2125,
+          "rightLeafOutsideX": 1.2125,
+          "rightLineAtFloorPx": [
+            1425.096,
+            912.274
+          ]
+        },
+        {
+          "open": 0.5,
+          "rightMeetingX": 0.485,
+          "rightLineX": 1.455,
+          "rightLeafOutsideX": 1.455,
+          "rightLineAtFloorPx": [
+            1511.461,
+            912.504
+          ]
+        },
+        {
+          "open": 0.75,
+          "rightMeetingX": 0.7275,
+          "rightLineX": 1.6975,
+          "rightLeafOutsideX": 1.6975,
+          "rightLineAtFloorPx": [
+            1598.107,
+            912.735
+          ]
+        },
+        {
+          "open": 1.0,
+          "rightMeetingX": 0.97,
+          "rightLineX": 1.94,
+          "rightLeafOutsideX": 1.94,
+          "rightLineAtFloorPx": [
+            1685.035,
+            912.966
+          ]
+        }
+      ],
+      "centredClearEachSideM": 0.675
+    }
+  },
+  "reverseBand": {
+    "observedPx": {
+      "VIS03": {
+        "frame": [
+          1024,
+          512
+        ],
+        "interval": [
+          405.0,
+          409.0
+        ],
+        "ends": [
+          358.0,
+          663.0
+        ]
+      },
+      "C09": {
+        "frame": [
+          2048,
+          1024
+        ],
+        "interval": [
+          619.0,
+          626.0
+        ],
+        "ends": null
+      }
+    },
+    "inverse": {
+      "VIS03": {
+        "groundZ": [
+          30.202,
+          30.598
+        ],
+        "heightAtDoorM": [
+          0.456,
+          0.485
+        ]
+      },
+      "C09": {
+        "groundZ": [
+          23.675,
+          24.347
+        ],
+        "heightAtDoorM": [
+          -0.275,
+          -0.179
+        ]
+      }
+    },
+    "alternatives": {
+      "openingFloor": {
+        "z": 25.8,
+        "heightM": 0.0,
+        "projections": {
+          "VIS03": {
+            "projectedY": 471.93,
+            "outsideIntervalPx": 62.93,
+            "admittedX": [
+              371.283,
+              647.429
+            ]
+          },
+          "C09": {
+            "projectedY": 605.949,
+            "outsideIntervalPx": 13.051
+          }
+        },
+        "rmsYPer1024": 46.284
+      },
+      "existingSillTop": {
+        "z": 25.8,
+        "heightM": 0.05,
+        "projections": {
+          "VIS03": {
+            "projectedY": 465.034,
+            "outsideIntervalPx": 56.034,
+            "admittedX": [
+              371.278,
+              647.433
+            ]
+          },
+          "C09": {
+            "projectedY": 602.305,
+            "outsideIntervalPx": 16.695
+          }
+        },
+        "rmsYPer1024": 41.653
+      },
+      "stepLimit": {
+        "z": 25.8,
+        "heightM": 0.17,
+        "projections": {
+          "VIS03": {
+            "projectedY": 448.481,
+            "outsideIntervalPx": 39.481,
+            "admittedX": [
+              371.266,
+              647.445
+            ]
+          },
+          "C09": {
+            "projectedY": 593.557,
+            "outsideIntervalPx": 25.443
+          }
+        },
+        "rmsYPer1024": 31.065
+      },
+      "raisedTrial": {
+        "z": 25.8,
+        "heightM": 0.475,
+        "projections": {
+          "VIS03": {
+            "projectedY": 406.398,
+            "outsideIntervalPx": 0.0,
+            "admittedX": [
+              371.236,
+              647.473
+            ]
+          },
+          "C09": {
+            "projectedY": 571.306,
+            "outsideIntervalPx": 47.694
+          }
+        },
+        "rmsYPer1024": 18.105
+      },
+      "recessLip": {
+        "z": 29.5,
+        "heightM": 0.0,
+        "projections": {
+          "VIS03": {
+            "projectedY": 416.613,
+            "outsideIntervalPx": 7.613,
+            "admittedX": [
+              371.244,
+              647.466
+            ]
+          },
+          "C09": {
+            "projectedY": 581.671,
+            "outsideIntervalPx": 37.329
+          }
+        },
+        "rmsYPer1024": 15.956
+      },
+      "trailOneMetreBeyond": {
+        "z": 30.5,
+        "heightM": 0.0,
+        "projections": {
+          "VIS03": {
+            "projectedY": 405.97,
+            "outsideIntervalPx": 0.0,
+            "admittedX": [
+              371.236,
+              647.474
+            ]
+          },
+          "C09": {
+            "projectedY": 576.641,
+            "outsideIntervalPx": 42.359
+          }
+        },
+        "rmsYPer1024": 16.23
+      },
+      "bestFlatTransition": {
+        "z": 29.9118,
+        "heightM": 0.0,
+        "projections": {
+          "VIS03": {
+            "projectedY": 412.066,
+            "outsideIntervalPx": 3.066,
+            "admittedX": [
+              371.24,
+              647.47
+            ]
+          },
+          "C09": {
+            "projectedY": 579.537,
+            "outsideIntervalPx": 39.463
+          }
+        },
+        "rmsYPer1024": 15.606
+      },
+      "bestDoorHeight": {
+        "z": 25.8,
+        "heightM": 0.4251,
+        "projections": {
+          "VIS03": {
+            "projectedY": 413.287,
+            "outsideIntervalPx": 4.287,
+            "admittedX": [
+              371.241,
+              647.469
+            ]
+          },
+          "C09": {
+            "projectedY": 574.95,
+            "outsideIntervalPx": 44.05
+          }
+        },
+        "rmsYPer1024": 17.389
+      }
+    }
+  },
+  "hoodLamps": {
+    "observed": [
+      [
+        812.0,
+        159.0
+      ],
+      [
+        1192.0,
+        155.0
+      ]
+    ],
+    "facingOffset": 0.012,
+    "previousTrial": {
+      "insetM": 0.205,
+      "projected": [
+        [
+          811.179,
+          127.006
+        ],
+        [
+          1204.83,
+          122.185
+        ]
+      ],
+      "rmsPx": 33.658,
+      "spanPx": 393.651,
+      "meanRow": 124.596
+    },
+    "selected": {
+      "insetM": 0.51,
+      "projected": [
+        [
+          822.75,
+          160.553
+        ],
+        [
+          1195.821,
+          156.223
+        ]
+      ],
+      "rmsPx": 8.188,
+      "spanPx": 373.071,
+      "meanRow": 158.388
+    },
+    "fromSpanM": 0.40362,
+    "fromRowM": 0.49681,
+    "fromBothM": 0.48644
+  },
+  "labFacingEnd": {
+    "DOCK15": {
+      "row": 450.0,
+      "observedX": [
+        900.0,
+        1116.0
+      ],
+      "assumedRows": [
+        390.0,
+        796.0
+      ],
+      "projectedX": [
+        905.182,
+        1129.622
+      ],
+      "projectedRows": [
+        412.59,
+        832.109
+      ],
+      "spacingFromModelDepthM": 1.4431,
+      "spacingFromImageShapeM": 1.4843,
+      "spacingIfHeightPlusMinus20px": [
+        1.415,
+        1.561
+      ]
+    },
+    "C09": {
+      "row": 160.0,
+      "observedX": [
+        794.0,
+        1273.0
+      ],
+      "assumedRows": [
+        107.0,
+        1018.0
+      ],
+      "projectedX": [
+        705.379,
+        1334.459
+      ],
+      "projectedRows": [
+        28.661,
+        1182.562
+      ],
+      "spacingFromModelDepthM": 1.1423,
+      "spacingFromImageShapeM": 1.467,
+      "spacingIfHeightPlusMinus20px": [
+        1.435,
+        1.5
+      ],
+      "markAboveHeader": [
+        810.0,
+        1242.0
+      ],
+      "approxNearPairAtMidHeight": [
+        801.0,
+        1246.0
+      ],
+      "nearPairSpacingAtModelDepthM": 1.0704
+    }
+  },
+  "previousStudy": {
+    "insetM": 0.205,
+    "lens": {
+      "id": "capsule",
+      "pos": [
+        0.0,
+        1.49,
+        9.48
+      ],
+      "at": [
+        0.0,
+        1.54,
+        19.4
+      ],
+      "fov": 39.25,
+      "aspect": 2,
+      "pod": 14.84
+    },
+    "lowDock": {
+      "cabOuterZ": 16.8554,
+      "floorRow": 870.973,
+      "leafRms": 47.65,
+      "lineRms": 86.915
+    },
+    "carGlass": {
+      "DOCK15": {
+        "marks": [
+          [
+            849.0,
+            237.0
+          ],
+          [
+            1158.0,
+            235.0
+          ],
+          [
+            843.0,
+            831.0
+          ],
+          [
+            1165.0,
+            830.0
+          ]
+        ],
+        "podZ": 15.2316,
+        "outerLeafZ": 16.8554,
+        "observedHeadFootHeightPx": [
+          309.0,
+          322.0,
+          594.5
+        ],
+        "leaf": {
+          "projected": [
+            [
+              775.638,
+              197.566
+            ],
+            [
+              1241.131,
+              192.487
+            ],
+            [
+              766.392,
+              870.515
+            ],
+            [
+              1251.16,
+              871.436
+            ]
+          ],
+          "rmsPx": 89.758,
+          "headFootHeightPx": [
+            465.492,
+            484.769,
+            675.949
+          ]
+        },
+        "line": {
+          "projected": [
+            [
+              828.015,
+              196.995
+            ],
+            [
+              1187.929,
+              193.067
+            ],
+            [
+              820.919,
+              870.618
+            ],
+            [
+              1195.737,
+              871.331
+            ]
+          ],
+          "rmsPx": 48.49,
+          "headFootHeightPx": [
+            359.914,
+            374.818,
+            675.944
+          ]
+        },
+        "widthFromAspectM": [
+          1.464,
+          1.465
+        ]
+      },
+      "C09": {
+        "marks": [
+          [
+            865.0,
+            265.0
+          ],
+          [
+            1193.0,
+            263.0
+          ],
+          [
+            857.0,
+            851.0
+          ],
+          [
+            1189.0,
+            849.0
+          ]
+        ],
+        "podZ": 14.84,
+        "outerLeafZ": 16.4638,
+        "observedHeadFootHeightPx": [
+          328.0,
+          332.0,
+          586.0
+        ],
+        "leaf": {
+          "projected": [
+            [
+              824.751,
+              252.199
+            ],
+            [
+              1223.249,
+              252.199
+            ],
+            [
+              824.349,
+              825.921
+            ],
+            [
+              1223.651,
+              825.921
+            ]
+          ],
+          "rmsPx": 39.509,
+          "headFootHeightPx": [
+            398.498,
+            399.301,
+            573.722
+          ]
+        },
+        "line": {
+          "projected": [
+            [
+              869.941,
+              252.199
+            ],
+            [
+              1178.059,
+              252.199
+            ],
+            [
+              869.631,
+              825.921
+            ],
+            [
+              1178.369,
+              825.921
+            ]
+          ],
+          "rmsPx": 22.149,
+          "headFootHeightPx": [
+            308.117,
+            308.738,
+            573.722
+          ]
+        },
+        "widthFromAspectM": [
+          1.563,
+          1.579
+        ]
+      }
+    },
+    "bandInverse": {
+      "VIS03": {
+        "groundZ": [
+          30.202,
+          30.598
+        ],
+        "heightAtDoorM": [
+          0.456,
+          0.485
+        ]
+      },
+      "C09": {
+        "groundZ": [
+          29.527,
+          30.934
+        ],
+        "heightAtDoorM": [
+          0.277,
+          0.357
+        ]
+      }
+    },
+    "bandFits": {
+      "bestFlatTransition": {
+        "z": 30.387,
+        "heightM": 0.0,
+        "projections": {
+          "VIS03": {
+            "projectedY": 407.108,
+            "outsideIntervalPx": 0.0,
+            "admittedX": [
+              371.237,
+              647.473
+            ]
+          },
+          "C09": {
+            "projectedY": 621.609,
+            "outsideIntervalPx": 0.0
+          }
+        },
+        "rmsYPer1024": 0.324
+      },
+      "bestDoorHeight": {
+        "z": 25.8,
+        "heightM": 0.4564,
+        "projections": {
+          "VIS03": {
+            "projectedY": 408.961,
+            "outsideIntervalPx": 0.0,
+            "admittedX": [
+              371.238,
+              647.472
+            ]
+          },
+          "C09": {
+            "projectedY": 610.205,
+            "outsideIntervalPx": 8.795
+          }
+        },
+        "rmsYPer1024": 4.563
+      }
+    }
+  },
+  "capsuleCamera": {
+    "bounds": {
+      "order": [
+        "x",
+        "y",
+        "z",
+        "yawOffset",
+        "pitch",
+        "fov",
+        "pod"
+      ],
+      "low": [
+        -0.025,
+        1.35,
+        10.425,
+        -0.3,
+        -5.0,
+        38.0,
+        14.0
+      ],
+      "high": [
+        0.025,
+        1.9,
+        11.8,
+        0.3,
+        5.0,
+        60.0,
+        16.0
+      ]
+    },
+    "residualMultipliers": {
+      "glass": 1.0,
+      "grille": 1.0,
+      "dock": 2.5,
+      "head": 1.0,
+      "arc": 0.7,
+      "middle": 0.8,
+      "outer": 0.75,
+      "post": 0.7
+    },
+    "xOnly": [
+      "near",
+      "outer",
+      "post"
+    ],
+    "solved": {
+      "pos": [
+        -0.025,
+        1.716631,
+        10.425
+      ],
+      "at": [
+        0.016871,
+        1.492778,
+        18.421758
+      ],
+      "fov": 48.88355,
+      "pod": 14.86015
+    },
+    "previousLens": {
+      "glass": 19.154,
+      "grille": 18.368,
+      "dock": 53.287,
+      "head": 21.218,
+      "arc": 59.345,
+      "middle": 19.524,
+      "outer": 22.372,
+      "post": 39.986,
+      "dockSeam": 67.114,
+      "panel": 60.921,
+      "pilots": 23.245,
+      "near": 73.91
+    },
+    "activeLens": {
+      "glass": 31.793,
+      "grille": 32.225,
+      "dock": 9.438,
+      "head": 35.312,
+      "arc": 35.877,
+      "middle": 25.88,
+      "outer": 67.173,
+      "post": 26.494,
+      "dockSeam": 29.648,
+      "panel": 87.161,
+      "pilots": 58.552,
+      "near": 88.93
+    }
+  },
+  "guide": {
+    "capsule": {
+      "ref": "C09",
+      "frame": [
+        2048,
+        1024
+      ],
+      "pos": [
+        -0.025,
+        1.716631,
+        10.425
+      ],
+      "at": [
+        0.016871,
+        1.492779,
+        18.421758
+      ],
+      "fov": 48.88355,
+      "pod": 14.86015,
+      "labels": [
+        "Louvre left",
+        "Louvre right",
+        "Car upper left",
+        "Car upper right",
+        "Car lower left",
+        "Car lower right",
+        "Dock upper left",
+        "Dock upper right",
+        "Dock lower left",
+        "Dock lower right",
+        "Right dial top",
+        "Right dial base",
+        "Return 2",
+        "Return 3",
+        "Return 4",
+        "Return 5",
+        "Dock seam at floor",
+        "Left car control",
+        "Left foot lamp",
+        "Right foot lamp"
+      ],
+      "points": [
+        [
+          705.0,
+          144.0,
+          726.509,
+          168.424
+        ],
+        [
+          1353.0,
+          144.0,
+          1323.554,
+          167.557
+        ],
+        [
+          865.0,
+          265.0,
+          877.449,
+          269.199
+        ],
+        [
+          1193.0,
+          263.0,
+          1172.773,
+          268.909
+        ],
+        [
+          857.0,
+          851.0,
+          879.42,
+          813.799
+        ],
+        [
+          1189.0,
+          849.0,
+          1170.769,
+          814.25
+        ],
+        [
+          790.0,
+          295.0,
+          783.924,
+          294.416
+        ],
+        [
+          1256.0,
+          295.0,
+          1269.282,
+          293.996
+        ],
+        [
+          789.0,
+          726.0,
+          786.499,
+          728.453
+        ],
+        [
+          1256.0,
+          725.0,
+          1266.645,
+          729.007
+        ],
+        [
+          1207.0,
+          376.0,
+          1225.953,
+          334.632
+        ],
+        [
+          1207.0,
+          640.0,
+          1224.516,
+          622.359
+        ],
+        [
+          1185.0,
+          357.0,
+          1150.169,
+          363.786
+        ],
+        [
+          1165.0,
+          381.0,
+          1129.623,
+          385.618
+        ],
+        [
+          1150.0,
+          397.0,
+          1114.438,
+          401.292
+        ],
+        [
+          1136.0,
+          411.0,
+          1101.906,
+          407.826
+        ],
+        [
+          1110.0,
+          703.0,
+          1132.14,
+          722.719
+        ],
+        [
+          661.5,
+          579.0,
+          746.428,
+          559.394
+        ],
+        [
+          699.0,
+          815.0,
+          751.292,
+          785.059
+        ],
+        [
+          1348.0,
+          815.0,
+          1299.262,
+          785.836
+        ]
+      ],
+      "spans": [
+        [
+          [
+            705.0,
+            144.0,
+            1353.0,
+            144.0
+          ],
+          [
+            726.509,
+            168.424,
+            1323.554,
+            167.557
+          ]
+        ],
+        [
+          [
+            790.0,
+            295.0,
+            1256.0,
+            295.0
+          ],
+          [
+            783.924,
+            294.416,
+            1269.282,
+            293.996
+          ]
+        ],
+        [
+          [
+            789.0,
+            726.0,
+            1256.0,
+            725.0
+          ],
+          [
+            786.499,
+            728.453,
+            1266.645,
+            729.007
+          ]
+        ],
+        [
+          [
+            1207.0,
+            376.0,
+            1207.0,
+            640.0
+          ],
+          [
+            1225.953,
+            334.632,
+            1224.516,
+            622.359
+          ]
+        ]
+      ],
+      "checkCount": 4,
+      "fitRms": 30.16,
+      "checkRms": 61.91
+    }
+  }
+}

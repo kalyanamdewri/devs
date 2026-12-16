@@ -1,24 +1,27 @@
-import {chairSwivel} from './swivel'
+import {headphones} from './headphones'
+import {chairSpoke,chairSurround,chairSwivel} from './swivel'
 import * as T from 'three'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
-import {Batch,box,canvas,flat,group,metal,pi,rng,tau} from '../visual/kit'
+import {Batch,box,cylinder,canvas,flat,group,metal,pi,rng,tau} from '../visual/kit'
 import {contact,Materials} from '../visual/materials'
 import {projector,stations,rear,scanner,seats,benchDatum} from './layout'
-import {sampleMesh,sweepSeconds,sweepX} from '../systems/sweep'
+import {placeSpecimen} from './specimen'
+import {sweepSeconds,sweepX} from '../systems/sweep'
 import {plan} from './plan'
 import {statusFace} from './transport'
 import {provisions,slidingPanes} from './provisions'
-import {basin,stem,spout,casework,coolers} from '../systems/services'
+import {basin,stem,spout,flushKey,casework,coolers} from '../systems/services'
 import {caster,flex,keycap,taskBack,upholstery} from './furniture-forms'
-import {keyLayout,legends,tray,upholsteryMaterials} from './furniture-finishes'
+import {keyLayout,legends,tray,upholsteryMaterials,consoleGeometry as consolePart,deskOptics} from './furniture-finishes'
 
-export const trace=(i:number,t:number)=>Math.cos(.57*i-t*.73)*Math.sin(.12*i+.63*t)*Math.exp(-.00053*(i-60)**2)
+import {trace} from '../systems/experiment'
+export {trace}
 function display(number:number){
  const {t,ctx:g}=canvas(768,432)
  t.name='Station '+number+' · live display'
  const mat=metal(0x171c1e,.201,.36,{emissive:0xf2fcff,emissiveMap:t,emissiveIntensity:1.06})
  let last=-1
- let channel=0,freeze=-1,awake=false
+ let channel=0,freeze=-1,awake=false,source:string[]|undefined
  function set(line:number,hold:number){channel=line;freeze=hold;awake=true;last=-1}
  function update(now:number,active:boolean){
   const time=freeze<0?now:freeze
@@ -74,8 +77,13 @@ function display(number:number){
   g.fillStyle='#527784';g.fillRect(175,260,414,19)
   g.font='11px monospace'
   g.fillStyle='#c2e0e1';g.fillText('INDEX     MEASUREMENT       NEIGHBOURS       DELTA',189,274)
-  // Six successive local samples across all three traces, also when held.
-  for(let row=0;row<6;row++){
+  // Use the same source text as the panel. A physical screen remains
+  // readable when the overlay is dismissed.
+  if(source){
+   g.fillStyle='#527784';g.fillRect(175,260,414,19)
+   g.fillStyle='#c2e0e1';g.fillText('SHARED    /    experiment.ts',189,274)
+   source.forEach((line,i)=>{g.fillStyle=i===4?'#f2cd8b':'#cae6ed';g.fillText(line,189,294+18*i)})
+  }else for(let row=0;row<6;row++){
    const phase=k*.125+number+channel*2.3,i=row+52
    const v=trace(i,phase),delta=v-trace(i-1,phase)
    const y=294+18*row
@@ -94,7 +102,7 @@ function display(number:number){
   g.fillText('P'+String(number).padStart(2,'0')+'     '+trace(55,number+channel*2.3+k*.125).toFixed(6),613,422)
   t.needsUpdate=true
  }
- return {mat,update,set,get channel(){return channel},get freeze(){return freeze}}
+ return {mat,update,set,code(lines?:string[]){source=lines;last=-1},get reading(){return !!source},get channel(){return channel},get freeze(){return freeze}}
 }
 
 export function furnishings(parent:T.Group,m:Materials){
@@ -106,14 +114,17 @@ export function furnishings(parent:T.Group,m:Materials){
  const shade=contact(),finish=upholsteryMaterials(),alloy=finish.silver
  const plastic=metal(0x1d2022,.396,.11)
  const keyMaterial=metal(0x343638,.55,.07,{vertexColors:true,roughnessMap:m.leatherMap})
- const lettering=legends(),displays=stations.map((_,i)=>display(i+1))
- const table=new RoundedBoxGeometry(.944,.059,1.635,1,.004)
- const leg=new RoundedBoxGeometry(.041,.708,.05,1,.0024)
- const stand=new RoundedBoxGeometry(.078,.254,.043,1,.0032)
- const monitor=new RoundedBoxGeometry(.084,.512,.861,1,.009)
+ const lettering=legends(),displays=stations.map(st=>display(st.channelIndex))
+ const {pitch,offset:displayOffset,depth}=plan.lab.desks
+ deskOptics(finish.work,m.glass)
+ const table=new RoundedBoxGeometry(depth,.059,pitch-.005,1,.004)
+ const leg=new RoundedBoxGeometry(.038,.708,.047,1,.0028)
+ const stand=new RoundedBoxGeometry(.078,consolePart.legHeight,consolePart.legWidth,1,.0032)
+ const monitor=new RoundedBoxGeometry(consolePart.caseDepth,consolePart.caseHeight,consolePart.caseWidth,1,.009)
  const lid=new RoundedBoxGeometry(.012,.464,.815,1,.0044)
  const key=keycap(),wheel=caster()
- const spoke=new RoundedBoxGeometry(.033,.024,.303,1,.005)
+ const spoke=chairSpoke(),surround=chairSurround()
+ const trim=metal(0x161a1e,.281,.09)
  const armrest=new RoundedBoxGeometry(.231,.035,.051,1,.014)
  const wheelAxle=new T.CylinderGeometry(.012,.012,.048,8)
  const fastener=new T.CylinderGeometry(1,1,1,7)
@@ -122,9 +133,10 @@ export function furnishings(parent:T.Group,m:Materials){
  const front=taskBack(false),back=taskBack(true)
  const pad=upholstery('task')
  const clevis=flex([[-.002,.372,0],[-.163,.37,0],[-.238,.396,0],[-.259,.454,0],
-  [-.248,.608,0],[-.269,.71,0],[-.298,.792,0],[-.288,.818,0]],.023)
- const bow=flex([[-.247,.836,-.141],[-.282,.817,-.099],[-.298,.806,0],
-  [-.282,.817,.099],[-.247,.836,.141]],.0145)
+  [-.248,.608,0],[-.269,.71,0],[-.298,.787,0],[-.270,.807,0]],.018,3)
+ const bow=flex([[-.214,.858,-.212],[-.248,.836,-.161],[-.276,.822,-.122],
+  [-.291,.802,-.072],[-.298,.797,0],[-.291,.802,.072],[-.276,.822,.122],
+  [-.248,.836,.161],[-.214,.858,.212]],.013,3)
  const conduit=flex([[.126,1.076,.356],[.157,1.057,.361],[.148,.966,.386],
   [.123,.914,.401],[.121,.831,.402],[.138,.778,.402]],.0042)
  const trunk=flex([[.138,.721,.402],[.174,.666,.364],[.191,.642,.247],
@@ -132,82 +144,89 @@ export function furnishings(parent:T.Group,m:Materials){
  const variations=rng(289)
  for(const [n,st] of stations.entries()){
   const {x,z,id}=st
-  // DESK22 shows the middle monitor and chair facing the opposite side.
+  const mount=x+displayOffset-.065
+  // Each alternate operator faces the other aisle. Keep the keyboard,
+  // chair and interaction pad full scale when reducing table length.
   b.basis=detail.basis=st.yaw>0?new T.Matrix4().makeRotationY(pi).setPosition(2*x,0,2*z):null
-  displays[n].update(0,n===1||n===4)
+  displays[n].update(0,st.channelIndex===2||st.channelIndex===5)
   const grain=.918+variations()*.082
-  b.face(id+'/shade',shade,x,.006,z,2.25,2.00,0,-pi/2)
-  b.put(table,finish.work,id+'/top',x,.744,z,1,1,1,0,0,0,new T.Color(grain,grain,grain))
-  b.box(id+'/upper-edge',m.champagne,x-.477,.772,z,.011,.011,1.629)
-  b.box(id+'/inner-edge',alloy,x+.468,.74,z,.022,.061,1.63)
-  b.box(id+'/spline',m.steel,x+.42,.775,z,.017,.005,1.624)
-  b.box(id+'/fascia',alloy,x-.467,.738,z,.035,.067,1.632)
-  b.box(id+'/beam',m.steel,x+.31,.638,z,.23,.149,1.56)
-  b.box(id+'/bus',m.dark,x+.352,.32,z,.136,.62,.074)
-  b.box(id+'/port',m.black,x+.352,.029,z,.201,.041,.252)
+  b.face(id+'/shade',shade,x,.006,z,2.25,pitch+.32,0,-pi/2)
+  b.put(table,finish.work,id+'/top',x,consolePart.height,z,1,1,1,0,0,0,new T.Color(grain,grain,grain))
+  b.box(id+'/upper-edge',m.dark,x-.477,.772,z,.011,.011,pitch-.011)
+  b.box(id+'/inner-edge',alloy,x+.468,.74,z,.022,.055,pitch-.01,0,0,0,0xc1c6c9)
+  b.box(id+'/spline',m.steel,x+.42,.775,z,.017,.005,pitch-.016)
+  b.box(id+'/fascia',alloy,x-.467,.738,z,.035,.056,pitch-.008,0,0,0,0xe1e6eb)
+  b.box(id+'/beam',m.steel,x+.31,.638,z,.145,.089,pitch-.114,0,0,0,0x77797b)
+  b.box(id+'/carrier',m.dark,x+.31,.7,z,.087,.039,pitch-.18)
+  b.box(id+'/bus',m.dark,x+.352,.32,z,.136,.62,.051)
+  b.box(id+'/port',m.black,x+.352,.029,z,.161,.041,.166)
   detail.face(id+'/door-shadow',shade,x+.352,.006,z,.56,.68,0,-pi/2)
-  detail.box(id+'/bus-cover',alloy,x+.419,.326,z,.006,.532,.057)
+  detail.box(id+'/bus-cover',alloy,x+.419,.326,z,.006,.532,.041,0,0,0,0x82868a)
   detail.box(id+'/bus-lock',m.dark,x+.423,.567,z,.006,.008,.015)
   // Leads run down the rear face into a flush rubber eyelet. The second
   // section enters the under-table raceway before it meets the floor feed.
-  detail.put(conduit,m.rubber,id+'/loom',x,0,z)
-  detail.put(trunk,m.rubber,id+'/duct',x,0,z)
-  pin(id+'/gland',m.dark,x+.138,.776,z+.402,.019,.005)
-  detail.box(id+'/socket',m.dark,x+.12,1.083,z+.356,.027,.046,.033)
-  detail.box(id+'/boot',m.rubber,x+.136,1.076,z+.356,.012,.025,.018)
+  detail.put(conduit,m.rubber,id+'/loom',mount,0,z)
+  detail.put(trunk,m.rubber,id+'/duct',mount,0,z)
+  pin(id+'/gland',m.dark,mount+.138,.776,z+.402,.019,.005)
+  detail.box(id+'/socket',m.dark,mount+.12,1.083,z+.356,.027,.046,.033)
+  detail.box(id+'/boot',m.rubber,mount+.136,1.076,z+.356,.012,.025,.018)
   for(let j=0;j<3;j++)
-   detail.box(id+'/ridge'+j,plastic,x+.135+j*.0036,1.076,z+.356,.0019,.026,.019)
-  detail.box(id+'/stay',plastic,x+.11,.898,z+.402,.029,.014,.014)
-  detail.box(id+'/guide',m.dark,x+.189,.656,z+.244,.015,.075,.021,0,0,.08)
-  detail.box(id+'/clip',alloy,x+.193,.633,z+.244,.012,.011,.026)
+   detail.box(id+'/ridge'+j,plastic,mount+.135+j*.0036,1.076,z+.356,.0019,.026,.019)
+  detail.box(id+'/stay',plastic,mount+.11,.898,z+.402,.029,.014,.014)
+  detail.box(id+'/guide',m.dark,mount+.189,.656,z+.244,.015,.075,.021,0,0,.08)
+  detail.box(id+'/clip',alloy,mount+.193,.633,z+.244,.012,.011,.026)
   for(const side of [-1,1]){
-   const q=z+side*.768
-   b.box(id+'/angle'+side,alloy,x,.718,q,.96,.068,.065)
-   b.box(id+'/stretcher'+side,alloy,x,.575,q,.854,.042,.023)
-   b.box(id+'/foot-rail'+side,m.steel,x,.013,q,.889,.023,.041)
-    // Recess the runner under the operator. The casters roll over its
-    // exposed face. The opposite side can keep the taller closing rail.
-    b.box(id+'/ankle'+side,m.steel,x+side*.442,side<0?-.006:.013,z,.024,side<0?.01242:.019,1.535)
+   const q=z+side*(pitch/2-.052)
+   // Folded end trims return over a dark top. The thin aluminium
+   // faces leave a narrow reveal between adjacent modules.
+   b.box(id+'/end-band'+side,alloy,x,.741,z+side*(pitch/2-.002),depth-.004,.051,.002,0,0,0,0xd6dbde)
+   b.box(id+'/end-lip'+side,m.dark,x,.77,z+side*(pitch/2-.002),depth-.007,.006,.002)
+   b.box(id+'/angle'+side,alloy,x,.718,q,.91,.038,.049,0,0,0,0xb5b9bd)
+   b.box(id+'/stretcher'+side,alloy,x,.575,q,.854,.033,.022,0,0,0,0xdddedf)
+   b.box(id+'/foot-rail'+side,m.steel,x,.013,q,.889,.014,.032,0,0,0,0x7b7c7d)
+   // Recess the runner under the operator. The casters roll over its
+   // exposed face. The opposite side can keep the taller closing rail.
+   b.box(id+'/ankle'+side,m.steel,x+side*.442,side<0?-.006:.013,z,.024,side<0?.01242:.013,pitch-.105,0,0,0,0x878889)
    for(const s of [-1,1]){
     const xx=x+s*.433
-    b.put(leg,alloy,id+'/leg'+side+s,xx,.372,q)
-    b.box(id+'/bead'+side+s,m.champagne,xx+.018,.373,q+side*.024,.004,.652,.003)
+    b.put(leg,finish.frame,id+'/leg'+side+s,xx,.372,q)
+    b.box(id+'/bead'+side+s,m.steel,xx+.018,.373,q+side*.024,.004,.652,.003)
     b.face(id+'/leg-ao'+side+s,shade,xx,.006,q,.41,.38,0,-pi/2)
-    b.cyl(id+'/adjuster'+side+s,m.dark,xx,.017,q,.022,.029)
+    b.cyl(id+'/adjuster'+side+s,finish.polished,xx,.017,q,.022,.029)
     b.cyl(id+'/foot'+side+s,m.rubber,xx,.0065,q,.027,.013)
     pin(id+'/pin'+side+s,m.dark,xx,.575,q+side*.025,.0047,.002,pi/2)
    }
-   const center=z+side*.405
-   b.put(stand,alloy,id+'/stand'+side,x+.06,.879,center)
-   b.box(id+'/flange'+side,m.dark,x+.06,.777,center,.119,.009,.069)
-   detail.box(id+'/sole'+side,m.steel,x+.06,.783,center,.116,.006,.066)
-   detail.face(id+'/mount-shadow'+side,shade,x+.054,.774,center,.342,.20,0,-pi/2)
-   detail.box(id+'/pivot'+side,plastic,x+.061,.990,center,.084,.06,.037)
-   pin(id+'/boss'+side,m.dark,x+.061,.99,z+side*.435,.013,.006,pi/2)
-   pin(id+'/boss-cap'+side,alloy,x+.061,.99,z+side*.438,.010,.003,pi/2)
+   const center=z+side*consolePart.legPitch
+   b.put(stand,alloy,id+'/stand'+side,mount+.06,consolePart.legY,center)
+   b.box(id+'/flange'+side,m.dark,mount+.06,.777,center,.119,.009,.069)
+   detail.box(id+'/sole'+side,m.steel,mount+.06,.783,center,.116,.006,.066)
+   detail.face(id+'/mount-shadow'+side,shade,mount+.054,.774,center,.342,.20,0,-pi/2)
+   detail.box(id+'/pivot'+side,plastic,mount+.061,.990,center,.084,.06,.037)
+   pin(id+'/boss'+side,m.dark,mount+.061,.99,z+side*.435,.013,.006,pi/2)
+   pin(id+'/boss-cap'+side,alloy,mount+.061,.99,z+side*.438,.010,.003,pi/2)
   }
-  b.put(monitor,alloy,id+'/display',x+.065,1.223,z)
-  b.put(lid,m.champagne,id+'/back',x+.108,1.223,z)
+  b.put(monitor,alloy,id+'/display',x+displayOffset,consolePart.caseY,z)
+  b.put(lid,m.champagne,id+'/back',mount+.108,1.223,z)
   // Inset louvres share a fine highlight on the trailing edge.
-  b.box(id+'/inlet',m.dark,x+.114,1.036,z,.001,.028,.753)
-  for(let k=-24;k<=24;k++)b.box(id+'/vent'+k,alloy,x+.115,1.036,z+.015*k,.002,.027,.009)
-  b.box(id+'/back-lip',alloy,x+.116,1.417,z,.005,.009,.795)
-  b.box(id+'/base-seal',m.steel,x+.068,.924,z,.061,.043,.788)
-  b.box(id+'/rail-stop',m.dark,x+.071,.903,z,.063,.005,.775)
+  b.box(id+'/inlet',m.dark,mount+.114,1.036,z,.001,.028,.753)
+  for(let k=-24;k<=24;k++)b.box(id+'/vent'+k,alloy,mount+.115,1.036,z+.015*k,.002,.027,.009)
+  b.box(id+'/back-lip',alloy,mount+.116,1.417,z,.005,.009,.795)
+  b.box(id+'/base-seal',m.steel,mount+.068,.924,z,.061,.043,.788)
+  b.box(id+'/rail-stop',m.dark,mount+.071,.903,z,.063,.005,.775)
   for(const s of [-1,1]){
-   b.box(id+'/side-rail'+s,m.champagne,x+.049,1.221,z+s*.426,.066,.506,.016)
-   detail.box(id+'/side-groove'+s,m.dark,x+.079,1.227,z+s*.4342,.0022,.461,.0012)
-   detail.box(id+'/rebate-side'+s,plastic,x+.014,1.223,z+s*.402,.008,.453,.008)
-   detail.box(id+'/rebate-end'+s,plastic,x+.014,1.223+s*.226,z,.008,.007,.803)
+   b.box(id+'/side-rail'+s,m.champagne,mount+.049,1.221,z+s*.426,.066,.506,.016)
+   detail.box(id+'/side-groove'+s,m.dark,mount+.079,1.227,z+s*.4342,.0022,.461,.0012)
+   detail.box(id+'/rebate-side'+s,plastic,mount+.014,1.223,z+s*.402,.008,.453,.008)
+   detail.box(id+'/rebate-end'+s,plastic,mount+.014,1.223+s*.226,z,.008,.007,.803)
    for(const edge of [-1,1]){
-    pin(id+'/plug'+s+edge,m.dark,x+.114,1.223+s*.219,z+edge*.388,.0048,.002,0,pi/2)
-    pin(id+'/hinge'+s+edge,alloy,x+.1147,1.223+s*.219,z+edge*.388,.0036,.001,0,pi/2)
+    pin(id+'/plug'+s+edge,m.dark,mount+.114,1.223+s*.219,z+edge*.388,.0048,.002,0,pi/2)
+    pin(id+'/hinge'+s+edge,alloy,mount+.1147,1.223+s*.219,z+edge*.388,.0036,.001,0,pi/2)
    }
   }
-  b.box(id+'/rim',m.black,x+.021,1.223,z,.012,.479,.827)
-  b.face(id+'/pixels',displays[n].mat,x+.0137,1.223,z,.795,.445,-pi/2)
-  b.face(id+'/cover',m.displayGlass,x+.012,1.223,z,.795,.445,-pi/2)
-  b.box(id+'/LED',m.blue,x+.013,.995,z+.359,.004,.0025,.009)
+  b.box(id+'/rim',m.black,mount+.021,1.223,z,.012,.479,.827)
+  b.face(id+'/pixels',displays[n].mat,mount+.0137,1.223,z,.795,.445,-pi/2)
+  b.face(id+'/cover',m.displayGlass,mount+.012,1.223,z,.795,.445,-pi/2)
+  b.box(id+'/LED',m.blue,mount+.013,.995,z+.359,.004,.0025,.009)
   const kx=x+tray.x,padZ=z+plan.lab.pad.across
   b.box(id+'/track',m.rubber,kx,.7742,z,tray.width,.003,tray.length)
   for(const keyData of keyLayout){
@@ -228,13 +247,14 @@ export function furnishings(parent:T.Group,m:Materials){
   const cx=x-plan.lab.seatOffset
   const clothTone=.86+variations()*.14
   b.face(id+'/chair-shadow',shade,cx,.006,z,1.28,1.32,0,-pi/2)
-  b.cyl(id+'/gas',alloy,cx,.246,z,.033,.349)
-  b.cyl(id+'/sleeve',plastic,cx,.185,z,.046,.177)
-  b.cyl(id+'/collar',alloy,cx,.272,z,.047,.014)
+  b.cyl(id+'/gas',finish.polished,cx,.246,z,.033,.349)
+  b.cyl(id+'/sleeve',alloy,cx,.185,z,.04,.177)
+  b.cyl(id+'/collar',m.dark,cx,.272,z,.042,.014)
   b.box(id+'/tilt',m.dark,cx,.343,z,.242,.063,.183)
   b.put(pad,finish.seat,id+'/pad',cx,.4095,z,1,1,1,-pi/2,0,0,new T.Color(clothTone,clothTone,clothTone))
   b.put(front,finish.shell,id+'/shell',cx,0,z,1,1,1,-pi/2)
   b.put(back,finish.molded,id+'/backing',cx,0,z,1,1,1,-pi/2)
+  b.put(surround,trim,id+'/surround',cx,0,z,1,1,1,-pi/2)
   b.put(clevis,plastic,id+'/backrest',cx,0,z,1,1,1.51)
   b.put(bow,plastic,id+'/back-bow',cx,0,z)
   b.box(id+'/lever',m.dark,cx-.002,.353,z-.146,.164,.022,.119,0,0,-.16)
@@ -244,8 +264,8 @@ export function furnishings(parent:T.Group,m:Materials){
   for(let k=0;k<5;k++){
    const angle=k*tau/5+offset,dx=Math.sin(angle),dz=Math.cos(angle)
    const xx=cx+dx*.295,zz=z+dz*.295,swivel=angle+(variations()-.5)*.96
-   b.put(spoke,alloy,id+'/spoke'+k,cx+dx*.155,.107,z+dz*.155,1,1,1,angle,.186)
-   b.box(id+'/cap'+k,m.steel,cx+dx*.136,.123,z+dz*.136,.021,.004,.244,angle,.186)
+   b.put(spoke,finish.casting,id+'/spoke'+k,cx+dx*.155,.107,z+dz*.155,1,1,1,angle,.186)
+   b.box(id+'/cap'+k,alloy,cx+dx*.136,.123,z+dz*.136,.010,.0035,.226,angle,.186,0,0xb5bcc1)
    b.cyl(id+'/fork'+k,m.dark,xx,.066,zz,.014,.049)
    b.put(wheel,m.rubber,id+'/caster'+k,xx,.0323,zz,1,1,1,swivel,0,pi/2)
    detail.put(wheelAxle,plastic,id+'/bearing'+k,xx,.0323,zz,1,1,1,swivel,0,pi/2)
@@ -259,26 +279,32 @@ export function furnishings(parent:T.Group,m:Materials){
    detail.box(id+'/post-tube'+s,m.dark,cx-.037,.534,z+s*.236,.037,.104,.028)
   }
  }
+ headphones(fittings,m,shade)
  detail.finish()
  b.basis=new T.Matrix4().makeRotationY(pi/2).setPosition(benchDatum.x,0,benchDatum.z)
- b.box('BENCH-BASE',m.bronze,0,.307,0,.844,.083,3.816)
+ // BENCH. Thicker plinth and cushion from the end view. Preserve the
+ // sitting height, top seam and the small overlap around the turned edge.
+ const seat=plan.lab.bench
+ const lip=seat.top-seat.cushion+seat.overlap,base=lip-seat.plinth
+ const legHeight=base-.0215
+ b.box('BENCH-BASE',m.bronze,0,lip-seat.plinth/2,0,seat.width,seat.plinth,seat.length,0,0,0,0xae95c7)
  b.face('BENCH-SHADE',shade,0,.006,0,1.47,4.43,0,-pi/2)
  for(const z of [-1.62,1.62]){
-  b.box('BENCH-BRACKET'+z,m.dark,0,.255,z,.714,.028,.032)
-  b.box('BENCH-STUD'+z,m.bronze,0,.245,z,.712,.007,.025)
+  b.box('BENCH-BRACKET'+z,m.dark,0,base-.0105,z,.714,.028,.032)
+  b.box('BENCH-STUD'+z,m.bronze,0,base-.0205,z,.712,.007,.025)
   for(const side of [-1,1]){
    const x=side*.336
-   b.box('BENCH-LEG'+z+'.'+side,m.dark,x,.124,z,.021,.244,.024)
-   b.box('BENCH-LIP'+z+'.'+side,m.bronze,x+.010,.123,z,.003,.233,.009)
+   b.box('BENCH-LEG'+z+'.'+side,m.dark,x,.002+legHeight/2,z,.021,legHeight,.024)
+   b.box('BENCH-LIP'+z+'.'+side,m.bronze,x+.010,.001+legHeight/2,z,.003,legHeight-.011,.009)
    b.box('BENCH-GLIDE'+z+'.'+side,m.rubber,x,.005,z,.031,.01,.032)
    b.face('BENCH-CONTACT'+z+'.'+side,shade,x,.005,z,.31,.31,0,-pi/2)
   }
   b.face('BENCH-FOOT'+z,shade,-.02,.008,z,1.22,.396,0,-pi/2)
  }
- b.put(upholstery('bench'),finish.bench,'BENCH',.008,.402,0)
+ b.put(upholstery('bench'),finish.bench,'BENCH',.008,seat.top-seat.cushion/2,0)
  for(const side of [-1,1]){
-  b.box('BENCH-TRIM-'+side,alloy,side*.421,.34,0,.005,.013,3.79)
-  b.box('BENCH-REVEAL-'+side,m.dark,side*.421,.326,0,.005,.006,3.79)
+  b.box('BENCH-TRIM-'+side,alloy,side*.421,lip-.0085,0,.005,.013,3.79)
+  b.box('BENCH-REVEAL-'+side,m.dark,side*.421,lip-.0225,0,.005,.006,3.79)
  }
  b.basis=null
  // Restrained acoustic lining around the independent projection surface.
@@ -354,8 +380,7 @@ export function furnishings(parent:T.Group,m:Materials){
  }
  for(let i=0;i<36;i++)
   b.box('SCAN-INDEX-'+i,m.gold,x+.57*Math.sin(tau*i/36),.974,z+.57*Math.cos(tau*i/36),.008,.013,i%3===0?.105:.044,tau*i/36)
- const specimen=sampleMesh()
- b.put(specimen,m.champagne,'SPECIMEN',x,1.080,z)
+ placeSpecimen(b,m,x,z)
  const bar=box(root,'SCAN-BEAM',flat(0xffc475,2.43),x,.983,z,.012,.007,1.18)
  bar.visible=false
  const t=statusFace('DENSITY')
@@ -455,16 +480,18 @@ export function furnishings(parent:T.Group,m:Materials){
  b.put(wcBowl,bone,'WC',-.569,.028,-8.02,1.41,.96,1)
  b.cyl('WC-TRAP',bone,-.523,.128,-8.02,.142,.256)
  b.put(new T.CylinderGeometry(1,1,.024,36),bone,'WC-COVER',-.569,.474,-8.02,.30,1,.217)
- b.cyl('WC-KEY',alloy,-.235,.921,-8.02,.042,.013)
+ b.cyl('WC-KEY-SOCKET',m.dark,flushKey.x,.918,flushKey.z,.046,.0015)
+ const button=cylinder(root,'WC-KEY',alloy,flushKey.x,flushKey.y,flushKey.z,.042,.013)
  b.face('WC-AO',shade,-.481,.009,-8.02,1.15,1.006,0,-pi/2)
  b.finish()
  return {root,swivel:chairSwivel(root),panes:slidingPanes(root),
+  depress(amount:number){button.position.y=flushKey.y-amount},
   display(id:string){return displays[stations.findIndex(s=>s.id===id)]},
   update(time:number,near:boolean,scanTime:number,eye:T.Vector3){
   fittings.visible=eye.x<-1.75
   if(near)displays.forEach((d,n)=>{
    const station=stations[n]
-   d.update(time,n===1||n===4||(eye.x-station.x)**2+(eye.y-1.4)**2+(eye.z-station.z)**2<4.84)
+   d.update(time,station.channelIndex===2||station.channelIndex===5||(eye.x-station.x)**2+(eye.y-1.4)**2+(eye.z-station.z)**2<4.84)
   })
   bar.visible=scanTime>=0&&scanTime<sweepSeconds
   if(bar.visible){bar.position.x=x+sweepX(scanTime);t.paint('SAMPLING')}

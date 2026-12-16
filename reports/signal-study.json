@@ -1,0 +1,255 @@
+{
+  "fixture": "Isolated WebGL2 projection on loopback Vite with a generated PNG. No episode media.",
+  "comparison": "All opaque pixels. Changed counts any RGB difference. Peak and MAE use 8-bit channel levels.",
+  "browser": "Chromium 160.0.8195.19",
+  "platform": "darwin",
+  "inputs": {
+    "scripts/signal-study.mjs": "6fdd9b28eb2d87db5cf67f3c2eedf1088400733bb49ec09dd17aa732c5cc2086",
+    "scripts/renderer.mjs": "bba1c0cb907083f3d24b09afe391fd9992fadc008a89d8bf007b352e16114160",
+    "tests/study/signal.ts": "45dee58fd85e09dee0076817f56718e15f2336d2ef0dda165f1ebb29f5526b0c",
+    "package-lock.json": "e7d5e84b61e7a39b08b42c88e0f8fed4d3d033435f8061835a7b7148df7d752d",
+    "src/systems/projection.ts": "7f8820ea9d479417c2a1b8355186b417e6f1aedbabce483d3be840f681d4467f",
+    "src/systems/timeline.ts": "7ef4fd6d4a05d56afc7ee6cf78f7f21727c6fee2b284e0070b875400093b199d",
+    "src/systems/media.ts": "eb5416ac5bef90531f1c2b9ff87374ad330b897d7765b34d763085f66bee7454",
+    "src/systems/audio-space.ts": "c8f13b5973655c21b2a47dd0f023c935036570612ba8aeebc46a5f089bef65e3",
+    "src/visual/kit.ts": "e34bea382882ab1c743b7ae62028833a353e4b1d6cb3215db4e2b28902c33dd1",
+    "src/visual/materials.ts": "e9533eae47797d2d94e39155379d8dde117e03eaf05dcb3fa653f391fe7deeed",
+    "src/visual/reconstruction.ts": "9824ad275dbe25caf9053ede7e62da584ea7110f883978375cfdbba5fbcb9373",
+    "src/visual/spill.ts": "b106a5202038897c2cc9b78142b3165c5466aedb7e55f00926ab119caf83cd68",
+    "src/world/tabletop.ts": "44894d88bde70ebfaa43b7bd94e705383c82975cf73c9fabbca0d44020de20c1"
+  },
+  "width": 640,
+  "height": 320,
+  "preset": "Low",
+  "exposure": 1.03,
+  "captures": 31,
+  "gpu": "ANGLE Metal",
+  "webgl": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "swatches": {
+    "red": [
+      255,
+      67,
+      36
+    ],
+    "cyan": [
+      187,
+      238,
+      237
+    ]
+  },
+  "staticStats": [
+    {
+      "mean": 170.6279,
+      "sd": 15.1978
+    },
+    {
+      "mean": 170.6645,
+      "sd": 15.1736
+    }
+  ],
+  "results": {
+    "soundOnly": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "soundSource": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "depth": {
+      "changed": 204785,
+      "peak": 219,
+      "mae": 34.1137
+    },
+    "depthSource": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "resolved": {
+      "changed": 204791,
+      "peak": 249,
+      "mae": 41.1071
+    },
+    "resolvedSource": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "resolvedDepth": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "view": {
+      "changed": 204227,
+      "peak": 238,
+      "mae": 63.7239
+    },
+    "time": {
+      "changed": 24376,
+      "peak": 231,
+      "mae": 2.3848
+    },
+    "offsetSource": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "offset": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "offsetEnd": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "maskedSourceSwap": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "maskedClarity": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "maskedView": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "staticPhase": {
+      "changed": 202866,
+      "peak": 82,
+      "mae": 16.5453
+    },
+    "offsetBoundary": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "boundaryDisabled": {
+      "changed": 204800,
+      "peak": 212,
+      "mae": 93.3389
+    },
+    "visibleSourceSwap": {
+      "changed": 204800,
+      "peak": 201,
+      "mae": 146.6667
+    },
+    "seekRestore": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "seekRestoreSource": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "localIsolated": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "localClear": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "localManual": {
+      "changed": 204216,
+      "peak": 252,
+      "mae": 58.3381
+    },
+    "samePhase": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "nextPhase": {
+      "changed": 203196,
+      "peak": 249,
+      "mae": 42.2319
+    },
+    "repeatPhase": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "blankRemovesImage": {
+      "changed": 204800,
+      "peak": 255,
+      "mae": 155.9354
+    },
+    "showPaused": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "blankAcrossSources": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "blankSourceSwap": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    },
+    "revealAtBoundary": {
+      "changed": 0,
+      "peak": 0,
+      "mae": 0
+    }
+  },
+  "hashes": {
+    "early": "5c6f7405b7e829da6708e3b2eb1e70b22a618a00f143d2d232431b10e8dcf8d9",
+    "audio": "5c6f7405b7e829da6708e3b2eb1e70b22a618a00f143d2d232431b10e8dcf8d9",
+    "clear": "843ea6fd6f02d34370524b42646188508df8d68d5f7ade3946baa11bd0f78a02",
+    "high": "31b48838f6392549a40ba6502b4be8927d63ab599d0f9c9ff8c406b3868f09e6",
+    "shifted": "5c6f7405b7e829da6708e3b2eb1e70b22a618a00f143d2d232431b10e8dcf8d9",
+    "before": "5d6c426899d2f3972de6ec8eb2d12a6a57c8a1309aa754fa9ab7d0367fc73dd7",
+    "red": "0abb2e4f6c0687bf39d82bc988ce15b11c5b4e3e5ca6a6bcf2c8c74da65e987b",
+    "cyan": "0abb2e4f6c0687bf39d82bc988ce15b11c5b4e3e5ca6a6bcf2c8c74da65e987b",
+    "restored": "5d6c426899d2f3972de6ec8eb2d12a6a57c8a1309aa754fa9ab7d0367fc73dd7",
+    "original": "7d5a917a48cd3480d30afb0697b8d7c9e84560a5906145c180b68d723f1784a5",
+    "grain": "54bd94bd6563993db391d28993a2ebd27bee4b4b3774db07f29f538aa822e547",
+    "off": "65202248cc96372e94abf2d43842a0d7cecb164cd4decf9743fa7c63e59cb443"
+  },
+  "parameters": {
+    "frame": 33,
+    "playhead": 0.395,
+    "comparisonFrame": 33,
+    "early": {
+      "print": 0.00966,
+      "noise": 0.011857064228324148,
+      "hit": 0,
+      "variation": 2
+    },
+    "sound": {
+      "print": 0.082,
+      "noise": 0,
+      "hit": 1,
+      "variation": 0
+    },
+    "loss": {
+      "print": 0,
+      "noise": 0.043,
+      "hit": 0,
+      "variation": 0
+    },
+    "local": {
+      "print": 0,
+      "noise": 0,
+      "hit": 0,
+      "variation": 0
+    }
+  }
+}

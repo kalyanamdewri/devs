@@ -14,12 +14,14 @@ for(const brisk of [false,true]){
   t.after(()=>j.dispose())
   const input={...still,forward:1,brisk}
   let ticks=0
-  while(j.pos.z>31&&ticks<1600){
+  const limit=Math.ceil((j.pos.z-31)/(pace*dt))+16
+  while(j.pos.z>31&&ticks<limit){
    const prev=j.gaitPhase
    j.step(input)
    ++ticks
    if(ticks===1)assert.ok(j.speed>0&&j.speed<1)
    if(ticks>10){
+    assert.ok(Math.abs(j.pos.y+.01)<.0002,'Vertical step on level ground at '+j.pos.z)
     assert.ok(j.speed>pace-.04,'Lost stride at '+j.pos.z+' ('+j.speed+')')
     assert.ok(Math.abs((j.gaitPhase-prev)*visitorStride(pace)-dt*pace)<.0006)
    }

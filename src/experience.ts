@@ -1,3 +1,4 @@
+import {rendererClass} from './visual/backend'
 import type * as T from 'three'
 import {dt} from './player/physics'
 import {Input,type Mode} from './player/input'
@@ -11,7 +12,7 @@ import {cameras,type CameraFit} from './visual/cameras'
 import {drawPreview,Inspector,previews,type Registry} from './ui/inspection'
 import {instrumentPanel} from './ui/instruments'
 import {areas,el,show,button,input,label,listen,toast,fail,loading} from './ui/dom'
-import {mapPage} from './ui/plan'
+import {localStudy,mapPage} from './ui/plan'
 import {Overlay} from './ui/overlay'
 import {playback} from './ui/player'
 import {preferences,loadSettings} from './ui/settings'
@@ -51,7 +52,7 @@ export class Experience {
   this.stage=new Stage(renderer,this.j)
   this.inspector=new Inspector(this.stage,()=>this.endTools())
   this.player=playback(this.stage.projection,()=>this.level())
-  this.panels=instrumentPanel(this.stage)
+  this.panels=instrumentPanel(this.stage,()=>this.soundOn(),()=>this.level()>0&&this.sound.status==='running')
   this.input=new Input(canvas,this.prefs,{
    mode:()=>this.mode,focus:()=>this.anyDialog(),
    key:c=>this.key(c),look:(dx,dy)=>this.mode==='walk'?this.j.aim(dx,dy,this.input.orbit):this.inspector.aim(dx,dy),
@@ -112,6 +113,8 @@ export class Experience {
   listen('back',()=>this.back())
   listen('photo',()=>this.tools(true));listen('inspect',()=>this.tools(false))
   listen('macro',()=>this.tools(false,'wiring'))
+  listen('map-study',()=>this.tools(false,...localStudy(this.j)))
+  listen('section-study',()=>this.tools(false,'diagonal','T1-GAP'))
   listen('save',()=>{const ok=this.save(true);this.close();toast(ok?'Position saved on this device.':'Browser storage is unavailable.')})
   listen('load',()=>this.begin(true,'manual'))
   listen('reset',()=>{this.begin(false);toast('Returned to the redwood path.')})
@@ -137,7 +140,7 @@ export class Experience {
    if(!this.running||document.hidden)return
    this.last=0;this.suspended=false
    this.redraw=true
-   if(this.mode==='walk'&&!this.menu.open)this.soundOn()
+   if(this.mode==='walk'&&(!this.menu.open||screenPages.has(this.sheet)))this.soundOn()
   }
   document.addEventListener('visibilitychange',()=>document.hidden?suspend():resume())
   addEventListener('blur',suspend);addEventListener('focus',resume)
@@ -205,7 +208,17 @@ export class Experience {
    restore=false;this.j.third=false
    toast('Could not use that save. Returned to the redwood path.')
   }
-  if(!restore)this.stage.projection.clearRecord()
+  if(!restore){
+   const p=this.stage.projection
+   p.clearRecord()
+   p.blank(false)
+   p.select('past')
+   p.timeline.setSignal('early')
+   p.timeline.setLookback(.72)
+   p.timeline.setView(this.prefs.reduced?'fixed':'track')
+   p.timeline.setHorizon(true)
+   this.j.scans=0
+  }
   else this.stage.projection.record.cancelAttempt()
   this.mode='walk'
   this.resumed=restore
@@ -246,7 +259,7 @@ export class Experience {
   const credit=el('menu').querySelector<HTMLElement>('[data-open=credits]')!
   credit.hidden=page==='credits'
   const isInstrument=screenPages.has(page)
-  if(!isInstrument){this.j.panel=null;this.sound.mute();this.stage.projection.media.pause()}
+  if(!isInstrument){this.panels.close();this.j.panel=null;this.sound.mute();this.stage.projection.media.pause()}
   label('menu-status',this.mode==='cover'?'Amaya':areas[this.j.area])
   label('back',page==='pause'||this.quickPlan||this.mode==='cover'||isInstrument?'Close':'Back')
   if(!this.menu.open)this.menu.showModal()
@@ -256,6 +269,7 @@ export class Experience {
   this.last=0
  }
  private close(){
+  this.panels.close()
   if(this.menu.open)this.menu.close()
   if(this.player.dlg.open){this.player.cancelImport();this.player.dlg.close()}
   this.sheet=''
@@ -270,12 +284,12 @@ export class Experience {
   if(!this.quickPlan&&this.mode==='walk'&&this.menu.open&&this.sheet!=='pause'&&!screenPages.has(this.sheet))this.openPage('pause')
   else this.close()
  }
- private tools(photo:boolean,id?:string){
-  this.close();this.input.unlock()
+ private tools(photo:boolean,id?:string,source?:string){
+  this.close();this.input.unlock();show('toast',false)
   this.mode=photo?'photo':'inspect'
   this.stage.projection.media.pause();this.sound.mute()
   if(photo)this.stage.walk(0)
-  this.inspector.start(photo,id)
+  this.inspector.start(photo,id,source)
   this.display()
  }
  private endTools(){
@@ -315,7 +329,8 @@ export class Experience {
    else if(this.sheet==='pause'&&(code==='KeyF'||code==='KeyG'))this.tools(code==='KeyF')
    else if(code==='KeyP'&&this.player.dlg.open)this.close()
    else if(code==='KeyE'&&this.j.panel)this.close()
-   else if(code==='Space'&&this.player.dlg.open)this.player.toggle()
+   else if(code==='Space'&&this.player.dlg.open&&
+    !document.activeElement?.matches('input[type=checkbox],select,summary,button:not(#play)'))this.player.toggle()
    else return false
    return true
   }
@@ -366,13 +381,14 @@ export class Experience {
   if(j.time-this.lastSave>22)this.save()
   const cinema=j.area==='PROJECTOR'
   proj.tick(delta,cinema,this.level())
+  this.panels.audition.advance(delta)
   if(this.menu.open)this.panels.update()
   else if(this.player.dlg.open)this.player.update()
   else{
    this.overlay.update(this.stage.side)
    show('reticle',this.prefs.reticle&&!j.third&&!j.seated&&!this.stage.side)
   }
-  this.sound.step(j,proj.timeline,this.level(),this.stage.night)
+  this.sound.step(j,proj.timeline,this.level(),this.stage.night,this.panels.audition.timeline)
   this.stage.walk(delta)
  }
  private tick=(now:number)=>{
@@ -442,18 +458,22 @@ export class Experience {
  }
  /** Test observation only. Exposes copies, never live objects or state mutators. */
  private diagnostics(){
-  const r=this.stage.renderer,gl=r.getContext(),basic=gl.getParameter(gl.RENDERER)
-  const dbg=/^WebKit WebGL|^WebGL Renderer|^Generic Renderer/.test(basic)?gl.getExtension('WEBGL_debug_renderer_info'):null
-  const graphics=dbg?gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL):basic
+  const r=this.stage.renderer,gl=r.getContext()
+  const graphics=rendererClass(gl)
   Object.defineProperty(window,'studyInventory',{get:()=>inventory(this.stage)})
   Object.defineProperty(window,'studyState',{get:()=>{
-   const j=this.j,p=this.stage.projection,t=p.timeline,pod=j.pod
+   const j=this.j,p=this.stage.projection,t=p.timeline,pod=j.pod,a=this.panels.audition
    return {suspended:this.suspended,pos:{...j.pos},yaw:j.yaw,pitch:j.pitch,mode:this.mode,page:this.sheet,area:j.area,action:j.prompt()?.kind??'',pod:{...pod.save(),z:pod.z,gap:pod.aperture},
-    services:{cooler:j.services.active,gap:j.services.amount,intended:j.services.intended,water:j.services.water,flow:j.services.flow},
+    services:{cooler:j.services.active,gap:j.services.amount,intended:j.services.intended,water:j.services.water,flow:j.services.flow,flushes:j.services.flushes,flushing:j.services.flushing},
+    spanStudy:!this.stage.interior.transit.cabin.visible,
     rescues:j.rescues,third:j.third,side:this.stage.side,target:j.target,seat:j.seated?.id??'',panel:j.panel,
     pad:j.pad,tap:j.tap,transfer:j.transfer&&{sit:j.transfer.sit,at:j.transfer.root,swivel:j.transfer.swivel,pull:j.transfer.pull},
     speed:Math.hypot(j.speed,j.strafe),orbit:j.orbitYaw,distance:j.distance,gaitPhase:j.gaitPhase,grounded:j.walker.grounded,seconds:j.time,step:this.frameNo,settings:{...this.prefs},
+    scans:j.scans,audition:{progress:a.progress,sample:a.sample,signal:a.timeline.signal,playing:a.active},
     timeline:{time:t.time,duration:t.duration,frame:t.frame,playing:t.playing,reel:t.reel,quality:t.resolution,
+     signal:t.signal,offset:t.offset,view:t.view,sample:t.sampleTime,phase:p.screen.uniforms.phase.value,
+     static:t.staticLoss,masked:p.screen.uniforms.loss.value,lookback:t.lookback,
+     blanked:t.blanked,dark:p.screen.uniforms.blanked.value,spill:p.spill.intensity,
      crossingReady:p.record.ready,ride:t.reel==='crossing'?p.crossing?.state:undefined,
      local:!!p.media.active,videoTime:p.media.active?.video?.currentTime,videoGain:p.media.active?.video?.volume},
     graphics,viewport:[innerWidth,innerHeight],buffer:[gl.drawingBufferWidth,gl.drawingBufferHeight],pane:this.stage.panes.planes.active,

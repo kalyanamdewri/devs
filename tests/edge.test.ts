@@ -71,7 +71,7 @@ function checkpoint(j: Journey) {
   assert.deepEqual(roundTrip(j.save()),saved)
 }
 
-test('diagonal loop through both scanner and well doors, projection seats, six workstations, benches and services', t => {
+test('diagonal loop through both scanner and well doors, projection seats, eight workstations, benches and services', t => {
   const j = visitor(t)
   enter(j)
   ride(j)
@@ -112,16 +112,22 @@ test('diagonal loop through both scanner and well doors, projection seats, six w
   }
   to(1.75,6.1)
   to(2.6,5.47)
-  to(4.64,5.63)
+  to(4.70,5.63)
+  to(4.65,7.5)
   use(j,'scan')
   assert.equal(j.panel,'scan')
   j.panel=null
+  to(4.65,5.51)
+  for(const s of seats.filter(s=>s.kind==='bench')){
+    to(s.x,5.54)
+    sit(s.id,null)
+  }
   to(5.06,4.6)
   assert.equal(j.prompt(),null)
   to(5.13,2.98)
   to(6.05,.6)
   to(5.05,-2.58)
-  to(5.25,-4.25)
+  to(5.25,-5.09)
   sit('SEAT-L','screen')
   to(4.4,-4.78)
   to(4.12,-6.91)
@@ -131,7 +137,7 @@ test('diagonal loop through both scanner and well doors, projection seats, six w
   j.controlScreen()
   to(8.97,-7.4)
   to(8.85,-4.48)
-  to(7.68,-4.45)
+  to(7.68,-5.12)
   sit('SEAT-R','screen')
   // A seated save resumes at the unobstructed approach position.
   use(j,'seat','SEAT-R')
@@ -153,9 +159,9 @@ test('diagonal loop through both scanner and well doors, projection seats, six w
   j.panel=null
   to(2.1,2.1)
   to(-2.2,2.4)
-  to(-2.65,1.7)
-  to(-4.62,1.50)
-  // Follow the two sides separately. In the middle bay the desk and stool are reversed.
+  to(-2.35,-1.63)
+  to(-4.62,-1.63)
+  // Follow the two sides separately. Adjacent stations face opposite directions.
   function insideRow(st:typeof stations[number]){
     to(-4.58,st.z)
     if(st.yaw>0){sit('STOOL-'+st.id,'terminal')}
@@ -163,10 +169,6 @@ test('diagonal loop through both scanner and well doors, projection seats, six w
   }
   for (const st of stations.filter(s=>s.z>0))insideRow(st)
   to(-4.58,7.97)
-  for(const s of seats.filter(s=>s.kind==='bench').reverse()){
-    to(s.x,8.27)
-    sit(s.id,null)
-  }
   to(-8.35,8.26)
   for (const s of seats.filter(s=>s.kind==='office').sort((a,b)=>b.z-a.z)) {
     to(-8.30,s.z)
@@ -221,7 +223,7 @@ test('empty dispatch and call from both ends, sealed gate pressure, obstruction 
     assert.equal(j.pod.riding,false)
     move(j,625)
     assert.equal(j.pod.dock,dock)
-    walk(j,0,z-s*.77)
+    walk(j,0,z-s*(plan.pod.sealInset[dock]+.55))
     use(j,'ride')
     j.aim(-j.yaw,0)
     move(j,10,{forward:-s})
@@ -335,8 +337,21 @@ test('authored grove obstacles stop the body and camera, then permit the offset 
     start:plan.path.spawn, halfWidth:plan.bunker.width/2, depth:plan.bunker.depth, low:true,
   })
   j.walker.trees(grove.obstacles)
+  const origin=j.save()
+  const legacy=(x:number,z:number)=>j.restore({...origin,version:1,pos:{x,y:0,z}})
+  for(const offset of [-22,-16.5,0,9,13]){
+    assert.ok(legacy(0,83.5+offset))
+    assert.ok(Math.abs(j.pos.z-startZ-offset)<.00002)
+    const checkpoint=j.save()
+    assert.ok(j.restore(checkpoint))
+    assert.deepEqual(j.save(),checkpoint)
+  }
+  assert.equal(legacy(0,98),false)
+  j.reset()
   const trunk=grove.obstacles.find(a=>a.id==='GROVE/TRUNK/001')
   assert.ok(trunk)
+  assert.equal(legacy(trunk.x,83.5+trunk.z-plan.path.spawn),false)
+  j.reset()
   const yaw=Math.atan2(-trunk.x,plan.path.spawn-trunk.z)
   j.aim(yaw,0)
   move(j,74,{forward:1})

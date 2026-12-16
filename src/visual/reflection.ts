@@ -1,6 +1,6 @@
 import * as T from 'three'
 import {Reflector} from 'three/addons/objects/Reflector.js'
-import {cabinHalf,outerDock,plan} from '../world/plan'
+import {cabinHalf,innerDock,outerDock,plan} from '../world/plan'
 
 const R=plan.lab.wall,L=plan.entry.door
 /** One horizontal capture. Read the reflected scene's own depth to recover
@@ -11,7 +11,7 @@ export function polishedFloor(){
  const shader={
   name:'Worn oxide return',
   uniforms:{textureMatrix:{value:null},tDiffuse:{value:null},color:{value:null},
-   reflectionDepth:{value:null},worldFromClip:{value:new T.Matrix4()},cabinZ:{value:0},
+   reflectionDepth:{value:null},worldFromClip:{value:new T.Matrix4()},cabinZ:{value:0},span:{value:0},
    pixel:{value:new T.Vector2()},focal:{value:0}},
   vertexShader:`
    uniform mat4 textureMatrix;
@@ -23,7 +23,7 @@ export function polishedFloor(){
    }`,
   fragmentShader:`uniform sampler2D tDiffuse,reflectionDepth;
    uniform mat4 worldFromClip;
-   uniform float cabinZ,focal;
+   uniform float cabinZ,focal,span;
    uniform vec2 pixel;
    varying vec4 project;varying vec3 wp;
    float hash(vec2 p){vec3 q=fract(vec3(p.xyx)*vec3(.1031,.1030,.0973));q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
@@ -38,7 +38,11 @@ export function polishedFloor(){
     bool cabin=wp.z>${R.toFixed(4)}&&!corridor;
     if(dist<1.12||wp.x>3.37&&wp.z< -3.37)discard;
     if(corridor&&abs(wp.x)>${(plan.entry.width*.5-.03).toFixed(3)})discard;
-    if(cabin&&(abs(wp.x)>${(cabinHalf-.063).toFixed(4)}||abs(wp.z-cabinZ)>${(cabinHalf-.103).toFixed(4)}))discard;
+    if(cabin){
+     float width=mix(${(cabinHalf-.063).toFixed(4)},${(plan.span.halfWidth-.124).toFixed(4)},span);
+     float lengthZ=mix(${(cabinHalf-.103).toFixed(4)},${((outerDock-innerDock)/2-.115).toFixed(4)},span);
+     if(abs(wp.x)>width||abs(wp.z-cabinZ)>lengthZ)discard;
+    }
     vec2 uv=project.xy/project.w;
     vec3 V=normalize(cameraPosition-wp);
     vec2 local=wp.xz-vec2(0.,cabin?cabinZ:0.);
@@ -54,7 +58,7 @@ export function polishedFloor(){
     float ratio=separation/(.02+distanceToFloor+separation);
     // The roughness varies independently of the optical distance. Sampling
     // mips and a short vertical kernel avoids repeated hard bloom discs.
-    float roughness=(core?.037:cabin?.039:corridor?.052:.057)*clamp(1.+cloud*.8+fine*.29,.6,1.39);
+    float roughness=(core?.037:cabin?.039:corridor?.052:.049)*clamp(1.+cloud*.8+fine*.29,.6,1.39);
     float radius=clamp(roughness*ratio*focal,.8,30.);
     float lod=clamp(log2(radius*.83),0.,4.52);
     vec2 dy=vec2(.0,pixel.y)*radius*mix(.91,.56,abs(V.y));
@@ -62,8 +66,22 @@ export function polishedFloor(){
     glow+=(textureLod(tDiffuse,here+dy*.64,lod).rgb+textureLod(tDiffuse,here-dy*.64,lod).rgb)*.229;
     glow+=(textureLod(tDiffuse,here+dy*1.35,lod+.44).rgb+textureLod(tDiffuse,here-dy*1.35,lod+.44).rgb)*.101;
     float edge=pow(1.-abs(V.y),3.4);
-    float alpha=core?.044:((corridor?.104:cabin?.112:.19)+.334*edge)*(.94+.29*cloud-.18*fine);
+    float alpha=core?.044:((corridor?.104:cabin?.112:.19)+.372*edge)*(.94+.29*cloud-.18*fine);
     float wet=1.-.32*abs(scuff)*smoothstep(1.,8.,separation);
+    if(!core&&!cabin&&!corridor){
+     // Rough oxide catches the more distant illuminated apertures at
+     // grazing incidence. Preserve occlusion from chairs in the pass.
+     float skim=smoothstep(.66,.94,1.-abs(V.y))*smoothstep(.8,3.8,separation);
+     // DESK22. The window opposite the desk row has a wide amber
+     // return on the brushed aisle. Boost the distant contribution
+     // without lifting the dark feet of the chairs and partitions.
+     float aisle=smoothstep(5.5,8.15,-wp.x);
+     float lengthwise=aisle*smoothstep(.46,.88,abs(V.z));
+     float scatter=lengthwise*smoothstep(1.3,4.1,separation);
+     glow*=1.+1.46*skim+scatter*(1.18+1.42*skim);
+     glow+=scatter*vec3(.267,.182,.066)*(1.-smoothstep(2.4,8.,abs(wp.z-1.)));
+     alpha=mix(alpha,alpha+.105,scatter*(.39+.61*skim));
+    }
     gl_FragColor=vec4(min(glow,vec3(5.4))*vec3(1.,.911,.772),alpha*wet);
    }`
  }

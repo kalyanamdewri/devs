@@ -1,13 +1,13 @@
 {
   "fixture": "Isolated screen and local import on the Vite development server",
   "inputs": {
-    "scripts/projection-check.mjs": "9daa2bb08ab894f0c915927a6b1d600295f25ab3343d9204e0bd1d37d7c75601",
-    "src/systems/projection.ts": "8b912aff20e03d2f562c66cb7ee6e8393d1f3bdc453bd0f208ec8d56ffe9ebe3",
+    "scripts/projection-check.mjs": "86e1d0c8e79bc6eb0b8eccec4b5bf0478b44aef3371b2216d4356e47989c65f6",
+    "src/systems/projection.ts": "7f8820ea9d479417c2a1b8355186b417e6f1aedbabce483d3be840f681d4467f",
     "src/systems/media.ts": "eb5416ac5bef90531f1c2b9ff87374ad330b897d7765b34d763085f66bee7454",
-    "src/systems/timeline.ts": "52045d9d2bef510b6b5c9a0de10f9c63a56bb5fdc0e023ebf71df29732300bb0",
-    "src/visual/reconstruction.ts": "187474c6455a4fd96072d8c3f785d8b0298c6893bc8cd2203aa1782361e915ca",
+    "src/systems/timeline.ts": "7ef4fd6d4a05d56afc7ee6cf78f7f21727c6fee2b284e0070b875400093b199d",
+    "src/visual/reconstruction.ts": "9824ad275dbe25caf9053ede7e62da584ea7110f883978375cfdbba5fbcb9373",
     "src/visual/spill.ts": "b106a5202038897c2cc9b78142b3165c5466aedb7e55f00926ab119caf83cd68",
-    "package-lock.json": "d6c9551ebdb387f4f2baa3c1a39b806aaff0130b28c45b42bcd8b956fe20303c"
+    "package-lock.json": "e7d5e84b61e7a39b08b42c88e0f8fed4d3d033435f8061835a7b7148df7d752d"
   },
   "browser": "160.0.8195.19",
   "codecs": [

@@ -1,5 +1,7 @@
 /** Additional visit to exercise contrasts the daytime benchmark misses.
  * Record frame intervals without screenshots or camera jumps. */
+import {previewOrigin} from './ports.mjs'
+import {berth,startZ} from '../src/world/plan'
 import assert from 'node:assert/strict'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {chromium} from '@playwright/test'
@@ -14,7 +16,7 @@ const signature=buildId()
 const viewport={width:1920,height:1080}
 const errors:string[]=[]
 const browser=await chromium.launch(launchOptions)
-const page=await browser.newPage({baseURL:'http://127.0.0.1:4178',viewport,deviceScaleFactor:1})
+const page=await browser.newPage({baseURL:previewOrigin,viewport,deviceScaleFactor:1})
 page.on('pageerror',e=>errors.push(e.message))
 page.on('console',m=>{if(m.type()==='error')errors.push(m.text())})
 
@@ -48,7 +50,7 @@ try {
  // side camera, and keep both seat transfers in the contact measurement.
  const meter=readFileSync('scripts/evening-meter.js','utf8')
  await page.evaluate(meter)
- await walk(page,'z',72,true,17000)
+ await walk(page,'z',startZ-11.5,true,17000)
  await page.keyboard.down('q')
  await page.keyboard.down('ArrowLeft')
  await page.waitForFunction(()=>window.studyState.orbit>1.92)
@@ -59,7 +61,7 @@ try {
  await walk(page,'z',26.20,true,50000)
  assert.equal((await state(page)).action,'unlock')
  await press('e')
- await walk(page,'z',16.43,true,18000)
+ await walk(page,'z',berth[0],true,18000)
  await trip(page,async()=>{
   assert.ok((await state(page)).third)
   await press('c')
@@ -108,7 +110,7 @@ try {
  for(const name of ['GROVE','ORBIT','RIDER','SIDE','LAB','SEAT'])assert.ok(stages[name].frames>12,name)
  const overall=summarize(rows)
  const csv='intervalMs,stage,drawCalls,triangles\n'+rows.map(r=>r.join(',')).join('\n')+'\n'
- const data={signature,browser:'Chromium '+browser.version(),date:new Date().toISOString(),graphics:first.graphics,
+ const data={signature,browser:'Chromium '+browser.version(),graphics:first.graphics,
   quality:first.settings.quality,bootMs,estimate,night:true,viewport,buffer:first.buffer,overall,stages,rescues:end.rescues,errors,
   method:'Separate High visit. Third person at night with an orbit stop, rider and side views, first-person seat transfer, hand at touchpad, return to the instrument in third person. Callback intervals, no screenshots.',
   sha256:digest(csv),driver:digest(readFileSync('scripts/evening.ts')),meter:digest(meter)}

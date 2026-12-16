@@ -6,6 +6,7 @@ import assert from 'node:assert/strict'
 import {createServer} from 'node:http'
 import {once} from 'node:events'
 import {existsSync,readFileSync} from 'node:fs'
+import {readingReport} from './reading-report.mjs'
 import {alignedViews} from './upgrade-report.mjs'
 import {resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
@@ -43,7 +44,8 @@ function verifyAssets(){
 function releaseEvidence(site){
  verifyAssets()
  const {html}=alignedViews(site.signature)
- assert.ok(readFileSync('reports/upgrade.html','utf8')===html,'Stale V1/V2 viewer')
+ assert.ok(readFileSync('reports/reading.html','utf8')===readingReport(site.signature),'Stale linked spatial guide')
+ assert.ok(readFileSync('reports/upgrade.html','utf8')===html,'Stale V2/V3 viewer')
  const signed=file=>signedReport(file,site.signature)
  const saved=signed('reports/budgets.json')
  const live=budget(site)
@@ -59,6 +61,19 @@ function releaseEvidence(site){
  assert.deepEqual(saved.checks,[...siteChecks(recomputed),...live.checks.slice(siteChecks(site).length)])
  assert.deepEqual(saved.perf,live.perf,'Benchmark and budget disagree')
  assert.deepEqual(saved.startup,live.startup,'Recorded startup passes differ')
+ const boxes=read('reports/box-study.json')
+ assert.deepEqual(boxes.errors,[])
+ assert.equal(boxes.shots.length,32)
+ assert.equal(new Set(boxes.shots.map(s=>s.view)).size,32)
+ for(const file of ['scripts/box-study.mjs','tests/study/geometry.ts','tests/study/slice.ts','src/visual/entry-volume.ts','src/visual/portals.ts','src/world/transport.ts','public/lighting/diffuse.bin']){
+  assert.equal(boxes.inputs[file],digest(readFileSync(file)),'Stale visibility study '+file)
+ }
+ assert.ok(boxes.shots.some(s=>s.all.calls-s.filtered.calls>50))
+ for(const s of boxes.shots){
+  assert.ok(s.width===1280&&s.height===720&&s.all.calls>=s.filtered.calls&&s.all.triangles>=s.filtered.triangles)
+  for(const pass of [s.all,s.filtered])assert.equal(pass.calls,Object.values(pass.eyes).reduce((a,b)=>a+b,0))
+  for(const result of [s.delta,s.repeat])assert.ok(result.changed<=64&&result.peak<=8&&result.mean<.00025,s.view)
+ }
  const night=signed('reports/performance/evening.json')
  const csv=readFileSync('reports/performance/evening.csv','utf8')
  assert.equal(night.sha256,digest(csv))

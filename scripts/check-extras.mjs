@@ -6,14 +6,17 @@ import {join} from 'node:path'
 import {execFileSync} from 'node:child_process'
 import {read,digest,inspectSite} from './asset-check.mjs'
 import {imageRecord} from './asset-check-budget.mjs'
+import {checkGuideFiles} from './check-reading.mjs'
 import {alignedViews} from './upgrade-report.mjs'
+import {tourFiles} from './tour.mjs'
 
 const dir=process.argv[2]||'release'
 const site=inspectSite('dist')
-const file=end=>join(dir,'devs-v2-'+end)
+const file=end=>join(dir,'devs-v3-'+end)
 const play=read(file('play.json'))
+checkGuideFiles(site.signature,file('reading.html'))
 assert.equal(play.staticBuild,site.signature)
-assert.equal(play.path,'release/devs-v2-play.html')
+assert.equal(play.path,'release/devs-v3-play.html')
 assert.equal(digest(readFileSync(file('play.html'))),play.sha256)
 assert.equal(statSync(file('play.html')).size,play.bytes)
 assert.deepEqual(play.includes,site.files.filter(f=>f.path!=='index.html'&&
@@ -58,6 +61,31 @@ assert.equal(digest(readFileSync(file('comparison.html'))),digest(comparison.htm
 const tones=read('reports/tonal-checks.json'),sources=read('research/shots.json')
 const fixed=read('output/playwright/views/manifest.json')
 assert.equal(fixed.signature,site.signature)
+const photometry=read('research/photometry.json')
+const patches=read('research/surface-patches.json')
+for(const report of [photometry,patches])assert.equal(report.build,site.signature)
+let areas=0
+function verifyAreas(id,ref,source,frame,rows){
+ const view=fixed.views[id]
+ assert.ok(view.refs.includes(ref),id+' evidence')
+ assert.equal(view.sha256,frame)
+ assert.equal(sources.find(s=>s.id===ref)?.sha256,source)
+ assert.ok(rows.length>0)
+ areas+=rows.length
+}
+for(const [id,entry] of Object.entries(photometry.comparisons)){
+ verifyAreas(id,entry.evidence,photometry.sources[entry.evidence],entry.frameSha256,entry.rows)
+}
+for(const [id,entry] of Object.entries(patches.views)){
+ verifyAreas(id,entry.ref,entry.sourceHash,entry.frameHash,entry.regions)
+}
+for(const [id,lamps] of Object.entries(photometry.rails)){
+ assert.equal(sources.find(s=>s.id===id)?.sha256,photometry.sources[id])
+ assert.equal(lamps.length,9)
+}
+assert.equal(Object.keys(patches.views).length,8)
+assert.equal(Object.keys(photometry.comparisons).length,3)
+console.log(areas,'surface and rail measurements checked')
 if(tones.signature===site.signature){
  assert.deepEqual(tones.stats.map(t=>t.id).sort(),Object.keys(fixed.views).sort())
  for(const row of tones.stats){
@@ -100,6 +128,19 @@ const film=read(file('walkthrough.json'))
 const movie=file('walkthrough.mp4')
 assert.equal(film.signature,site.signature)
 assert.equal(digest(readFileSync(movie)),film.export.sha256)
+const encoded=read(join(dir,'inspection.json'))
+assert.equal(encoded.signature,site.signature)
+assert.equal(encoded.film,film.export.sha256,'Decode this recording with npm run film:inspect')
+assert.deepEqual(encoded.chapters.map(c=>c.chapter),film.marks.slice(0,-1).map(m=>m.name))
+assert.deepEqual(encoded.chapters.map(c=>c.cue),read('research/tour.json').map(t=>t.cue))
+assert.deepEqual(encoded.recording.export,film.export.streams.slice(0,2))
+assert.ok(encoded.chapters.every(c=>c.lumaP99-c.lumaP01>15)&&encoded.audio.peakDBFS<-.1)
+assert.equal(encoded.recording.positions,film.route.length)
+for(const [i,d] of encoded.audio.risesDB.entries()){
+ assert.equal(d,Number((encoded.audio.restored[i].peakDBFS-encoded.audio.partial[i].peakDBFS).toFixed(2)))
+ assert.ok(i===1||i===4?d>=8:Math.abs(d)<7)
+}
+assert.equal(encoded.audio.risesDB.length,5)
 const probe=JSON.parse(execFileSync('ffprobe',['-v','error','-of','json','-show_chapters','-show_streams',movie],{encoding:'utf8'}))
 const video=probe.streams.find(s=>s.codec_type==='video')
 const audio=probe.streams.find(s=>s.codec_type==='audio')
@@ -114,7 +155,20 @@ for(const [i,chapter] of probe.chapters.entries()){
  assert.equal(p.rescues,0)
 }
 assert.ok(film.marks.some(s=>s.side&&s.pod.riding&&s.pod.phase==='travelling'))
-assert.ok(film.marks.some(s=>s.seat==='STOOL-DESK-R3'))
+const atMark=name=>{
+ const mark=film.marks.find(s=>s.name===name)
+ assert.ok(mark,'Missing chapter '+name)
+ return mark
+}
+for(const [name,signal] of [['Partial sound','early'],['Recovered sound','sound']]){
+ const mark=atMark(name)
+ assert.equal(mark.seat,'STOOL-DESK-R3')
+ assert.equal(mark.audition.signal,signal)
+ assert.ok(mark.audition.playing&&mark.audition.progress<.2)
+}
+assert.equal(atMark('Window seat').seat,'')
+assert.ok(atMark('Theatre').scans>atMark('Window seat').scans)
+assert.ok(atMark('Sugar sample').at<atMark('Theatre').at)
 for(const [name,reel] of [['Past','past'],['Fictional alternative','future'],['Replaying this ride','crossing']]){
  const at=film.marks.findIndex(m=>m.name===name)
  assert.ok(at>=0&&at<film.marks.length-1,'Missing chapter '+name)
@@ -124,4 +178,7 @@ for(const [name,reel] of [['Past','past'],['Fictional alternative','future'],['R
  assert.ok(film.marks[at+1].at-chapter.at>3.8,'Short chapter '+name)
 }
 assert.ok(film.worstGapMs<180&&film.sourceFrames>24*Number(video.duration))
+for(const [name,value] of Object.entries(tourFiles(dir))){
+ assert.equal(digest(readFileSync(join(dir,name))),digest(value),'Stale guided tour '+name)
+}
 console.log(video.nb_frames,'frames and',probe.chapters.length,'recorded chapters verified')

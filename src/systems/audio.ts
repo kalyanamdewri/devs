@@ -3,7 +3,7 @@ import { projector, scanner, type XZ } from '../world/layout'
 import type { Journey } from './journey'
 import type { Timeline } from './timeline'
 import { ambience, impulse, sequence, sourceRate, transient, type Bed, type Chamber, type Cue } from './audio-samples'
-import { PendulumClock, Thresholds, space, type Listener, type SoundEvent } from './audio-space'
+import { PendulumClock, Thresholds, projectedSound, space, type Listener, type SoundEvent } from './audio-space'
 
 type Profile = ReturnType<typeof space>
 type Lane = {source:AudioBufferSourceNode, level:GainNode, image:StereoPannerNode}
@@ -11,7 +11,7 @@ type Layer = Lane & {gain:number,pan:number,pitch:number,retire:number}
 type Voice = Lane & {kind:Cue,ending:boolean,place?:XZ,pan:number}
 type Returns = {input:ConvolverNode,wet:GainNode}
 const {min,max,floor,abs,hypot,cos}=Math
-const echo:Record<Chamber,number>={hard:.226,small:.157,lined:.088,overlook:.084}
+const echo:Record<Chamber,number>={hard:.226,tunnel:.314,small:.157,lined:.088,overlook:.084}
 const impact = { earth:.39, slab:.34, metal:.327, vinyl:.291, carpet:.212 }
 const origin={x:0,z:0}
 const isClick=(kind:Cue)=>kind==='single'||kind==='double'
@@ -135,7 +135,7 @@ export class SpatialMix {
     }
   }
 
-  private ambience(s:Profile,t:Timeline){
+  private ambience(s:Profile,signal:ReturnType<typeof projectedSound>|undefined,headset:boolean){
     // Four independent offsets and rates give a diffuse exterior. Two nearby
     // streams of needles sit against distant, lower canopy movement.
     const wind=s.trees
@@ -143,14 +143,20 @@ export class SpatialMix {
     this.bed('valley','canopy',.151*wind,s.anchor({x:16,z:86},9),1.117,.37,3.6)
     this.bed('west','needle',.046*wind,s.anchor({x:-7,z:79},6),1.065,.28,.6)
     this.bed('east','needle',.036*wind,s.anchor({x:5,z:49},5),.918,.24,2.36)
-    this.bed('room','room',s.room,0,1,.18)
-    this.bed('coil','machine',.391*s.machine,s.anchor(origin,1.75))
-    this.bed('desk','rack',s.rack,s.anchor(s.desks,2.4),.971)
+    // Only the office audition reduces nearby room sound. The fixed centre
+    // feed has no theatre motor, positional movement or convolution send.
+    const outside=headset ? .36 : 1
+    this.bed('room','room',s.room*outside,0,1,.18)
+    this.bed('coil','machine',.391*s.machine*outside,s.anchor(origin,1.75))
+    this.bed('desk','rack',s.rack*outside,s.anchor(s.desks,2.4),.971)
     this.bed('scan','rack',s.imager,s.anchor(scanner,1.8),1.16,.21,.89)
     this.bed('tap','water',.374*s.stream,s.anchor(spout,.56),1,.048)
     this.bed('drive','cabin',.956*s.mount,-.23*s.rail,.91+.22*s.drive,.125)
     this.bed('frame','cabin',.263*s.mount,s.rail,.932+.215*s.drive,.115,1.42)
-    this.bed('reel','print',s.screen&&t.playing&&t.reel!=='local'?.082:0,s.anchor(projector,1.6),1,.094)
+    const pan=s.anchor(projector,1.6)
+    this.bed('reel','print',headset?0:signal?.print??0,pan,1,signal?.noise ? .024 : .094)
+    this.bed('hiss','static',headset?0:signal?.noise??0,pan,1,.024)
+    this.bed('headset','static',headset?signal?.noise??0:0,0,1,.016)
   }
 
   private detach(v:Voice){
@@ -173,6 +179,7 @@ export class SpatialMix {
     if(event.level<.0005||this.voices.size>=16)return
     const now=this.context.currentTime
     const {kind,level,pan,rate=1,variation=0,place}=event
+    if(kind==='flush')for(const voice of this.voices)if(voice.kind===kind)this.stop(voice)
     const lane=this.lane(kind+'-'+variation,()=>transient(kind,variation))
     const v:Voice={...lane,kind,place,ending:false,pan}
     // The screen impact already includes a damped shell response. Leaving
@@ -210,7 +217,7 @@ export class SpatialMix {
     }
   }
 
-  step(j:Listener,t:Timeline,volume:number,night=false){
+  step(j:Listener,t:Timeline,volume:number,night=false,audition?:Timeline){
     if(this.disposed)return
     const now=this.context.currentTime
     this.retire(now)
@@ -229,7 +236,11 @@ export class SpatialMix {
     this.lastPosition.x=s.x
     this.lastPosition.z=s.z
     this.change(s.gap?0:.86*min(1,volume))
-    this.ambience(s,t)
+    const excerpt=j.area==='DESKS'&&audition?.playing&&audition.reel==='past'&&
+      (audition.signal==='early'||audition.signal==='sound') ? audition : undefined
+    const headset=!!excerpt,source=excerpt??t
+    const signal=(s.screen||headset)?projectedSound(source):undefined
+    this.ambience(s,signal,headset)
     const play=(e:SoundEvent)=>this.play(e,s.chamber)
     this.thresholds.sample(j,s,reset,play,this.stopTrack)
 
@@ -263,21 +274,24 @@ export class SpatialMix {
       this.nextBird=now+(night?3.7+4.9*this.random():5.87+10.7*this.random())
     }
     for(const v of this.voices)if(v.place&&!v.ending){
-      if(s.trees<.08){this.stop(v);continue}
-      const pan=s.anchor(v.place)
+      const fixture=v.kind==='flush'
+      const outOfRange=fixture ? j.area!=='WASHROOM'||!j.services.flushes : s.trees<.08
+      if(outOfRange){this.stop(v);continue}
+      const pan=s.anchor(v.place,fixture ? .68 : 1)
       if(abs(v.pan-pan)>.009){
         v.pan=pan
         v.image.pan.setTargetAtTime(pan,now,.046)
       }
     }
-    const tick=this.projection.sample(t,s.screen)
+    const tick=this.projection.sample(source,!!signal)
     if(this.projection.discontinuity)for(const v of this.voices)if(isClick(v.kind))this.stop(v)
-    if(tick!==undefined){
-      const pair=t.reel==='future'
+    if(tick!==undefined&&signal?.hit){
+      const pair=source.reel==='future'
       const side=(tick%2?-1:1)*(pair?-1:1)
-      const pan=s.anchor({x:projector.x+side*.43,z:projector.z},1.8)
-      const distance=1-.36*min(1,s.distance(projector)/7)
-      play({kind:pair?'double':'single',pan,level:.213*distance*Math.exp(-.021*t.time)})
+      const pan=headset?0:s.anchor({x:projector.x+side*.43,z:projector.z},1.8)
+      const distance=headset ? .86 : 1-.36*min(1,s.distance(projector)/7)
+      play({kind:pair?'double':'single',pan,variation:signal.variation,
+        level:.213*signal.hit*distance*Math.exp(-.021*source.sampleTime)})
     }
   }
 
@@ -361,11 +375,11 @@ export class Soundscape {
       void c.suspend().catch(()=>{}).finally(()=>{this.suspending=false})
     },stop ? 44 : 360)
   }
-  step(j:Journey,t:Timeline,gain:number,night=false){
+  step(j:Journey,t:Timeline,gain:number,night=false,audition?:Timeline){
     if(this.paused||this.ctx?.state!=='running')return
     if(gain>0)this.clearTimer()
     try{
-      this.mix?.step(j,t,gain,night)
+      this.mix?.step(j,t,gain,night,audition)
     }catch{
       // A driver or node allocation failure must leave the walk interactive.
       // Release partial state so the next user gesture can retry.

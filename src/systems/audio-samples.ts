@@ -1,3 +1,5 @@
+import { outerDock, plan } from '../world/plan'
+
 /** Original sample-level synthesis. Short deterministic sources are shared by
  * all plays of a cue. No media element, recorder, worklet or fetch is involved. */
 export const sourceRate = 24000
@@ -14,9 +16,9 @@ export function sequence(seed:number) {
 
 export type Surface = 'earth'|'slab'|'metal'|'vinyl'|'carpet'
 export type Cue = Surface|'cloth'|'warble'|'pip'|'chirp'|'track'|'latch'|'release'|'dock'|
-  'glass'|'cooler'|'valve'|'reader'|'scanner'|'single'|'double'|'pad'|'rollers'
-export type Bed = 'canopy'|'needle'|'room'|'machine'|'cabin'|'rack'|'print'|'water'
-export type Chamber = 'overlook'|'hard'|'small'|'lined'
+  'glass'|'cooler'|'valve'|'flush'|'reader'|'scanner'|'single'|'double'|'pad'|'rollers'
+export type Bed = 'canopy'|'needle'|'room'|'machine'|'cabin'|'rack'|'print'|'water'|'static'
+export type Chamber = 'overlook'|'hard'|'tunnel'|'small'|'lined'
 
 function seedFor(key:string, variation:number) {
   let v = 719*(1+variation)
@@ -51,6 +53,7 @@ function partial(out:Float32Array, start:number, hz:number, gain:number, decay:n
 const length:Record<Cue,number> = {
   earth:.42,slab:.32,metal:.43,vinyl:.33,carpet:.34,cloth:.43,warble:.89,pip:.73,chirp:1.18,
   track:.96,latch:.33,release:.46,dock:.54,glass:.45,cooler:.765,valve:.19,reader:.185,scanner:.61,single:.21,double:.25,pad:.092,rollers:.514,
+  flush:2.61,
 }
 const sole:Record<Surface,[number,number,number,number]> = {
   // Heel resonance, sole friction cutoff, grain count and scuff onset.
@@ -122,10 +125,23 @@ function strike(out:Float32Array, second:boolean){
   }
 }
 
+// Re-use the intact contact as the source. Successively narrower low-pass
+// filters and a short dropout obscure its bright, closely spaced modes.
+function damage(out:Float32Array, variant:number){
+  const k=slope(variant===1?2120:variant===2?1440:910)
+  const gap=frames(.011+.003*variant),end=gap+frames(.004+.002*variant)
+  let a=0,b=0
+  for(let i=0;i<out.length;i++){
+    a+=k*(out[i]-a)
+    b+=k*(a-b)
+    out[i]=b*min(1,max(0,gap-i,i-end)/24)
+  }
+}
+
 /** Mono, peak-normalised one-shot. The gain and image are set at the source's
  * current world position by the playback graph. */
 export function transient(kind:Cue, variation=0){
-  const random=sequence(seedFor(kind,variation))
+  const random=sequence(seedFor(kind,kind==='single'||kind==='double'?0:variation))
   const out=new Float32Array(frames(length[kind]))
   if(kind in sole) step(out,kind as Surface,random,variation%2 ? 1 : -1)
   else switch(kind){
@@ -158,6 +174,22 @@ export function transient(kind:Cue, variation=0){
       partial(out,.001,690,.58,.016,424)
       partial(out,.008,1827,.34,.007,1620)
       noise(out,random,.002,.141,616,4520,.54,.05,1.12)
+      break
+    case 'flush':
+      // Short spring return, turbulent rush, then larger air pockets as
+      // the level falls. This one-shot is separate from the basin loop.
+      partial(out,.003,441,.45,.025,382)
+      partial(out,.031,1214,.17,.012)
+      noise(out,random,.001,.087,442,2154,.62,.056,2.1)
+      noise(out,random,.067,1.83,73,570,2.65,.26,1.1)
+      noise(out,random,.123,1.55,525,4430,.66,.18,1.21)
+      noise(out,random,.713,1.85,67,284,1.89,.32,2.17)
+      for(let i=0;i<94;i++){
+        const u=random(),t=.293+1.98*u
+        const f=(182+589*random()**2)*(1-.52*u)
+        partial(out,t,f,.028+.17*u,.009+.022*u,f*1.61,.003)
+        noise(out,random,t,.044+.094*random(),115,2234,.16,.26)
+      }
       break
     case 'rollers':
       // Low urethane roll over a small joint. The paired wheels and two
@@ -209,6 +241,7 @@ export function transient(kind:Cue, variation=0){
     case 'single': case 'double':
       strike(out,kind==='double')
       noise(out,random,0,.009,1380,8350,.36,.074,3)
+      if(variation>0)damage(out,variation)
       break
   }
   let peak=.0001
@@ -221,12 +254,13 @@ export function transient(kind:Cue, variation=0){
 }
 
 const periods:Record<Bed,number> = {
-  canopy:7.37,needle:5.89,room:4.63,machine:5.71,cabin:3.23,rack:3.79,print:2.83,water:2.487,
+  canopy:7.37,needle:5.89,room:4.63,machine:5.71,cabin:3.23,rack:3.79,print:2.83,water:2.487,static:2.371,
 }
 const spectra:Record<Bed,[number,number,number,number]> = {
   // Two filtered noise bands and the mix of the brighter one.
   canopy:[75,360,2840,.101],needle:[325,1120,6740,.49],room:[64,401,1290,.106],
   machine:[151,565,2170,.16],cabin:[57,250,761,.091],rack:[210,581,2930,.29],print:[280,1240,3450,.27],water:[311,1416,7664,.33],
+  static:[571,1715,5180,.46],
 }
 
 /** Precompute the slow textures once, with overlapping loop boundaries.
@@ -305,9 +339,26 @@ export function ambience(kind:Bed){
   return out
 }
 
+// Estimate the extra path from a shoe near the passage centreline to each
+// ear, relative to the dry contact. The six images represent two sides, the
+// ceiling, both ends and a two-side bounce. One fixed pair keeps the number
+// of convolution nodes independent of the listener's speed and location.
+function tunnelReturns(ear:number){
+  const {door,width,height}=plan.entry
+  const length=door-outerDock,head=1.58,sole=.03,dy=head-sole
+  const direct=Math.hypot(dy,ear)
+  return [
+    Math.hypot(width+ear,dy),Math.hypot(width-ear,dy),
+    Math.hypot(ear,2*height-head-sole),
+    Math.hypot(ear,dy,2*.44*length),Math.hypot(ear,dy,2*.56*length),
+    Math.hypot(2*width+ear,dy),
+  ].map(path=>(path-direct)/343)
+}
+const tunnel=[tunnelReturns(-.087),tunnelReturns(.087)]
 const spaces:Record<Chamber,[number,number,number,number]>={
   // Length, first return, air absorption and relative diffuse level.
   overlook:[.42,.059,1730,.37],hard:[.71,.018,5270,.64],
+  tunnel:[.84,Math.min(...tunnel[0]),4120,.54],
   small:[.196,.0078,3220,.39],lined:[.29,.024,1240,.31],
 }
 
@@ -317,8 +368,9 @@ export function impulse(kind:Chamber, rate:number, channel:0|1){
   const random=sequence(seedFor(kind,channel+7))
   const [duration,first,hz,diffuse]=spaces[kind]
   const out=new Float32Array(floor(rate*duration))
-  const taps=[.77,-.52,.39,.34,-.29,.23]
-  const arrivals=taps.map((_,i)=>floor(rate*first*(1+.57*i+.18*random())))
+  const taps=kind==='tunnel'?[.76,.49,.43,-.37,.29,-.23]:[.77,-.52,.39,.34,-.29,.23]
+  const arrivals=kind==='tunnel'?tunnel[channel].map(t=>floor(rate*t)):
+    taps.map((_,i)=>floor(rate*first*(1+.57*i+.18*random())))
   const start=floor(first*1.39*rate)
   const k=1-exp(-tau*hz/rate)
   let filtered=0,power=0
