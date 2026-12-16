@@ -8,7 +8,7 @@
  <link rel="icon" href="./cube.svg" type="image/svg+xml">
  <title>DEVS · Amaya Research Facility</title>
  <style>body{color:#f9efd9;background:#0c0c0b;margin:0;font-family:Arial,sans-serif}[hidden]{display:none!important}#loading{text-align:center;z-index:50;background:radial-gradient(at 50% 45%,#1d1913 0,#100f0d 56%,#0b0a08);place-content:center;justify-items:center;display:grid;position:fixed;inset:0}#loading b{letter-spacing:.65em;padding-left:.65em;font:400 17px monospace}#loading p{color:#d6c8b5;max-width:370px;margin:14px 18px 0;font:13px/1.6 system-ui}#loading img{filter:drop-shadow(0 0 18px #fbc27f5e);margin-bottom:24px;display:block}#loading i{background:#493d2e;width:min(214px,66vw);height:2px;margin:27px auto 0;display:block;overflow:hidden}#loading i:after{content:"";transform-origin:0;height:100%;transform:scaleX(var(--load,.03));background:#ffdda1;transition:transform .18s ease-out;display:block}#loading:has(#retry:not([hidden])) i{display:none}#loading:has(#retry:not([hidden])) p{margin-bottom:20px}@media (prefers-reduced-motion:reduce){#loading i:after{transition:none}}#retry{color:inherit;cursor:pointer;background:0 0;border:1px solid;margin:auto;padding:12px 24px}</style>
-  <script type="module" crossorigin src="./assets/index-OHC5LRFL.js"></script>
+  <script type="module" crossorigin src="./assets/index-sTzm4sH3.js"></script>
 </head>
 <body>
  <div id="loading" role="status">
@@ -75,7 +75,7 @@
    <aside id="notes"></aside>
    <div id="focus-mark" aria-hidden="true"></div>
    <div class="camera-controls">
-    <label>Lens <input id="fov" type="range" min="16" max="99" value="61"><output id="angle">61°</output></label>
+    <label>Lens <input id="fov" type="range" min="5" max="99" value="61"><output id="angle">61°</output></label>
     <div id="photo-controls" hidden>
      <label>Aperture
       <select id="aperture" aria-label="Aperture">
@@ -132,10 +132,20 @@
     <p class="note">Resume uses your latest automatic checkpoint. Save position keeps a separate copy until you save again. Both stay in this browser.</p>
    </section>
    <section id="plan-page" hidden>
-    <h2>Floor plan</h2>
-    <svg id="lab-plan" viewBox="0 0 340 416" role="img" aria-label="Plan of the main floor and docks. The computer is central, workstations are on the left and the projection room is past the scanner on the right."></svg>
+    <div class="plan-title"><h2 id="map-title">Floor plan</h2><button id="section-toggle" class="outline" aria-controls="map-cut" aria-pressed="false">Section</button></div>
+    <div id="plan-figure">
+    <svg id="lab-plan" viewBox="0 0 340 416" role="img" aria-label="Plan of the main floor and docks. The computer is central, workstations are on the left and the visualization chamber is past the scanner on the right."></svg>
     <p id="map-location" class="note"></p>
     <p id="map-advice"></p>
+    <button id="map-study" class="outline">Inspect the evidence here</button>
+    </div>
+    <div id="map-cut" hidden>
+     <svg id="section-figure" viewBox="0 0 344 308" role="img" aria-label="Section at the axis. The car is between two berths at the laboratory level. The vacuum extends underneath the suspended cube."></svg>
+     <label><input type="checkbox" id="section-overlay">Overlay 13 yards of concrete</label>
+     <p id="section-reading" aria-live="polite"></p>
+     <p class="note">Episode 1 · lines 272–283. The wording leaves the measurement endpoints open. This diagram uses the dimensions of the walk.</p>
+     <button id="section-study" class="outline">Inspect the eight-yard gap</button>
+    </div>
    </section>
    <section id="controls-page" hidden>
     <h2>Controls</h2>
@@ -158,7 +168,7 @@
     </dl>
     <h3>Walk the facility</h3>
     <p>Follow the path between the markers. Use the reader at the recessed entrance. Step all the way into the capsule, then use it to cross.</p>
-    <p>At the laboratory, turn left for the workstations or right for the scanning table. Walk past the table through the two sliding doors to reach the projection room. You can also follow the outer aisle around the computer.</p>
+    <p>At the laboratory, turn left for the workstations or right for the scanning table. Walk past the table through the two sliding doors to reach the visualization chamber. You can also follow the outer aisle around the computer.</p>
     <p>Use a seat to watch, then close the controls and stand. Return by the same capsule. Use the outer edge of a dock to send it away or call it back.</p>
     <p class="note">On touchscreens, move with the left pad and drag the scene to look around. Tap the prompt to interact.</p>
    </section>
@@ -180,22 +190,56 @@
      <div><dt>Connectors</dt><dd>≈ 3,000</dd></div>
      <div><dt>Illuminated acrylic panels</dt><dd>40</dd></div>
     </dl>
-    <p class="note">Documented by the prop fabricator, Artem. Hidden routes and distribution are estimates. Enter through either side glass door for a closer look.</p>
+    <p class="note">Documented by the prop fabricator, Artem. The central unit connects to equipment above and below. Those joints and hidden routes are estimates. Enter through either side glass door for a closer look.</p>
     <button class="outline" id="macro">Inspect the wiring <span data-icon="arrow"></span></button>
    </section>
    <section id="terminal-page" hidden>
     <h2 id="station-name">Observation</h2>
-    <p class="caps">Phase residual</p>
+    <p id="station-mode" class="caps">Phase residual</p>
+    <section id="trace-file" hidden>
+     <pre><code id="trace-code"></code></pre>
+     <label for="trace-index">Index <input id="trace-index" type="range" min="0" max="120" step="1" value="55"><output id="trace-id" for="trace-index">55</output></label>
+     <div id="trace-reading"><span id="trace-eval"></span><span id="trace-value"></span></div>
+     <small id="trace-frame"></small>
+    </section>
+    <section id="listen-box" hidden aria-label="Compare a five second pendulum sample">
+     <div id="beat-index" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+     <button class="outline" id="listen-early" aria-label="Play early sound" aria-pressed="false">Early</button>
+     <div id="beats-early" aria-hidden="true"></div>
+     <button class="outline" id="listen-sound" aria-label="Play recovered sound" aria-pressed="false">Recovered</button>
+     <div id="beats-sound" aria-hidden="true"></div>
+     <div id="listen-clock"></div>
+     <button class="outline" id="listen-stop" disabled>Stop</button>
+     <span id="listen-state"></span>
+     <span id="listen-result" class="sr" role="status"></span>
+    </section>
     <canvas width="768" height="408" id="graph" aria-label="Simulated residuals over time"></canvas>
-    <div class="flex control-line"><label>Channel <select id="channel"><option>A</option><option>B</option><option>C</option></select></label><button id="hold" class="outline">Hold</button></div>
+    <div class="flex control-line"><label>Channel <select id="channel"><option>A</option><option>B</option><option>C</option></select></label><button class="outline" id="listen-toggle" aria-pressed="false" aria-controls="listen-box">Listen</button><button class="outline" id="source-toggle" aria-pressed="false" aria-controls="trace-file">Code</button><button id="hold" class="outline">Hold</button></div>
     <p id="station-note" class="note"></p>
    </section>
    <section id="scan-page" hidden>
-    <h2>Scanning table</h2>
-    <canvas id="sweep-graph" width="768" height="304" role="img" aria-label="Sections through a twenty-sided calibration piece"></canvas>
-    <p>Trace the cross sections of a twenty-sided calibration piece on the table.</p>
-    <button class="outline" id="scan-start">Start sweep <span data-icon="arrow"></span></button>
-    <p id="scan-status" aria-live="polite">Ready</p><progress id="scan-meter" max="3" value="0"></progress>
+    <div class="slice-header">
+     <h2>Scanning table</h2>
+     <button class="outline" id="scan-start" type="button"><span id="scan-verb">Start sweep</span><span data-icon="arrow"></span></button>
+    </div>
+    <div class="slice-progress">
+     <span id="scan-status" role="status">Ready</span>
+     <progress id="scan-meter" aria-label="Sweep progress" max="3" value="0"></progress>
+    </div>
+    <canvas id="sweep-graph" width="768" height="336" role="img" aria-label="Enlarged sugar cube awaiting a sweep"></canvas>
+    <div id="scan-options" hidden>
+     <div class="slice-modes" role="group" aria-label="Reconstruction mode">
+      <button type="button" id="scan-measured" aria-pressed="true">Measured</button>
+      <button type="button" id="scan-inward" aria-pressed="false">Inward</button>
+      <button type="button" id="scan-outward" aria-pressed="false">Outward</button>
+     </div>
+     <div class="slice-plane">
+      <input id="scan-plane" type="range" min="0" max="12" step="1" value="6" aria-label="Section position" aria-describedby="scan-description">
+      <output for="scan-plane" id="scan-x">0 mm</output>
+      <label id="scan-verify" hidden><input type="checkbox" id="scan-check">Check model</label>
+     </div>
+    </div>
+    <p id="scan-description" class="note">Sweep the enlarged sugar model to reveal its internal cavities.</p>
    </section>
   </div>
   <div class="sheet-bottom"><button id="back" class="minor" data-icon="left">Back</button><button class="minor" data-open="credits">About &amp; credits</button></div>
@@ -205,6 +249,7 @@
    <label class="sr" for="reel">Projection</label>
    <select id="reel"><option value="past">Past · The pendulum</option><option value="future">Future · A different release</option><option value="crossing" disabled>Your last crossing</option><option value="local" disabled>Local media</option></select>
    <span id="reel-info">Original scripted replay</span>
+   <button id="blank" type="button" aria-label="Blank screen" title="Blank the screen and stop playback">Blank</button>
    <button id="import" title="Open local media" aria-label="Open local media" data-icon="file"></button>
    <input id="media" hidden type="file" accept="image/png,image/webp,image/jpeg,video/mp4,video/webm">
    <button id="remove-file" hidden title="Remove local media" aria-label="Remove local media" data-icon="remove"></button>
@@ -218,6 +263,29 @@
    <label for="clarity">Clarity</label><input id="clarity" type="range" min="0" max="1" step=".01">
    <button aria-pressed="true" title="Clear gradually" id="auto">Auto</button>
   </div>
+  <section id="signal-panel" aria-label="Signal study">
+   <div class="signal-bar">
+    <label for="signal">Signal</label>
+    <select id="signal">
+     <option value="early">Early · Partial loss</option>
+     <option value="sound">Sound restored</option>
+     <option value="resolved">Picture restored</option>
+     <option value="auto">Gradual reveal</option>
+     <option value="manual">Manual clarity</option>
+    </select>
+    <time id="source-time" title="Displayed source time"></time>
+    <button id="study-toggle" type="button" aria-expanded="false" aria-controls="study-tools">Compare</button>
+   </div>
+   <div id="study-tools" hidden>
+    <div class="signal-bar">
+     <label>Camera <select id="site"><option value="track">Tracking</option><option value="fixed">Fixed</option><option value="high">High angle</option></select></label>
+     <label id="depth-control">Lookback <input type="range" id="depth" min="0" max="1" step=".01" value=".72"></label>
+     <label id="limit-control" hidden><input id="limit" type="checkbox" checked>Limit at 12 s</label>
+     <button id="offset" aria-pressed="false" type="button" title="Compare a sample one second later">+1 s</button>
+    </div>
+    <p id="signal-guide"></p>
+   </div>
+  </section>
   <p hidden id="media-error" role="alert"></p>
  </dialog>
 </body>

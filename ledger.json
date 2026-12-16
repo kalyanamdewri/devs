@@ -58,15 +58,16 @@
       ]
     },
     "DESK22": {
-      "observation": "Seamed dark reflective floor, gridded soffit, bolt-down monitor legs, aluminium frames, rows of five-spoke black chairs, low perimeter strip. Red post at glass corner. In the right-hand crop (x 1834–2488, y 517–977), six sloping housings stand above narrow frames, with two groups of three and a lower crossbar. Two separate low rectangular frames are visible under the small openings at the far end of the aisle. Chair bases project beyond the desk edge while the fronts of the seats tuck under.",
+      "observation": "Seamed dark reflective floor, gridded soffit, bolt-down monitor legs, aluminium frames, rows of five-spoke black chairs, low perimeter strip. Red post at glass corner. In the right-hand crop (x 1834–2488, y 517–977), six sloping housings stand above narrow frames, with two groups of three and a lower crossbar. Two separate low rectangular frames are visible under the small openings at the far end of the aisle. Chair bases project beyond the desk edge while the fronts of the seats tuck under. Five near frame boundaries separate four monitor housings. Screens alternate with backs along the near run.",
       "source": "S2",
       "status": "directly observed",
       "confidence": "high",
       "creator": "Adam Squires",
       "timecode": null,
       "conflicts": [
-        "Desk count obscured by overlap. Facing screens appear to alternate the same way in ART15 despite a change in viewing side. Reflection, dressing or different desks could account for the change."
-      ]
+        "The far bank overlaps. MODEL10 and ART15 support a second four-place run. The order of screen faces may vary with set dressing or reflections. See maquette.md."
+      ],
+      "interpretation": "Two four-desk banks on the west. The east equipment cases are a separate group. Their six horizontal centres fit to 4.03 px RMS at 2,500 px. Position in depth and the far desk count are less certain."
     },
     "POD-A": {
       "observation": "Near inner dock with dark underside, tapered door cheek, thin platform and two transparent sides. Small warm square line below office.",
@@ -91,15 +92,16 @@
       ]
     },
     "C02": {
-      "observation": "Diagonal wide showing belt lights above and below office quarter, glass bands and relief on every surrounding surface.",
+      "observation": "Diagonal wide with upper and lower lights, glass bands and continuous gold relief. A translucent span has two side braces meeting at hubs near (528, 629) and (886, 628) on the 2500 px frame.",
       "source": "S3",
       "status": "directly observed",
       "confidence": "high",
       "creator": "FX / DNEG",
       "timecode": null,
       "conflicts": [
-        "Braced spanning structure belongs to a different transit state. It is not the ordinary travelling pod."
-      ]
+        "Other views show the short car with open space on either side. This structure has a different profile. No text identifies its function."
+      ],
+      "interpretation": "The six visible pin centres fit two braced bays with 3.61 px RMS error. The same docks support two visual interpretations. Purpose and construction of the long enclosure remain unknown. G lets you compare them."
     },
     "C06": {
       "observation": "Setting sun over side ribs, wooded rim of clearing and bright reflective top.",
@@ -132,7 +134,8 @@
       "timecode": null,
       "conflicts": [
         "Screen image, no physical scale marked."
-      ]
+      ],
+      "interpretation": "A second square is visible through the right aperture. The east table was shifted 1.41 m towards the aisle to clear the overlapping openings on two trial lenses. Width at the second square remains uncertain. The table location is inferred."
     },
     "C09": {
       "observation": "Looking outward through layered sliding glass, through a vented return and small side displays. No large interior handrail.",
@@ -143,10 +146,11 @@
       "timecode": null,
       "conflicts": [
         "Axis and depth inferred from wall behind portal."
-      ]
+      ],
+      "interpretation": "The louvres, farther glass and dock inform the lens. The nearer vertical lines remain too far apart. Their faint central bond and the depth of both shutters are inferred."
     },
     "MODEL10": {
-      "observation": "Roofless model. Nine bays, long workstation bank, closed corner, square gridded core, clipped corner and curved partition. A loose capsule form sits to the right.",
+      "observation": "Roofless model. Nine bays, long workstation bank, closed corner, square gridded core, clipped corner and curved partition. A loose capsule form sits to the right. Four upright housings can be distinguished in the exposed bank. Both frames alongside the grating are offset to the same end of the central square.",
       "source": "S3",
       "status": "directly observed",
       "confidence": "high",
@@ -187,7 +191,8 @@
       "timecode": null,
       "conflicts": [
         "Red is situational. Warm default follows C09."
-      ]
+      ],
+      "interpretation": "The two glass lines now inform their own fit. At the outer gate their 1.50 m spacing gives 5.37 px RMS in 2,000 px. The pair of lamp centres supports a recess near half a metre. The red state is visible. Its cause is uncertain."
     },
     "DG01": {
       "observation": "Alternate light knit outfit. Scaled furniture out of focus behind the subject.",
@@ -352,7 +357,8 @@
       "timecode": null,
       "conflicts": [
         "The exact bay is unresolved. The middle west window is clear in DESK22 and ART13. A corner by smaller apertures fits better."
-      ]
+      ],
+      "interpretation": "The east-facing sightline fits openings and cushions. The base is 2.5 px left of the observed centre in a 1,600 px photograph. Neither the room nor the total length is fixed by this view."
     },
     "PROJ00": {
       "observation": "Oblique screen edge rises from a dark skirting. White granular volumes in front of faint amber architectural lines.",
@@ -363,7 +369,8 @@
       "timecode": null,
       "conflicts": [
         "No precise seating count visible."
-      ]
+      ],
+      "interpretation": "Checking the tilted picture edges at a second lens gives 1.93 px RMS on reserved points. This does not establish wall positions."
     },
     "PROJ01": {
       "observation": "Front sample of powder-like grey light and cold, soft detail.",
@@ -396,7 +403,8 @@
       "timecode": null,
       "conflicts": [
         "Screen curvature could be lens effect."
-      ]
+      ],
+      "interpretation": "An estimated 1.18 m seat pitch gives 838 px between the two axes against about 832 px in a 1,880 px frame. Other layouts could produce the same spacing."
     },
     "DESK10": {
       "observation": "Cool grey-blue screen with thin subdivisions in a thick dark inset frame on two stanchions.",
@@ -697,6 +705,18 @@
         "Replaces an earlier animated metal-panel concept. The larger S3 copy of the same shot is excluded from the view count."
       ]
     },
+    "GR02H": {
+      "observation": "A larger copy of the final frontal view. Slender gold posts flank an irregular pale track in dry grass. Near x 1290 and 1500 unusually long vertical traces suggest overlapping posts. Shadow crosses the right side of the field.",
+      "source": "S3",
+      "status": "directly observed",
+      "confidence": "high",
+      "creator": "FX / DNEG",
+      "timecode": null,
+      "conflicts": [
+        "Same view as GR02. Its resolution improves marker placement. Grass, overlap and lens choice prevent an exact count."
+      ],
+      "interpretation": "The same image as GR02 at a higher resolution. Twenty-five distinct traces and two possible overlaps suggest 27 posts. Their depths and split locations are estimates. Setting the grove farther back exposes the grass around them. The 74 m walk is inferred."
+    },
     "GR06": {
       "observation": "Rectilinear pillars amid backlit wild oats. Highly polished faces disturb reflections into wavering highlights, with a broad pale ground reflection and an irregular dark tree band. Tops appear flat. Flattened straw partly obscures the dirt at foot level.",
       "source": "GRS1",
@@ -706,7 +726,8 @@
       "timecode": null,
       "conflicts": [
         "Oblique perspective exaggerates the near posts. Absolute heights, post section, and entity count are uncertain."
-      ]
+      ],
+      "interpretation": "The close study uses three centres. Two posts partly overlap and the apparent spacing depends strongly on the viewing angle."
     },
     "GR07": {
       "observation": "Rear. Broad glossy roof, centered projecting spine and dark circular recess below a narrow round-ended slot. Buttresses bracket the slab. Distant trees form a densely irregular skyline.",
@@ -717,7 +738,8 @@
       "timecode": null,
       "conflicts": [
         "The portal at the front cannot be inferred from this reverse view. Glare hides roof material. Original timestamp unavailable."
-      ]
+      ],
+      "interpretation": "The lower opening and slot share a sloping return. Four fin feet held out of the lens fit give 4.90 px RMS across a 1,400 px frame."
     },
     "GR08": {
       "observation": "Low daytime view between trees. Solid pale warm rings with dark top portions disappear behind trunks. Floor is mostly dry red debris and a trodden path. Evergreen saplings rise beside the track. Distant canopy is cool and much darker.",
@@ -750,7 +772,8 @@
       "timecode": null,
       "conflicts": [
         "Interpretation of the roof as a water surface is unconfirmed. The side profile is foreshortened."
-      ]
+      ],
+      "interpretation": "Seven side fin heads, with five interior heads checked separately at 12.06 px RMS across a 2,554 px frame. The ground rise and roof depth are fitted."
     },
     "GR11": {
       "observation": "Night view along the path. Staggered rings emit soft warm localized light. Tree trunks above those fixtures are nearly invisible. Central ground remains comparatively dark. A bank rises at the left.",
@@ -805,7 +828,524 @@
       "timecode": null,
       "conflicts": [
         "Lower legs and footwear are outside the crop. This is a published still, not a viewing of the trailer."
-      ]
+      ],
+      "interpretation": "The spacing of 36 centres favours two alternating radii. A 32-position layout per side gives 2.94 px RMS in a 1,024 px wide still. The inferred bottom of the opening misses by about 69 px."
+    },
+    "T1-GUESSES": {
+      "observation": "E1 · L235–270, L285–287 · The walkers speculate about the project as they approach.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "No compass, continuous walk time or path dimensions."
+      ],
+      "interpretation": "Retain a gradual reveal and reserve the first clear explanation for the threshold."
+    },
+    "T1-LAYERS": {
+      "observation": "E1 · L272–279 · The account orders a lead shield, thirteen yards of concrete, gold mesh, a vacuum, the labs and finally the machine.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "S10 gives 12 feet of concrete in its story summary, conflicting with the dialogue. Neither metal gauge is given. A visible gold relief does not identify the hidden weave."
+      ],
+      "interpretation": "Show the sequence in section. Compare 11.8872 m against the entrance, side walls, roof and rear independently."
+    },
+    "T1-GAP": {
+      "observation": "E1 · L275–283 · The envelope of vacuum around the labs is described as continuous. It is given a measure of eight yards. How to cross it is a separate question.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The endpoints are unstated. The model reserves eight yards under the fixed caps, leaving 8.3647 m between faces. That choice fits C07 better."
+      ],
+      "interpretation": "Check the 7.3152 m face reading against a clear span below the fixed caps. Use the latter throughout the shared model."
+    },
+    "T1-FLOAT": {
+      "observation": "E1 · L289–291 · Field support is affirmed for the whole suspended structure.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Visible nodes are a scenic reading. Field mechanics, tolerances and counts are unspecified."
+      ],
+      "interpretation": "Keep the separation legible on a full orbit. Preserve the underside and absence of a permanent bridge."
+    },
+    "T1-CORE": {
+      "observation": "E1 · L292–300 · The visible machine is the central unit. More of it exists both above and below. The capacity question goes unanswered.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "No extra accessible floors, repeat count or hidden topology is established."
+      ],
+      "interpretation": "Keep the 4.5 m prop intact. Continue connections into dark wells at both ends."
+    },
+    "T1-HOURS": {
+      "observation": "E1 · L301–304 · Schedules are flexible and work at night is common.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "No scheduled shift change or automated lighting sequence."
+      ],
+      "interpretation": "Permit the full walk in either exterior lighting state. Keep interior lighting stable."
+    },
+    "T1-CARRY": {
+      "observation": "E1 · L305–309 · The rule runs in both directions. Nothing comes in or goes out. Examples include bags, laptops and removable storage.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The text describes a policy. It does not establish a locker room, search corridor or inspection apparatus."
+      ],
+      "interpretation": "Keep the visitor unencumbered, omit portable deskside electronics and distinguish player tools from workplace props."
+    },
+    "T1-OPEN": {
+      "observation": "E1 · L310–316 · Staff have open access to code without passwords and a choice of stations. There are no closed doors or cleaners. Staff are asked to tidy up.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "We interpret the door statement as free internal passage. Entry, isolation and privacy still require physical doors. Desk count and orientation are estimates."
+      ],
+      "interpretation": "Give the eight desks one shared experiment. Allow internal passage through automatic doors without passwords."
+    },
+    "T1-READ": {
+      "observation": "E1 · L315–324, L345–352 · The first task is seated code reading. The program has produced results.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The program and screen copy here are original. No source code is legible in the text."
+      ],
+      "interpretation": "Expose the source that actually generates the traces, plus a live numerical result, at each station."
+    },
+    "T1-FLUSH": {
+      "observation": "E1 · L331–335 · A toilet flush is cued around the first period of work.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The cut gives no bearing, distance, fixture type or assurance that the basin and WC share a room."
+      ],
+      "interpretation": "Let the existing fixture key operate once per refill. Keep the sound local."
+    },
+    "T1-CRICKETS": {
+      "observation": "E1 · L363 · Insects are heard in the transition away from lab activity.",
+      "source": "SUB",
+      "status": "inferred",
+      "confidence": "medium",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Cue timing alone cannot locate a specific tree or prove leakage into the tunnel."
+      ],
+      "interpretation": "Keep the natural bed on the exterior side."
+    },
+    "T1-OFFICE": {
+      "observation": "E1 · L445–447 · From an office someone can see a person heading from the hub toward Devs.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "This need not be a view of the bunker itself. The office, distance, direction and extent of clearing are unknown."
+      ],
+      "interpretation": "Leave the grove enclosing the facility. Do not carve an unsupported sightline to a campus tower."
+    },
+    "T2-DISTANCE": {
+      "observation": "E2 · L989–1016, L1017–1025 · Participants describe a fuzzy result from roughly two millennia ago and argue about its reliability.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The debate over zero variance, including an extreme analogy about computer size, gives no dimensions or numerical noise level."
+      ],
+      "interpretation": "Keep an early granular mode even after clearer playback becomes possible."
+    },
+    "T2-PRIVATE": {
+      "observation": "E2 · L1033–1040 · One participant asks for time alone.",
+      "source": "SUB",
+      "status": "inferred",
+      "confidence": "medium",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "A dedicated private screen is unconfirmed. Neither the floor plan nor the seat count follows from a request for solitude."
+      ],
+      "interpretation": "Support one person using either seat and leave space for others to stand. The exchange gives no reason to add a second, private screen."
+    },
+    "T3-EAR": {
+      "observation": "E3 · L1232–1244 · Fragments of sound, interference and a short electronic cue accompany reconstruction research.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The cues give no waveform, room impulse response or speaker position."
+      ],
+      "interpretation": "Use deterministic missing beats and band-limited audio to make the early state audible."
+    },
+    "T3-RULES": {
+      "observation": "E3 · L1256–1258, L1276–1279 · Two stated norms favor looking backward and respecting privacy.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Exceptions occur. Treat this as an ethical practice, not an impossible operation."
+      ],
+      "interpretation": "Lead with a historical-style experiment and keep future studies optional and explicitly fictional."
+    },
+    "T3-STOP": {
+      "observation": "E3 · L1271–1276 · One viewer asks to stop the current subject and find another.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The choice of a blank wall, a latched switch and a retained playhead is original. The text gives no control design."
+      ],
+      "interpretation": "Allow a demonstration to be taken off the screen while a new source is selected. Show restores a paused image. Play can restart it."
+    },
+    "T4-TREMOR": {
+      "observation": "E4 · L1832–1841, L1848–1853 · An external tremor prompts an alarm and discussion of a fault line, glass, field support, tolerances and backup power.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "There is no placement for power equipment. A hypothetical failure gives no normal movement amplitude or recurring alarm."
+      ],
+      "interpretation": "Keep the glazed partitions and sense of separation. Reserve unusual sound for an actual event."
+    },
+    "T4-TIME": {
+      "observation": "E4 · L1856–1859 · A worker loses track of whether it is morning.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "This is a subjective impression. It cannot establish time policy or prove no clock exists."
+      ],
+      "interpretation": "Keep the lighting enclosed and avoid a prominent clock or daylight simulation inside."
+    },
+    "T4-AUDIENCE": {
+      "observation": "E4 · L1883–1888, L2219–2222, L2229 · The possibility of people walking in matters. A later demonstration draws responses from multiple listeners.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "No proof that both conversations occur in the same room. The number of listeners cannot fix the chair count, width or door location."
+      ],
+      "interpretation": "Keep the chamber connected to circulation and preserve a standing view behind and beside the two chairs."
+    },
+    "T4-NOISE": {
+      "observation": "E4 · L2169–2196 · Sound suffers dropouts that are described as worsening exponentially deeper in the past.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Neither the exponent nor a visual transfer function is given. The graphic and audio curves are authored."
+      ],
+      "interpretation": "Make lookback affect the early signal at a fixed frame. Keep a separate optional reveal over playback time."
+    },
+    "T4-CONTROL": {
+      "observation": "E4 · L2191–2192, L2209–2212 · The interrupted example stops. The clearer one has click cues on either side of the excerpt and also stops.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "There is no reliable beat interval, clip duration or description of the switch. The five-second excerpt is authored."
+      ],
+      "interpretation": "Let either desk audition end on its own or stop midway. In the chamber, blank the screen and silence the demonstration together."
+    },
+    "T4-PHONES": {
+      "observation": "E4 · L2197–2202 · A researcher describes listening through headphones, getting up for a break and finding himself by the core computer.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The route, headphone design and station are unspecified. Listening does not establish an adjacent sound booth."
+      ],
+      "interpretation": "Give the desks a listening comparison. Place an original headset at R2. Retain a walkable connection to the core glass."
+    },
+    "T4-RECOVERY": {
+      "observation": "E4 · L2203–2215, L2223–2225 · Speech becomes intelligible after a researcher changes the underlying interpretation.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The program uses synthesized impacts. No speech or production recording is included."
+      ],
+      "interpretation": "Recover the audible beats without changing the picture or seeking to a later frame."
+    },
+    "T4-BRANCH": {
+      "observation": "E4 · L2243–2254 · A clear result is contested because another run could concern a different history.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The dispute is narrative. The application demonstrates sensitivity to initial conditions, not quantum physics."
+      ],
+      "interpretation": "Separate image quality from which initial condition runs. Keep trials repeatable for comparison."
+    },
+    "T4-LIGHT": {
+      "observation": "E4 · L2378–2383 · An approach used for audio is subsequently extended to light.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The experiment gives no grain size, contrast response, frame rate or prescribed duration."
+      ],
+      "interpretation": "Offer a resolved image after a distinct sound-only restoration stage."
+    },
+    "T5-SUGAR": {
+      "observation": "E5 · L2793–2795, L2804–2805 · The sugar cube is reported free of detected error packages. Sucrose is discussed.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The scene does not prove the sugar stayed there or that it was observed in this particular room."
+      ],
+      "interpretation": "Use a sugar specimen on the existing table as a historical study with explicit geometric units."
+    },
+    "T5-SHELL": {
+      "observation": "E5 · L2796–2800 · A second named subject is a shell. Some apparent errors might be real voids.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Mention order need not be sampling order. The voiced question concerns the shell. Pores in the digital sugar cube are an invented teaching example."
+      ],
+      "interpretation": "Let visitors check predictions against an actual cut. Keep modeled pores separate from numerical disagreement."
+    },
+    "T5-INOUT": {
+      "observation": "E5 · L2810–2827 · The team reports success inward. They agree to try going outward and anticipate pressure on memory.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "An outward result and memory exhaustion are both unconfirmed. The app uses a bounded planar approximation. No algorithm or machine specification is given."
+      ],
+      "interpretation": "Keep the measured sections visible. Mark inferred areas, support a finite outside range and allow a check."
+    },
+    "T6-PEN": {
+      "observation": "E6 · L3295–3388 · A pen illustrates the relationship between an initial state and a later or earlier event.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The analogy is given elsewhere. It does not identify a laboratory prop."
+      ],
+      "interpretation": "Use two repeatable releases of an original pendulum and allow seeking in either direction."
+    },
+    "T6-WHEN": {
+      "observation": "E6 · L3445–3458 · A recent refinement is reported. There is more blur further back in time. A selected date and adjusted GPS position yield image and sound.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "No specific control layout follows. The local time and viewpoint controls are an analogy. There is no geographical service or arbitrary date reconstruction."
+      ],
+      "interpretation": "Keep the clock independent of the viewpoint. Use bounded local camera coordinates."
+    },
+    "T6-BOTH": {
+      "observation": "E6 · L3459–3472 · Both directions in time are possible. The future is described as problematic.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The authored trials cannot make real predictions."
+      ],
+      "interpretation": "Keep the future explicitly hypothetical and the default study retrospective."
+    },
+    "T7-AGE": {
+      "observation": "E7 · L3804–3807, L3808–3817 · About a billion years is discussed as a successful lookback. Going further is proposed. The distinction between observer and simulation is questioned.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "This applies to a later state. It does not invalidate earlier loss."
+      ],
+      "interpretation": "Let the final clarity mode work at any modeled depth."
+    },
+    "T7-SECOND": {
+      "observation": "E7 · L3818–3833 · A one-second demonstration produces repeated responses and an observation about nested views.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The line does not give a sign. The +1 s convention is ours. Do not generate live predictions or recursive camera captures."
+      ],
+      "interpretation": "Offer a synchronized one-second comparison inside an existing recording or authored sequence."
+    },
+    "T7-OFF": {
+      "observation": "E7 · L3819–3827 · The responses during the one-second test include a repeated request to stop.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "A second request can be part of the sampled image. It does not establish two operators or two machines."
+      ],
+      "interpretation": "Make the off control available even with the display offset. A repeat must return to the same chosen frame."
+    },
+    "T7-TUNNEL": {
+      "observation": "E7 · L4006–4058, L4228–4233 · An appreciative comment on the acoustics and a later recollection of the recitation place a distinctive tunnel on the way in.",
+      "source": "SUB",
+      "status": "inferred",
+      "confidence": "medium",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Identifying the decorated passage as the tunnel is an inference. Text does not give its length or reverberation time."
+      ],
+      "interpretation": "Give the existing approach a short, bright response and an audible transition at the cabin."
+    },
+    "T7-CLEAR": {
+      "observation": "E7 · L4060–4077 · The later system is said to work without distortion or dropout.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The claim concerns the fidelity of the signal. It cannot guarantee the uniqueness of its contents."
+      ],
+      "interpretation": "Offer a resolved study with intact impacts and stable picture irrespective of depth."
+    },
+    "T7-PLACE": {
+      "observation": "E7 · L4224–4227, L4248–4255 · A view reaches over 30,000 years back. Similar paintings at one site are discussed as being 5,000 years apart.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Returning to a place does not require a fixed lens. These controls present original examples without cave imagery."
+      ],
+      "interpretation": "Let a viewer hold one camera still and move time, or hold time and change the camera."
+    },
+    "T7-GREEN": {
+      "observation": "E7 · L4283–4288 · An exceptional green status is reported on a system. A visitor is let through.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "A status on a system does not specify a physical lamp. The light, text and normal entry interaction are inferred."
+      ],
+      "interpretation": "Provide a visible green confirmation for a granted entry and keep the resting light distinct."
+    },
+    "T7-IN": {
+      "observation": "E7 · L4291–4308 · A newcomer receives directions on the way into the facility.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "No capsule is explicitly named in these lines. They give no compass direction, turn angle or exact number of steps."
+      ],
+      "interpretation": "Emphasize a readable route from entrance to central lab."
+    },
+    "T8-STATE": {
+      "observation": "E8 · L4357–4396 · The demonstration is discussed in terms of what it means to be inside an evolving simulation.",
+      "source": "SUB",
+      "status": "inferred",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "An original isolated scene can illustrate this distinction without emulating a world."
+      ],
+      "interpretation": "Keep separate state for the moving image, screen viewer and observer camera."
+    },
+    "T8-SEAT": {
+      "observation": "E8 · L4418–4424 · A viewer is asked to sit for the demonstration.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "Count, spacing and upholstery are visual inferences, not consequences of this instruction."
+      ],
+      "interpretation": "Support seated controls with a clear sightline from each chair as well as standing viewing."
+    },
+    "T8-ROOM": {
+      "observation": "E8 · L4543–4549 · A speaker names the visualization chamber as her location and distinguishes it from the position of someone on its screen.",
+      "source": "SUB",
+      "status": "explicitly documented",
+      "confidence": "high",
+      "creator": "Devs · English dialogue and sound cues",
+      "timecode": null,
+      "conflicts": [
+        "The operator role is inferred. Naming the room does not locate it relative to the scanner or core and gives no dimensions."
+      ],
+      "interpretation": "Use Visualization chamber in the map and visitor interface. Keep the separate room, screen and observer."
     }
   },
   "limits": {
@@ -820,16 +1360,16 @@
       "note": "The visitor is original. This frame checks clearance and scale inside the cabin. No photographed character is used."
     },
     "registration": {
-      "note": "The glass collar and three opening sizes follow the frontal view. Hidden machinery and access lights are authored."
+      "note": "The collar and front openings fit. The light through the next wall remains narrow. Moving the table clears both trial lenses. The closer lens would enter the parked car."
     },
     "departure": {
-      "note": "The car keeps its raked outer cheek in both directions. Signal timing and rail hardware are estimates."
+      "note": "The outer end of the car has raked cheeks, a hood and a recessed shutter. Thickness, controls and opening mechanism are estimates."
     },
     "landing": {
       "note": "The opening faces the laboratory across a continuous gap. The door track and light response are estimated."
     },
     "capsule": {
-      "note": "The framed passage is visible. The far recess and fittings are inferred from the other end of the trip."
+      "note": "The amber vent, glass and outer rim guide the view. The innermost seams appear too far apart. The return lighting and depth of the doorway are less certain."
     },
     "below": {
       "indirect": true,
@@ -842,7 +1382,7 @@
       "note": "The near glass corner is west of the well. The wall openings and desk locations stay fixed between this crossing angle and the view along the tables."
     },
     "gallery": {
-      "note": "DESK22 shows six angled housings. Their spacing, function, colour and relation to the repeated silhouettes in ART14 are uncertain."
+      "note": "Six cases in DESK22 could explain the silhouettes here. Their purpose is unknown. The amber line at right is too close to be the bench. A low light and its reflection both fit."
     },
     "instrument": {
       "note": "Fabrication anchors constrain the stack. Artem describes the 4.5 m prop, eleven 15 mm discs, about 3,000 connectors and 40 illuminated panels."
@@ -858,21 +1398,21 @@
       "note": "Rear sightlines use the same docking axis. The reverse lens, concealed mullions and service walls are inferred."
     },
     "workstations": {
-      "note": "The middle monitor reverses on each shared bench. The floor contacts and cable channels are estimates."
+      "note": "Four housings alternate on the near bank. A matching far bank is inferred from the miniature and a reverse view. Cable paths and furniture spacing remain estimates."
     },
     "terminal": {
       "note": "The housing follows the reference. The traces, controls, measurements and type are fictional."
     },
     "bench": {
       "indirect": true,
-      "note": "The middle of the west window is clear behind the machine in ART13. The angle is retained from the first edition."
+      "note": "The middle of the west window is clear behind the computer in ART13. The bench study now looks across the aisle into the opposite corner."
     },
     "alcove": {
-      "note": "The low red seat is visible in part. Its southwest location, length, brackets and two seating places are inferred."
+      "note": "The red seat sits in the southeast bay. Its long axis fits the small and large openings seen in BENCH. Another orientation also fits. Length, supports, two sitting places and room identity are inferred."
     },
     "scanner": {
       "indirect": true,
-      "note": "The scanning table is documented. Its corner, test object, section display and partitions are authored."
+      "note": "A set visit documents a table. The east bay and its use for sugar are inferred. Moving it toward the aisle keeps the gold visible through two openings in C08."
     },
     "pantry": {
       "indirect": true,
@@ -883,38 +1423,43 @@
       "note": "A washroom is documented. Its position, size, mirror, fixtures and timed flow are interpretations."
     },
     "projection": {
-      "note": "The screen follows the reported 2:1 format. Both reels use an original scripted cradle. Grain and clarity are simulated."
+      "note": "The screen follows the reported 2:1 format. Two silhouettes constrain the apparent seating interval. Seat design, capacity, picture and grain are interpretive."
+    },
+    "rosette": {
+      "indirect": true,
+      "note": "The two rings are reconstructed from oblique views. The engraved pattern, lighting, relief and fastener positions are estimates."
+    },
+    "oblique": {
+      "note": "The standing side lens follows PROJ00. The upper and lower edges constrain the angle. Picture glow and camera distortion can mimic curvature."
     },
     "seated": {
       "indirect": true,
-      "note": "Seated sightlines and spacing are estimates. The two reels are fictional, with no prediction or episode footage."
+      "note": "The 1.18 m pitch matches the apparent separation of the two viewers in PROJ07. Eye height, chair construction, controls and live room sightlines remain estimates. All demonstration content is original."
     },
     "threshold": {
-      "indirect": true,
-      "note": "The pair of circular lamps is visible. Their tracery, door travel and simulated terminal are original."
+      "note": "Two visible glass lines inform the fitted 1.50 m spacing. The 1.94 m travel opening and 0.51 m lamp recess remain estimates. Compare the two light states. The photograph does not specify why the light changes."
     },
     "entry": {
-      "indirect": true,
-      "note": "The reversed corridor follows the cabin axis. The depth of the vestibule and off-camera lighting are inferred."
+      "note": "VIS03 constrains the alternating lights and stepped heads. The dark rectangle’s lower edge falls about 69 px above the inferred floor at 1,024 × 512. The depths remain estimates."
     },
     "bunker": {
       "note": "The final composite constrains the opening and mass. The height, roof depth, planting and grade are estimates."
     },
     "meadow": {
-      "note": "Second fit to GR02. The marker count, lower flight and depth of the clearing are inferred. Both aerial lenses use the same trees."
+      "note": "The lens at Z 118 m fits 16 building marks. A larger copy shows 25 traces and two possible overlaps. The post count, distance to the trees, far slope and shadow are estimates."
     },
     "rear": {
-      "note": "Rear bores and spine follow the exterior imagery. The construction beyond the shadow line is uncertain."
+      "note": "GR07 and GR10 show the upper slot and lower opening. The wall slope and positions fit both views approximately. The dark backs are inferred."
     },
     "flank": {
-      "note": "The angled returns are visible. The bay count, footprint, roof slope and daylight are estimates."
+      "note": "Seven fin heads and six canopy edges follow GR10. Width, ground slope, opening depths and the division of the roof remain estimates."
     },
     "access": {
       "indirect": true,
       "note": "The reader is visible, but the text is unreadable. The interface and local clearance sequence are original."
     },
     "forest": {
-      "note": "The rings and forest floor follow visible motifs. Planting, understory species and the join to the meadow are inferred."
+      "note": "The lamp stand and starting point now sit 20 m farther from the bunker. The 74 m walk fits the clearing. No length or time is given for this segment."
     },
     "rings": {
       "note": "The reverse walk uses the same trees. Lamp supports, branch positions and ground grade are estimated."
@@ -926,7 +1471,7 @@
       "note": "The reference has a steeper bank than this walkable edge. Trunk locations, the number of lit trees and brightness falloff remain uncertain."
     },
     "posts": {
-      "note": "Reflected meadow tones are approximate. The post locations and hidden faces are inferred."
+      "note": "GR06 suggests a near-overlap on the left. Three post centres inform this lens. Distances, reflections, vegetation and hidden faces remain estimates."
     },
     "clearing": {
       "indirect": true,
@@ -935,6 +1480,33 @@
     "visitor": {
       "indirect": true,
       "note": "The zip front and hood reference practical clothing. Face, hair, proportions and colors belong to an original visitor."
+    },
+    "diagonal": {
+      "indirect": false,
+      "note": "Compare the four complete runs and the two vertical corners of C02. Starts with the short car. Switch to the braced span to compare the two structures."
+    },
+    "span": {
+      "indirect": false,
+      "note": "Two braced lengths meet between the same docks. Compare C02 to the short car. Membrane profile, width and fittings are inferred. The purpose and duration are unknown."
+    },
+    "crown": {
+      "indirect": true,
+      "note": "Raking check from outside the glass. The sleeve passes into a recessed return. Connections past the visible column are inferred."
+    },
+    "foot": {
+      "indirect": true,
+      "note": "Look through the lower glass corner. This checks the well and carrier rather than a known below-floor layout."
+    },
+    "phones": {
+      "indirect": true,
+      "note": "Test headband, twin ear pads, socket and slack on the R2 desk. Headphones are mentioned. Their form and exact location are original."
+    },
+    "seatline": {
+      "note": "Four cushion-edge marks outside the fit give 5.1 px RMS at 1,600 px wide. They are on the same photograph. The opposite corner and a shorter seat remain possible. One dark upright does not register."
+    },
+    "sugar": {
+      "indirect": true,
+      "note": "The dialogue motivates the sugar test. Specimen, scale, light and inlaid mount are authored. Only the presence of a scanning table is documented."
     }
   }
 }

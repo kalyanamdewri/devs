@@ -2,7 +2,6 @@
   "provider": "Poly Haven",
   "license": "CC0-1.0",
   "rights": "distributable",
-  "accessed": "2026-12-14",
   "terms": "https://polyhaven.com/license",
   "dedication": "https://creativecommons.org/publicdomain/zero/1.0/",
   "processing": "Encoded from JPEG to WebP with cwebp 1.6.0\nlibsharpyuv: 0.4.2 (-sharp_yuv -m 6). ARM channels reduced to 512px. Runtime tints and layering in grove-materials.ts.",
